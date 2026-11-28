@@ -1,7 +1,6 @@
 ---
 # REQUIRED FIELDS
-title: 'The STARD statement for reporting diagnostic accuracy studies: application
-  to the history and physical examination'
+title: 'The STARD statement for reporting diagnostic accuracy studies: application to the history and physical examination'
 acronym: ''
 provided-for: Diagnostic accuracy studies of the history and physical examination
 rg-doi: ''
