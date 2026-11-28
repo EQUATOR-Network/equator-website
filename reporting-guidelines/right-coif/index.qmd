@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting Conflicts of Interest and Funding in Health Care Guidelines: The
-  RIGHT-COI &F Checklist'
+title: 'Reporting Conflicts of Interest and Funding in Health Care Guidelines: The RIGHT-COI &F Checklist'
+aliases:
+  - /reporting-guidelines/reporting-conflicts-of-interest-and-funding-in-health-care-guidelines-the-right-coif-checklist/
 acronym: RIGHT-COI&F
-provided-for: Reporting of conflicts of interest and funding in healthcare guideline
-  development.
+provided-for: Reporting of conflicts of interest and funding in healthcare guideline development.
 rg-doi: ''
 pmid-id: '[38739919](https://pubmed.ncbi.nlm.nih.gov/38739919/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/38739919/
-relevant-urls: ''
-full-bibliographic-reference: 'Xun Y, Estill J, Khabsa J, Florez ID, Guyatt GH, Norris
-  SL, Lee MS, Ozaki A, Qaseem A, Schünemann HJ, Shao R, Chen Y, Akl EA; RIGHT-COI&F
-  Working Groups. Reporting Conflicts of Interest and Funding in Health Care Guidelines:
-  The RIGHT-COI&F Checklist. Ann Intern Med. 2024;177(6):782-790.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.7326/m23-3274) of RIGHT-COI&F
+full-bibliographic-reference: |-
+  Xun Y, Estill J, Khabsa J, Florez ID, Guyatt GH, Norris SL, Lee MS, Ozaki A, Qaseem A, Schünemann HJ, Shao R, Chen Y, Akl EA; RIGHT-COI&F Working Groups. Reporting Conflicts of Interest and Funding in Health Care Guidelines: The RIGHT-COI&F Checklist. Ann Intern Med. 2024;177(6):782-790. PMID: [38739919](https://pubmed.ncbi.nlm.nih.gov/38739919/)
 
 
 # OPTIONAL FIELDS

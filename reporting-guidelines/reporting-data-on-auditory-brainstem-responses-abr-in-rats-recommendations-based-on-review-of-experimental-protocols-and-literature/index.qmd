@@ -1,18 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting Data on Auditory Brainstem Responses (ABR) in Rats: Recommendations
-  Based on Review of Experimental Protocols and Literature'
+title: 'Reporting Data on Auditory Brainstem Responses (ABR) in Rats: Recommendations Based on Review of Experimental Protocols and Literature'
 acronym: ''
 provided-for: Reporting of auditory brainstem responses (ABR) in animal model studies.
-rg-doi: ''
+rg-doi: '10.3390/brainsci11121596'
 pmid-id: '[34942898](https://pubmed.ncbi.nlm.nih.gov/34942898/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/34942898/
-relevant-urls: '[Read the full-text](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8699229/)
-  of this reporting guideline.'
-full-bibliographic-reference: 'Domarecka E, Kalcioglu MT, Mutlu A, Özgür A, Smit J,
-  Olze H, Szczepek AJ. Reporting Data on Auditory Brainstem Responses (ABR) in Rats:
-  Recommendations Based on Review of Experimental Protocols and Literature. Brain
-  Sci. 2021;11(12):1596.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3390/brainsci11121596)
+full-bibliographic-reference: |-
+  Domarecka E, Kalcioglu MT, Mutlu A, Özgür A, Smit J, Olze H, Szczepek AJ. Reporting Data on Auditory Brainstem Responses (ABR) in Rats: Recommendations Based on Review of Experimental Protocols and Literature. Brain Sci. 2021;11(12):1596. PMID: [34942898](https://pubmed.ncbi.nlm.nih.gov/34942898/) [full text](https://doi.org/10.3390/brainsci11121596)
 
 
 # OPTIONAL FIELDS

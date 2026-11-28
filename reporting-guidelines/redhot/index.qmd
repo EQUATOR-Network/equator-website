@@ -1,22 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting ChAracteristics of cadaver training and sUrgical studies: The CACTUS
-  guidelines'
-acronym: CACTUS
-provided-for: Reporting of the characteristics of human cadavers in anatomical, surgical,
-  surgical training, and device training studies.
-rg-doi: ''
-pmid-id: '[35429658](https://pubmed.ncbi.nlm.nih.gov/35429658/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/35429658/
-relevant-urls: ''
-full-bibliographic-reference: 'Mantica G, Leonardi R, Diaz R, Malinaric R, Parodi
-  S, Tappero S, Paraboschi I, Álvarez-Maestro M, Yuen-Chun Teoh J, Garriboli M, Ortega
-  Polledo LE, Soriero D, Pertile D, De Marchi D, Pini G, Rigatti L, Ghosh SK, Onigbinde
-  OA, Tafuri A, Carrion DM, Nikles S, Antoni A, Fransvea P, Esperto F, Herbella FAM,
-  Oxley da Rocha A, Vanaclocha V, Sánchez-Guillén L, Wainman B, Quiroga-Garza A, Fregatti
-  P, Murelli F, Van der Merwe A, Gomez Rivas J, Terrone C; CACTUS group. Reporting
-  ChAracteristics of cadaver training and sUrgical studies: The CACTUS guidelines.
-  Int J Surg. 2022;101:106619.'
+title: 'Reporting data on homeopathic treatments (RedHot) : A supplement to CONSORT'
+aliases:
+  - /reporting-guidelines/reporting-data-on-homeopathic-treatments-redhot-a-supplement-to-consort/
+acronym: RedHot
+provided-for: Homeopathic methods and treatments
+rg-doi: '10.1159/000097073'
+pmid-id: '[17200612](http://www.ncbi.nlm.nih.gov/pubmed/17200612)'
+pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17200612
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1159/000097073) of RedHot.
+full-bibliographic-reference: |-
+  Dean ME, Coulter MK, Fisher P, Jobst K, Walach H. Reporting data on homeopathic treatments (RedHot): A supplement to CONSORT. Forsch Komplementmed. 2006;13(6):368-371. PMID: [17200612](http://www.ncbi.nlm.nih.gov/pubmed/17200612) [full text](https://doi.org/10.1159/000097073)
 
 
 # OPTIONAL FIELDS
@@ -40,13 +35,13 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -61,7 +56,7 @@ clinical-specialty:
 # - Audiovestibular medicine
 # - Behavioural medicine
 # - Cardiovascular medicine
-# - Complementary and alternative medicine
+- Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
 # - Emergency medicine
@@ -81,7 +76,7 @@ clinical-specialty:
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
-- Pathology
+# - Pathology
 # - Pharmaceutical medicine
 # - Physiotherapy
 # - Primary care
@@ -94,7 +89,7 @@ clinical-specialty:
 # - Respiratory medicine
 # - Rheumatology
 # - Sport and exercise medicine
-- Surgery
+# - Surgery
 # - Toxicology
 # - Tropical medicine
 # - Urology
@@ -106,8 +101,8 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
-- Ethical issues (consent etc.)
+- Data
+# - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
@@ -115,7 +110,7 @@ report-section:
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -127,30 +122,44 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- anatomical
-- anatomy
-- CACTUS
-- CACTUS guidelines
-- cadaver
-- cadaver model
-- cadaveric
-- cadaveric model
-- cadaveric models
-- cadavers
-- corpse
-- human corpse
-- human corpses
-- pathologist
-- pathologists
-- simulation
-- surgeon
-- surgeons
-- surgery
-- surgical
-- surgical model
-- surgical models
-- training model
-- training models
+- checklist
+- clinical trial
+- clinical trials
+- complementary and alternative medicine
+- complementary medicine
+- CONSORT
+- data
+- experimental studies
+- experimental study
+- homeopath
+- homeopathic
+- homeopathic treatment
+- homeopathic treatments
+- homeopaths
+- homeopathy
+- homoeopath
+- homoeopathic
+- homoeopaths
+- homoeopathy
+- prescribe
+- prescribing
+- randomised
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- RedHot
+- treatment
+- treatments
+- trial
+- trials
 
 ---
 

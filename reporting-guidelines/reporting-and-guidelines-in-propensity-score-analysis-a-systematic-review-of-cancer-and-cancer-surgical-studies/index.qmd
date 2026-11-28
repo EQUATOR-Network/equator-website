@@ -1,16 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting and Guidelines in Propensity Score Analysis: A Systematic Review
-  of Cancer and Cancer Surgical Studies'
+title: 'Reporting and Guidelines in Propensity Score Analysis: A Systematic Reviewof Cancer and Cancer Surgical Studies'
 acronym: ''
 provided-for: Reporting of propensity score analyses.
 rg-doi: ''
 pmid-id: '[28376195](https://www.ncbi.nlm.nih.gov/pubmed/28376195)'
 pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28376195
-relevant-urls: ''
-full-bibliographic-reference: 'Yao XI, Wang X, Speicher PJ, Hwang ES, Cheng P, Harpole
-  DH, Berry MF, Schrag D, Pang HH. Reporting and Guidelines in Propensity Score Analysis:
-  A Systematic Review of Cancer and Cancer Surgical Studies. J Natl Cancer Inst. 2017;109(8).'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/jnci/djw323)
+full-bibliographic-reference: |-
+  Yao XI, Wang X, Speicher PJ, Hwang ES, Cheng P, Harpole DH, Berry MF, Schrag D, Pang HH. Reporting and Guidelines in Propensity Score Analysis: A Systematic Review of Cancer and Cancer Surgical Studies. J Natl Cancer Inst. 2017;109(8). PMID: [28376195](https://www.ncbi.nlm.nih.gov/pubmed/28376195) [full text](https://doi.org/10.1093/jnci/djw323)
 
 
 # OPTIONAL FIELDS
