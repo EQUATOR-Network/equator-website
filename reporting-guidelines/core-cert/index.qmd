@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'CORE-CERT Items as a Minimal Requirement for Replicability of Exercise Interventions:
-  Results From Application to Exercise Studies for Breast Cancer Patients'
+title: 'CORE-CERT Items as a Minimal Requirement for Replicability of Exercise Interventions: Results From Application to Exercise Studies for Breast Cancer Patients'
+aliases:
+  - /reporting-guidelines/core-cert-items-as-a-minimal-requirement-for-replicability-of-exercise-interventions-results-from-application-to-exercise-studies-for-breast-cancer-patients/
 acronym: CORE-CERT
-provided-for: Reporting key items of exercise studies which are necessary for study
-  replication, with a particular focus on the clinical use of an intervention.
-rg-doi: ''
+provided-for: Reporting key items of exercise studies which are necessary for study replication, with a particular focus on the clinical use of an intervention.
+rg-doi: '10.1519/jsc.0000000000004396'
 pmid-id: '[36727977](https://pubmed.ncbi.nlm.nih.gov/36727977/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/36727977/
-relevant-urls: ''
-full-bibliographic-reference: 'Bünzen C, Knuth J, Bucher M, Weisser B, Schmidt T.
-  CORE-CERT Items as a Minimal Requirement for Replicability of Exercise Interventions:
-  Results From Application to Exercise Studies for Breast Cancer Patients. J Strength
-  Cond Res. 2023.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1519/jsc.0000000000004396) of CORE-CERT.
+full-bibliographic-reference: |-
+  Bünzen C, Knuth J, Bucher M, Weisser B, Schmidt T. CORE-CERT Items as a Minimal Requirement for Replicability of Exercise Interventions: Results From Application to Exercise Studies for Breast Cancer Patients. J Strength Cond Res. 2023; 37: e346-e360. PMID: [36727977](https://pubmed.ncbi.nlm.nih.gov/36727977/) [full text](https://doi.org/10.1519/jsc.0000000000004396)
 
 
 # OPTIONAL FIELDS

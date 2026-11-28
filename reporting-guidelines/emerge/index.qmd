@@ -1,15 +1,17 @@
 ---
 # REQUIRED FIELDS
 title: ESPACOMP Medication Adherence Reporting Guideline (EMERGE)
+aliases:
+  - /reporting-guidelines/espacomp-medication-adherence-reporting-guideline-emerge/
 acronym: EMERGE
 provided-for: Reporting of medication adherence research
-rg-doi: ''
+rg-doi: '10.7326/m18-0543'
 pmid-id: '[29946690](https://www.ncbi.nlm.nih.gov/pubmed/29946690)'
 pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29946690
-relevant-urls: ''
-full-bibliographic-reference: De Geest S, Zullig LL, Dunbar-Jacob J, Helmy R, Hughes
-  DA, Wilson IB, Vrijens B. ESPACOMP Medication Adherence Reporting Guideline (EMERGE).
-  Ann Intern Med. 2018;169(1):30-35.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.7326/m18-0543) of EMERGE.
+full-bibliographic-reference: |-
+  De Geest S, Zullig LL, Dunbar-Jacob J, Helmy R, Hughes DA, Wilson IB, Vrijens B. ESPACOMP Medication Adherence Reporting Guideline (EMERGE). Ann Intern Med. 2018;169(1):30-35. PMID: [29946690](https://www.ncbi.nlm.nih.gov/pubmed/29946690) [full text](https://doi.org/10.7326/m18-0543)
 
 
 # OPTIONAL FIELDS
