@@ -1,16 +1,14 @@
 ---
 # REQUIRED FIELDS
-title: 'Checklist for the preparation and review of pain clinical trial publications:
-  a pain-specific supplement to CONSORT'
+title: 'Checklist for the preparation and review of pain clinical trial publications: a pain-specific supplement to CONSORT'
 acronym: ''
 provided-for: Reporting details specific to pain clinical trials.
-rg-doi: ''
+rg-doi: '10.1097/pr9.0000000000000621'
 pmid-id: '[28989992](https://www.ncbi.nlm.nih.gov/pubmed/28989992)'
 pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28989992
-relevant-urls: ''
-full-bibliographic-reference: 'Gewandter JS, Eisenach JC, Gross RA, Jensen MP, Keefe
-  FJ, Lee DA, Turk DC. Checklist for the preparation and review of pain clinical trial
-  publications: a pain-specific supplement to CONSORT. Pain Rep. 2019;4(3):e621.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1097/pr9.0000000000000621)
+full-bibliographic-reference: 'Gewandter JS, Eisenach JC, Gross RA, Jensen MP, Keefe FJ, Lee DA, Turk DC. Checklist for the preparation and review of pain clinical trial publications: a pain-specific supplement to CONSORT. Pain Rep. 2019;4(3):e621. PMID: [28989992](https://www.ncbi.nlm.nih.gov/pubmed/28989992) [full text](https://doi.org/10.1097/pr9.0000000000000621)'
 
 
 # OPTIONAL FIELDS

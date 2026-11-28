@@ -1,14 +1,14 @@
 ---
 # REQUIRED FIELDS
-title: 'Commentary: minimum reporting standards should be expected for preclinical
-  radiobiology irradiators and dosimetry in the published literature'
+title: 'Commentary: minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature'
 acronym: ''
 provided-for: Reporting radiation dosimetry information in preclinical radiation studies.
-rg-doi: ''
+rg-doi: '10.1080/09553002.2023.2250848'
 pmid-id: '[37695653](https://pubmed.ncbi.nlm.nih.gov/37695653/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/37695653/
-relevant-urls: ''
-full-bibliographic-reference: 'Trompier F, DeWerd LA, Poirier Y, Dos Santos M, Sheng K, Kunugi KA, Winters TA, DiCarlo AL, Satyamitra M. Commentary: minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature. Int J Radiat Biol. 2023:1-6.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/09553002.2023.2250848)
+full-bibliographic-reference: 'Trompier F, DeWerd LA, Poirier Y, Dos Santos M, Sheng K, Kunugi KA, Winters TA, DiCarlo AL, Satyamitra M. Commentary: minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature. Int J Radiat Biol. 2023: 100; 1-6. PMID: [37695653](https://pubmed.ncbi.nlm.nih.gov/37695653/) [full text](https://doi.org/10.1080/09553002.2023.2250848)'
 
 
 # OPTIONAL FIELDS

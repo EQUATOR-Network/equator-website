@@ -1,32 +1,31 @@
 ---
 # REQUIRED FIELDS
-title: 'STrengthening the Reporting of OBservational studies in Epidemiology – Molecular
-  Epidemiology (STROBE-ME) : An extension of the STROBE statement'
+title: 'STrengthening the Reporting of OBservational studies in Epidemiology – Molecular Epidemiology (STROBE-ME) : An extension of the STROBE statement'
 acronym: STROBE-ME
 provided-for: Reporting of observational studies in molecular epidemiology
-rg-doi: ''
+rg-doi: '10.1111/j.1365-2362.2011.02561.x'
 pmid-id: '[22023344](http://www.ncbi.nlm.nih.gov/pubmed/22023344)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22023344
-relevant-urls: ''
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/j.1365-2362.2011.02561.x) of STROBE-ME.
 full-bibliographic-reference: |-
-  Gallo V, Egger M, McCormack V, Farmer PB, Ioannidis JP, Kirsch-Volders M, Matullo G, Phillips DH, Schoket B, Stromberg U, Vermeulen R, Wild C, Porta M, Vineis P. STrengthening the Reporting of OBservational studies in Epidemiology - Molecular Epidemiology (STROBE-ME): An extension of the STROBE statement.
+  Gallo V, Egger M, McCormack V, Farmer PB, Ioannidis JP, Kirsch-Volders M, Matullo G, Phillips DH, Schoket B, Stromberg U, Vermeulen R, Wild C, Porta M, Vineis P. STrengthening the Reporting of OBservational studies in Epidemiology - Molecular Epidemiology (STROBE-ME): An extension of the STROBE statement.\
 
-  This guideline was published simultaneously in 7 journals. You can read the guideline in any of these journals using the links below.
+  This guideline was published simultaneously in 7 journals. You can read the guideline in any of these journals using the links below.\
 
-  Eur J Clin Invest. 2012;42(1):1-16. PMID: [22023344](https://pubmed.ncbi.nlm.nih.gov/22023344/)
+  Eur J Clin Invest. 2012;42(1):1-16. PMID: [22023344](https://pubmed.ncbi.nlm.nih.gov/22023344/) [full text](https://doi.org/10.1111/j.1365-2362.2011.02561.x)
 
-  PLoS Med. 2011 Oct;8(10):e1001117. PMID: [22039356](https://pubmed.ncbi.nlm.nih.gov/22039356/)
+  PLoS Med. 2011 Oct;8(10):e1001117. PMID: [22039356](https://pubmed.ncbi.nlm.nih.gov/22039356/) [full text](https://doi.org/10.1371/journal.pmed.1001117)
 
-  Eur J Epidemiol. 2011;26(10):797-810. PMID: [22037796](https://pubmed.ncbi.nlm.nih.gov/22037796/)
+  Eur J Epidemiol. 2011;26(10):797-810. PMID: [22037796](https://pubmed.ncbi.nlm.nih.gov/22037796/) [full text](https://doi.org/10.1007/s10654-011-9622-1)
 
-  J Clin Epidemiol. 2011;64(12):1350-63. PMID: [22030070](https://pubmed.ncbi.nlm.nih.gov/22030070/)
+  J Clin Epidemiol. 2011;64(12):1350-63. PMID: [22030070](https://pubmed.ncbi.nlm.nih.gov/22030070/) [full text](https://doi.org/10.1016/j.jclinepi.2011.07.010)
 
-  Prev Med. 2011;53(6):377-87. PMID: [22029945](https://pubmed.ncbi.nlm.nih.gov/22029945/)
+  Prev Med. 2011;53(6):377-87. PMID: [22029945](https://pubmed.ncbi.nlm.nih.gov/22029945/) [full text](https://doi.org/10.1016/j.ypmed.2011.08.007)
 
-  Mutagenesis. 2012;27(1):17-29. PMID: [22027842](https://pubmed.ncbi.nlm.nih.gov/22027842/)
+  Mutagenesis. 2012;27(1):17-29. PMID: [22027842](https://pubmed.ncbi.nlm.nih.gov/22027842/) [full text](https://doi.org/10.1093/mutage/ger039)
 
-  J Epidemiol Community Health. 2012;66(9):844-54. PMID: [22025194](https://pubmed.ncbi.nlm.nih.gov/22025194/)
-
+  J Epidemiol Community Health. 2012;66(9):844-54. PMID: [22025194](https://pubmed.ncbi.nlm.nih.gov/22025194/) [full text](https://doi.org/10.1136/jech-2011-200318)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -49,7 +48,7 @@ relevant-more: |-
 
   Lancet. 2007;370(9596):1453-1457. PMID: [18064739](http://www.ncbi.nlm.nih.gov/pubmed/18064739) \
 
-  **Specialised** \
+  **Specialised** 
 
   [**Case-cohort studies**](/reporting-guidelines/a-review-of-published-analyses-of-case-cohort-studies-and-recommendations-for-future-reporting/): Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published analyses of case-cohort studies and recommendations for future reporting. PLoS One. 2014;9(6):e101176. PMID: [24972092](https://www.ncbi.nlm.nih.gov/pubmed/24972092) \
 

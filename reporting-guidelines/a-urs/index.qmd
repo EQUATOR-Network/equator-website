@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Describing deprescribing trials better: an elaboration of the CONSORT statement'
-acronym: ''
-provided-for: Reporting deprescribing trials.
-rg-doi: ''
-pmid-id: '[32707072](https://pubmed.ncbi.nlm.nih.gov/32707072/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/32707072/
-relevant-urls: ''
-full-bibliographic-reference: 'Blom JW, Muth C, Glasziou P, McCormack JP, Perera R,
-  Poortvliet RKE, Numans ME, Thürmann P, Thiem U, Thio SL, Van Driel M, Beyer M, Van
-  den Akker M, Knottnerus JA. Describing deprescribing trials better: an elaboration
-  of the CONSORT statement. J Clin Epidemiol. 2020;127:87-95.'
+title: 'Adult Ureteroscopy (A-URS) Checklist: A New Tool To Standardise Reporting in Endourology'
+aliases:
+  - /reporting-guidelines/adult-ureteroscopy-a-urs-checklist-a-new-tool-to-standardise-reporting-in-endourology/
+acronym: A-URS
+provided-for: Reporting of ureteroscopy studies.
+rg-doi: '0.1016/j.euros.2023.04.014'
+pmid-id: '[37214155](https://pubmed.ncbi.nlm.nih.gov/37214155/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/37214155/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.euros.2023.04.014) of A-URS
+full-bibliographic-reference: |-
+  Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Adult Ureteroscopy (A-URS) Checklist: A New Tool To Standardise Reporting in Endourology. Eur Urol Open Sci. 2023;53:1-5. PMID: [37214155](https://pubmed.ncbi.nlm.nih.gov/37214155/) [full text](https://doi.org/10.1016/j.euros.2023.04.014)
 
 
 # OPTIONAL FIELDS
@@ -40,7 +41,7 @@ categories:
 - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -88,11 +89,11 @@ clinical-specialty:
 # - Respiratory medicine
 # - Rheumatology
 # - Sport and exercise medicine
-# - Surgery
+- Surgery
 # - Toxicology
 # - Tropical medicine
-# - Urology
-- No clinical specialty specified
+- Urology
+# - No clinical specialty specified
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -112,7 +113,7 @@ report-section:
 - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
-- Results
+# - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
 - Study characteristics (participants etc.)
@@ -121,23 +122,16 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- application consolidation contexualisation
-- CONSORT
-- deprescribe
-- deprescribing
-- deprescribing medication
-- deprescribing studies
-- deprescribing study
-- deprescribing trial
-- deprescribing trials
-- discontinuation of medication
-- medication
-- medication withdrawal
-- medications
-- medicine
-- medicines
-- placebo
-- polypharmacy
+- A-URS
+- A-URS checklist
+- adult-ureteroscopy checklist
+- checklist
+- checklists
+- clinical trial
+- clinical trials
+- endourology
+- observation
+- observational
 - randomised controlled trial
 - randomised controlled trials
 - randomised trial
@@ -146,10 +140,18 @@ keyword:
 - randomized controlled trials
 - randomized trial
 - randomized trials
-- sham
-- TIDieR
+- RCT
+- RCTs
+- stone disease
+- surgery
+- surgical
 - trial
 - trials
+- ureteroscopy
+- urethra
+- urinary
+- urolithiasis
+- urology
 
 ---
 

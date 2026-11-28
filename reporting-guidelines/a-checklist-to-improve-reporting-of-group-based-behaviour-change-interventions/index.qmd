@@ -3,13 +3,13 @@
 title: A checklist to improve reporting of group-based behaviour-change interventions
 acronym: ''
 provided-for: Reporting of group-based behaviour-change interventions
-rg-doi: ''
+rg-doi: '10.1186/s12889-015-2300-6'
 pmid-id: '[26403082](http://www.ncbi.nlm.nih.gov/pubmed/26403082)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26403082
-relevant-urls: Read the [full-text of this reporting guideline (PDF)](http://www.biomedcentral.com/content/pdf/s12889-015-2300-6.pdf).
-full-bibliographic-reference: Borek AJ, Abraham C, Smith JR, Greaves CJ, Tarrant M.
-  A checklist to improve reporting of group-based behaviour-change interventions.
-  BMC Public Health. 2015;15(1):963.
+relevant-urls: |-
+  Read the [full-text](https://doi.org/10.1186/s12889-015-2300-6)
+full-bibliographic-reference: |-
+  Borek AJ, Abraham C, Smith JR, Greaves CJ, Tarrant M. A checklist to improve reporting of group-based behaviour-change interventions. BMC Public Health. 2015;15(1):963. PMID: [26403082](http://www.ncbi.nlm.nih.gov/pubmed/26403082) [full-text](https://doi.org/10.1186/s12889-015-2300-6)
 
 
 # OPTIONAL FIELDS

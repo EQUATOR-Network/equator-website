@@ -1,23 +1,25 @@
 ---
 # REQUIRED FIELDS
-title: CODE-EHR best-practice framework for the use of structured electronic health-care
-  records in clinical research
+title: CODE-EHR best-practice framework for the use of structured electronic health-care records in clinical research
+aliases:
+  - /reporting-guidelines/code-ehr-best-practice-framework-for-the-use-of-structured-electronic-health-care-records-in-clinical-research/
 acronym: CODE-EHR
 provided-for: Reporting structured health-care data in research studies.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1016/s2589-7500(22)00151-0'
+pmid-id: '[36050271](https://pubmed.ncbi.nlm.nih.gov/36050271/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/36050271/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/s2589-7500(22)00151-0) of CODE-EHR
 full-bibliographic-reference: |-
   Kotecha D, Asselbergs FW, Achenbach S, Anker SD, Atar D, Baigent C, Banerjee A, Beger B, Brobert G, Casadei B, Ceccarelli C, Cowie MR, Crea F, Cronin M, Denaxas S, Derix A, Fitzsimons D, Fredriksson M, Gale CP, Gkoutos GV, Goettsch W, Hemingway H, Ingvar M, Jonas A, Kazmierski R, Løgstrup S, Lumbers RT, Lüscher TF, McGreavy P, Piña IL, Roessig L, Steinbeisser C, Sundgren M, Tyl B, Thiel GV, Bochove KV, Vardas PE, Villanueva T, Vrana M, Weber W, Weidinger F, Windecker S, Wood A, Grobbee DE; Innovative Medicines Initiative BigData@Heart Consortium, European Society of Cardiology, and CODE-EHR International Consensus Group. CODE-EHR best-practice framework for the use of structured electronic health-care records in clinical research.
 
   This guideline was published simultaneously in 3 journals. You can read the guideline in any of these journals using the links below.
 
-  Lancet Digit Health. 2022:S2589-7500(22)00151-0. PMID: [36050271](https://pubmed.ncbi.nlm.nih.gov/36050271/)
+  Lancet Digit Health. 2022:S2589-7500(22)00151-0. PMID: [36050271](https://pubmed.ncbi.nlm.nih.gov/36050271/) [full text](https://doi.org/10.1016/s2589-7500(22)00151-0)
 
   Eur Heart J. 2022;43(37):3578-3588. PMID: [36208161](https://pubmed.ncbi.nlm.nih.gov/36208161/)
 
-  BMJ. 2022;378:e069048. PMID: [36562446](https://pubmed.ncbi.nlm.nih.gov/36562446/)
+  BMJ. 2022;378:e069048. PMID: [36562446](https://pubmed.ncbi.nlm.nih.gov/36562446/) [full text](https://doi.org/10.1136/bmj-2021-069048)
 
 
 # OPTIONAL FIELDS
@@ -33,8 +35,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: '[CODE-EHR checklist (Word)](CODE-EHR-checklist.docx)  [CODE-EHR checklist
-  (PDF)](CODE-EHR-checklist.pdf)'
+downloads: |-
+  Download the CODE-EHR checklist [PDF](CODE-EHR-checklist.pdf) / [Word](CODE-EHR-checklist.docx)
 
 
 # LIST FIELDS

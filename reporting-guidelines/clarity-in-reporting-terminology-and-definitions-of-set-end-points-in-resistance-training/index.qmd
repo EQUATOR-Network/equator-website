@@ -1,16 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: Clarity in Reporting Terminology and Definitions of Set End Points in Resistance
-  Training
+title: Clarity in Reporting Terminology and Definitions of Set End Points in Resistance Training
 acronym: ''
 provided-for: Reporting, interpretation, and application of resistance training interventions.
-rg-doi: ''
+rg-doi: '10.1002/mus.25557'
 pmid-id: '[28044366](https://www.ncbi.nlm.nih.gov/pubmed/28044366)'
 pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28044366
-relevant-urls: ''
-full-bibliographic-reference: Steele J, Fisher J, Giessing J, Gentil P. Clarity in
-  Reporting Terminology and Definitions of Set End Points in Resistance Training.
-  Muscle Nerve. 2017.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/mus.25557)
+full-bibliographic-reference: |-
+  Steele J, Fisher J, Giessing J, Gentil P. Clarity in Reporting Terminology and Definitions of Set End Points in Resistance Training. Muscle Nerve. 2017; 56: 368-374. PMID: [28044366](https://www.ncbi.nlm.nih.gov/pubmed/28044366) [full text](https://doi.org/10.1002/mus.25557)
 
 
 # OPTIONAL FIELDS

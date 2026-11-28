@@ -1,16 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: Development and validation of reporting guidelines for studies involving data
-  linkage
+title: Development and validation of reporting guidelines for studies involving data linkage
 acronym: ''
 provided-for: Evaluating the methodological quality of studies using linked data.
-rg-doi: ''
+rg-doi: '10.1111/j.1753-6405.2011.00741.x'
 pmid-id: '[21973256](http://www.ncbi.nlm.nih.gov/pubmed/21973256)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21973256
-relevant-urls: ''
-full-bibliographic-reference: Bohensky MA, Jolley D, Sundararajan V, Evans S, Ibrahim
-  J, Brand C. Development and validation of reporting guidelines for studies involving
-  data linkage. Aust N Z J Public Health. 2011;35(5):486-489.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
+full-bibliographic-reference: |-
+  Bohensky MA, Jolley D, Sundararajan V, Evans S, Ibrahim J, Brand C. Development and validation of reporting guidelines for studies involving data linkage. Aust N Z J Public Health. 2011;35(5):486-489. PMID: [21973256](http://www.ncbi.nlm.nih.gov/pubmed/21973256) [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
 
 
 # OPTIONAL FIELDS
