@@ -1,18 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting genetic results in research studies: summary and recommendations
-  of an NHLBI working group'
+title: 'Reporting genetic results in research studies: summary and recommendations of an NHLBI working group'
 acronym: ''
-provided-for: Reporting individual results from genetic tests to participants of heart,
-  lung, blood, and sleep research studies
-rg-doi: ''
+provided-for: Reporting individual results from genetic tests to participants of heart, lung, blood, and sleep research studies
+rg-doi: '10.1002/ajmg.a.31195'
 pmid-id: '[16575896](http://www.ncbi.nlm.nih.gov/pubmed/16575896)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16575896
-relevant-urls: ''
-full-bibliographic-reference: 'Bookman E, Langehorne A, Eckfeldt J, Glass K, Jarvik
-  G, Klag M, Koski G, Motulsky A, Wilfond B, Manolio T, Fabsitz R, Luepker R, V. Reporting
-  genetic results in research studies: summary and recommendations of an NHLBI working
-  group. Am J Med Genet A. 2006;140(10):1033-1040.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/ajmg.a.31195).
+full-bibliographic-reference: |-
+  Bookman E, Langehorne A, Eckfeldt J, Glass K, Jarvik G, Klag M, Koski G, Motulsky A, Wilfond B, Manolio T, Fabsitz R, Luepker R, V. Reporting genetic results in research studies: summary and recommendations of an NHLBI working group. Am J Med Genet A. 2006;140(10):1033-1040. PMID: [16575896](http://www.ncbi.nlm.nih.gov/pubmed/16575896) [full text](https://doi.org/10.1002/ajmg.a.31195)
 
 
 # OPTIONAL FIELDS
