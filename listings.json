@@ -8,25 +8,6 @@
     ]
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/jharwood.html",
-      "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html"
-    ]
-  },
-  {
-    "listing": "/about/international-equator-centres.html",
-    "items": [
-      "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
-      "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
-    ]
-  },
-  {
     "listing": "/about/uk-equator-centre.html",
     "items": [
       "/about/people/gcollins.html",
@@ -37,13 +18,13 @@
     ]
   },
   {
-    "listing": "/about/equator-network.html",
+    "listing": "/about/international-equator-centres.html",
     "items": [
-      "/about/people/gcollins.html",
       "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
       "/about/people/thoffman.html",
-      "/about/people/zbian.html"
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
     ]
   },
   {
@@ -259,7 +240,7 @@
       "/reporting-guidelines/code-ehr/index.html",
       "/reporting-guidelines/conferd-hp-recommendations-for-reporting-competency-framework-development-in-health-professions/index.html",
       "/reporting-guidelines/consort-children/index.html",
-      "/reporting-guidelines/core-cert-items-as-a-minimal-requirement-for-replicability-of-exercise-interventions-results-from-application-to-exercise-studies-for-breast-cancer-patients/index.html",
+      "/reporting-guidelines/core-cert/index.html",
       "/reporting-guidelines/cosmin/index.html",
       "/reporting-guidelines/calibration-methods-used-in-cancer-simulation-models-and-suggested-reporting-guidelines/index.html",
       "/reporting-guidelines/can-the-brighton-collaboration-case-definitions-be-used-to-improve-the-quality-of-adverse-event-following-immunization-aefi-reporting-anaphylaxis-as-a-case-study/index.html",
@@ -345,7 +326,7 @@
       "/reporting-guidelines/elevate-genai/index.html",
       "/reporting-guidelines/enlight-a-consensus-checklist-for-reporting-laboratory-based-studies-on-the-non-visual-effects-of-light-in-humans/index.html",
       "/reporting-guidelines/esmo-guidance-for-reporting-oncology-real-world-evidence-grow/index.html",
-      "/reporting-guidelines/espacomp-medication-adherence-reporting-guideline-emerge/index.html",
+      "/reporting-guidelines/emerge/index.html",
       "/reporting-guidelines/eular-points-to-consider-for-minimal-reporting-requirements-in-synovial-tissue-research-in-rheumatology/index.html",
       "/reporting-guidelines/eular-points-to-consider-when-analysing-and-reporting-comparative-effectiveness-research-using-observational-data-in-rheumatology/index.html",
       "/reporting-guidelines/eular-points-to-consider-when-establishing-analysing-and-reporting-safety-data-of-biologics-registers-in-rheumatology/index.html",
@@ -364,7 +345,7 @@
       "/reporting-guidelines/ensuring-consistent-reporting-of-clinical-pharmacy-services-to-enhance-reproducibility-in-practice-an-improved-version-of-depict/index.html",
       "/reporting-guidelines/establishing-a-knowledge-trail-from-molecular-experiments-to-clinical-trials/index.html",
       "/reporting-guidelines/establishing-reporting-standards-for-participant-characteristics-in-post-stroke-aphasia-research-an-international-e-delphi-exercise-and-consensus-meeting/index.html",
-      "/reporting-guidelines/morecare-statement/index.html",
+      "/reporting-guidelines/morecare/index.html",
       "/reporting-guidelines/evaluating-the-quality-of-reporting-occupational-therapy-randomized-controlled-trials-by-expanding-the-consort-criteria/index.html",
       "/reporting-guidelines/evaluating-the-quality-of-studies-reporting-on-clinical-applications-of-stromal-vascular-fraction-a-systematic-review-and-proposed-reporting-guidelines-clinic-stra-svf/index.html",
       "/reporting-guidelines/evaluation-of-post-introduction-covid-19-vaccine-effectiveness-summary-of-interim-guidance-of-the-world-health-organization/index.html",
@@ -1010,6 +991,25 @@
       "/reporting-guidelines/under-development/vhc-test/index.html",
       "/reporting-guidelines/under-development/water-guideline-for-wastewater-analysis-and-tracking-in-epidemiological-reporting/index.html",
       "/reporting-guidelines/under-development/who-trial-registration-data-set-trds-extension-for-organoid-studies/index.html"
+    ]
+  },
+  {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/jharwood.html",
+      "/about/people/jdebeyer.html",
+      "/about/people/pdhiman.html"
     ]
   }
 ]
