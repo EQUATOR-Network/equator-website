@@ -3,7 +3,7 @@
 title: 'Standards for reporting qualitative research: a synthesis of recommendations'
 acronym: SRQR
 provided-for: Reporting of qualitative research studies.
-rg-doi: ''
+rg-doi: '10.1097/ACM.0000000000000388'
 pmid-id: '[24979285](http://www.ncbi.nlm.nih.gov/pubmed/24979285)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/24979285
 relevant-urls: |-
