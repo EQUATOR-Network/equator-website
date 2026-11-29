@@ -89,8 +89,7 @@ resources:
     </tr></thead>
     <tbody></tbody>
   </table>
-  <p class="tp-foot">Abbreviations: IRB, institutional review board; REB, research ethics board; SPIRIT, Standard Protocol Items: Recommendations for Interventional Trials.
-  From: Kahan et al, JAMA Network Open; 6: e2346121. doi: [[10.1001/jamanetworkopen.2023.46121|https://doi.org/10.1001/jamanetworkopen.2023.46121]]</p>
+  <p class="tp-foot" id="tp-foot"></p>
 </div>
 
 <script>
@@ -196,9 +195,17 @@ resources:
       `<td class="pg"><input type="text" data-key="p${k}" placeholder="page no." aria-label="Page, item ${k}"></td></tr>`;
   }).join("");
 
-  // Make the [[text|url]] link in the on-screen footer a real link
-  const foot = document.querySelector("#tp-wrap .tp-foot");
-  foot.innerHTML = foot.innerHTML.replace(/\[\[(.*?)\|(.*?)\]\]/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  // Footer: plain text plus the [[text|url]] link, built with the DOM
+  const foot = document.getElementById("tp-foot");
+  foot.append(FOOT1 + " ");
+  { const re = /\[\[(.*?)\|(.*?)\]\]/g; let last = 0, m;
+    while ((m = re.exec(FOOT2))) {
+      foot.append(FOOT2.slice(last, m.index));
+      const a = document.createElement("a");
+      a.textContent = m[1]; a.setAttribute("href", m[2]); a.target = "_blank"; a.rel = "noopener";
+      foot.append(a); last = re.lastIndex;
+    }
+    foot.append(FOOT2.slice(last)); }
 
   const fields = () => [...document.querySelectorAll("#tp-wrap input")];
   const load = () => { try { const d = JSON.parse(localStorage.getItem(STORE) || "{}");
