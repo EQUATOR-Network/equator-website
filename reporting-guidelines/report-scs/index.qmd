@@ -1,20 +1,16 @@
 ---
 # REQUIRED FIELDS
-title: 'REPORT-PFP : a consensus from the International Patellofemoral Research Network
-  to improve REPORTing of quantitative PatelloFemoral Pain studies'
-acronym: REPORT-PFP
-provided-for: Reporting of quantitative patellofemoral pain studies.
-rg-doi: ''
-pmid-id: '[34127482](https://pubmed.ncbi.nlm.nih.gov/34127482/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/34127482/
-relevant-urls: The REPORT-PFP checklist is freely available from the [International
-  Patellofemoral Research Network website](https://ipfrn.org/report-pfp-checklist/).
-full-bibliographic-reference: 'Barton CJ, De Oliveira Silva D, Morton S, Collins NJ,
-  Rathleff MS, Vicenzino B, van Middelkoop M, Crossley KM, Callaghan MJ, Selfe J,
-  Holden S, Lack S, Macri EM, Bazett-Jones DM, Earl-Boehm JE, Riel H, Powers CM, Davis
-  IS, Morrissey D. REPORT-PFP: a consensus from the International Patellofemoral Research
-  Network to improve REPORTing of quantitative PatelloFemoral Pain studies. Br J Sports
-  Med. 2021.'
+title: 'REPORT-SCS : minimum reporting standards for spinal cord stimulation studies in spinal cord injury'
+aliases:
+  - /reporting-guidelines/report-scs-minimum-reporting-standards-for-spinal-cord-stimulation-studies-in-spinal-cord-injury/
+acronym: REPORT-SCS
+provided-for: Reporting electrical spinal cord stimulation (SCS) parameters in pre-clinical and clinical spinal cord injury (SCI) studies involving non-invasive and invasive electrical SCS.
+rg-doi: '10.1088/1741-2552/ad2290'
+pmid-id: '[38271712](https://pubmed.ncbi.nlm.nih.gov/38271712/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/38271712/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1088/1741-2552/ad2290) of REPORT-SCS.
+full-bibliographic-reference: 'Malik RN, Samejima S, Shackleton C, Miller T, Pedrocchi ALG, Rabchevsky AG, Moritz CT, Darrow D, Field-Fote EC, Guanziroli E, Ambrosini E, Molteni F, Gad P, Mushahwar VK, Sachdeva R, Krassioukov AV. REPORT-SCS: minimum reporting standards for spinal cord stimulation studies in spinal cord injury. J Neural Eng. 2024;21(1). PMID: [38271712](https://pubmed.ncbi.nlm.nih.gov/38271712/) [full text](https://doi.org/10.1088/1741-2552/ad2290)'
 
 
 # OPTIONAL FIELDS
@@ -22,7 +18,7 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <https://ipfrn.org/report-pfp-checklist/>
+website-url: ''
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -35,7 +31,7 @@ downloads: ''
 
 # LIST FIELDS
 categories:
-# - Animal pre-clinical research
+- Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
 - Clinical trials
@@ -70,7 +66,7 @@ clinical-specialty:
 # - Hepatology
 # - Infectious diseases
 # - Medical education
-# - Neurology
+- Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
@@ -90,8 +86,8 @@ clinical-specialty:
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
-- Rheumatology
-- Sport and exercise medicine
+# - Rheumatology
+# - Sport and exercise medicine
 # - Surgery
 # - Toxicology
 # - Tropical medicine
@@ -110,10 +106,10 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -122,30 +118,47 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
+- autonomic function
 - checklist
 - checklists
-- exercise
-- exercise medicine
-- International Patellofemoral Research Network
-- knee
-- knee pain
-- knees
-- musculoskeletal
-- musculoskeletal injuries
-- musculoskeletal injury
-- patellofemoral
-- patellofemoral pain
-- REPORT-PFP
-- REPORT-PFP checklist
-- REPORTing of quantitative PatelloFemoral Pain research
-- sport
-- sport and exercise medicine
-- sports injuries
-- sports injury
-- sports medicine
+- clinical trial
+- clinical trials
+- electrical spinal cord stimulation
+- epidural SCS
+- motor function
+- neural
+- neurological
+- neurology
+- neuropathic
+- observation
+- observational
+- pre clinical
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- REPORT-SCS
+- SCI
+- SCS
+- spinal
+- spinal cord injury
+- spinal cord stimulation
+- spine
+- stimulation
+- stimulation parameter
+- stimulation parameters
+- transcutaneous SCS
+- trial
+- trials
 
 ---
 

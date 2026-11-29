@@ -1,20 +1,16 @@
 ---
 # REQUIRED FIELDS
-title: 'REPORT-SCS : minimum reporting standards for spinal cord stimulation studies
-  in spinal cord injury'
-acronym: REPORT-SCS
-provided-for: Reporting electrical spinal cord stimulation (SCS) parameters in pre-clinical
-  and clinical spinal cord injury (SCI) studies involving non-invasive and invasive
-  electrical SCS.
-rg-doi: ''
-pmid-id: '[38271712](https://pubmed.ncbi.nlm.nih.gov/38271712/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/38271712/
-relevant-urls: ''
-full-bibliographic-reference: 'Malik RN, Samejima S, Shackleton C, Miller T, Pedrocchi
-  ALG, Rabchevsky AG, Moritz CT, Darrow D, Field-Fote EC, Guanziroli E, Ambrosini
-  E, Molteni F, Gad P, Mushahwar VK, Sachdeva R, Krassioukov AV. REPORT-SCS: minimum
-  reporting standards for spinal cord stimulation studies in spinal cord injury. J
-  Neural Eng. 2024;21(1).'
+title: 'Standards of reporting for MRI-targeted biopsy studies (START) of the prostate: recommendations from an International Working Group'
+aliases:
+  - /reporting-guidelines/standards-of-reporting-for-mri-targeted-biopsy-studies-start-of-the-prostate-recommendations-from-an-international-working-group/
+acronym: START
+provided-for: Reporting MRI-targeted biopsy studies of the prostate
+rg-doi: '10.1016/j.eururo.2013.03.030'
+pmid-id: '[23537686](http://www.ncbi.nlm.nih.gov/pubmed/23537686)'
+pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/23537686
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.eururo.2013.03.030) of START.
+full-bibliographic-reference: 'Moore CM, Kasivisvanathan V, Eggener S, Emberton M, Fütterer JJ, Gill IS, Grubb Iii RL, Hadaschik B, Klotz L, Margolis DJ, Marks LS, Melamed J, Oto A, Palmer SL, Pinto P, Puech P, Punwani S, Rosenkrantz AB, Schoots IG, Simon R, Taneja SS, Turkbey B, Ukimura O, van der Meulen J, Villers A, Watanabe Y; START Consortium. Standards of reporting for MRI-targeted biopsy studies (START) of the prostate: recommendations from an International Working Group. Eur Urol. 2013;64(4):544-552. PMID: [23537686](http://www.ncbi.nlm.nih.gov/pubmed/23537686) [full text](https://doi.org/10.1016/j.eururo.2013.03.030)'
 
 
 # OPTIONAL FIELDS
@@ -35,10 +31,10 @@ downloads: ''
 
 # LIST FIELDS
 categories:
-- Animal pre-clinical research
+# - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
 - Experimental studies
@@ -70,7 +66,7 @@ clinical-specialty:
 # - Hepatology
 # - Infectious diseases
 # - Medical education
-- Neurology
+# - Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
@@ -86,7 +82,7 @@ clinical-specialty:
 # - Psychiatry
 # - Psychology
 # - Public health
-# - Radiology
+- Radiology
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
@@ -95,7 +91,7 @@ clinical-specialty:
 # - Surgery
 # - Toxicology
 # - Tropical medicine
-# - Urology
+- Urology
 # - No clinical specialty specified
 report-section:
 # - Abstract
@@ -110,10 +106,10 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -122,47 +118,29 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- autonomic function
-- checklist
-- checklists
-- clinical trial
-- clinical trials
-- electrical spinal cord stimulation
-- epidural SCS
-- motor function
-- neural
-- neurological
-- neurology
-- neuropathic
-- observation
-- observational
-- pre clinical
-- randomised controlled trial
-- randomised controlled trials
-- randomised trial
-- randomised trials
-- randomized controlled trial
-- randomized controlled trials
-- randomized trial
-- randomized trials
-- RCT
-- RCTs
-- REPORT-SCS
-- SCI
-- SCS
-- spinal
-- spinal cord injury
-- spinal cord stimulation
-- spine
-- stimulation
-- stimulation parameter
-- stimulation parameters
-- transcutaneous SCS
-- trial
-- trials
+- biopsies
+- biopsy
+- biopsy specimen
+- biopsy specimens
+- magnetic resonance
+- magnetic resonance imaging
+- MRI
+- MRI guided biopsy
+- MRI targeted biopsy
+- MRI targeted prostate biopsy
+- MRIs
+- prostate
+- prostate biopsy
+- prostate magnetic resonance imaging
+- prostate MRI
+- prostate specific antigen
+- PSA
+- START
+- START checklist
+- urology
 
 ---
 

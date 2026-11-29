@@ -1,18 +1,16 @@
 ---
 # REQUIRED FIELDS
-title: 'Room Indirect Calorimetry Operating and Reporting Standards (RICORS 1.0):
-  A Guide to Conducting and Reporting Human Whole -Room Calorimeter Studies'
+title: 'Room Indirect Calorimetry Operating and Reporting Standards (RICORS 1.0): A Guide to Conducting and Reporting Human Whole -Room Calorimeter Studies'
+aliases:
+  - /reporting-guidelines/room-indirect-calorimetry-operating-and-reporting-standards-ricors-1-0-a-guide-to-conducting-and-reporting-human-whole-room-calorimeter-studies/
 acronym: RICORS 1.0
 provided-for: Reporting of human whole-room calorimeter studies.
-rg-doi: ''
+rg-doi: '10.1002/oby.22928'
 pmid-id: '[32841524](https://pubmed.ncbi.nlm.nih.gov/32841524/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/32841524/
-relevant-urls: ''
-full-bibliographic-reference: 'Chen KY, Smith S, Ravussin E, Krakoff J, Plasqui G,
-  Tanaka S, Murgatroyd P, Brychta R, Bock C, Carnero E, Schoffelen P, Hatamoto Y,
-  Rynders C, Melanson EL. Room Indirect Calorimetry Operating and Reporting Standards
-  (RICORS 1.0): A Guide to Conducting and Reporting Human Whole-Room Calorimeter Studies.
-  Obesity (Silver Spring). 2020 Sep;28(9):1613-1625.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/oby.22928) of RICORS.
+full-bibliographic-reference: 'Chen KY, Smith S, Ravussin E, Krakoff J, Plasqui G, Tanaka S, Murgatroyd P, Brychta R, Bock C, Carnero E, Schoffelen P, Hatamoto Y, Rynders C, Melanson EL. Room Indirect Calorimetry Operating and Reporting Standards (RICORS 1.0): A Guide to Conducting and Reporting Human Whole-Room Calorimeter Studies. Obesity (Silver Spring). 2020 Sep;28(9):1613-1625. PMID: [32841524](https://pubmed.ncbi.nlm.nih.gov/32841524/) [full text](https://doi.org/10.1002/oby.22928)'
 
 
 # OPTIONAL FIELDS
