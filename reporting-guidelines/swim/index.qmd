@@ -5,7 +5,7 @@ aliases:
   - /reporting-guidelines/synthesis-without-meta-analysis-swim-in-systematic-reviews-reporting-guideline
 acronym: SWiM
 provided-for: Reporting synthesis without meta-analysis in systematic reviews of interventions.
-rg-doi: ''
+rg-doi: '10.1136/bmj.l6890'
 pmid-id: '[31948937](https://www.ncbi.nlm.nih.gov/pubmed/31948937)'
 pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/31948937
 relevant-urls: |-
@@ -27,8 +27,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: '[SWiM checklist (Word)](Synthesis-without-Meta-analysis-SWiM-Checklist.docx)  [SWiM
-  checklist (PDF)](Synthesis-without-Meta-analysis-SWiM-Checklist.pdf)'
+downloads: |-
+  Download the SWiM checklist [PDF](Synthesis-without-Meta-analysis-SWiM-Checklist.pdf) /  [Word](Synthesis-without-Meta-analysis-SWiM-Checklist.docx)  
 
 # LIST FIELDS
 categories:
