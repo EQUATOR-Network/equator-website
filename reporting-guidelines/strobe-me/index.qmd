@@ -7,7 +7,9 @@ rg-doi: '10.1111/j.1365-2362.2011.02561.x'
 pmid-id: '[22023344](http://www.ncbi.nlm.nih.gov/pubmed/22023344)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22023344
 relevant-urls: |-
-  Read the [full text](https://doi.org/10.1111/j.1365-2362.2011.02561.x) of STROBE-ME.
+  Read the [full text](https://doi.org/10.1111/j.1365-2362.2011.02561.x) of STROBE-ME. \
+  
+  Complete an interactive [STROBE-ME checklist](strobe-me-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Gallo V, Egger M, McCormack V, Farmer PB, Ioannidis JP, Kirsch-Volders M, Matullo G, Phillips DH, Schoket B, Stromberg U, Vermeulen R, Wild C, Porta M, Vineis P. STrengthening the Reporting of OBservational studies in Epidemiology - Molecular Epidemiology (STROBE-ME): An extension of the STROBE statement.\
 

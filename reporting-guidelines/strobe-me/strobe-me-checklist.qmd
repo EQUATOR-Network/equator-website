@@ -1,0 +1,774 @@
+---
+pagetitle: "STROBE-ME checklist"
+page-layout: full
+toc: false
+resources:
+  - /assets/logos/equator_logo.png
+  - docx.min.js
+---
+
+```{=html}
+<style>
+  #tp-wrap { --accent:#2a5aa7; --head:#bfbfbf; --sect:#b4c6e7; --box:#eef3fb; --boxline:#9fb6dc; --line:#000;
+    font-family:Arial,Helvetica,sans-serif; color:#111; max-width:1400px; margin:0 auto; }
+  #tp-wrap .tp-top { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; margin-bottom:.8rem; }
+  #tp-wrap .tp-right { text-align:right; }
+  /* Equator logo: hidden on screen, shown only in the saved PDF (print) */
+  #tp-wrap .tp-eq { display:none; width:150px; height:auto; margin-left:auto; }
+  #tp-wrap .tp-title { font-size:19px; font-weight:bold; line-height:1.3; margin:0 0 .2rem; }
+  #tp-wrap .tp-sub { font-size:14px; line-height:1.3; margin:0; }
+  #tp-wrap .tp-meta { font:14px Arial,sans-serif; margin:.4rem 0 .8rem; }
+  #tp-wrap .tp-meta label { display:flex; align-items:center; gap:.5rem; width:100%; font-weight:bold; }
+  #tp-wrap .tp-meta input { flex:0 1 50%; min-width:0; font:14px Arial,sans-serif; font-weight:normal; padding:.35rem .5rem;
+    border:1.5px solid var(--boxline); background:var(--box); border-radius:3px; }
+  #tp-wrap .tp-meta input:focus { outline:2px solid var(--accent); background:#fff; }
+  #tp-wrap table { border-collapse:collapse; width:100%; table-layout:fixed; font-size:13px; line-height:1.35; }
+  #tp-wrap th, #tp-wrap td { border:1px solid var(--line); padding:3px 6px; vertical-align:top; text-align:left; overflow-wrap:anywhere; }
+  #tp-wrap thead th { background:var(--head); font-weight:bold; vertical-align:middle; }
+  #tp-wrap tr.sec td { background:var(--sect); font-weight:bold; padding:2px 6px; }
+  #tp-wrap tr.lab td { padding:2px 6px; }
+  #tp-wrap td.topic.ind { padding-left:16px; }
+  #tp-wrap td.topic.sub { padding-left:16px; font-style:italic; }
+  #tp-wrap td.topic.bold { font-weight:bold; }
+  #tp-wrap td.item, #tp-wrap th.c { text-align:center; }
+  #tp-wrap .bl { padding-left:11px; text-indent:-11px; margin-top:2px; }
+  #tp-wrap td.cm { padding:3px; vertical-align:middle; }
+  #tp-wrap td.cm textarea { display:block; width:100%; box-sizing:border-box; border:1.5px solid var(--boxline); border-radius:3px; background:var(--box);
+    font:13px/1.3 Arial,sans-serif; padding:5px 4px; min-height:32px; resize:vertical; overflow:hidden; }
+  #tp-wrap .cm-print { display:none; }
+  #tp-wrap td.cm textarea:hover { border-color:var(--accent); }
+  #tp-wrap td.cm textarea:focus { outline:2px solid var(--accent); background:#fff; }
+  #tp-wrap ::placeholder { color:#6a7fa3; font-size:12px; }
+  #tp-wrap .tp-hint { display:block; font-weight:normal; font-size:11px; }
+  #tp-wrap .tp-foot { font-size:12.5px; margin:.6rem 0 0; }
+  #tp-wrap .tp-foot.small { font-size:11.5px; color:#333; }
+  .tp-actions { display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0 1.4rem; }
+  .tp-actions button { font:600 15px Arial,sans-serif; padding:.55rem 1.1rem; border-radius:4px; cursor:pointer;
+    border:2px solid #2a5aa7; background:#2a5aa7; color:#fff; }
+  .tp-actions button.alt { background:#fff; color:#2a5aa7; }
+  .tp-actions button:focus-visible { outline:3px solid #f3b800; outline-offset:2px; }
+  .tp-note { font:14px Arial,sans-serif; color:#444; margin:0; flex-basis:100%; }
+
+  @media print {
+    @page { size:A4 landscape; margin:12mm; }
+    body * { visibility:hidden; }
+    #tp-wrap, #tp-wrap * { visibility:visible; }
+    #tp-wrap { position:absolute; left:0; top:0; width:100%; max-width:none; }
+    .tp-actions { display:none !important; }
+    #tp-wrap .tp-eq { display:block; }
+    #tp-wrap table { font-size:10px; }
+    #tp-wrap tr { break-inside:avoid; }
+    #tp-wrap thead { display:table-header-group; }
+    #tp-wrap .tp-title { font-size:15px; } #tp-wrap .tp-sub { font-size:11px; }
+    #tp-wrap .tp-foot { font-size:9.5px; } #tp-wrap .tp-foot.small { font-size:8.5px; }
+    #tp-wrap td.cm textarea { display:none; }
+    #tp-wrap .cm-print { display:block; white-space:pre-wrap; font-size:10px; line-height:1.3; padding:2px; min-height:14px; }
+    #tp-wrap ::placeholder { color:transparent; }
+    #tp-wrap .tp-hint { display:none; }
+    #tp-wrap, #tp-wrap th, #tp-wrap tr.sec td { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    #tp-wrap .tp-meta input { border:0; padding:0; background:none; flex:1 1 auto; }
+  }
+</style>
+
+<div id="tp-wrap">
+  <div class="tp-top">
+    <div>
+      <div class="tp-title">STROBE-ME checklist: items to include when reporting a molecular epidemiology study</div>
+      <div class="tp-sub">STROBE guidelines with the extension for Molecular Epidemiology Studies (STROBE-ME)</div>
+    </div>
+    <div class="tp-right"><img src="/assets/logos/equator_logo.png" alt="EQUATOR Network" class="tp-eq"></div>
+  </div>
+  <div class="tp-actions">
+    <button type="button" id="tp-pdf">Save as PDF</button>
+    <button type="button" id="tp-doc" class="alt">Save as Word</button>
+    <button type="button" id="tp-reset" class="alt">Clear all</button>
+    <p class="tp-note">Type the page number(s) where each item is reported in the boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file.
+    “Save as PDF” opens your browser’s print dialog: choose <em>Save as PDF</em> as the destination.
+    Your entries stay in this browser until you clear them.</p>
+  </div>
+  <div class="tp-meta"><label>Manuscript title: <input type="text" id="tp-title" data-key="title" placeholder="Type here"></label></div>
+  <table id="tp-table">
+    <colgroup id="tp-cols"></colgroup>
+    <thead></thead>
+    <tbody></tbody>
+  </table>
+  <div id="tp-foot"></div>
+</div>
+
+<script>
+(function () {
+  // Section bars are plain strings; ["L", text] = label row;
+  // otherwise [topic, style ("" | "ind" | "sub" | "bold"), [[key, item no., [description column(s)...]], ...]]
+  // Inline markup: **bold**, __italic__, [[text|url]]; lines starting with "• " are bullets.
+  const CFG = {"ph": "page no.", "aria": "Page number", "hint": "type page no. in the boxes below", "note": "Type the page number(s) where each item is reported in the boxes in the right-hand column", "cols": ["Section / Topic", "Item number", "STROBE Guidelines", "Extension for Molecular Epidemiology Studies (STROBE-ME)", "Reported on page no."], "pct": [12, 7, 32.5, 32.5, 16], "W": [1800, 1050, 5024, 5024, 2500], "docSz": 16, "landscape": true, "title": "STROBE-ME checklist: items to include when reporting a molecular epidemiology study", "subtitle": "STROBE guidelines with the extension for Molecular Epidemiology Studies (STROBE-ME)", "metaLabel": "Manuscript title", "store": "strobe-me-checklist-v1", "pageTitle": "STROBE-ME checklist", "fileName": "STROBE-ME-checklist.docx"};
+  const ROWS = [
+ [
+  "Title and abstract",
+  "bold",
+  [
+   [
+    "1a",
+    "1",
+    [
+     "(a) Indicate the study’s design with a commonly used term in the title or the abstract",
+     "**ME-1** State the use of specific biomarker(s) in the title and/or in the abstract if they contribute substantially to the findings"
+    ]
+   ],
+   [
+    "1b",
+    "",
+    [
+     "(b) Provide in the abstract an informative and balanced summary of what was done and what was found",
+     ""
+    ]
+   ]
+  ]
+ ],
+ "Introduction",
+ [
+  "Background rationale",
+  "",
+  [
+   [
+    "2",
+    "2",
+    [
+     "Explain the scientific background and rationale for the investigation being reported",
+     "**ME-2** Explain in the scientific background of the study how/why the specific biomarker(s) have been chosen, potentially among many others (e.g., others are studied but reported elsewhere, or not studied at all)"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Objectives",
+  "",
+  [
+   [
+    "3",
+    "3",
+    [
+     "State specific objectives, including any pre-specified hypotheses",
+     "**ME-3** __A priori__ hypothesis: if one or more biomarkers are used as proxy measures, state the __a priori__ hypothesis on the expected values of the biomarker(s)"
+    ]
+   ]
+  ]
+ ],
+ "Methods",
+ [
+  "Study design",
+  "",
+  [
+   [
+    "4",
+    "4",
+    [
+     "Present key elements of study design early in the paper",
+     "**ME-4** Describe the special study designs for molecular epidemiology (in particular nested case/control and case/cohort) and how they were implemented"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Biological sample collection",
+  "sub",
+  [
+   [
+    "ME-4.1",
+    "",
+    [
+     "",
+     "**ME-4.1** Report on the setting of the biological sample collection; amount of sample; nature of collecting procedures; participant conditions; time between sample collection and relevant clinical or physiological endpoints."
+    ]
+   ]
+  ]
+ ],
+ [
+  "Biological sample storage",
+  "sub",
+  [
+   [
+    "ME-4.2",
+    "",
+    [
+     "",
+     "**ME-4.2** Describe sample processing (centrifugation, timing, additives, etc)."
+    ]
+   ]
+  ]
+ ],
+ [
+  "Biological sample processing",
+  "sub",
+  [
+   [
+    "ME-4.3",
+    "",
+    [
+     "",
+     "**ME-4.3** Describe sample storage until biomarker analysis (storage, thawing, manipulation, etc)."
+    ]
+   ]
+  ]
+ ],
+ [
+  "Biomarker biochemical characteristics",
+  "sub",
+  [
+   [
+    "ME-4.4",
+    "",
+    [
+     "",
+     "**ME-4.4** Report the half-life of the biomarker, and chemical and physical characteristics (e.g., solubility)."
+    ]
+   ]
+  ]
+ ],
+ [
+  "Setting",
+  "",
+  [
+   [
+    "5",
+    "5",
+    [
+     "Describe the setting, locations, and relevant dates, including periods of recruitment, exposure, follow-up, and data collection",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Participants",
+  "",
+  [
+   [
+    "6a",
+    "6",
+    [
+     "(a) Cohort study—Give the eligibility criteria, and the sources and methods of selection of participants. Describe methods of follow-up\nCase-control study—Give the eligibility criteria, and the sources and methods of case ascertainment and control selection. Give the rationale for the choice of cases and controls\nCross-sectional study—Give the eligibility criteria, and the sources and methods of selection of participants",
+     "**ME-6** Report any habit, clinical conditions, physiological factor, or working or living condition that might affect the characteristics or concentrations of the biomarker"
+    ]
+   ],
+   [
+    "6b",
+    "",
+    [
+     "(b) Cohort study—For matched studies, give matching criteria and number of exposed and unexposed\nCase-control study—For matched studies, give matching criteria and the number of controls per case",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Variables",
+  "",
+  [
+   [
+    "7",
+    "7",
+    [
+     "Clearly define all outcomes, exposures, predictors, potential confounders, and effect modifiers. Give diagnostic criteria, if applicable",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Data source/measurement",
+  "",
+  [
+   [
+    "8",
+    "8",
+    [
+     "For each variable of interest, give sources of data and details of methods of assessment (measurement).\nDescribe comparability of assessment methods if there is more than one group",
+     "**ME-8** Laboratory methods: report type of assay used, detection limit, quantity of biological sample used, outliers, timing in the assay procedures (when applicable) and calibration procedures or any standard used"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Bias",
+  "",
+  [
+   [
+    "9",
+    "9",
+    [
+     "Describe any efforts to address potential sources of bias",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Study size",
+  "",
+  [
+   [
+    "10",
+    "10",
+    [
+     "Explain how the study size was arrived at",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Quantitative variables",
+  "",
+  [
+   [
+    "11",
+    "11",
+    [
+     "Explain how quantitative variables were handled in the analyses. If applicable, describe which groupings were chosen, and why",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Statistical methods",
+  "",
+  [
+   [
+    "12a",
+    "12",
+    [
+     "(a) Describe all statistical methods, including those used to control for confounding",
+     "**ME-12** Describe how biomarkers were introduced into statistical models"
+    ]
+   ],
+   [
+    "12b",
+    "",
+    [
+     "(b) Describe any methods used to examine subgroups and interactions",
+     ""
+    ]
+   ],
+   [
+    "12c",
+    "",
+    [
+     "(c) Explain how missing data were addressed",
+     ""
+    ]
+   ],
+   [
+    "12d",
+    "",
+    [
+     "(d) Cohort study—If applicable, explain how loss to follow-up was addressed\nCase-control study—If applicable, explain how matching of cases and controls was addressed\nCross-sectional study—If applicable, describe analytical methods taking account of sampling strategy",
+     ""
+    ]
+   ],
+   [
+    "12e",
+    "",
+    [
+     "(e) Describe any sensitivity analyses",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Validity/reliability of measurement and internal/external validation",
+  "sub",
+  [
+   [
+    "ME-12.1",
+    "",
+    [
+     "",
+     "**ME-12.1** Report on the validity and reliability of measurement of the biomarker(s) coming from the literature and any internal or external validation used in the study."
+    ]
+   ]
+  ]
+ ],
+ "Results",
+ [
+  "Participants",
+  "",
+  [
+   [
+    "13a",
+    "13",
+    [
+     "(a) Report the numbers of individuals at each stage of the study—e.g., numbers potentially eligible, examined for eligibility, confirmed eligible, included in the study, completing follow-up, and analysed",
+     "**ME-13** Give reason for loss of biological samples at each stage"
+    ]
+   ],
+   [
+    "13b",
+    "",
+    [
+     "(b) Give reasons for non-participation at each stage",
+     ""
+    ]
+   ],
+   [
+    "13c",
+    "",
+    [
+     "(c) Consider use of a flow diagram",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Descriptive data",
+  "",
+  [
+   [
+    "14a",
+    "14",
+    [
+     "(a) Give characteristics of study participants (e.g., demographic, clinical, social) and information on exposures and potential confounders",
+     ""
+    ]
+   ],
+   [
+    "14b",
+    "",
+    [
+     "(b) Indicate the number of participants with missing data for each variable of interest",
+     ""
+    ]
+   ],
+   [
+    "14c",
+    "",
+    [
+     "(c) Cohort study—Summarise follow-up time (e.g., average and total amount)",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Distribution of biomarker measurement",
+  "sub",
+  [
+   [
+    "ME-14.1",
+    "",
+    [
+     "",
+     "**ME-14.1** Give the distribution of the biomarker measurement (including mean, median, range, and variance)"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Outcome data",
+  "",
+  [
+   [
+    "15",
+    "15",
+    [
+     "Cohort study—Report numbers of outcome events or summary measures over time\nCase-control study—Report numbers in each exposure category, or summary measures of exposure\nCross-sectional study—Report numbers of outcome events or summary measures",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Main results",
+  "",
+  [
+   [
+    "16a",
+    "16",
+    [
+     "(a) Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision (e.g., 95% confidence interval).\nMake clear which confounders were adjusted for and why they were included",
+     ""
+    ]
+   ],
+   [
+    "16b",
+    "",
+    [
+     "(b) Report category boundaries when continuous variables were categorized",
+     ""
+    ]
+   ],
+   [
+    "16c",
+    "",
+    [
+     "(c) If relevant, consider translating estimates of relative risk into absolute risk for a meaningful time period",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Other analyses",
+  "",
+  [
+   [
+    "17",
+    "17",
+    [
+     "Report other analyses done—e.g., analyses of subgroups and interactions, and sensitivity analyses",
+     ""
+    ]
+   ]
+  ]
+ ],
+ "Discussion",
+ [
+  "Key results",
+  "",
+  [
+   [
+    "18",
+    "18",
+    [
+     "Summarise key results with reference to study objectives",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Limitations",
+  "",
+  [
+   [
+    "19",
+    "19",
+    [
+     "Discuss limitations of the study, taking into account sources of potential bias or imprecision. Discuss both direction and magnitude of any potential bias",
+     "**ME-19** Describe main limitations in laboratory procedures"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Interpretation",
+  "",
+  [
+   [
+    "20",
+    "20",
+    [
+     "Give a cautious overall interpretation of results considering objectives, limitations, multiplicity of analyses, results from similar studies, and other relevant evidence",
+     "**ME-20** Give an interpretation of results in terms of __a-priori__ biological plausibility"
+    ]
+   ]
+  ]
+ ],
+ [
+  "Generalisability",
+  "",
+  [
+   [
+    "21",
+    "21",
+    [
+     "Discuss the generalisability (external validity) of the study results",
+     ""
+    ]
+   ]
+  ]
+ ],
+ "Other information",
+ [
+  "Funding",
+  "",
+  [
+   [
+    "22",
+    "22",
+    [
+     "Give the source of funding and the role of the funders for the present study and, if applicable, for the original study on which the present article is based",
+     ""
+    ]
+   ]
+  ]
+ ],
+ [
+  "Ethics",
+  "",
+  [
+   [
+    "ME-22.1",
+    "",
+    [
+     "",
+     "**ME-22.1** Describe informed consent and approval from ethical committee(s). Specify whether samples were anonymous, anonymised or identifiable"
+    ]
+   ]
+  ]
+ ]
+];
+  const FOOT = [
+ "Source: Gallo V, Egger M, McCormack V, et al. STrengthening the Reporting of OBservational studies in Epidemiology – Molecular Epidemiology (STROBE-ME): an extension of the STROBE statement. PLoS Med. 2011;8(10):e1001117. [[doi:10.1371/journal.pmed.1001117|https://doi.org/10.1371/journal.pmed.1001117]]."
+];
+
+  const NC = CFG.cols.length;
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const inl = s => esc(s)
+    .replace(/\[\[(.*?)\|(.*?)\]\]/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, "<i>$1</i>");
+  const blocks = t => t.split("\n").map(l => l.startsWith("• ") ? `<div class="bl">${inl(l)}</div>` : `<div>${inl(l)}</div>`).join("");
+
+  document.getElementById("tp-cols").innerHTML = CFG.pct.map(p => `<col style="width:${p}%">`).join("");
+  document.querySelector("#tp-table thead").innerHTML = "<tr>" + CFG.cols.map((c, i) =>
+    `<th${i === 1 ? ' class="c"' : ""}>${esc(c)}` + (i === NC - 1 ? `<span class="tp-hint">${CFG.hint}</span>` : "") + "</th>").join("") + "</tr>";
+
+  document.getElementById("tp-foot").innerHTML = FOOT.map((t, i) =>
+    `<p class="tp-foot${i === FOOT.length - 1 && FOOT.length > 1 ? " small" : ""}">${inl(t)}</p>`).join("");
+
+  const tbody = document.querySelector("#tp-table tbody");
+  tbody.innerHTML = ROWS.map(r => {
+    if (typeof r === "string") return `<tr class="sec"><td colspan="${NC}">${inl(r)}</td></tr>`;
+    if (r[0] === "L") return `<tr class="lab"><td colspan="${NC}">${inl(r[1])}</td></tr>`;
+    const [topic, style, items] = r, n = items.length;
+    return items.map(([key, no, descs], i) =>
+      `<tr>` + (i ? "" : `<td class="topic ${style}" rowspan="${n}">${inl(topic)}</td>`) +
+      `<td class="item">${no}</td>` + descs.map(d => `<td class="txt">${blocks(d)}</td>`).join("") +
+      `<td class="cm"><textarea rows="1" data-key="c${key}" placeholder="${CFG.ph}" aria-label="${CFG.aria}, item ${key}"></textarea><div class="cm-print"></div></td></tr>`).join("");
+  }).join("");
+
+  const STORE = CFG.store;
+  const fields = () => [...document.querySelectorAll("#tp-wrap input, #tp-wrap textarea")];
+  const fit = t => { if (t.tagName !== "TEXTAREA") return; t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px";
+    t.nextElementSibling.textContent = t.value; };   // mirror shown instead of the box when printing
+  const fitAll = () => fields().forEach(fit);
+  const load = () => { try { const d = JSON.parse(localStorage.getItem(STORE) || "{}");
+    fields().forEach(i => { if (d[i.dataset.key]) i.value = d[i.dataset.key]; }); } catch (e) {} };
+  const save = () => { try { const d = {}; fields().forEach(i => { if (i.value) d[i.dataset.key] = i.value; });
+    localStorage.setItem(STORE, JSON.stringify(d)); } catch (e) {} };
+  load(); fitAll();
+  document.getElementById("tp-wrap").addEventListener("input", e => { fit(e.target); save(); });
+  window.addEventListener("resize", fitAll);
+  window.addEventListener("beforeprint", fitAll);
+
+  // Save as PDF via the browser print dialog (print CSS shows only the checklist)
+  document.getElementById("tp-pdf").onclick = () => {
+    const old = document.title;
+    document.title = CFG.pageTitle;
+    fitAll(); window.print();
+    document.title = old;
+  };
+
+  document.getElementById("tp-reset").onclick = () => {
+    if (confirm("Clear all page numbers, comments and the title?")) { fields().forEach(i => { i.value = ""; fit(i); }); save(); }
+  };
+
+  // ---- Word (.docx) export -------------------------------------------------
+  // <BUILD>
+  function buildDocx(D, CFG, ROWS, vals, title, subtitle, foot, eqLogo) {
+    const F = "Arial", SZ = CFG.docSz, W = CFG.W, TOTAL = W.reduce((a, b) => a + b), NC = W.length;
+    const ln = { style: D.BorderStyle.SINGLE, size: 6, color: "000000" };
+    const base = (o) => ({ font: F, size: o.size || SZ, bold: o.bold, italics: o.italics, superScript: o.sup });
+    // inline markup -> runs: [[text|url]] links, **bold**, __italic__
+    const runs = (text, o = {}) => {
+      const out = [], re = /\[\[(.*?)\|(.*?)\]\]|\*\*(.+?)\*\*|__(.+?)__/g; let last = 0, m;
+      while ((m = re.exec(text))) {
+        if (m.index > last) out.push(new D.TextRun({ text: text.slice(last, m.index), ...base(o) }));
+        if (m[1] !== undefined) out.push(new D.ExternalHyperlink({ link: m[2], children: [new D.TextRun({ text: m[1], font: F, size: o.size || SZ, color: "0563C1", underline: {} })] }));
+        else if (m[3] !== undefined) out.push(new D.TextRun({ text: m[3], ...base({ ...o, bold: true }) }));
+        else out.push(new D.TextRun({ text: m[4], ...base({ ...o, italics: true }) }));
+        last = re.lastIndex;
+      }
+      if (last < text.length) out.push(new D.TextRun({ text: text.slice(last), ...base(o) }));
+      return out;
+    };
+    const paras = (text, o = {}) => text.split("\n").map(l => new D.Paragraph({
+      keepNext: o.keepNext, spacing: { after: 0, before: l.startsWith("• ") ? 30 : 0 },
+      indent: l.startsWith("• ") ? { left: 170, hanging: 170 } : undefined,
+      alignment: o.center ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, children: runs(l, o) }));
+    const cell = (i, text, o = {}) => new D.TableCell({
+      width: { size: o.span ? TOTAL : W[i], type: D.WidthType.DXA }, columnSpan: o.span ? NC : undefined, rowSpan: o.rowSpan,
+      verticalAlign: o.mid ? D.VerticalAlign.CENTER : D.VerticalAlign.TOP,
+      shading: o.fill ? { type: D.ShadingType.CLEAR, fill: o.fill, color: "auto" } : undefined,
+      margins: { top: 40, bottom: 40, left: o.indent || 90, right: 90 }, borders: { top: ln, bottom: ln, left: ln, right: ln },
+      children: paras(text, o)
+    });
+    const hd = { fill: "BFBFBF", bold: true, mid: true };
+    const head = new D.TableRow({ tableHeader: true, cantSplit: true, children: CFG.cols.map((c, i) =>
+      cell(i, c, { ...hd, center: i === 1 })) });
+    const body = ROWS.flatMap(r => {
+      if (typeof r === "string") return [new D.TableRow({ cantSplit: true, children: [cell(0, r, { span: true, fill: "B4C6E7", bold: true, keepNext: true })] })];
+      if (r[0] === "L") return [new D.TableRow({ cantSplit: true, children: [cell(0, r[1], { span: true, keepNext: true })] })];
+      const [topic, style, items] = r;
+      return items.map(([key, no, descs], i) => new D.TableRow({ cantSplit: true, children: [
+        ...(i ? [] : [cell(0, topic, { rowSpan: items.length, indent: style === "ind" || style === "sub" ? 260 : 90, bold: style === "bold", italics: style === "sub" })]),
+        cell(1, no, { center: true }), ...descs.map((d, j) => cell(2 + j, d)),
+        cell(NC - 1, vals["c" + key] || "", { mid: true })] }));
+    });
+    const para = (children, o = {}) => new D.Paragraph({ spacing: { after: 80 }, ...o, children });
+    const footer = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER,
+      children: [new D.TextRun({ children: ["Page ", D.PageNumber.CURRENT, " of ", D.PageNumber.TOTAL_PAGES], font: F, size: 18 })] })] });
+    const none = { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
+    const noBorders = { top: none, bottom: none, left: none, right: none };
+    const HW = [TOTAL - 3200, 3200];
+    const hcell = (i, children) => new D.TableCell({
+      width: { size: HW[i], type: D.WidthType.DXA }, borders: noBorders,
+      verticalAlign: D.VerticalAlign.TOP, margins: { top: 0, bottom: 0, left: 0, right: 0 }, children });
+    const left = [para([run0(title, { bold: true, size: 24 })], { spacing: { after: 40 } })];
+    if (subtitle) left.push(para([run0(subtitle, { size: 19 })], { spacing: { after: 0 } }));
+    function run0(t, o) { return new D.TextRun({ text: t, ...base(o) }); }
+    let right = [para([], { spacing: { after: 0 } })];
+    if (eqLogo) {
+      const dv = new DataView(eqLogo.buffer, eqLogo.byteOffset, eqLogo.byteLength);   // PNG IHDR: width, height
+      const pw = dv.getUint32(16), ph = dv.getUint32(20), w = 140;
+      right = [para([new D.ImageRun({ data: eqLogo, type: "png", transformation: { width: w, height: Math.round(w * ph / pw) } })], { alignment: D.AlignmentType.RIGHT, spacing: { after: 0 } })];
+    }
+    const top = [
+      new D.Table({ width: { size: TOTAL, type: D.WidthType.DXA }, columnWidths: HW, borders: { ...noBorders, insideHorizontal: none, insideVertical: none },
+        rows: [new D.TableRow({ children: [hcell(0, left), hcell(1, right)] })] }),
+      para([], { spacing: { after: 60 } }),
+      para([run0(CFG.metaLabel + ": ", { bold: true, size: 20 }), run0(vals.title || "", { size: 20 })], { spacing: { after: 120 } })
+    ];
+    const pg = { width: 11906, height: 16838 };   // always portrait dims: docx swaps them itself when orientation is LANDSCAPE
+    return new D.Document({
+      title: CFG.pageTitle, creator: CFG.pageTitle,
+      sections: [{
+        footers: { default: footer },
+        properties: { page: { size: { ...pg, orientation: CFG.landscape ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: 720, bottom: 800, left: 720, right: 720 } } },
+        children: [...top, new D.Table({ width: { size: TOTAL, type: D.WidthType.DXA }, columnWidths: W, rows: [head, ...body] }),
+          ...foot.map((t, i) => para(runs(t, { size: i === foot.length - 1 && foot.length > 1 ? 14 : 16 }), { spacing: { before: i ? 60 : 140 } }))]
+      }]
+    });
+  }
+  // </BUILD>
+
+  const loadDocx = () => window.docx ? Promise.resolve() : new Promise((res, rej) => {
+    const el = document.createElement("script");
+    el.src = new URL("docx.min.js", document.baseURI).href;
+    el.onload = res; el.onerror = () => rej(new Error("Could not load docx.min.js"));
+    document.head.appendChild(el);
+  });
+
+  document.getElementById("tp-doc").onclick = async () => {
+    const btn = document.getElementById("tp-doc"), label = btn.textContent;
+    btn.disabled = true; btn.textContent = "Preparing…";
+    try {
+      await loadDocx();
+      let eqLogo = null;
+      try { eqLogo = new Uint8Array(await (await fetch(new URL("/assets/logos/equator_logo.png", document.baseURI))).arrayBuffer()); } catch (e) {}
+      const vals = {}; fields().forEach(i => vals[i.dataset.key] = i.value);
+      const blob = await window.docx.Packer.toBlob(buildDocx(window.docx, CFG, ROWS, vals, CFG.title, CFG.subtitle, FOOT, eqLogo));
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([blob], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
+      a.download = CFG.fileName;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    } catch (e) {
+      alert("Sorry, the Word file could not be created. " + e.message);
+    } finally { btn.disabled = false; btn.textContent = label; }
+  };
+})();
+</script>
+```

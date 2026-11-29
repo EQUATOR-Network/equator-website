@@ -8,7 +8,7 @@ rg-doi: ''
 pmid-id: ''
 pmid-url: 
 relevant-urls: |-
-  
+  Complete an interactive [SAPI checklist](sapi-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Huebner M, Heinze G, Schmidt CO, Lusa L, Sauerbrei W, Ambrogi F, Cadarette S, Joly P, Moons KGM, Tilling K, Collins GS, on behalf of the STRATOS Initiative. Guidance for the Content of Statistical Analysis Plans with Initial Data Analysis for Observational Studies: The SAPI Statement. (to appear)
 # OPTIONAL FIELDS
