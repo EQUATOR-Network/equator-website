@@ -13,9 +13,9 @@ full-bibliographic-reference: |-
   Huebner M, Heinze G, Schmidt CO, Lusa L, Sauerbrei W, Ambrogi F, Cadarette S, Joly P, Moons KGM, Tilling K, Collins GS, on behalf of the STRATOS Initiative. Guidance for the Content of Statistical Analysis Plans with Initial Data Analysis for Observational Studies: The SAPI Statement. (to appear)
 # OPTIONAL FIELDS
 downloads: |-
-  Download the [SAPI checklist](SAPI_checklist_v1.0.docx)\
+  Download the SAPI checklist [PDF](SAPI_checklist_v1.0.pdf) / [Word](SAPI_checklist_v1.0.docx)\
 
-  Download the [SAPI expanded checklist](SAPI_checklist_expanded_v1.01.docx) \
+  Download the SAPI expanded checklist [PDF](SAPI_checklist_expanded_v1.01.pdf) /  [Word](SAPI_checklist_expanded_v1.01.docx) \
   
   The SAPI protocol, and details on the Delphi consensus process can be found on the Open Science Framework [project page](https://osf.io/zfjah/overview).
 rg-language: English
