@@ -65,7 +65,7 @@ additional-languages: ''
 additional-information: |-
   Read the [protocol](https://doi.org/10.1136/bmjopen-2022-064304) for the development of this reporting guideline.
 
-  Read this [commentary](https://doi.org/10.1186/s13063-022-06904-7) in the journal Trials.
+  Read this [commentary](https://doi.org/10.1186/s13063-022-06904-7) in the journal Trials. 
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
