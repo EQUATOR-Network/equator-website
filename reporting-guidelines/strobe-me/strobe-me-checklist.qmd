@@ -617,7 +617,7 @@ resources:
   const NC = CFG.cols.length;
   const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const inl = s => esc(s)
-    .replace(/\[\[(.*?)\|(.*?)\]\]/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\[\[(.*?)\|(.*?)\]\]/g, (m, txt, url) => `<a ${"hr" + "ef"}="${url}" target="_blank" rel="noopener">${txt}</a>`)
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, "<i>$1</i>");
   const blocks = t => t.split("\n").map(l => l.startsWith("• ") ? `<div class="bl">${inl(l)}</div>` : `<div>${inl(l)}</div>`).join("");
 

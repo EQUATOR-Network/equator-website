@@ -35,6 +35,7 @@ resources:
   #tp-wrap td.cm { padding:3px; vertical-align:middle; }
   #tp-wrap td.cm textarea { display:block; width:100%; box-sizing:border-box; border:1.5px solid var(--boxline); border-radius:3px; background:var(--box);
     font:13px/1.3 Arial,sans-serif; padding:5px 4px; min-height:32px; resize:vertical; overflow:hidden; }
+  #tp-wrap .cm-print { display:none; }
   #tp-wrap td.cm textarea:hover { border-color:var(--accent); }
   #tp-wrap td.cm textarea:focus { outline:2px solid var(--accent); background:#fff; }
   #tp-wrap ::placeholder { color:#6a7fa3; font-size:12px; }
@@ -60,7 +61,8 @@ resources:
     #tp-wrap thead { display:table-header-group; }
     #tp-wrap .tp-title { font-size:15px; } #tp-wrap .tp-sub { font-size:11px; }
     #tp-wrap .tp-foot { font-size:9.5px; } #tp-wrap .tp-foot.small { font-size:8.5px; }
-    #tp-wrap td.cm textarea { background:none; border:0; resize:none; font-size:10.5px; padding:2px; min-height:16px; }
+    #tp-wrap td.cm textarea { display:none; }
+    #tp-wrap .cm-print { display:block; white-space:pre-wrap; font-size:10.5px; line-height:1.3; padding:2px; min-height:14px; }
     #tp-wrap ::placeholder { color:transparent; }
     #tp-wrap .tp-hint { display:none; }
     #tp-wrap, #tp-wrap th, #tp-wrap tr.sec td { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
@@ -98,7 +100,7 @@ resources:
   // Section bars are plain strings; ["L", text] = label row;
   // otherwise [topic, style ("" | "ind" | "sub" | "bold"), [[key, item no., [description column(s)...]], ...]]
   // Inline markup: **bold**, __italic__, [[text|url]]; lines starting with "• " are bullets.
-  const CFG = {"cols": ["Section / Topic", "Item", "Checklist item", "Reported on page no. / comments"], "pct": [16, 5, 61, 18], "W": [1700, 600, 6366, 1800], "docSz": 17, "landscape": false, "title": "SAPI Expanded Checklist v1.01", "subtitle": "Statistical Analysis Plan with Initial data analysis for observational studies", "metaLabel": "Analysis project title", "store": "sapi-checklist-v1-01", "pageTitle": "SAPI expanded checklist v1.01", "fileName": "SAPI-expanded-checklist-v1.01.docx"};
+  const CFG = {"ph": "page no. / comments", "aria": "Page number or comments", "hint": "type page no. and/or comments in the boxes below", "note": "Type the page number(s) where each item is reported, and/or any comments, in the boxes in the right-hand column", "cols": ["Section / Topic", "Item", "Checklist item", "Reported on page no. / comments"], "pct": [16, 5, 61, 18], "W": [1700, 600, 6366, 1800], "docSz": 17, "landscape": false, "title": "SAPI Expanded Checklist v1.01", "subtitle": "Statistical Analysis Plan with Initial data analysis for observational studies", "metaLabel": "Analysis project title", "store": "sapi-checklist-v1-01", "pageTitle": "SAPI expanded checklist v1.01", "fileName": "SAPI-expanded-checklist-v1.01.docx"};
   const ROWS = [
  "ADMINISTRATIVE INFORMATION",
  [
@@ -467,13 +469,13 @@ resources:
   const NC = CFG.cols.length;
   const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const inl = s => esc(s)
-    .replace(/\[\[(.*?)\|(.*?)\]\]/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+    .replace(/\[\[(.*?)\|(.*?)\]\]/g, (m, txt, url) => `<a ${"hr" + "ef"}="${url}" target="_blank" rel="noopener">${txt}</a>`)
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/__(.+?)__/g, "<i>$1</i>");
   const blocks = t => t.split("\n").map(l => l.startsWith("• ") ? `<div class="bl">${inl(l)}</div>` : `<div>${inl(l)}</div>`).join("");
 
   document.getElementById("tp-cols").innerHTML = CFG.pct.map(p => `<col style="width:${p}%">`).join("");
   document.querySelector("#tp-table thead").innerHTML = "<tr>" + CFG.cols.map((c, i) =>
-    `<th${i === 1 ? ' class="c"' : ""}>${esc(c)}` + (i === NC - 1 ? '<span class="tp-hint">type page no. and/or comments in the boxes below</span>' : "") + "</th>").join("") + "</tr>";
+    `<th${i === 1 ? ' class="c"' : ""}>${esc(c)}` + (i === NC - 1 ? `<span class="tp-hint">${CFG.hint}</span>` : "") + "</th>").join("") + "</tr>";
 
   document.getElementById("tp-foot").innerHTML = FOOT.map((t, i) =>
     `<p class="tp-foot${i === FOOT.length - 1 && FOOT.length > 1 ? " small" : ""}">${inl(t)}</p>`).join("");
@@ -486,12 +488,13 @@ resources:
     return items.map(([key, no, descs], i) =>
       `<tr>` + (i ? "" : `<td class="topic ${style}" rowspan="${n}">${inl(topic)}</td>`) +
       `<td class="item">${no}</td>` + descs.map(d => `<td class="txt">${blocks(d)}</td>`).join("") +
-      `<td class="cm"><textarea rows="1" data-key="c${key}" placeholder="page no. / comments" aria-label="Page number or comments, item ${key}"></textarea></td></tr>`).join("");
+      `<td class="cm"><textarea rows="1" data-key="c${key}" placeholder="${CFG.ph}" aria-label="${CFG.aria}, item ${key}"></textarea><div class="cm-print"></div></td></tr>`).join("");
   }).join("");
 
   const STORE = CFG.store;
   const fields = () => [...document.querySelectorAll("#tp-wrap input, #tp-wrap textarea")];
-  const fit = t => { if (t.tagName !== "TEXTAREA") return; t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; };
+  const fit = t => { if (t.tagName !== "TEXTAREA") return; t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px";
+    t.nextElementSibling.textContent = t.value; };   // mirror shown instead of the box when printing
   const fitAll = () => fields().forEach(fit);
   const load = () => { try { const d = JSON.parse(localStorage.getItem(STORE) || "{}");
     fields().forEach(i => { if (d[i.dataset.key]) i.value = d[i.dataset.key]; }); } catch (e) {} };
