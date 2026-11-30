@@ -10,11 +10,11 @@ pmid-url:
 relevant-urls: |-
   Visit the STROBE-MetEpi website <https://www.strobe-metepi.org/>
 full-bibliographic-reference: |-
-  
+  Kelly RS, Reinke SN, Lorentzen G, Chatziioannou AC, Loo RL, Brennan L, Jensen MK, Colicino E, van Vorstenbosch R, Alizadeh Bahmani AH, Checa A, Darst BF, Gallart-Ayala H, Liao SY, Siddiqui S, Valdivia-Garcia MA, Wijeyesekera A, Broadhurst D, Moore SC, Ebbels T, Egger M, Goodacre R, Little J, Wheelock CE, Lasky-Su J. A Reporting Guideline for Observational Studies in Metabolomic Epidemiology: Explanation and Elaboration of the Strobe-MetEpi Checklist. (to appear)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English
-explanation-and-elaboration-papers: 'Kelly RS, Reinke SN, Lorentzen G, Chatziioannou AC, Loo RL, Brennan L, Jensen MK, Colicino E, van Vorstenbosch R, Alizadeh Bahmani AH, Checa A, Darst BF, Gallart-Ayala H, Liao SY, Siddiqui S, Valdivia-Garcia MA, Wijeyesekera A, Broadhurst D, Moore SC, Ebbels T, Egger M, Goodacre R, Little J, Wheelock CE, Lasky-Su J. A Reporting Guideline for Observational Studies in Metabolomic Epidemiology: Explanation and Elaboration of the Strobe-MetEpi Checklist. (to appear)'
+explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: |-
   **Generic**
