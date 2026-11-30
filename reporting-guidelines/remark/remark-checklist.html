@@ -291,7 +291,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <button type="button" id="tp-pdf">Save as PDF</button>
     <button type="button" id="tp-doc" class="alt">Save as Word</button>
     <button type="button" id="tp-reset" class="alt">Clear all</button>
-    <p class="tp-note">Type the page number(s) where each item is reported in the boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file.
+    <p class="tp-note">Type the page numbers/paragraph where each item is reported in the boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file.
     “Save as PDF” opens your browser’s print dialog: choose <em>Save as PDF</em> as the destination.
     Your entries stay in this browser until you clear them.</p>
   </div>
@@ -302,7 +302,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <tr class="header">
 <th class="c" data-quarto-table-cell-role="th">No</th>
 <th data-quarto-table-cell-role="th">Item to be reported</th>
-<th class="pgh" data-quarto-table-cell-role="th">Page no.<span class="tp-hint">type page no. in the boxes below</span></th>
+<th class="pgh" data-quarto-table-cell-role="th">Location<span class="tp-hint">type page no/paragraph in the boxes below</span></th>
 </tr>
 </thead>
 <tbody>
@@ -360,7 +360,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     if (r[0] === "L") return `<tr class="lab"><td colspan="3">${r[1]}</td></tr>`;
     const [code, text] = r;
     return `<tr><td class="item">${code}</td><td class="txt">${text.replace(/\n/g, "<br>")}</td>` +
-      `<td class="pg"><input type="text" data-key="p${code}" placeholder="page no." aria-label="Page, item ${code}"></td></tr>`;
+      `<td class="pg"><input type="text" data-key="p${code}" placeholder="page no/paragaph" aria-label="Location, item ${code}"></td></tr>`;
   }).join("");
 
   const fields = () => [...document.querySelectorAll("#tp-wrap input")];
