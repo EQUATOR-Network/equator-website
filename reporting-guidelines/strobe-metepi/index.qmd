@@ -1,6 +1,6 @@
 ---
 # REQUIRED FIELDS
-title: ''
+title: 'A Reporting Guideline for Observational Studies in Metabolomic Epidemiology: Explanation and Elaboration of the Strobe-MetEpi Checklist'
 acronym: 'STROBE-MetEpi'
 provided-for: |-
   
