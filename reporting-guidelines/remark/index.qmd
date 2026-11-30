@@ -32,17 +32,19 @@ full-bibliographic-reference: |-
 
   Nat Clin Pract Urol. 2005; 2: 416-422. PMID: [16482653](https://pubmed.ncbi.nlm.nih.gov/16482653/)  \
 
-  **Abridged explanation and elaboration** \
-
-  Sauerbrei W, Taube SE, McShane LM, Cavenagh MM, Altman DG. Reporting Recommendations for Tumor Marker Prognostic Studies (REMARK): An Abridged Explanation and Elaboration. J Natl Cancer Inst. 2018. PMID: [29873743](https://www.ncbi.nlm.nih.gov/pubmed/29873743) [full text](https://doi.org/10.1093/jnci/djy088) \
-
   **Detailed explanation and elaboration** \
 
   Altman DG, McShane LM, Sauerbrei W, Taube SE. Reporting recommendations for tumor marker prognostic studies (REMARK): explanation and elaboration. \
+  
+  This explanation and elaboration was published simultaneously in 2 journals
 
   BMC Med. 2012;10:51. PMID: [22642691](http://www.ncbi.nlm.nih.gov/pubmed/22642691) [full text](https://doi.org/10.1186/1741-7015-10-51)
 
-  PLoS Med. 9: e1001216. PMID: [22675273](https://pubmed.ncbi.nlm.nih.gov/22675273/) [full-text](https://doi.org/10.1371/journal.pmed.1001216)
+  PLoS Med. 9: e1001216. PMID: [22675273](https://pubmed.ncbi.nlm.nih.gov/22675273/) [full-text](https://doi.org/10.1371/journal.pmed.1001216)\
+  
+    **Abridged explanation and elaboration** \
+
+  Sauerbrei W, Taube SE, McShane LM, Cavenagh MM, Altman DG. Reporting Recommendations for Tumor Marker Prognostic Studies (REMARK): An Abridged Explanation and Elaboration. J Natl Cancer Inst. 2018. PMID: [29873743](https://www.ncbi.nlm.nih.gov/pubmed/29873743) [full text](https://doi.org/10.1093/jnci/djy088) 
 guideline-history: ''
 
 # OPTIONAL FIELDS
