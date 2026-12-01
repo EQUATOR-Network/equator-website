@@ -40,6 +40,10 @@ QES.” The study will develop the following reporting guidelines
 
 - PRISMA-QES-P-Updates - for protocols for updates of qualitative evidence
   syntheses
+  
+  -PRISMA-QES-Overviews of QES  - for reports of overviews of qualitative evidence syntheses
+  
+  - PRISMA-QES-P-Overviews of QES   – for protocols for overviews of qualitative evidence syntheses
 
 The project involves a literature review, workshops for stakeholders
 consultation, drafting initial items for the checklist, an online Delphi
