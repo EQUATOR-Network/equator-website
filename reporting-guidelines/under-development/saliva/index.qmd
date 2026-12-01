@@ -1,0 +1,24 @@
+---
+title: "The SALIVA 1.0 checklist: a consensus framework for transparent reporting in human saliva research"
+contact-name: "Derk-Jan Jager"
+contact-email: "d.jager@amsterdamumc.nl"
+date-registered: "1 December 2026"
+year-registered: 2026
+date-updated: null
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/machine learning
+- Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Health Economic evaluations
+# - Systematic reviews
+- Observational studies
+# - Other
+# - Qualitative research
+- Study protocols
+---
+
+<!-- Add Description Below -->
+Human saliva has become an attractive biological fluid for research and diagnostics. How saliva is collected and stored depends on the specific circumstances, the research question, and the chosen type of analysis. Robust and reliable science requires transparent and complete reporting of research methods. Thus, inconsistent and incomplete reporting of how saliva is collected and stored limits reproducibility and comparability across studies, thereby hindering interpretation of the results as well as clinical translation. To address this issue, an international group of saliva experts developed a consensus-based framework: the Human Saliva Reporting 1.0 (SALIVA 1.0). SALIVA 1.0 is designed to promote transparent reporting in studies involving the collection and analysis of human saliva. The checklist covers essential methodological aspects, including participant information, ethical considerations, pre-collection instructions, collection timing and duration, collection methods and materials, sample processing and handling, storage conditions, post-storage procedures, and analytical methods. It should be emphasized that the items listed do not prescribe how saliva should be collected and handled, as this depends on the intended purpose. The checklist merely identifies the important details of saliva collection and sample handling and suggests how this information should be reported in a scientific publication, regardless of the chosen saliva collection method.
+
+{{< include ../_template.qmd >}}
