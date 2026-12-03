@@ -1,23 +1,67 @@
 ---
 # REQUIRED FIELDS
-title: ''
-acronym: ''
+title: 'SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols'
+aliases: 
+  - /reporting-guidelines/under-development/spirit-a-2026-standard-protocol-items-recommendations-for-interventional-trials-for-acupuncture-2026/
+acronym: 'SPIRIT-A'
 provided-for: |-
-  
-rg-doi: ''
-pmid-id: ''
-pmid-url: 
+  Reporting guidance for acupuncture clinical trial protocols.
+rg-doi: '10.1111/jebm.70208'
+pmid-id: '[43004753](https://pubmed.ncbi.nlm.nih.gov/43004753/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/43004753/
 relevant-urls: |-
-  
+  Read the [full text](https://doi.org/10.1111/jebm.70208) of SPIRIT-A.
 full-bibliographic-reference: |-
-  
+  Duan Y, Lin H, Zhou Z, Lee MS, Alraek T, Chan AW, Chen Y, Lee YS, Kim TH, Liu J, Liu C, Guo Y, Yan S, He X, Shi L, Xu Z, Luo X, Sng KS, Ngeh E, Spruyt K, Lee B, Poini A, Giovanardi CM, Estill J, Matsuura Y, Birch S, Min LS, Bian Z, Yu L. SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols. J Evid Based Med. 2026 Nov 9:e70208. PMID:[43004753](https://pubmed.ncbi.nlm.nih.gov/43004753/) [full text](https://doi.org/10.1111/jebm.70208)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: |-
-  
+  **Generic**
+
+  [**SPIRIT 2025 Statement**](/reporting-guidelines/spirit/): Chan AW, Boutron I, Hopewell S, Moher D, Schulz KF, Collins GS, Tunn R, Aggarwal R, Berkwits M, Berlin JA, Bhandari N, Butcher NJ, Campbell MK, Chidebe RCW, Elbourne DR, Farmer AJ, Fergusson DA, Golub RM, Goodman SN, Hoffmann TC, Ioannidis JPA, Kahan BC, Knowles RL, Lamb SE, Lewis S, Loder E, Offringa M, Ravaud P, Richards DP, Rockhold FW, Schriger DL, Siegfried NL, Staniszewska S, Taylor RS, Thabane L, Torgerson DJ, Vohra S, White IR, Hróbjartsson A. SPIRIT 20205 statement: updated guideline for protocols of randomized trials. \
+
+  This guideline was published simultaneously in 5 journals. You can read the guideline in any of these journals using the links below.\
+
+  BMJ. 2025; 388:e081660. [PMID:40294956](https://pubmed.ncbi.nlm.nih.gov/40294956/) 
+
+  JAMA. 2025; 334: 435-443. PMID: [40294593](https://pubmed.ncbi.nlm.nih.gov/40294593/) 
+
+  Lancet 2025; 405: e19-e27. PMID: [42290521](https://pubmed.ncbi.nlm.nih.gov/42290521/) 
+
+  Nat Med. 2025; 31: 1784-1792.[PMID: 40295741](https://pubmed.ncbi.nlm.nih.gov/40295741) 
+
+  PLoS Med. 2025; 22(4): e1004587.[PMID: 40294521](https://pubmed.ncbi.nlm.nih.gov/40294521/) \
+
+  **Specialised**
+
+  [**SPIRIT-PRO**](/reporting-guidelines/spirit-pro/): Calvert M, Kyte D, Mercieca-Bebber R, Slade A, Chan A-W, King MT; and the SPIRIT-PRO Group. Guidelines for Inclusion of Patient-Reported Outcomes in Clinical Trial Protocols: The SPIRIT-PRO Extension. JAMA. 2018;319(5):483-494. PMID: [29411037](https://pubmed.ncbi.nlm.nih.gov/29411037/) \
+
+  [**SPIRIT-TCM**](/reporting-guidelines/standard-protocol-items-for-clinical-trials-with-traditional-chinese-medicine-spirit-tcm-extension-2018/): Dai L, Cheng CW, Tian R, Zhong LL, Li YP, Lyu AP, Chan AW, Shang HC, Bian ZX. Standard Protocol Items for Clinical Trials with Traditional Chinese Medicine 2018: Recommendations, Explanation and Elaboration (SPIRIT-TCM Extension 2018). Chin J Integr Med. 2019;25(1):71-79. PMID: [30484022](https://www.ncbi.nlm.nih.gov/pubmed/30484022) \
+
+  [**SPENT 2019**](/reporting-guidelines/spirit-extension-n-of-1-trials-spent-2019/): Porcino AJ, Shamseer L, Chan A-W, Kravitz RL, Orkin A, Punja S, Ravaud P, Schmid CH, Vohra S; on behalf of the SPENT group. SPIRIT extension and elaboration for n-of-1 trials: SPENT 2019 checklist. BMJ 2020; 368: m122. PMID: [32107202](https://pubmed.ncbi.nlm.nih.gov/32107202/)\
+
+  [**SPIRIT-AI**](/reporting-guidelines/spirit-artificial-intelligence/): Rivera SC, Liu X, Chan A-W, Denniston AK, Calvert MJ; on behalf of the SPIRIT-AI and CONSORT-AI Working Group. Guidelines for clinical trial protocols for interventions involving artificial intelligence: the SPIRIT-AI Extension.\
+
+  BMJ. 2020;370:m3210. PMID: [32907797](https://pubmed.ncbi.nlm.nih.gov/32907797/)
+
+  Nat Med. 2020;26(9):1351–1363. PMID: [32908284](https://pubmed.ncbi.nlm.nih.gov/32908284/)
+
+  Lancet Digital Health. 2020;2(10):e549-e560. PMID: [33328049](https://pubmed.ncbi.nlm.nih.gov/33328049/) \
+
+  [**SPIRIT-Path**](/reporting-guidelines/spirit-path/): Kendall TJ, Robinson M, Brierley DJ, Lim SJ, O'Connor DJ, Shaaban AM, Lewis I, Chan AW, Harrison DJ; SPIRIT-Path group. Guidelines for cellular and molecular pathology content in clinical trial protocols: the SPIRIT-Path extension. Lancet Oncol. 2021;22(10):e435-e445. PMID: [34592193](https://pubmed.ncbi.nlm.nih.gov/34592193/) \
+
+  [**SPIRIT-Outcomes**](/reporting-guidelines/guidelines-for-reporting-outcomes-in-trial-protocols-the-spirit-outcomes-2022-extension/): Butcher NJ, Monsour A, Mew EJ, Chan AW, Moher D, Mayo-Wilson E, Terwee CB, Chee-A-Tow A, Baba A, Gavin F, Grimshaw JM, Kelly LE, Saeed L, Thabane L, Askie L, Smith M, Farid-Kapadia M, Williamson PR, Szatmari P, Tugwell P, Golub RM, Monga S, Vohra S, Marlin S, Ungar WJ, Offringa M. Guidelines for Reporting Outcomes in Trial Protocols: The SPIRIT-Outcomes 2022 Extension. JAMA. 2022;328(23):2345-2356. PMID: [36512367](https://pubmed.ncbi.nlm.nih.gov/36512367/) \
+
+  [**SPIRIT Factorial**](/reporting-guidelines/consensus-statement-for-protocols-of-factorial-randomized-trials-extension-of-the-spirit-2013-statement/): Kahan BC, Hall SS, Beller EM, Birchenall M, Elbourne D, Juszczak E, Little P, Fletcher J, Golub RM, Goulao B, Hopewell S, Islam N, Zwarenstein M, Chan AW, Montgomery AA. Consensus Statement for Protocols of Factorial Randomized Trials: Extension of the SPIRIT 2013 Statement. JAMA Netw Open. 2023;6(12):e2346121. PMID: [38051535](https://pubmed.ncbi.nlm.nih.gov/38051535/) \
+
+  [**SPIRIT-Surrogate**](/reporting-guidelines/spirit-surrogate/): Manyara AM, Davies P, Stewart D, Weir CJ, Young AE, Blazeby J, Butcher NJ, Bujkiewicz S, Chan AW, Dawoud D, Offringa M, Ouwens M, Hróbjartssson A, Amstutz A, Bertolaccini L, Bruno VD, Devane D, Faria CDCM, Gilbert PB, Harris R, Lassere M, Marinelli L, Markham S, Powers JH 3rd, Rezaei Y, Richert L, Schwendicke F, Tereshchenko LG, Thoma A, Turan A, Worrall A, Christensen R, Collins GS, Ross JS, Taylor RS, Ciani O. Reporting of surrogate endpoints in randomised controlled trial protocols (SPIRIT-Surrogate): extension checklist with explanation and elaboration. BMJ. 2024;386:e078525. PMID: [38981624](https://pubmed.ncbi.nlm.nih.gov/38981624/) \
+
+  [**SPIRIT-iNeurostim**](/reporting-guidelines/reporting-guidelines-for-protocols-of-randomised-controlled-trials-of-implantable-neurostimulation-devices-the-spirit-ineurostim-extension/): Bresnahan R, Copley S, Eldabe S, Thomson S, North RB, Baranidharan G, Levy RM, Collins GS, Taylor RS, Duarte RV. Reporting guidelines for protocols of randomised controlled trials of implantable neurostimulation devices: the SPIRIT-iNeurostim extension. EClinicalMedicine. 2024;78:102933. PMID: [39610902](https://pubmed.ncbi.nlm.nih.gov/39610902/) \
+
+  [**SPIRIT-A**](/reporting-guidelines/spirit-a): Duan Y, Lin H, Zhou Z, Lee MS, Alraek T, Chan AW, Chen Y, Lee YS, Kim TH, Liu J, Liu C, Guo Y, Yan S, He X, Shi L, Xu Z, Luo X, Sng KS, Ngeh E, Spruyt K, Lee B, Poini A, Giovanardi CM, Estill J, Matsuura Y, Birch S, Min LS, Bian Z, Yu L. SPIRIT-A: An Extension of SPIRIT 2025 for Acupuncture Clinical Trial Protocols. J Evid Based Med. 2026 Nov 9:e70208. PMID:[43004753](https://pubmed.ncbi.nlm.nih.gov/43004753/) 
 website-url: ''
 additional-languages: ''
 additional-information: ''
@@ -34,7 +78,7 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
 # - Experimental studies
@@ -46,8 +90,8 @@ categories:
 # - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
-# - Study protocols
-- Systematic reviews/Meta-analyses/Reviews
+- Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 
 clinical-specialty:
@@ -56,7 +100,7 @@ clinical-specialty:
 # - Audiovestibular medicine
 # - Behavioural medicine
 # - Cardiovascular medicine
-# - Complementary and alternative medicine
+- Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
 # - Emergency medicine
@@ -120,11 +164,46 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 
 keyword:
-# - No keywords specified
+- acupuncture
+- checklist
+- clinical studies
+- clinical study
+- clinical trial
+- clinical trial protocol
+- clinical trial protocols
+- clinical trials
+- experimental studies
+- experimental study
+- intervention
+- interventional
+- interventional trial
+- interventional trials
+- interventions
+- protocol
+- protocols
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- SPIRIT
+- SPIRIT 2013
+- SPIRIT 2013 statement
+- SPIRIT statement
+- statement
+- trial
+- trial protocol
+- trial protocols
+- trials
 ---
 
 {{< include ../_template.qmd >}}
