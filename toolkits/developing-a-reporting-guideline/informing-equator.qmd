@@ -18,11 +18,20 @@ our database quickly and accurately.
   links to a freely accessible version.
 - We can keep your entry up to date if you later publish a translation,
   extension, or updated version.
+- Once your reporting guideline has been developed and published. We will
+  remove the entry from the list of reporting guidelines under development,
+  and move the reporting guideline to the main EQUATOR library. All links
+  to the record in the reporting guideline under development will be
+  redirected to the record in the main EQUATOR library.
 
 ## What to send us
-**From 2026, we will generally only list guidelines that are indexed on PubMed**
 
-Please complete the [new reporting guideline registration form](/toolkits/developing-a-reporting-guideline/New-reporting-guideline-registration.docx), and [send it back to us](/about/contact.qmd) with the subject line "New
+**From 2026, we will generally only list guidelines that are indexed on
+PubMed**
+
+Please complete the [new reporting guideline registration
+form](/toolkits/developing-a-reporting-guideline/New-reporting-guideline-registration.docx),
+and [send it back to us](/about/contact.qmd) with the subject line "New
 reporting guideline".
 
 ## When to contact us
