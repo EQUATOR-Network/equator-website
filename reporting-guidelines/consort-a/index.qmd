@@ -1,6 +1,8 @@
 ---
 # REQUIRED FIELDS
 title: 'CONSORT-A 2026: An Extended Reporting Guideline for Acupuncture Randomized Controlled Trials'
+aliases: 
+  - /reporting-guidelines/under-development/consort-a-2026-consolidated-standards-of-reporting-trials-for-acupuncture-2026/
 acronym: 'CONSORT-A'
 provided-for: |-
    Reporting interventions in clinical trials of acupuncture
