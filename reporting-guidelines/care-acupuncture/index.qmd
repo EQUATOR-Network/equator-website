@@ -3,14 +3,15 @@
 title: CARE extension guideline for acupuncture case reports
 aliases:
   - /reporting-guidelines/care-extension-guideline-for-acupuncture-case-reports/
-acronym: ''
+acronym: 'CARE-Acupuncture'
 provided-for: Reporting acupuncture case reports.
 rg-doi: 10.1136/bmjebm-2025-113641
 pmid-id: '[40562435](https://pubmed.ncbi.nlm.nih.gov/40562435/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/40562435/
-relevant-urls: ''
-full-bibliographic-reference: 'Duan Y, Xu Z, Zhang Y, Liu S, Chen J, Chen Y, Xu N, Tang C, Rong P, Lu L, Wang Y, Lee YS, Kim TH, Riley DS, Shi L, Lee MS, Yu L. CARE extension guideline for acupuncture case reports. BMJ Evid Based Med. 2025 Jul 1:bmjebm-2025-113641. PMID: [40562435](https://pubmed.ncbi.nlm.nih.gov/40562435/) [full text](https://doi.org/10.1136/bmjebm-2025-113641)'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1136/bmjebm-2025-113641) of CARE-Acupuncture.
+full-bibliographic-reference: |-
+  Duan Y, Xu Z, Zhang Y, Liu S, Chen J, Chen Y, Xu N, Tang C, Rong P, Lu L, Wang Y, Lee YS, Kim TH, Riley DS, Shi L, Lee MS, Yu L. CARE extension guideline for acupuncture case reports. BMJ Evid Based Med. 2025 Jul 1:bmjebm-2025-113641. PMID: [40562435](https://pubmed.ncbi.nlm.nih.gov/40562435/) [full text](https://doi.org/10.1136/bmjebm-2025-113641)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -45,10 +46,11 @@ relevant-more: |-
   
   [**CARE-radiology**](/reporting-guidelines/care-radiology-statement-explanation-and-elaboration-reporting-guideline-for-radiological-case-reports/): Wang M, Luo X, Xiao X, Zhang L, Wang Q, Wang S, Wang X, Xue H, Zhang L, Chen Y, Lei J, Štupnik T, Scarci M, Fiorelli A, Laisaar T, Fruscio R, Elkhayat H, Novoa NM, Davoli F, Waseda R, Estill J, Norris SL, Riley DS, Tian J. CARE-radiology statement explanation and elaboration: reporting guideline for radiological case reports. BMJ Evid Based Med. 2024:bmjebm-2023-112695. PMID: [38458654](https://pubmed.ncbi.nlm.nih.gov/38458654/) 
 website-url: ''
-additional-languages: ''
+additional-languages: |-
+  See this assessment on the [reliability and usability](https://doi.org/10.1111/jebm.70168) of CARE-Acupuncture.
 additional-information: ''
 relevant-editorials: ''
-primary-guideline: Read the full guidance [here](https://ebm.bmj.com/content/early/2025/07/01/bmjebm-2025-113641).
+primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
@@ -147,7 +149,23 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- No keywords provided
+- CARE
+- CARE checklist
+- CARE guideline
+- CARE guidelines
+- CARE writing template
+- case
+- case report
+- case reports
+- cases
+- checklist
+- clinical case report
+- clinical case reporting
+- clinical case reports
+- data analysis
+- medical narrative
+- medical narratives
+- acupuncture
 
 ---
 
