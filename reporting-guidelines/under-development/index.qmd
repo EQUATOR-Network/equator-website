@@ -23,7 +23,7 @@ listing:
     categories: true
 ---
 
-We encourage researchers to register the development of reporting guidelines and extensions here for free and also to keep the register entry up to date by contacting us to update it with the latest progress. You can search below for currently registered reporting guidelines under development.\
+We encourage researchers to register the development of reporting guidelines and extensions here for free and also to keep the register entry up to date by contacting us to update it with the latest progress. This helps duplication of efforts. You can search below for currently registered reporting guidelines under development.\
 
 Please see our [tooklit](/toolkits/developing-a-reporting-guideline/) on developing a reporting guideline. Once your reporting guideline has been published, an entry will be created in the main [EQUATOR database](/reporting-guidelines/) of reporting guidelines, and your entry in the reporting guidelines under development database will be removed. Any links in papers to the record in the reporting guideline under development will be redirected to the record in the main database. \
 
