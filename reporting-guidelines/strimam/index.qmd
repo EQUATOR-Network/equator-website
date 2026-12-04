@@ -3,7 +3,7 @@
 title: 'STRIMAM: STandards for Reporting Interventions in Moxibustion using Animal Models'
 aliases:
   - /reporting-guidelines/under-development/strimam-standards-for-reporting-interventions-in-moxibustion-using-animal-models/
-acronym: 'strimam'
+acronym: 'STRIMAM'
 provided-for: |-
   Reporting interventions in moxibustion using animal models.
 rg-doi: 'j.joim.2026.11.006'
