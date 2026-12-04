@@ -1,22 +1,18 @@
 ---
 # REQUIRED FIELDS
-title: 'Sex and Gender Equity in Research: rationale for the SAGER guidelines and
-  recommended use'
+title: 'Sex and Gender Equity in Research: rationale for the SAGER guidelines and recommended use'
 acronym: SAGER
-provided-for: Reporting of sex and gender information in study design, data analyses,
-  results and interpretation of findings.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
+provided-for: Reporting of sex and gender information in study design, data analyses, results and interpretation of findings.
+rg-doi: '10.1186/s41073-024-00155-7'
+pmid-id: '[39707570](https://pubmed.ncbi.nlm.nih.gov/39707570/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/39707570/'
 relevant-urls: |-
-  The full-text of this reporting guideline is freely available at: <http://researchintegrityjournal.biomedcentral.com/articles/10.1186/s41073-016-0007-6>
+  Read the [full text](https://doi.org/10.1186/s41073-016-0007-6) of SAGER.\
 
-  Checklists for studies including human participants and for studies that do not include human participants have been developed and can be accessed at:
+  Checklists for studies including human participants and for studies that do not include human participants have been developed and can be accessed at:\
 
   Van Epps H, Astudillo O, Del Pozo Martin Y, Marsh J (2022) The Sex and Gender Equity in Research (SAGER) guidelines: Implementation and checklist development. [European Science Editing 48: e86910](https://ese.arphahub.com/article/86910/list/9/).
-full-bibliographic-reference: 'Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex
-  and Gender Equity in Research: rationale for the SAGER guidelines and recommended
-  use. Research Integrity and Peer Review. 2016;1:2.'
+full-bibliographic-reference: 'Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex and Gender Equity in Research: rationale for the SAGER guidelines and recommended use. Research Integrity and Peer Review. 2016;1:2.'
 
 
 # OPTIONAL FIELDS
@@ -26,7 +22,7 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: |-
-  The SAGER reporting guidelines are available in the following languages:
+  The SAGER reporting guidelines are available in the following languages:\
 
   Chinese [PDF](SAGER-chinese.pdf)
 
