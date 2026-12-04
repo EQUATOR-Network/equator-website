@@ -12,7 +12,7 @@ relevant-urls: |-
   Checklists for studies including human participants and for studies that do not include human participants have been developed and can be accessed at:\
 
   Van Epps H, Astudillo O, Del Pozo Martin Y, Marsh J (2022) The Sex and Gender Equity in Research (SAGER) guidelines: Implementation and checklist development. [European Science Editing 48: e86910](https://ese.arphahub.com/article/86910/list/9/).
-full-bibliographic-reference: 'Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex and Gender Equity in Research: rationale for the SAGER guidelines and recommended use. Research Integrity and Peer Review. 2016;1:2.'
+full-bibliographic-reference: 'Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex and Gender Equity in Research: rationale for the SAGER guidelines and recommended use. Research Integrity and Peer Review. 2016;1:2. PMID: [39707570](https://pubmed.ncbi.nlm.nih.gov/39707570/) [full text](https://doi.org/10.1186/s41073-016-0007-6)'
 
 
 # OPTIONAL FIELDS
