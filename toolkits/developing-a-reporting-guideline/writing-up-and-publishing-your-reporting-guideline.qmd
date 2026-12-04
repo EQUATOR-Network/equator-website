@@ -56,9 +56,8 @@ of these possible uses. Consider the following:
   arrange with the journal beforehand that at least the checklist is
   provided in an open-access and free-to-use manner.
 
-  - Create a word and a PDF version of your checklist and make them
-    available in the supplementary materials so users can use them in
-    practice.
+- Create a word and a PDF version of your checklist and make them available
+  in the supplementary materials so users can use them in practice.
 
 - Some journals have created special sections for publishing guidelines and
   methods papers. Examples include [PLoS

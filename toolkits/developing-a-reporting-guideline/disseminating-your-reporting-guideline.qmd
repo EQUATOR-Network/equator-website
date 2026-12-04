@@ -1,6 +1,6 @@
 # Disseminating your reporting guideline
 
-Published reporting guidelines need to be easily accessible to their users. We strongly encourage publishing as an open-access article or in an open-access journal that allows the checklist to be freely used. If you choose to publish behind a paywall, we strongly encourage you to arrange with the journal beforehand that at least the checklist is provided in an open-access and free-to-use manner.
+Published reporting guidelines need to be easily accessible to their users. We strongly encourage publishing as an open-access article or in an open-access journal that allows the checklist to be freely used. If you choose to publish behind a paywall, we strongly encourage you to arrange with the journal beforehand that at least the checklist is provided in an open-access and free-to-use manner. Read our paper [Reporting guidelines should be free to publish, read, and use](https://doi.org/10.7189/jogh.10.0203107).
 
 Whilst we can create a bibliographic record in the EQUATOR library for your reporting guideline, unless the checklist is published with a CC-BY licence or you make the checklist freely available we are unable to host the checklist on the EQUATOR website for users to download and complete; limiting uptake of the checklist.
 
