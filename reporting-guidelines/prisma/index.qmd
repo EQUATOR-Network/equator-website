@@ -122,7 +122,7 @@ additional-information: |-
   
   If you are interested in developing a new PRISMA 2020 extension, then please read the [PRISMA criteria](https://www.prisma-statement.org/extensions) for their approval. \
   
-  Guidance for developing protocols for systematic reviews and meta-analyses is provided in the PRISMA-P Statement. For further details please visit: [PRISMA-P Statement](/reporting-guidelines/prisma-protocols/) \
+  Guidance for developing protocols for systematic reviews and meta-analyses is provided in the PRISMA-P Statement. For further details please visit: [PRISMA-P Statement](/reporting-guidelines/prisma-protocols/) 
   
 relevant-editorials: ''
 primary-guideline: ''
