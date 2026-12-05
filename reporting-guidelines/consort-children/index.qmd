@@ -20,7 +20,7 @@ full-bibliographic-reference: |-
 
   JAMA Pediatrics 2026; 180: 413-425. PMID: [41734893](https://pubmed.ncbi.nlm.nih.gov/41734893/)[full text](https://doi.org/10.1001/jamapediatrics.2026.0104)
 
-  Lancet Child and Adolescent Health 2026; 10: 297-307, PMID: [42283643(https://pubmed.ncbi.nlm.nih.gov/42283643) [full text](https://doi.org/10.1016/S2352-4642(26)00004-0) \
+  Lancet Child and Adolescent Health 2026; 10: 297-307, PMID: [42283643](https://pubmed.ncbi.nlm.nih.gov/42283643) [full text](https://doi.org/10.1016/S2352-4642(26)00004-0) \
   
   **Explanation and Elaboration**
   
@@ -32,7 +32,7 @@ rg-language: English
 explanation-and-elaboration-papers:
 guideline-history: ''
 relevant-more: |-
-  **Specialised
+  **Specialised**
 
   [**CONSORT Harms**](/reporting-guidelines/consort-harms/): Junqueira DR, Zorzela L, Golder S, Loke Y, Gagnier JJ, Julious SA, Li T, Mayo-Wilson E, Pham B, Phillips R, Santaguida P, Scherer RW, Gøtzsche PC, Moher D, Ioannidis JPA, Vohra S; CONSORT Harms Group. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials.
 
