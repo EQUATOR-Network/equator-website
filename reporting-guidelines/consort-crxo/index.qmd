@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: 'Reporting of cluster randomised crossover trials: extension of the CONSORT 2010 statement with explanation and elaboration'
 aliases: 
-  - /reporting-of-cluster-randomised-crossover-trials-extension-of-the-consort-2010-statement-with-explanation-and-elaboration/
+  - /reporting-guidelines/reporting-of-cluster-randomised-crossover-trials-extension-of-the-consort-2010-statement-with-explanation-and-elaboration/
 acronym: CONSORT-CRXO
 provided-for: Reporting of cluster randomised crossover trials.
 rg-doi: '10.1136/bmj-2024-080472'
