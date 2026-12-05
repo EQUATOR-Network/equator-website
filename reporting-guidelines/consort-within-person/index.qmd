@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: 'CONSORT 2010 statement: extension checklist for reporting within person randomised trials'
 aliases:
-  - /consort-within-person-randomised-trials/
+  - /reporting-guidelines/consort-within-person-randomised-trials/
 acronym: 'CONSORT-within person'
 provided-for: Reporting within person randomised trials.
 rg-doi: '10.1136/bmj.j2835'
