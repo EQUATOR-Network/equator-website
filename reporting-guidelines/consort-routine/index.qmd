@@ -123,7 +123,7 @@ other: ''
 other-relevant-research: ''
 sticky: true
 downloads: |-
-  Download the CONSORT-ROUTINE checklist [PDF](CONSORT-ROUTINE.pdf) / [Word](CONSORT-ROUTINE.docx).
+#  Download the CONSORT-ROUTINE checklist [PDF](CONSORT-ROUTINE.pdf) / [Word](CONSORT-ROUTINE.docx).
 # LIST FIELDS
 categories:
 # - Animal pre-clinical research
