@@ -4,26 +4,14 @@ title: 'A checklist for assessing the methodological quality of concurrent t ES-
 aliases:
   - /reporting-guidelines/a-checklist-for-assessing-the-methodological-quality-of-concurrent-tes-fmri-studies-contes-checklist-a-consensus-study-and-statement/
 acronym: ContES checklist
-provided-for: Reporting concurrent transcranial electrical stimulation-functional
-  MRI (tES-fMRI) studies.
-rg-doi: ''
+provided-for: Reporting concurrent transcranial electrical stimulation-functional MRI (tES-fMRI) studies.
+rg-doi: '10.1038/s41596-021-00664-5'
 pmid-id: '[35121855](https://pubmed.ncbi.nlm.nih.gov/35121855/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/35121855/
-relevant-urls: '[Read the full-text](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7612687/)
-  of the ContES reporting guideline.'
-full-bibliographic-reference: 'Ekhtiari H, Ghobadi-Azbari P, Thielscher A, Antal A,
-  Li LM, Shereen AD, Cabral-Calderin Y, Keeser D, Bergmann TO, Jamil A, Violante IR,
-  Almeida J, Meinzer M, Siebner HR, Woods AJ, Stagg CJ, Abend R, Antonenko D, Auer
-  T, Bächinger M, Baeken C, Barron HC, Chase HW, Crinion J, Datta A, Davis MH, Ebrahimi
-  M, Esmaeilpour Z, Falcone B, Fiori V, Ghodratitoostani I, Gilam G, Grabner RH, Greenspan
-  JD, Groen G, Hartwigsen G, Hauser TU, Herrmann CS, Juan CH, Krekelberg B, Lefebvre
-  S, Liew SL, Madsen KH, Mahdavifar-Khayati R, Malmir N, Marangolo P, Martin AK, Meeker
-  TJ, Ardabili HM, Moisa M, Momi D, Mulyana B, Opitz A, Orlov N, Ragert P, Ruff CC,
-  Ruffini G, Ruttorf M, Sangchooli A, Schellhorn K, Schlaug G, Sehm B, Soleimani G,
-  Tavakoli H, Thompson B, Timmann D, Tsuchiyagaito A, Ulrich M, Vosskuhl J, Weinrich
-  CA, Zare-Bidoky M, Zhang X, Zoefel B, Nitsche MA, Bikson M. A checklist for assessing
-  the methodological quality of concurrent tES-fMRI studies (ContES checklist): a
-  consensus study and statement. Nat Protoc. 2022;17(3):596-617.'
+relevant-urls: |-
+  Read the [full-text](https://doi.org/10.1038/s41596-021-00664-5)
+  of the ContES reporting guideline.
+full-bibliographic-reference: 'Ekhtiari H, Ghobadi-Azbari P, Thielscher A, Antal A, Li LM, Shereen AD, Cabral-Calderin Y, Keeser D, Bergmann TO, Jamil A, Violante IR, Almeida J, Meinzer M, Siebner HR, Woods AJ, Stagg CJ, Abend R, Antonenko D, Auer T, Bächinger M, Baeken C, Barron HC, Chase HW, Crinion J, Datta A, Davis MH, Ebrahimi M, Esmaeilpour Z, Falcone B, Fiori V, Ghodratitoostani I, Gilam G, Grabner RH, Greenspan JD, Groen G, Hartwigsen G, Hauser TU, Herrmann CS, Juan CH, Krekelberg B, Lefebvre S, Liew SL, Madsen KH, Mahdavifar-Khayati R, Malmir N, Marangolo P, Martin AK, Meeker TJ, Ardabili HM, Moisa M, Momi D, Mulyana B, Opitz A, Orlov N, Ragert P, Ruff CC, Ruffini G, Ruttorf M, Sangchooli A, Schellhorn K, Schlaug G, Sehm B, Soleimani G, Tavakoli H, Thompson B, Timmann D, Tsuchiyagaito A, Ulrich M, Vosskuhl J, Weinrich CA, Zare-Bidoky M, Zhang X, Zoefel B, Nitsche MA, Bikson M. A checklist for assessing the methodological quality of concurrent tES-fMRI studies (ContES checklist): a consensus study and statement. Nat Protoc. 2022;17(3):596-617. PMID: [35121855](https://pubmed.ncbi.nlm.nih.gov/35121855/) [full-text](https://doi.org/10.1038/s41596-021-00664-5)'
 
 
 # OPTIONAL FIELDS
