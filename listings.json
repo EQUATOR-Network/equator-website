@@ -256,6 +256,36 @@
     ]
   },
   {
+    "listing": "/about/international-equator-centres.html",
+    "items": [
+      "/about/people/dmoher.html",
+      "/about/people/thoffman.html",
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
+    ]
+  },
+  {
+    "listing": "/about/uk-equator-centre.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/jharwood.html",
+      "/about/people/jdebeyer.html",
+      "/about/people/pdhiman.html",
+      "/about/people/daltman.html"
+    ]
+  },
+  {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
     "listing": "/reporting-guidelines/index.html",
     "items": [
       "/reporting-guidelines/right-statement/index.html",
@@ -312,7 +342,7 @@
       "/reporting-guidelines/brisq/index.html",
       "/reporting-guidelines/cheers-voi/index.html",
       "/reporting-guidelines/roses-i-statement/index.html",
-      "/reporting-guidelines/consort-within-person-randomised-trials/index.html",
+      "/reporting-guidelines/consort-within-person/index.html",
       "/reporting-guidelines/consort-2010-statement-extension-to-randomised-crossover-trials/index.html",
       "/reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/index.html",
       "/reporting-guidelines/consort-chm/index.html",
@@ -361,7 +391,7 @@
       "/reporting-guidelines/prisma-acupuncture/index.html",
       "/reporting-guidelines/consort-factorial/index.html",
       "/reporting-guidelines/consort-multi-arm/index.html",
-      "/reporting-guidelines/reporting-of-cluster-randomised-crossover-trials-extension-of-the-consort-2010-statement-with-explanation-and-elaboration/index.html",
+      "/reporting-guidelines/consort-crxo/index.html",
       "/reporting-guidelines/consort-non-inferiority/index.html",
       "/reporting-guidelines/consort-pro/index.html",
       "/reporting-guidelines/consort-sw-crt/index.html",
@@ -982,36 +1012,6 @@
       "/reporting-guidelines/what-should-be-done-to-tackle-ghostwriting-in-the-medical-literature/index.html",
       "/reporting-guidelines/icheck-dh-guidelines-and-checklist-for-the-reporting-on-digital-health-implementations/index.html",
       "/reporting-guidelines/brimful-of-starlite-toward-standards-for-reporting-literature-searches/index.html"
-    ]
-  },
-  {
-    "listing": "/about/equator-network.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
-      "/about/people/thoffman.html",
-      "/about/people/zbian.html"
-    ]
-  },
-  {
-    "listing": "/about/uk-equator-centre.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/jharwood.html",
-      "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html",
-      "/about/people/daltman.html"
-    ]
-  },
-  {
-    "listing": "/about/international-equator-centres.html",
-    "items": [
-      "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
-      "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
     ]
   }
 ]
