@@ -5,16 +5,13 @@ aliases:
   - /reporting-guidelines/a-consensus-based-checklist-for-reporting-of-survey-studies-cross/
 acronym: CROSS
 provided-for: Reporting of both web- and non-web-based surveys.
-rg-doi: ''
+rg-doi: '10.1007/s11606-021-06737-1'
 pmid-id: '[33886027](https://pubmed.ncbi.nlm.nih.gov/33886027/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/33886027/
-relevant-urls: ''
-full-bibliographic-reference: Sharma A, Minh Duc NT, Luu Lam Thang T, Nam NH, Ng SJ,
-  Abbas KS, Huy NT, Marušić A, Paul CL, Kwok J, Karbwang J, de Waure C, Drummond FJ,
-  Kizawa Y, Taal E, Vermeulen J, Lee GHM, Gyedu A, To KG, Verra ML, Jacqz-Aigrain
-  ÉM, Leclercq WKG, Salminen ST, Sherbourne CD, Mintzes B, Lozano S, Tran US, Matsui
-  M, Karamouzian M. A Consensus-Based Checklist for Reporting of Survey Studies (CROSS).
-  J Gen Intern Med. 2021.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s11606-021-06737-1) of CROSS.
+full-bibliographic-reference: |-
+  Sharma A, Minh Duc NT, Luu Lam Thang T, Nam NH, Ng SJ, Abbas KS, Huy NT, Marušić A, Paul CL, Kwok J, Karbwang J, de Waure C, Drummond FJ, Kizawa Y, Taal E, Vermeulen J, Lee GHM, Gyedu A, To KG, Verra ML, Jacqz-Aigrain ÉM, Leclercq WKG, Salminen ST, Sherbourne CD, Mintzes B, Lozano S, Tran US, Matsui M, Karamouzian M. A Consensus-Based Checklist for Reporting of Survey Studies (CROSS). J Gen Intern Med. 2021; 36: 3179-3187. PMID: [33886027](https://pubmed.ncbi.nlm.nih.gov/33886027/) [full text](https://doi.org/10.1007/s11606-021-06737-1)
 
 
 # OPTIONAL FIELDS
@@ -24,14 +21,14 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: The CROSS checklist is located in supplementary materials
-  3, pages 5-7.
+additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: |-
+  The CROSS checklist can be downloaded from the [supplementary materials](https://static-content.springer.com/esm/art%3A10.1007%2Fs11606-021-06737-1/MediaObjects/11606_2021_6737_MOESM1_ESM.docx)
 
 
 # LIST FIELDS
