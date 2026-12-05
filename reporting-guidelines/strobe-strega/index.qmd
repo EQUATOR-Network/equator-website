@@ -9,7 +9,9 @@ rg-doi: '10.1371/journal.pmed.1000022'
 pmid-id: '[19192942](http://www.ncbi.nlm.nih.gov/pubmed/19192942)'
 pmid-url: 'http://www.ncbi.nlm.nih.gov/pubmed/19192942'
 relevant-urls: |-
-  Read the [full text](https://doi.org/10.1371/journal.pmed.1000022) of STREGA.
+  Read the [full text](https://doi.org/10.1371/journal.pmed.1000022) of STREGA.\
+  
+  Complete an interactive [STREGA checklist](strega-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Little J, Higgins JP, Ioannidis JP, Moher D, Gagnon F, von Elm E, Khoury MJ, Cohen B, Davey-Smith G, Grimshaw J, Scheet P, Gwinn M, Williamson RE, Zou GY, Hutchings K, Johnson CY, Tait V, Wiens M, Golding J, van Duijn C, McLaughlin J, Paterson A, Wells G, Fortier I, Freedman M, Zecevic M, King R, Infante-Rivard C, Stewart A, Birkett N; STrengthening the REporting of Genetic Association Studies. STrengthening the REporting of Genetic Association Studies (STREGA): An Extension of the STROBE Statement.\ 
 
@@ -122,7 +124,8 @@ primary-guideline: ''
 other: 
 other-relevant-research: ''
 sticky: true
-downloads: ''
+downloads: |-
+  Download the STREGA checklist [PDF](Strega-checklist.pdf) / [Word](Strega-checklist.docx).
 
 
 # LIST FIELDS
