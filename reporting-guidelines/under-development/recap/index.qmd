@@ -1,5 +1,5 @@
 ---
-title: "Reporting guideline for studies using computational models of cognition and behaviour in psychiatry"
+title: "Reporting guideline for studies using computational models of cognition and behaviour in psychiatry (RECAP)"
 contact-name: "Benjamin Illingworth"
 contact-email: "bi232@cam.ac.uk"
 date-registered: "8 December 2026"
