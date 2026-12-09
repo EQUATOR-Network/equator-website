@@ -27,4 +27,6 @@ Why a new guideline is needed: Early studies typically evaluated generalized hea
 
 Study protocol available on the [Open Science Framework](https://osf.io/hcjmt).
 
+Read more about SMARTi and a call for [collaboration](https://doi.org/10.1016/j.landig.2026.101127)
+
 {{< include ../_template.qmd >}}
