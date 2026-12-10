@@ -4,13 +4,13 @@ title: 'ECoHealth: Consensus Guidelines on the Conduct and Reporting of Studies 
 acronym: 'ECoHealth'
 provided-for: |-
   Reporting of studies on the environmental consequences of healthcare
-rg-doi: ''
-pmid-id: ''
-pmid-url: 
+rg-doi: '10.1016/j.lanplh.2026.101516'
+pmid-id: '[43154171](https://pubmed.ncbi.nlm.nih.gov/43154171/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/43154171/
 relevant-urls: |-
-  
+  Read the [full text](https://doi.org/10.1016/j.lanplh.2026.101516) of ECoHealth.
 full-bibliographic-reference: |-
-  Slutzman JE, Barratt A, Eckelman MJ, McAlister S, MacNeill AJ, Buchbinder R, Cimprich A, Drew J, Duane B, Ishii M, McGain F, Overcash M, Piggott T, Pohl H, Rasmussen AR, Rizan C, Snijder L, van Bree EM, Watts N, Sherman JD. ECoHealth: Consensus Guidelines on the Conduct and Reporting of Studies on the Environmental Consequences of Healthcare. Lancet Planet Health. In Press.
+  Slutzman JE, Barratt A, Eckelman MJ, McAlister S, MacNeill AJ, Buchbinder R, Cimprich A, Drew J, Duane B, Ishii M, McGain F, Overcash M, Piggott T, Pohl H, Rasmussen AR, Rizan C, Snijder L, van Bree EM, Watts N, Sherman JD. ECoHealth: Consensus Guidelines on the Conduct and Reporting of Studies on the Environmental Consequences of Healthcare. Lancet Planet Health. 2027 Jul 30:101516.PMID: [43154171](https://pubmed.ncbi.nlm.nih.gov/43154171/) [full text](https://doi.org/10.1016/j.lanplh.2026.101516)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English
