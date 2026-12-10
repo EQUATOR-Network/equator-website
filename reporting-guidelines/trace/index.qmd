@@ -1,0 +1,137 @@
+---
+# REQUIRED FIELDS
+title: 'Transparent Reporting of Accelerometry in Clinical and Epidemiological research (TRACE): explanation and elaboration'
+acronym: 'TRACE'
+provided-for: |-
+  Reporting in any health study that uses accelerometers to assess physical behaviours (including physical activity, sedentary behaviour, sleep)
+rg-doi: ''
+pmid-id: ''
+pmid-url: 
+relevant-urls: |-
+  
+full-bibliographic-reference: |-
+  Dibben GO, Brage S, Buman M, Collins GS, Duncan E, Foster C, Giurgiu M, Granat M, Hillsdon M, Keadle SK,Langford J, Martin A, Matthews C, Maxwell D, Prince SA, Vasankari T, Taylor RS. Transparent Reporting of Accelerometry in Clinical and Epidemiological research (TRACE): explanation and elaboration. Forthcoming
+# OPTIONAL FIELDS
+downloads: ''
+rg-language: English
+explanation-and-elaboration-papers: ''
+guideline-history: ''
+relevant-more: |-
+  
+website-url: ''
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+
+sticky: false # or true
+search-priority: 100 # lower number = higher priority
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+- Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Economic evaluations
+# - Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+#- Observational studies
+# - Other
+# - Patent landscapes
+# - Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+# - Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+# - Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+# - Neurology
+# - Nuclear medicine
+# - Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+# - Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+# - Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+- No clinical specialty specified
+
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+# - Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+# - Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+- Whole report
+# - No report section specified
+
+keyword:
+# - No keywords specified
+- accelerometry
+- TRACE
+- wearables
+- physical activity
+- sedentary behaviour
+- sleep
+
+---
+
+{{< include ../_template.qmd >}}
