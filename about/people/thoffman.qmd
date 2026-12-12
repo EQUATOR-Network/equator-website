@@ -1,5 +1,5 @@
 ---
-title: Tammy Hoffmann
+title: Tammy Hoffmann, PhD
 subtitle: Professor of Clinical Epidemiology, Institute for Evidence-Based Healthcare, Bond University, Australia; Director of the Australian EQUATOR Centre
 image: thoffmann.jpg
 path: https://bond.edu.au/profile/tammy-hoffmann

@@ -1,5 +1,5 @@
 ---
-title: Philippe Ravaud
+title: Philippe Ravaud, PhD
 subtitle: Director, Centre of Epidemiology at the Hotel-Dieu (Paris); Director, French EQUATOR Centre
 image: pravaud.png
 path: https://www.mastercer.com/professors/professor-ravaud/

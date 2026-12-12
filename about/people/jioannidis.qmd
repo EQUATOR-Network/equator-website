@@ -1,5 +1,5 @@
 ---
-title: John P.A. Ioannidis
+title: John P.A. Ioannidis, PhD
 subtitle: Director of the USA EQUATOR Centre, Stanford University
 image: jioannidis.jpg
 image-alt: John Ioannidis

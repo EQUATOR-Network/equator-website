@@ -1,5 +1,5 @@
 ---
-title: Gary Collins
+title: Gary S. Collins, PhD
 subtitle: Director, Professor of Medical Statistics, University of Birmingham
 image: gcollins.webp
 image-alt: Gary Collins, Director

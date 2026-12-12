@@ -56,9 +56,9 @@ data about you, when you submit it to us:
 
 ## When we collect your data
 
-#We will collect the vast majority of data about you when you use our site,
+<!-- #We will collect the vast majority of data about you when you use our site,
 correspond with us, subscribe to the #EQUATOR Newsletter or other social
-media functions on our site.
+media functions on our site. -->
 
 When you visit our site, we may also automatically collect technical
 information about your visit from your computer. You can find out more

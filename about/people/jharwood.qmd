@@ -1,5 +1,5 @@
 ---
-title: James Harwood
+title: James Harwood, DPhil
 subtitle: Postdoctoral Research Fellow
 image: jharwood.webp
 image-alt: James Harwood
