@@ -1,0 +1,73 @@
+> **NOTE:**
+
+## Key information
+
+**Reporting guideline acronym**
+
+**Provided for**
+
+Reporting light exposure and stimulus conditions in chronobiology, sleep research and environmental psychology experiments.
+
+**Relevant URLs** **(full-text if available)**
+
+[Read the full-text](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609447/) of this reporting guideline.
+
+**PubMed ID**
+
+[31281903](http://www.ncbi.nlm.nih.gov/pubmed/31281903)
+
+**Downloads**
+
+## Bibliographic reference
+
+**Commonly used reporting guidelines**
+
+|  |  |
+|----|----|
+| [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
+| [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
+| [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |
+| [SRQR](../../reporting-guidelines/srqr) | Qualitative Research |
+| [CARE](../../reporting-guidelines/care) | Case Reports |
+| [STARD](../../reporting-guidelines/stard) | Diagnostic studies |
+| [TRIPOD+AI](../../reporting-guidelines/tripod/) | Prediction Models |
+| [ARRIVE](../../reporting-guidelines/arrive) | Animal Research |
+| [SQUIRE](../../reporting-guidelines/squire) | Quality Improvement |
+| [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
+|  | [Search all](../../reporting-guidelines/index.llms.md) |
+
+Spitschan M, Stefani O, Blattner P, Gronfier C, Lockley SW, Lucas RJ. How to Report Light Exposure in Human Chronobiology and Sleep Research Experiments. Clocks Sleep. 2019;1(3):280-289.
+
+## Additional information
+
+**Language**
+
+English
+
+**Availability in additional languages**
+
+**Study design**
+
+- No study design specified
+
+**Clinical area**
+
+- Psychology
+
+**Applies to the whole report or to individual sections of the report?**
+
+- Data
+- Intervention (exposure)
+- Procedure/Method
+
+**Reporting guideline website URL**
+
+**Previous versions of this guideline / Guideline history**
+
+**Other**
+
+**Additional Information**
+
+## Related reporting guidelines

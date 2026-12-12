@@ -1,0 +1,1 @@
+Dr Jen de Beyer teaches our academic writing, publication, and communication skills courses and develops resources on how to write fantastic health research articles, such as our toolkits. Jen completed a doctorate in systems biology, focusing on biochemistry, and worked in academic editing before joining the UK EQUATOR Centre in 2015.

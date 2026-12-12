@@ -1,0 +1,75 @@
+> **NOTE:**
+
+## Key information
+
+**Reporting guideline acronym**
+
+CLIMBR
+
+**Provided for**
+
+Reporting of mechanism-focused behavioural intervention studies.
+
+**Relevant URLs** **(full-text if available)**
+
+The CLIMBR checklist is available to download from the [Science of Behavior Change website](https://scienceofbehaviorchange.org/resources/sobc-checklist-for-investigating-mechanisms-in-behavior-change-research-climbr/).
+
+**PubMed ID**
+
+[37330259](http://www.ncbi.nlm.nih.gov/pubmed/37330259)
+
+**Downloads**
+
+## Bibliographic reference
+
+**Commonly used reporting guidelines**
+
+|  |  |
+|----|----|
+| [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
+| [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
+| [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |
+| [SRQR](../../reporting-guidelines/srqr) | Qualitative Research |
+| [CARE](../../reporting-guidelines/care) | Case Reports |
+| [STARD](../../reporting-guidelines/stard) | Diagnostic studies |
+| [TRIPOD+AI](../../reporting-guidelines/tripod/) | Prediction Models |
+| [ARRIVE](../../reporting-guidelines/arrive) | Animal Research |
+| [SQUIRE](../../reporting-guidelines/squire) | Quality Improvement |
+| [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
+|  | [Search all](../../reporting-guidelines/index.llms.md) |
+
+Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of Mechanistic Behavioral Science: The Introduction of the Checklist for Investigating Mechanisms in Behavior-Change Research (CLIMBR). Behav Ther. 2023;54(4):708-713.
+
+## Additional information
+
+**Language**
+
+English
+
+**Availability in additional languages**
+
+**Study design**
+
+- Clinical trials
+- Experimental studies
+- Observational studies
+
+**Clinical area**
+
+- Behavioural medicine
+
+**Applies to the whole report or to individual sections of the report?**
+
+- Whole report
+
+**Reporting guideline website URL**
+
+**Previous versions of this guideline / Guideline history**
+
+**Other**
+
+**Additional Information**
+
+## Related reporting guidelines

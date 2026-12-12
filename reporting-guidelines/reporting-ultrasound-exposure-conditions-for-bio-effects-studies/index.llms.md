@@ -1,0 +1,72 @@
+> **NOTE:**
+
+## Key information
+
+**Reporting guideline acronym**
+
+**Provided for**
+
+Reporting ultrasound exposure conditions for bio-effects studies
+
+**Relevant URLs** **(full-text if available)**
+
+**PubMed ID**
+
+[21257086](http://www.ncbi.nlm.nih.gov/pubmed/21257086)
+
+**Downloads**
+
+## Bibliographic reference
+
+**Commonly used reporting guidelines**
+
+|  |  |
+|----|----|
+| [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
+| [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
+| [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |
+| [SRQR](../../reporting-guidelines/srqr) | Qualitative Research |
+| [CARE](../../reporting-guidelines/care) | Case Reports |
+| [STARD](../../reporting-guidelines/stard) | Diagnostic studies |
+| [TRIPOD+AI](../../reporting-guidelines/tripod/) | Prediction Models |
+| [ARRIVE](../../reporting-guidelines/arrive) | Animal Research |
+| [SQUIRE](../../reporting-guidelines/squire) | Quality Improvement |
+| [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
+|  | [Search all](../../reporting-guidelines/index.llms.md) |
+
+ter Haar G, Shaw A, Pye S, Ward B, Bottomley F, Nolan R, Coady AM. Guidance on reporting ultrasound exposure conditions for bio-effects studies. Ultrasound Med Biol. 2011;37(2):177-183.
+
+## Additional information
+
+**Language**
+
+English
+
+**Availability in additional languages**
+
+**Study design**
+
+- No study design specified
+
+**Clinical area**
+
+- Radiology
+
+**Applies to the whole report or to individual sections of the report?**
+
+- Data
+- Harms/adverse effects/safety data
+- Intervention (exposure)
+- Procedure/Method
+
+**Reporting guideline website URL**
+
+**Previous versions of this guideline / Guideline history**
+
+**Other**
+
+**Additional Information**
+
+## Related reporting guidelines
