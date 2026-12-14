@@ -291,6 +291,7 @@
       "/reporting-guidelines/tarcis/index.html",
       "/reporting-guidelines/prisma-children-and-adolescents/index.html",
       "/reporting-guidelines/reserve/index.html",
+      "/reporting-guidelines/receipt/index.html",
       "/reporting-guidelines/recase/index.html",
       "/reporting-guidelines/invirtue/index.html",
       "/reporting-guidelines/refine/index.html",
@@ -989,13 +990,13 @@
     ]
   },
   {
-    "listing": "/about/international-equator-centres.html",
+    "listing": "/about/equator-network.html",
     "items": [
+      "/about/people/gcollins.html",
       "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
       "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
     ]
   },
   {
@@ -1009,13 +1010,13 @@
     ]
   },
   {
-    "listing": "/about/equator-network.html",
+    "listing": "/about/international-equator-centres.html",
     "items": [
-      "/about/people/gcollins.html",
       "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
       "/about/people/thoffman.html",
-      "/about/people/zbian.html"
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
     ]
   }
 ]
