@@ -304,6 +304,7 @@
       "/reporting-guidelines/succeed/index.html",
       "/reporting-guidelines/spur/index.html",
       "/reporting-guidelines/stard-ionm/index.html",
+      "/reporting-guidelines/scope/index.html",
       "/reporting-guidelines/strobe-epic/index.html",
       "/reporting-guidelines/tram-ai/index.html",
       "/reporting-guidelines/the-image-statement/index.html",
@@ -990,13 +991,13 @@
     ]
   },
   {
-    "listing": "/about/equator-network.html",
+    "listing": "/about/international-equator-centres.html",
     "items": [
-      "/about/people/gcollins.html",
       "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
       "/about/people/thoffman.html",
-      "/about/people/zbian.html"
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
     ]
   },
   {
@@ -1010,13 +1011,13 @@
     ]
   },
   {
-    "listing": "/about/international-equator-centres.html",
+    "listing": "/about/equator-network.html",
     "items": [
+      "/about/people/gcollins.html",
       "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
       "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
     ]
   }
 ]
