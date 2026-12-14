@@ -1,0 +1,27 @@
+---
+title: "TRACE-Voice (Trustworthy, Reproducible, Auditable, Credible provenance, Evidence for use): a reporting guideline for studies in which artificial intelligence plays a methodological role in voice research"
+contact-name: "Leonardo Wanderley Lopes"
+contact-email: "lwlopes@lievlab.com"
+date-registered: "14 December 2026"
+year-registered: 2026
+date-updated: null
+categories:
+# - Animal pre-clinical research
+- Artificial intelligence/machine learning
+# - Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Health Economic evaluations
+# - Systematic reviews
+# - Observational studies
+# - Other
+# - Qualitative research
+# - Study protocols
+---
+
+<!-- Add Description Below -->
+Voice research using artificial intelligence (AI) has grown rapidly without a reporting standard of its own. General reporting guidelines for AI in health, such as TRIPOD+AI, STARD-AI, CLAIM and PROBAST+AI, cover what is common to any model, but they do not address what defines voice as data: recording conditions and equipment, speech task, unit of analysis, separation of speakers between training and test sets, the auditory-perceptual reference standard, and variation across sex, age and language. In a survey of 192 Journal of Voice articles with AI as the main object or method, conducted with AI-assisted data extraction, only 3 cited an AI reporting guideline, median adherence to TRIPOD+AI was 18.6%, speaker separation between training and test sets was explicit in 28%, and code was deposited in a repository in 4%. When we searched the EQUATOR register in December 2026, we found no guideline under development for voice or speech research using AI. Related initiatives, such as the PEEC checklist for the ethical collection of speech data from clinical populations and the VOCAL consensus definitions for vocal biomarkers, address aspects complementary to TRACE-Voice. BRIDGE-AI, registered with EQUATOR in 2026, covers the evaluation of AI in digital health across study designs, without voice-specific items, and is also complementary.
+
+TRACE-Voice applies to studies that use voice signals or measures derived from them, in any population and setting (clinical, occupational, artistic or basic research), in which AI is the object of study or a research instrument: prediction, classification or detection models; digital measures; automated processing steps; foundation models; synthetic data; generative AI in the research workflow; and evaluation of clinical use. It complements design-specific guidelines: authors use TRACE-Voice together with the guideline for their study design, such as TRIPOD+AI, STARD-AI or CONSORT-AI. It is intended for authors, peer reviewers and editors. It will include a core checklist with modules, an explanation and elaboration document, an adherence form, and red flags for reviewers and editors. It is not a risk-of-bias tool and does not produce a score. Out of scope are studies in which AI has no methodological role, clinical practice guidelines, and speech or speaker recognition applications without a voice-science or health purpose.
+
+OSF Project registration: [https://osf.io/wbhdy](https://osf.io/wbhdy)
+{{< include ../_template.qmd >}}
