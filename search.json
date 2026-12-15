@@ -2760,6 +2760,13 @@
     "text": "Related reporting guidelines"
   },
   {
+    "objectID": "reporting-guidelines/meta-tte/Meta-TTE-checklist.html",
+    "href": "reporting-guidelines/meta-tte/Meta-TTE-checklist.html",
+    "title": "EQUATOR Network",
+    "section": "",
+    "text": "Meta-TTE reporting checklist: time-to-event specific items for systematic reviews and meta-analyses\n  \n    Save as PDF\n    Save as Word\n    Clear all\n    Type the page number(s) where each item is reported in the boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file.\n    “Save as PDF” opens your browser’s print dialog: choose Save as PDF as the destination.\n    Your entries stay in this browser until you clear them.\n  \n  Manuscript title: \n  \n\n\n\nNo\nItem\nEssential information\nAssociated PRISMA 2020 item\nReview pagetype page no. in the boxes below\n\n\n\n\n\n\n  GRADE = Grading of Recommendations Assessment, Development and Evaluation; PRISMA = Preferred Reporting Items for Systematic Reviews and Meta-Analyses.\n  Goldkuhle et al. BMJ 2026; 395:e101490. doi: 10.1136/bmj-2026-101490"
+  },
+  {
     "objectID": "reporting-guidelines/recommendations-for-reporting-adverse-drug-reactions-and-adverse-events-of-traditional-chinese-medicine/index.html#reporting-guidelines-are-recommendations-to-help-write-up-research-clearly.",
     "href": "reporting-guidelines/recommendations-for-reporting-adverse-drug-reactions-and-adverse-events-of-traditional-chinese-medicine/index.html#reporting-guidelines-are-recommendations-to-help-write-up-research-clearly.",
     "title": "Recommendations for reporting adverse drug reactions and adverse events of traditional Chinese medicine",
@@ -26318,6 +26325,41 @@
     "objectID": "reporting-guidelines/improving-the-quality-of-web-surveys-the-checklist-for-reporting-results-of-internet-e-surveys-cherries/index.html#related-reporting-guidelines",
     "href": "reporting-guidelines/improving-the-quality-of-web-surveys-the-checklist-for-reporting-results-of-internet-e-surveys-cherries/index.html#related-reporting-guidelines",
     "title": "Improving the quality of Web surveys: the Checklist for Reporting Results of Internet E-Surveys (CHERRIES)",
+    "section": "Related reporting guidelines",
+    "text": "Related reporting guidelines"
+  },
+  {
+    "objectID": "reporting-guidelines/meta-tte/index.html#reporting-guidelines-are-recommendations-to-help-write-up-research-clearly.",
+    "href": "reporting-guidelines/meta-tte/index.html#reporting-guidelines-are-recommendations-to-help-write-up-research-clearly.",
+    "title": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement",
+    "section": "Reporting guidelines are recommendations to help write up research clearly.",
+    "text": "Reporting guidelines are recommendations to help write up research clearly.\nYour research will be used by people from different disciplines and backgrounds for decades to come. Reporting guidelines are community-created recommendations for describing what you did and what you found so that everyone can understand, repeat, apply, and synthesise your work. Although they recommend information to include in your manuscript, they don’t dictate how to order that information.\nMost reporting guidelines consist of the full guidance (sometimes called an Explanation and Elaboration document) and a checklist. The full guidance provides detailed explanations and examples for each item, and the checklist allows you to demonstrate adherence to editors.\nYou can use reporting guidelines throughout your research process. However you use reporting guidelines, please cite them.\n\n\n\n\n\nWriting manuscripts\nWrite confidently using a reporting guideline to quickly turn a blank page into a thorough and impactful manuscript.\n\nLearn more »\n\n\n\n\n\n\nChecking\nUse a reporting checklist to demonstrate to an editor or peer reviewer that you have included everything. Many journals require completed checklists at submission.\n\nLearn more »\n\n\n\n\n\n\nWriting applications\nReporting guidelines can help you write funding applications, ethics applications, and protocols, but they won’t make design decisions for you!\n\nLearn more »\n\n\n\n\n\n\nReporting guidelines are neither design nor quality appraisal tools.\nAlthough reporting guidelines recommend information to include when writing up research, they do not mandate how to design research. Similarly, when reviewing literature, although you can use reporting guidelines to assess whether a manuscript is well reported, you cannot use them to appraise whether that study is well designed."
+  },
+  {
+    "objectID": "reporting-guidelines/meta-tte/index.html#key-information",
+    "href": "reporting-guidelines/meta-tte/index.html#key-information",
+    "title": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement",
+    "section": "Key information",
+    "text": "Key information\n\n\n\n\nReporting guideline acronym\n\n\nmeta-tte\n\n\n\nProvided for\n\n\nReporting systematic reviews, in particular the PRISMA statement, with key items for meta-analysis of time-to-event outcomes based on aggregate data from randomised controlled trial\n\n\n\nRelevant URLs (full-text if available)\n\n\nRead the full text of META-TTE.\n\nComplete an interactive META-TTE checklist, which you can save and upload when submitting your paper to a journal.\n\n\n\nPubMed ID\n\n\n43154617\n\n\n\nDownloads"
+  },
+  {
+    "objectID": "reporting-guidelines/meta-tte/index.html#bibliographic-reference",
+    "href": "reporting-guidelines/meta-tte/index.html#bibliographic-reference",
+    "title": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement",
+    "section": "Bibliographic reference",
+    "text": "Bibliographic reference\n\n\n\nCommonly used reporting guidelines\n\n\n\nSTROBE\nObservational Studies\n\n\nPRISMA\nSystematic reviews of trials\n\n\nPRISMA-P\nSystematic review protocols\n\n\nCONSORT\nRandomised trials\n\n\nSPIRIT\nRandomised trial protocols\n\n\nSRQR\nQualitative Research\n\n\nCARE\nCase Reports\n\n\nSTARD\nDiagnostic studies\n\n\nTRIPOD+AI\nPrediction Models\n\n\nARRIVE\nAnimal Research\n\n\nSQUIRE\nQuality Improvement\n\n\nCHEERS\nEconomic Evaluations\n\n\n\nSearch all\n\n\n\nGoldkuhle M, Bender R, Burdett S, Fisher D, Kreuzberger N, Bajpai R, Cinquini M, van Dalen EC, Di Tanna GL, Dewey M, Franco J, Gandini S, Gluud C, Konstantinidis M, Longford N, Mayer M, Mbuagbaw L, Ntzani EE, Oloyede O, Robledo K, Ronellenfitsch U, Roqué M, Scott NW, Shrier I, Tierney JF, Skoetz N. Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement. BMJ. 2026 Dec 8;395:e101490. PMID: 43154617 full text"
+  },
+  {
+    "objectID": "reporting-guidelines/meta-tte/index.html#additional-information",
+    "href": "reporting-guidelines/meta-tte/index.html#additional-information",
+    "title": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement",
+    "section": "Additional information",
+    "text": "Additional information\n\n\n\nLanguage\n\n\nEnglish\n\n\n\nAvailability in additional languages\n\n\n\n\n\n\nStudy design\n\n\nSystematic reviews/Meta-analyses/Reviews\n\n\n\nClinical area\n\n\n\n\n\nApplies to the whole report or to individual sections of the report?\n\n\n\n\n\nReporting guideline website URL\n\n\n\n\n\n\n\nPrevious versions of this guideline / Guideline history\n\n\n\n\n\n\nOther\n\n\n\n\n\n\nAdditional Information"
+  },
+  {
+    "objectID": "reporting-guidelines/meta-tte/index.html#related-reporting-guidelines",
+    "href": "reporting-guidelines/meta-tte/index.html#related-reporting-guidelines",
+    "title": "Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement",
     "section": "Related reporting guidelines",
     "text": "Related reporting guidelines"
   },
