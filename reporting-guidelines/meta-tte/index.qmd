@@ -95,7 +95,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-# - No clinical specialty specified
+- No clinical specialty specified
 
 report-section:
 # - Abstract
@@ -116,9 +116,9 @@ report-section:
 # - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
-# - Results
+- Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
+- Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
@@ -126,7 +126,22 @@ report-section:
 # - No report section specified
 
 keyword:
-# - No keywords specified
+- survival analysis
+- checklist
+- checklists
+- flow diagram
+- flow diagrams
+- meta analyses
+- meta analysis
+- PRISMA
+- PRISMA 2009
+- PRISMA 2020
+- PRISMA Statement
+- review
+- reviews
+- systematic
+- systematic review
+- systematic reviews
 ---
 
 {{< include ../_template.qmd >}}
