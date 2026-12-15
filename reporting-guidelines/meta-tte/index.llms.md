@@ -58,7 +58,12 @@ English
 
 **Clinical area**
 
+- No clinical specialty specified
+
 **Applies to the whole report or to individual sections of the report?**
+
+- Results
+- Statistical methods and analyses
 
 **Reporting guideline website URL**
 
