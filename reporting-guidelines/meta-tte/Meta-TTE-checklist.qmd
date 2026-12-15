@@ -1,0 +1,288 @@
+---
+pagetitle: "Meta-TTE checklist"
+page-layout: full
+toc: false
+resources:
+  - /assets/logos/equator_logo.png
+  - docx.min.js
+---
+
+```{=html}
+<style>
+  #tp-wrap { --accent:#2a5aa7; --head:#bfbfbf; --sect:#b4c6e7; --box:#eef3fb; --boxline:#9fb6dc; --line:#000;
+    font-family:Arial,Helvetica,sans-serif; color:#111; max-width:1100px; margin:0 auto; }
+  /* Header strip with the Equator logo: hidden on screen, shown only in the saved PDF (print) */
+  #tp-wrap .tp-top { display:none; margin-bottom:.8rem; }
+  #tp-wrap .tp-eq { display:block; width:150px; height:auto; margin-left:auto; }
+  #tp-wrap .tp-title { font-size:19px; font-weight:bold; line-height:1.3; margin:0 0 .2rem; }
+  #tp-wrap .tp-meta { font:14px Arial,sans-serif; margin:.4rem 0 .8rem; }
+  #tp-wrap .tp-meta label { display:flex; align-items:center; gap:.5rem; width:100%; font-weight:bold; }
+  #tp-wrap .tp-meta input { flex:0 1 50%; min-width:0; font:14px Arial,sans-serif; font-weight:normal; padding:.35rem .5rem;
+    border:1.5px solid var(--boxline); background:var(--box); border-radius:3px; }
+  #tp-wrap .tp-meta input:focus { outline:2px solid var(--accent); background:#fff; }
+  #tp-wrap table { border-collapse:collapse; width:100%; font-size:13px; line-height:1.35; }
+  #tp-wrap th, #tp-wrap td { border:1px solid var(--line); padding:3px 6px; vertical-align:top; text-align:left; }
+  #tp-wrap thead th { background:var(--head); font-weight:bold; vertical-align:middle; }
+  #tp-wrap tr.sec td { background:var(--sect); font-weight:bold; padding:2px 6px; }
+  #tp-wrap tr.lab td { padding:2px 6px; font-style:italic; }
+  #tp-wrap td.item, #tp-wrap th.c { width:5%; text-align:center; }
+  #tp-wrap td.nm, #tp-wrap th.nmh { width:22%; }
+  #tp-wrap td.nm b { display:block; }
+  #tp-wrap th.prh, #tp-wrap td.pr { width:14%; }
+  #tp-wrap th.pgh, #tp-wrap td.pg { width:10%; }
+  #tp-wrap td.pg { padding:3px; vertical-align:middle; }
+  #tp-wrap td.pg input { width:100%; box-sizing:border-box; border:1.5px solid var(--boxline); border-radius:3px; background:var(--box);
+    text-align:center; font:14px Arial,sans-serif; padding:6px 2px; }
+  #tp-wrap td.pg input:hover { border-color:var(--accent); }
+  #tp-wrap td.pg input:focus { outline:2px solid var(--accent); background:#fff; }
+  #tp-wrap input::placeholder { color:#6a7fa3; font-size:12px; }
+  #tp-wrap .tp-hint { display:block; font-weight:normal; font-size:11px; }
+  #tp-wrap .tp-cite { font-size:12.5px; margin:.6rem 0 0; }
+  .tp-actions { display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0 1.4rem; }
+  .tp-actions button { font:600 15px Arial,sans-serif; padding:.55rem 1.1rem; border-radius:4px; cursor:pointer;
+    border:2px solid #2a5aa7; background:#2a5aa7; color:#fff; }
+  .tp-actions button.alt { background:#fff; color:#2a5aa7; }
+  .tp-actions button:focus-visible { outline:3px solid #f3b800; outline-offset:2px; }
+  .tp-note { font:14px Arial,sans-serif; color:#444; margin:0; flex-basis:100%; }
+
+  @media print {
+    @page { size:A4 portrait; margin:12mm; }
+    body * { visibility:hidden; }
+    #tp-wrap, #tp-wrap * { visibility:visible; }
+    #tp-wrap { position:absolute; left:0; top:0; width:100%; max-width:none; }
+    .tp-actions { display:none !important; }
+    #tp-wrap .tp-top { display:block; }
+    #tp-wrap table { font-size:10px; }
+    #tp-wrap tr { break-inside:avoid; }
+    #tp-wrap tr.sec, #tp-wrap tr.lab { break-after:avoid; }
+    #tp-wrap thead { display:table-header-group; }
+    #tp-wrap .tp-title { font-size:15px; }
+    #tp-wrap .tp-cite { font-size:9.5px; }
+    #tp-wrap td.pg input { background:none; border:0; }
+    #tp-wrap input::placeholder { color:transparent; }
+    #tp-wrap .tp-hint { display:none; }
+    #tp-wrap, #tp-wrap th, #tp-wrap tr.sec td { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    #tp-wrap .tp-meta input { border:0; padding:0; background:none; flex:1 1 auto; }
+  }
+</style>
+
+<div id="tp-wrap">
+  <div class="tp-top">
+    <img src="/assets/logos/equator_logo.png" alt="EQUATOR Network" class="tp-eq">
+  </div>
+  <div class="tp-title">Meta-TTE reporting checklist: time-to-event specific items for systematic reviews and meta-analyses</div>
+  <div class="tp-actions">
+    <button type="button" id="tp-pdf">Save as PDF</button>
+    <button type="button" id="tp-doc" class="alt">Save as Word</button>
+    <button type="button" id="tp-reset" class="alt">Clear all</button>
+    <p class="tp-note">Type the page number(s) where each item is reported in the boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file.
+    “Save as PDF” opens your browser’s print dialog: choose <em>Save as PDF</em> as the destination.
+    Your entries stay in this browser until you clear them.</p>
+  </div>
+  <div class="tp-meta"><label>Manuscript title: <input type="text" id="tp-title" data-key="title" placeholder="Type your manuscript title here"></label></div>
+  <table id="tp-table">
+    <thead><tr>
+      <th class="c">No</th><th class="nmh">Item</th><th>Essential information</th>
+      <th class="prh">Associated PRISMA 2020 item</th>
+      <th class="pgh">Review page<span class="tp-hint">type page no. in the boxes below</span></th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="tp-cite">GRADE = Grading of Recommendations Assessment, Development and Evaluation; PRISMA = Preferred Reporting Items for Systematic Reviews and Meta-Analyses.</p>
+  <p class="tp-cite">Goldkuhle et al. BMJ 2026; 395:e101490. <a href="https://doi.org/10.1136/bmj-2026-101490" target="_blank" rel="noopener">doi: 10.1136/bmj-2026-101490</a></p>
+</div>
+
+<script>
+(function () {
+  // Plain string = blue section bar; ["L", text] = italic sub-heading row;
+  // [item no, item name, question, essential information, associated PRISMA 2020 item] = checklist item
+  // (use "\n" inside the essential information to start a new line)
+  const ROWS = [
+    "Outcomes",
+    ["1", "Time-to-event outcomes", "Which review outcomes were analysed as time-to-event outcomes?",
+      "Describe which outcomes were analysed as time-to-event outcomes",
+      "10a Data items"],
+    ["L", "Item 2: Outcome definition"],
+    ["2a", "", "What are the events of interest for the time-to-event outcomes?",
+      "Describe the outcome events of interest\nReport if the outcome events for any included trials differed from events in the review outcome definition or among trials",
+      "10a Data items"],
+    ["2b", "", "When was the start of follow-up of the time-to-event outcomes?",
+      "Describe the preferred start of follow-up time (eg, randomisation, intervention allocation, start of (previous) intervention)\nReport if the start of follow-up time for any included trials differed from the start of follow-up in the review outcome definition or among trials",
+      "10a Data items"],
+    ["2c", "", "What were the follow-up duration and time points relevant to the time-to-event outcomes?",
+      "Describe the preferred duration of follow-up (eg, by defining a preferred minimum duration of follow-up or by stating the maximum duration of follow-up of interest). If specific follow-up time points are of interest (eg, to derive risk ratios from the hazard ratio), specify and give a reason\nReport if the duration of follow-up for any included trials differed from the duration of follow-up in the review outcome definition or among trials",
+      "10a Data items"],
+    ["2d", "", "How was censoring defined and considered in the time-to-event outcomes?",
+      "Describe any reasons for censoring (eg, end-of-study censoring, withdrawal of consent, or loss to follow-up) and explain whether an assumption can be made that censoring is non-informative\nReport if censoring in any included trials differed from censoring in the review outcome definition or among trials",
+      "10a Data items"],
+    ["2e", "", "If applicable, how were competing risks considered in the time-to-event outcomes?",
+      "Events that may constitute competing risks for a time-to-event outcome should be indicated. Also, indicate whether cause specific hazard ratios (ie, hazard ratios with censored competing events) or specific methods for competing risks have been used in the included trials (eg, Fine and Grey sub-distribution hazard ratios)\nReport an interpretation of the pooled hazard ratio considering competing risks and the methods applied in the included trials (eg, as cause specific hazard)",
+      "10a Data items"],
+
+    "Assessments",
+    ["3", "Proportional hazards and other model assumptions", "How were proportional hazards and other model assumptions assessed and considered in the time-to-event analyses?",
+      "If the proportional hazards assumption was assessed in time-to-event outcome analyses, report how this assessment was done. If no assessment was done, explain why\nIf other survival time models have been applied in any included trials and their outcomes are presented in the systematic review (eg, parametric regression models), state whether their model specific assumptions were dealt with and how. Report the results of any respective assessments",
+      "13f Synthesis methods; 20d Results of syntheses"],
+    ["4", "Risk of bias", "Were time-to-event specific risk of bias assessments performed and what did they find?",
+      "If any time-to-event specific criteria (eg, informative censoring) were incorporated in risk of bias assessments, describe how this was done",
+      "11 Study risk of bias assessment; 18 Risk of bias in studies"],
+
+    "Analyses",
+    ["5", "Effect estimates", "How were hazard ratios or other relevant effect measures in each trial estimated?",
+      "For each included trial, describe the methods used for estimating the hazard ratio (eg, Cox model)\nIf the meta-analysis used other effect estimates (eg, restricted mean survival time), report the methods used (eg, how individual participant data from included trials were derived)",
+      "12 Effect measure"],
+    ["6", "Time-to-event data extraction", "How were effect estimates for time-to-event outcomes extracted?",
+      "Describe the methods used to extract effect estimates for time-to-event outcomes from trials. If several methods were used, indicate the main method and the reasoning for using this method",
+      "10a Data items; 13b Synthesis methods"],
+    ["7", "Covariate adjustment", "How were covariate adjustments of the included trial estimates performed and how were any adjustments considered in the meta-analysis?",
+      "Describe whether unadjusted or covariate adjusted time-to-event analyses (or both) from included trials were used, whether stratified Cox regression was performed, and how adjustment of trial estimates was considered in meta-analyses\nFor adjusted analyses, include information on whether the calculated and used hazard ratios were targeting conditional, subject specific effects, usually calculated with standard adjusted Cox regression models, or marginal, population average effects, usually requiring specific and more complex methods\nIf an adjusted estimate is chosen, indicate the factors that the respective effect estimates were adjusted for\nReport the adjustment for covariates (unadjusted, adjusted; if adjusted whether conditional or marginal) of the effect estimates from trials included in meta-analyses (of time-to-event outcomes), especially if adjustment deviated from your preferred adjustment",
+      "10a Data items"],
+    ["8", "Sensitivity analyses", "Were time-to-event specific sensitivity analyses performed and what did they find?",
+      "If any sensitivity analyses were performed to assess the robustness of the findings, report whether the analyses were predefined and the results of these analyses",
+      "13f Synthesis methods; 20d Results of syntheses"],
+
+    "Certainty of evidence",
+    ["9", "Certainty of evidence", "Were time-to-event specific certainty of evidence ratings performed and what did they find?",
+      "If any time-to-event specific criteria were incorporated in assessments of the certainty of the body of evidence (eg, GRADE), describe which criteria were used and how these criteria influenced judgments",
+      "15 Certainty assessment; 22 Certainty of evidence"],
+
+    "Results",
+    ["10", "Definition and interpretation of hazard ratios", "How was the pooled hazard ratio defined and how can it be interpreted?",
+      "State the definition of the hazard ratios calculated and reported in the review. Present the interpretation of the direction of all hazard ratios (whether a hazard ratio <1.0 favours the intervention or control group)\nUse the direction of effect consistently within the review report",
+      "20b Results of syntheses"],
+    ["11", "Absolute effects", "How were absolute effects for the results of each meta-analysis calculated?",
+      "Report the methods and numbers used for calculating the absolute effects",
+      "20b Results of syntheses"],
+
+    "Discussion",
+    ["12", "Discussion of time-to-event specific review aspects", "Are there any relevant, time-to-event specific review or trial characteristics that should be considered when interpreting the results of the review?",
+      "Discuss any time-to-event specific features of the presented body of evidence and their influence on the interpretation of the results (eg, as a potential cause of heterogeneity, risk of bias, or indirectness, or other cause of uncertainty)",
+      "23 Discussion"]
+  ];
+  const TITLE = "Meta-TTE reporting checklist: time-to-event specific items for systematic reviews and meta-analyses";
+  const FOOT = [
+    "GRADE = Grading of Recommendations Assessment, Development and Evaluation; PRISMA = Preferred Reporting Items for Systematic Reviews and Meta-Analyses.",
+    "Goldkuhle et al. BMJ 2026; 395:e101490. [[doi: 10.1136/bmj-2026-101490|https://doi.org/10.1136/bmj-2026-101490]]"
+  ];
+
+  const STORE = "meta-tte-checklist-v1";
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const tbody = document.querySelector("#tp-table tbody");
+  tbody.innerHTML = ROWS.map(r => {
+    if (typeof r === "string") return `<tr class="sec"><td colspan="5">${esc(r)}</td></tr>`;
+    if (r[0] === "L") return `<tr class="lab"><td colspan="5">${esc(r[1])}</td></tr>`;
+    const [code, name, question, text, prisma] = r;
+    return `<tr><td class="item">${code}</td>` +
+      `<td class="nm">${name ? `<b>${esc(name)}</b>` : ""}${esc(question)}</td>` +
+      `<td class="txt">${esc(text).replace(/\n/g, "<br>")}</td>` +
+      `<td class="pr">${esc(prisma)}</td>` +
+      `<td class="pg"><input type="text" data-key="p${code}" placeholder="page no." aria-label="Review page, item ${code}"></td></tr>`;
+  }).join("");
+
+  const fields = () => [...document.querySelectorAll("#tp-wrap input")];
+  const load = () => { try { const d = JSON.parse(localStorage.getItem(STORE) || "{}");
+    fields().forEach(i => { if (d[i.dataset.key]) i.value = d[i.dataset.key]; }); } catch (e) {} };
+  const save = () => { try { const d = {}; fields().forEach(i => { if (i.value) d[i.dataset.key] = i.value; });
+    localStorage.setItem(STORE, JSON.stringify(d)); } catch (e) {} };
+  load();
+  document.getElementById("tp-wrap").addEventListener("input", save);
+
+  // Save as PDF via the browser print dialog (print CSS shows only the checklist)
+  document.getElementById("tp-pdf").onclick = () => {
+    const old = document.title;
+    document.title = "Meta-TTE checklist";
+    window.print();
+    document.title = old;
+  };
+
+  document.getElementById("tp-reset").onclick = () => {
+    if (confirm("Clear all page numbers and the manuscript title?")) { fields().forEach(i => i.value = ""); save(); }
+  };
+
+  // ---- Word (.docx) export -------------------------------------------------
+  // <BUILD>
+  function buildDocx(D, ROWS, vals, title, foot, eqLogo) {
+    const F = "Arial", SZ = 16, W = [600, 2300, 4666, 1700, 1200], TOTAL = W.reduce((a, b) => a + b);
+    const ln = { style: D.BorderStyle.SINGLE, size: 6, color: "000000" };
+    const run = (text, o = {}) => new D.TextRun({ text, font: F, size: o.size || SZ, bold: o.bold, italics: o.italic, superScript: o.sup });
+    const runs = (text, o = {}) => {
+      const out = [], re = /\[\[(.*?)\|(.*?)\]\]/g; let last = 0, m;
+      while ((m = re.exec(text))) {
+        if (m.index > last) out.push(run(text.slice(last, m.index), o));
+        out.push(new D.ExternalHyperlink({ link: m[2], children: [new D.TextRun({ text: m[1], font: F, size: o.size || SZ, color: "0563C1", underline: {} })] }));
+        last = re.lastIndex;
+      }
+      if (last < text.length) out.push(run(text.slice(last), o));
+      return out;
+    };
+    const lines = (text, o) => text.split("\n").flatMap((l, i) => i ? [new D.TextRun({ break: 1 }), ...runs(l, o)] : runs(l, o));
+    const cell = (i, text, o = {}) => new D.TableCell({
+      width: { size: o.span ? TOTAL : W[i], type: D.WidthType.DXA }, columnSpan: o.span ? W.length : undefined,
+      verticalAlign: o.mid ? D.VerticalAlign.CENTER : D.VerticalAlign.TOP,
+      shading: o.fill ? { type: D.ShadingType.CLEAR, fill: o.fill, color: "auto" } : undefined,
+      margins: { top: 40, bottom: 40, left: 90, right: 90 }, borders: { top: ln, bottom: ln, left: ln, right: ln },
+      children: [new D.Paragraph({ keepNext: o.keepNext, alignment: o.center ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, children: o.kids || lines(text, o) })]
+    });
+    const hd = { fill: "BFBFBF", bold: true, mid: true };
+    const head = new D.TableRow({ tableHeader: true, cantSplit: true, children: [
+      cell(0, "No", { ...hd, center: true }), cell(1, "Item", hd), cell(2, "Essential information", hd),
+      cell(3, "Associated PRISMA 2020 item", hd), cell(4, "Review page", { ...hd, center: true })] });
+    const body = ROWS.map(r => {
+      if (typeof r === "string") return new D.TableRow({ cantSplit: true, children: [cell(0, r, { span: true, fill: "B4C6E7", bold: true, keepNext: true })] });
+      if (r[0] === "L") return new D.TableRow({ cantSplit: true, children: [cell(0, r[1], { span: true, italic: true, keepNext: true })] });
+      const [code, name, question, text, prisma] = r;
+      const itemKids = name
+        ? [run(name, { bold: true }), new D.TextRun({ break: 1 }), ...runs(question)]
+        : runs(question);
+      return new D.TableRow({ cantSplit: true, children: [
+        cell(0, code, { center: true }), cell(1, "", { kids: itemKids }), cell(2, text), cell(3, prisma),
+        cell(4, vals["p" + code] || "", { center: true, mid: true })] });
+    });
+    const para = (children, o = {}) => new D.Paragraph({ spacing: { after: 80 }, ...o, children });
+    const footer = new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER,
+      children: [new D.TextRun({ children: ["Page ", D.PageNumber.CURRENT, " of ", D.PageNumber.TOTAL_PAGES], font: F, size: 18 })] })] });
+    const top = [];
+    if (eqLogo) top.push(para([new D.ImageRun({ data: eqLogo, type: "png", transformation: { width: 140, height: Math.round(140 * 90 / 310) } })],
+      { alignment: D.AlignmentType.RIGHT, spacing: { after: 60 } }));
+    top.push(para([run(title, { bold: true, size: 24 })], { spacing: { after: 100 } }));
+    top.push(para([run("Manuscript title: ", { bold: true, size: 20 }), run(vals.title || "", { size: 20 })], { spacing: { after: 120 } }));
+    return new D.Document({
+      title: "Meta-TTE checklist", creator: "Meta-TTE checklist",
+      sections: [{
+        footers: { default: footer },
+        properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 720, bottom: 800, left: 720, right: 720 } } },
+        children: [...top, new D.Table({ width: { size: TOTAL, type: D.WidthType.DXA }, columnWidths: W, rows: [head, ...body] }),
+          ...foot.map((t, i) => para(runs(t, { size: 16 }), { spacing: { before: i ? 60 : 140 } }))]
+      }]
+    });
+  }
+  // </BUILD>
+
+  const loadDocx = () => window.docx ? Promise.resolve() : new Promise((res, rej) => {
+    const el = document.createElement("script");
+    el.src = new URL("docx.min.js", document.baseURI).href;
+    el.onload = res; el.onerror = () => rej(new Error("Could not load docx.min.js"));
+    document.head.appendChild(el);
+  });
+
+  document.getElementById("tp-doc").onclick = async () => {
+    const btn = document.getElementById("tp-doc"), label = btn.textContent;
+    btn.disabled = true; btn.textContent = "Preparing…";
+    try {
+      await loadDocx();
+      let eqLogo = null;
+      try { eqLogo = new Uint8Array(await (await fetch(new URL("/assets/logos/equator_logo.png", document.baseURI))).arrayBuffer()); } catch (e) {}
+      const vals = {}; fields().forEach(i => vals[i.dataset.key] = i.value);
+      const blob = await window.docx.Packer.toBlob(buildDocx(window.docx, ROWS, vals, TITLE, FOOT, eqLogo));
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([blob], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
+      a.download = "Meta-TTE-checklist.docx";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    } catch (e) {
+      alert("Sorry, the Word file could not be created. " + e.message);
+    } finally { btn.disabled = false; btn.textContent = label; }
+  };
+})();
+</script>
+```
