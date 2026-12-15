@@ -4,7 +4,7 @@
 
 **Reporting guideline acronym**
 
-meta-tte
+META-TTE
 
 **Provided for**
 
