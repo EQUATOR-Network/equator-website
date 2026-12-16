@@ -260,6 +260,36 @@
     ]
   },
   {
+    "listing": "/about/international-equator-centres.html",
+    "items": [
+      "/about/people/dmoher.html",
+      "/about/people/thoffman.html",
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
+    ]
+  },
+  {
+    "listing": "/about/uk-equator-centre.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/jharwood.html",
+      "/about/people/jdebeyer.html",
+      "/about/people/pdhiman.html",
+      "/about/people/daltman.html"
+    ]
+  },
+  {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
     "listing": "/reporting-guidelines/index.html",
     "items": [
       "/reporting-guidelines/right-statement/index.html",
@@ -964,7 +994,7 @@
       "/reporting-guidelines/the-case-for-structuring-the-discussion-of-scientific-papers/index.html",
       "/reporting-guidelines/the-importance-of-uniform-venous-terminology-in-reports-on-varicose-veins/index.html",
       "/reporting-guidelines/the-lessons-of-quantec-recommendations-for-reporting-and-gathering-data-on-dose-volume-dependencies-of-treatment-outcome/index.html",
-      "/reporting-guidelines/the-quality-of-mixed-methods-studies-in-health-services-research/index.html",
+      "/reporting-guidelines/gramms/index.html",
       "/reporting-guidelines/the-standard-of-reporting-of-health-related-quality-of-life-in-clinical-cancer-trials/index.html",
       "/reporting-guidelines/too-many-digits-the-presentation-of-numerical-data/index.html",
       "/reporting-guidelines/towards-better-reporting-of-the-proportion-of-days-covered-method-in-cardiovascular-medication-adherence-a-scoping-review-and-new-tool-ten-spiders/index.html",
@@ -991,36 +1021,6 @@
       "/reporting-guidelines/what-should-be-done-to-tackle-ghostwriting-in-the-medical-literature/index.html",
       "/reporting-guidelines/icheck-dh-guidelines-and-checklist-for-the-reporting-on-digital-health-implementations/index.html",
       "/reporting-guidelines/brimful-of-starlite-toward-standards-for-reporting-literature-searches/index.html"
-    ]
-  },
-  {
-    "listing": "/about/international-equator-centres.html",
-    "items": [
-      "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
-      "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
-    ]
-  },
-  {
-    "listing": "/about/uk-equator-centre.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/jharwood.html",
-      "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html",
-      "/about/people/daltman.html"
-    ]
-  },
-  {
-    "listing": "/about/equator-network.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
-      "/about/people/thoffman.html",
-      "/about/people/zbian.html"
     ]
   }
 ]
