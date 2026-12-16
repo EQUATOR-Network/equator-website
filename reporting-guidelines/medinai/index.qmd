@@ -11,7 +11,7 @@ pmid-url: https://pubmed.ncbi.nlm.nih.gov/40202573/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1007/s11096-025-01905-3) of MedinAI.\
 
-  Complete an interactive [CONSORT-2025 checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
+  Complete an interactive [MedinAI checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
 full-bibliographic-reference: |-
   Bottacin WE, de Souza TT, Reis WCT, Melchiors AC. Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services: MedinAI development, validation and statement. Int J Clin Pharm. 2025;47(4):945-956. PMID:[40202573](https://pubmed.ncbi.nlm.nih.gov/40202573/) [full text](https://doi.org/10.1007/s11096-025-01905-3)
 
