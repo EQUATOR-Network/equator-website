@@ -14,7 +14,7 @@ Reporting AI studies in medicines, pharmacotherapy, and pharmaceutical services
 
 Read the [full text](https://doi.org/10.1007/s11096-025-01905-3) of MedinAI.\
 \
-Complete an interactive [CONSORT-2025 checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
+Complete an interactive [MedinAI checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
 
 **PubMed ID**
 
