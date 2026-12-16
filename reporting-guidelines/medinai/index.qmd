@@ -1,34 +1,27 @@
 ---
 # REQUIRED FIELDS
-title: 'Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy,
-  and pharmaceutical services: Medin AI development, validation and statement'
+title: 'Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services: Medin AI development, validation and statement'
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-artificial-intelligence-studies-in-medicines-pharmacotherapy-and-pharmaceutical-services-medinai-development-validation-and-statement/
 acronym: MedinAI
-provided-for: Reporting AI studies in medicines, pharmacotherapy, and pharmaceutical
-  services
+provided-for: Reporting AI studies in medicines, pharmacotherapy, and pharmaceutical services
 rg-doi: 10.1007/s11096-025-01905-3
 pmid-id: '[40202573](https://pubmed.ncbi.nlm.nih.gov/40202573/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/40202573/
 relevant-urls: |-
-  [Read the full text](https://link.springer.com/article/10.1007/s11096-025-01905-3) of MedinAI.
+  Read the [full text](https://doi.org/10.1007/s11096-025-01905-3) of MedinAI.\
 
-  The [MedinAI checklist](https://static-content.springer.com/esm/art%3A10.1007%2Fs11096-025-01905-3/MediaObjects/11096_2025_1905_MOESM2_ESM.docx) is available in the supplementary material.
-
-  [Read the full text](https://link.springer.com/article/10.1007/s11096-025-01906-2) of the Explanation and Elaboration.
-full-bibliographic-reference: 'Bottacin WE, Teles de Souza R, Torelli Reis WC, Carolina
-  Melchiors A. Guidelines for reporting artificial intelligence studies in medicines,
-  pharmacotherapy, and pharmaceutical services: MedinAI development, validation and
-  statement. Int J Clin Pharm. 2025; 47: 945-956.'
-
+  Complete an interactive [CONSORT-2025 checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
+full-bibliographic-reference: |-
+  Bottacin WE, de Souza TT, Reis WCT, Melchiors AC. Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services: MedinAI development, validation and statement. Int J Clin Pharm. 2025;47(4):945-956. PMID:[40202573](https://pubmed.ncbi.nlm.nih.gov/40202573/) [full text](https://doi.org/10.1007/s11096-025-01905-3)
 
 # OPTIONAL FIELDS
 rg-language: English
-explanation-and-elaboration-papers: 'Bottacin WE, Teles de Souza R, Torelli Reis WC,
-  Carolina Melchiors A.Explanation and elaboration of MedinAI: guidelines for reporting
-  artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical
-  services. Int J Clin Pharm. 2025.'
+explanation-and-elaboration-papers: |-
+  Bottacin WE, de Souza TT, Melchiors AC, Reis WCT. Explanation and elaboration of MedinAI: guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services. Int J Clin Pharm. 2025;47(4):957-969. PMID: [40249526](https://pubmed.ncbi.nlm.nih.gov/40249526/). [full text](https://doi.org/10.1007/s11096-025-01905-3)
 guideline-history: ''
 relevant-more: ''
-website-url: ''
+website-url: 'https://labcoral.org/en/medinai/'
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -36,7 +29,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: |-
+  Download the [MedinAI checklist](https://labcoral.org/medinai/MedinAI-checklist-v2.pdf)
 
 
 # LIST FIELDS
@@ -131,7 +125,9 @@ report-section:
 # - Whole report
 - No report section specified
 keyword:
-- No keywords provided
+- pharmacotherapy 
+- pharmaceutical
+- artificial intelligence
 
 ---
 
