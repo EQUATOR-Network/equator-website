@@ -1,14 +1,17 @@
 ---
 # REQUIRED FIELDS
 title: The quality of mixed methods studies in health services research
+aliases:
+  - /reporting-guidelines/the-quality-of-mixed-methods-studies-in-health-services-research/
 acronym: GRAMMS
 provided-for: Mixed methods studies in health services research
-rg-doi: ''
+rg-doi: '10.1258/jhsrp.2007.007074'
 pmid-id: '[18416914](http://www.ncbi.nlm.nih.gov/pubmed/18416914)'
 pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18416914
-relevant-urls: ''
-full-bibliographic-reference: O'Cathain A, Murphy E, Nicholl J. The quality of mixed
-  methods studies in health services research. J Health Serv Res Policy. 2008;13(2):92-98.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1258/jhsrp.2007.007074) of GRAMMS
+full-bibliographic-reference: |-
+  O'Cathain A, Murphy E, Nicholl J. The quality of mixed methods studies in health services research. J Health Serv Res Policy. 2008;13(2):92-98. PMID: [18416914](http://www.ncbi.nlm.nih.gov/pubmed/18416914) [full text](https://doi.org/10.1258/jhsrp.2007.007074)
 
 
 # OPTIONAL FIELDS
