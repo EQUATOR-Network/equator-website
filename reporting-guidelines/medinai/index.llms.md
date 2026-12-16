@@ -12,15 +12,17 @@ Reporting AI studies in medicines, pharmacotherapy, and pharmaceutical services
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the full text](https://link.springer.com/article/10.1007/s11096-025-01905-3) of MedinAI.\
-The [MedinAI checklist](https://static-content.springer.com/esm/art%3A10.1007%2Fs11096-025-01905-3/MediaObjects/11096_2025_1905_MOESM2_ESM.docx) is available in the supplementary material.\
-[Read the full text](https://link.springer.com/article/10.1007/s11096-025-01906-2) of the Explanation and Elaboration.
+Read the [full text](https://doi.org/10.1007/s11096-025-01905-3) of MedinAI.\
+\
+Complete an interactive [CONSORT-2025 checklist](https://labcoral.org/en/medinai/#checklist), which you can save and and include in your paper
 
 **PubMed ID**
 
 [40202573](http://www.ncbi.nlm.nih.gov/pubmed/40202573)
 
 **Downloads**
+
+Download the [MedinAI checklist](https://labcoral.org/medinai/MedinAI-checklist-v2.pdf)
 
 ## Bibliographic reference
 
@@ -42,7 +44,7 @@ The [MedinAI checklist](https://static-content.springer.com/esm/art%3A10.1007%2F
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bottacin WE, Teles de Souza R, Torelli Reis WC, Carolina Melchiors A. Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services: MedinAI development, validation and statement. Int J Clin Pharm. 2025; 47: 945-956.
+Bottacin WE, de Souza TT, Reis WCT, Melchiors AC. Guidelines for reporting artificial intelligence studies in medicines, pharmacotherapy, and pharmaceutical services: MedinAI development, validation and statement. Int J Clin Pharm. 2025;47(4):945-956. PMID:[40202573](https://pubmed.ncbi.nlm.nih.gov/40202573/) [full text](https://doi.org/10.1007/s11096-025-01905-3)
 
 ## Additional information
 
@@ -65,6 +67,8 @@ English
 - No report section specified
 
 **Reporting guideline website URL**
+
+https://labcoral.org/en/medinai/
 
 **Previous versions of this guideline / Guideline history**
 
