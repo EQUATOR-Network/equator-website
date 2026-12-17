@@ -86,6 +86,7 @@ Read the [executive summary (PDF)](Executive-summary_ScR_Dec-9.pdf) for the deve
 
 **Generic**\
 [**PRISMA 2020 Statement**](../../reporting-guidelines/prisma/): Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, Mayo-Wilson E, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews.\
+\
 PLoS Med. 2021; 18: e1003583. PMID: [33780438](https://pubmed.ncbi.nlm.nih.gov/33780438/)\
 BMJ 2021; 372: n71. PMID: [33782057](https://pubmed.ncbi.nlm.nih.gov/33782057/)\
 Int J Surg. 2021:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/)\
@@ -96,6 +97,7 @@ Syst Rev. 2021;10: 89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/3378134
 [**PRISMA-Equity**](../../reporting-guidelines/prisma-equity/): Welch V, Petticrew M, Tugwell P, Moher D, O’Neill J, Waters E, White H; PRISMA-Equity Bellagio group. PRISMA-Equity 2012 Extension: Reporting Guidelines for Systematic Reviews with a Focus on Health Equity. PLoS Med. 2012; 9: e1001333. PMID: [23222917](http://www.ncbi.nlm.nih.gov/pubmed/23222917)\
 \
 Welch V, Petticrew M, Petkovic J, Moher D, Waters E, White H, Tugwell P; PRISMA-Equity Bellagio group. Extending the PRISMA statement to equity-focused systematic reviews (PRISMA-E 2012): explanation and elaboration.\
+\
 Int J Equity Health. 2015;14(1):92. PMID: [26450828](http://www.ncbi.nlm.nih.gov/pubmed/26450828)\
 J Clin Epidemiol. 2015. PMID: [26348799](http://www.ncbi.nlm.nih.gov/pubmed/26348799)\
 \
