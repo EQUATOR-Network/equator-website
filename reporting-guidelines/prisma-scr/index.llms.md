@@ -14,7 +14,7 @@ Reporting of scoping reviews (the extension is also intended to apply to evidenc
 
 Read the full-text of [PRISMA-ScR](https://doi.org/10.7326/M18-0850)\
 \
-Complete an interactive [SPIRIT-ScR](../../reporting-guidelines/prisma-scr/prisma-scr-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.
+Complete an interactive [PRISMA-ScR](../../reporting-guidelines/prisma-scr/prisma-scr-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 
