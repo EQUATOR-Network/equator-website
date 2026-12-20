@@ -4,7 +4,7 @@ Many reporting guidelines have been translated, so that authors, editors, and re
 
 Many of the translations listed below are hosted on an external website, such as the guideline developers’ own site or a journal.
 
-We only list translations to the most recent reporting guidelines. So if a reporting guideline has been updated (i.e., PRISMA-2009 -\> PRISMA-2020), we only list translations for the updated reporting guideline.
+We only list translations to the most recent reporting guidelines. So if a reporting guideline has been updated (e.g., PRISMA-2009 -\> PRISMA-2020), we only list translations for the updated reporting guideline.
 
 If you have translated a reporting guideline or are aware of one that we have not listed here please [let us know](../about/contact.llms.md). The EQUATOR Network does not translate reporting guidelines.
 
@@ -18,7 +18,7 @@ Where a guideline has more than one translation file (for example a checklist an
 
 **Jump to a language:**
 
-[Arabic](#arabic) (2) · [Bulgarian](#bulgarian) (1) · [Chinese](#chinese) (25) · [Croatian](#croatian) (3) · [Dutch](#dutch) (4) · [Finnish](#finnish) (1) · [French](#french) (15) · [French (Canadian)](#french-canadian) (1) · [German](#german) (7) · [Greek](#greek) (2) · [Italian](#italian) (13) · [Japanese](#japanese) (17) · [Korean](#korean) (9) · [Macedonian](#macedonian) (1) · [Persian](#persian) (5) · [Polish](#polish) (1) · [Portuguese](#portuguese) (18) · [Portuguese (Brazilian)](#portuguese-brazilian) (6) · [Russian](#russian) (3) · [Spanish](#spanish) (24) · [Turkish](#turkish) (11) · [Ukrainian](#ukrainian) (2) · [Vietnamese](#vietnamese) (4)
+[Arabic](#arabic) · [Bulgarian](#bulgarian) · [Chinese](#chinese) · [Croatian](#croatian) · [Dutch](#dutch) · [Finnish](#finnish) · [French](#french) · [French (Canadian)](#french-canadian) · [German](#german) · [Greek](#greek) · [Italian](#italian) · [Japanese](#japanese) · [Korean](#korean) · [Macedonian](#macedonian) · [Persian](#persian) · [Polish](#polish) · [Portuguese](#portuguese) · [Portuguese (Brazilian)](#portuguese-brazilian) · [Russian](#russian) · [Spanish](#spanish) · [Turkish](#turkish) · [Ukrainian](#ukrainian) · [Vietnamese](#vietnamese)
 
 ## Arabic
 
@@ -138,7 +138,6 @@ Where a guideline has more than one translation file (for example a checklist an
 | [AGREE](../reporting-guidelines/agree/) | – | [Word](https://equator-network.org/reporting-guidelines/the-agree-reporting-checklist-a-tool-to-improve-reporting-of-clinical-practice-guidelines/Italian-AGREE-Reporting-Checklist.doc) | – |
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20Italian.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) 2013 | [PDF](http://www.evidence.it/articoli/pdf/e1000147.pdf) | – | – |
-| [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.docx) | – |
 | [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.docx) | – |
 | [PERSiST](../reporting-guidelines/persist/) | – | – | [Web page](https://osf.io/preprints/metaarxiv/pwrjv/) |
 | [PRISMA 2020](../reporting-guidelines/prisma/) statement paper | [PDF](https://www.prisma-statement.org/s/PRISMA-2020-Italian.pdf) | – | – |

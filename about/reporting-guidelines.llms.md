@@ -1,6 +1,6 @@
 ## What are reporting guidelines?
 
-Reporting guidelines are recommendations of information to include when writing up research. They ensure research can be understood and used by a wide audience including other researchers, editors, reviewers, clinicians, evidence synthesisers, and readers from different fields, countries, or background, even decades in the future. We define a reporting guideline as:
+Reporting guidelines are recommendations of information to include when writing up research. They ensure research can be understood and used by a wide audience including other researchers, editors, reviewers, clinicians, evidence synthesisers, and readers from different fields, countries, or backgrounds, even decades in the future. We define a reporting guideline as:
 
 > “A checklist, flow diagram, or structured text to guide authors in reporting a specific type of research, developed using explicit methodology.”
 
@@ -20,7 +20,7 @@ Reporting guidelines help authors develop their writing practice to create artic
 
 They are especially useful to researchers with less writing experience, who haven’t found an approach to writing that works for them.
 
-They break the writing process into manageable pieces. Read the guidance before you begin writing. If you like to plan your writing, consider working though items and collating notes into a document, then organise your notes into coherent structure with logical narrative structure.
+They break the writing process into manageable pieces. Read the guidance before you begin writing. If you like to plan your writing, consider working through items and collating notes into a document, then organise your notes into coherent structure with logical narrative structure.
 
 You decide how best to arrange information, and whether to present it in the article body, in a figure or table, or in a supplement.
 
