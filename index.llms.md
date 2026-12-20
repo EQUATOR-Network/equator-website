@@ -107,7 +107,7 @@ We advance the work done by individual guideline development groups. We maintain
 
 We have centers in the [UK](about/uk-equator-centre.llms.md) (our head office), [Canada](about/international-equator-centres.llms.md#canadian-equator-centre), [Australia](about/international-equator-centres.llms.md#australasian-equator-centre), [France](about/international-equator-centres.llms.md#french-equator-centre), [China](about/international-equator-centres.llms.md#chinese-equator-centre), and [US](about/international-equator-centres.llms.md#usa-equator-centre).
 
-![University of Birmingham logo](assets/logos/birmingham.png) ![University of Oxford logo](assets/logos/oxford.svg) ![Ottowa Hospital logo](assets/logos/ottawa.png) ![Bond University logo](assets/logos/bond.svg) ![Université Paris Cité logo](assets/logos/paris.jpeg) ![Hong Kong Baptist University logo](assets/logos/hongkongbaptistuniversity.svg)
+![University of Birmingham logo](assets/logos/birmingham.png) ![University of Oxford logo](assets/logos/oxford.svg) ![Ottawa Hospital logo](assets/logos/ottawa.png) ![Bond University logo](assets/logos/bond.svg) ![Université Paris Cité logo](assets/logos/paris.jpeg) ![Hong Kong Baptist University logo](assets/logos/hongkongbaptistuniversity.svg)
 
 ### The UK EQUATOR Centre
 

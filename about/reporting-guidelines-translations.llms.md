@@ -1,6 +1,6 @@
 ## Reporting guidelines in other languages
 
-Many reporting guidelines have been translated, so that authors, editors, and reviewers can use them in their own language. On individual reporting guideline pags we have noted and provided a link to a translation. However, this page provides a central list translations of some key reporting guidelines.
+Many reporting guidelines have been translated, so that authors, editors, and reviewers can use them in their own language. On individual reporting guideline pages we have noted and provided a link to a translation. However, this page provides a central list translations of some key reporting guidelines.
 
 Many of the translations listed below are hosted on an external website, such as the guideline developers’ own site or a journal.
 
