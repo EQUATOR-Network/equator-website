@@ -10,6 +10,7 @@ website:
   site-url: 'https://equator-network.org/'
   llms-txt: true
   image: "assets/logos/equator_logo.png"
+  image-alt: "EQUATOR Network logo"
   favicon: "assets/favicons/equator-network-16x16.png"
   search: false 
   bread-crumbs: false
@@ -61,6 +62,7 @@ website:
         text: News
       - href: reporting-guidelines/index.qmd
         icon: search
+        aria-label: Search reporting guidelines
   page-footer:
     left: |
       Created by the
@@ -70,9 +72,8 @@ website:
         href: terms-of-use.qmd
       - text: "Privacy Policy"
         href: privacy-policy.qmd
-        # #TODO license?
     right:
-      - icon: twitter
+      - icon: twitter-x
         href: https://twitter.com/equatornetwork
         aria-label: EQUATOR Twitter
       - icon: github

@@ -1,6 +1,5 @@
 ---
 title: The UK EQUATOR Centre
-date: ''
 listing:
     id: listing
     contents: 

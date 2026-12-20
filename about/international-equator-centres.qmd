@@ -1,58 +1,57 @@
 ---
+title: International EQUATOR Centres
 listing:
     -   id: canada
         contents: 
-            - ../about/people/*qmd
+            - people/*.qmd
         include: 
             centre: canada
         image-align: left
         sort: order
-        type: grid
+        #type: grid
         max-description-length: 50
     -   id: australia
         contents: 
-            - ../about/people/*qmd
+            - people/*.qmd
         include: 
             centre: australia
         image-align: left
         sort: order
-        type: grid
+        #type: grid
         max-description-length: 50
     -   id: france
         contents: 
-            - ../about/people/*qmd
+            - people/*.qmd
         include: 
             centre: france
         image-align: left
         sort: order
-        type: grid
+        #type: grid
         max-description-length: 50
     -   id: china
         contents: 
-            - ../about/people/*qmd
+            - people/*.qmd
         include: 
             centre: china
         image-align: left
         sort: order
-        type: grid
+        #type: grid
         max-description-length: 50
     -   id: usa
         contents: 
-            - ../about/people/*qmd
+            - people/*.qmd
         include: 
             centre: usa
         image-align: left
         sort: order
-        type: grid
+        #type: grid
         max-description-length: 50
 
 ---
 
-# International EQUATOR Centres
-
 ## Canadian EQUATOR Centre
 
-In addition to helping to carry out the strategic vision of the EQUATOR Network in Canada, the focus of the Canadian EQUATOR Centre is on initiatives that have relevant down stream consequences for the conduct and reporting of biomedical research. Our current programs include:
+In addition to helping to carry out the strategic vision of the EQUATOR Network in Canada, the focus of the Canadian EQUATOR Centre is on initiatives that have relevant downstream consequences for the conduct and reporting of biomedical research. Our current programme includes:
 
 * A broad research program on deceptive journals and publishers
 * A program on peer review, including how it is measured; and developing core competencies for peer reviewers
@@ -79,7 +78,7 @@ Examples of our current activities include:
 
 ## French EQUATOR Centre 
 
-In addition to help carrying out the strategic vision of the EQUATOR network in France and in French speaking countries, the focus of the French EQUATOR centre is on increasing/improving/enhancing the value of biomedical research. This will be done through the improvement of the planning, design, conduct/management and reporting of biomedical research.
+In addition to helping carry out the strategic vision of the EQUATOR Network in France and in French-speaking countries, the focus of the French EQUATOR Centre is on enhancing the value of biomedical research. This will be done by improving the planning, design, conduct and management, and reporting of biomedical research.
 
 Our current programs include the following activities:
 

@@ -12,7 +12,7 @@ listing:
 
 The EQUATOR Network is an “umbrella” organisation that brings together researchers, medical journal editors, peer reviewers, developers of reporting guidelines, research funding bodies and other collaborators with mutual interest in improving the quality of research publications and of research itself.
 
-We are developing into a global initiative covering all areas of health research and all nations, and actively involving all key stakeholders. We have launched the first five national centres that will substantially contribute to expanding EQUATOR activities: the [UK EQUATOR Centre](uk-equator-centre.qmd) (also the EQUATOR Network’s head office), [French EQUATOR Centre](/about/international-equator-centres.html#french-equator-centre), [Canadian EQUATOR Centre](/about/international-equator-centres.html#canadian-equator-centre), [Australasian EQUATOR Centre](/about/international-equator-centres.html#australasian-equator-centre), [Chinese EQUATOR Centre](/about/international-equator-centres.html#chinese-equator-centre) and [US EQUATOR Centre](/about/international-equator-centres.html#usa-equator-centre). The new centres will focus on national activities aimed at raising awareness and supporting adoption of good research reporting practices. They will work with partner organisations and initiatives and will also contribute to the work of the EQUATOR Network as a whole.
+We are developing into a global initiative covering all areas of health research and all nations, and actively involving all key stakeholders. We have launched the six national centres that will substantially contribute to expanding EQUATOR activities: the [UK EQUATOR Centre](uk-equator-centre.qmd) (also the EQUATOR Network’s head office), [French EQUATOR Centre](/about/international-equator-centres.html#french-equator-centre), [Canadian EQUATOR Centre](/about/international-equator-centres.html#canadian-equator-centre), [Australasian EQUATOR Centre](/about/international-equator-centres.html#australasian-equator-centre), [Chinese EQUATOR Centre](/about/international-equator-centres.html#chinese-equator-centre) and [US EQUATOR Centre](/about/international-equator-centres.html#usa-equator-centre). The new centres will focus on national activities aimed at raising awareness and supporting adoption of good research reporting practices. They will work with partner organisations and initiatives and will also contribute to the work of the EQUATOR Network as a whole.
 
 ## EQUATOR’s mission and goals
 
@@ -26,9 +26,9 @@ To achieve its mission the EQUATOR Network has the following major goals:
   reporting](/reporting-guidelines/index.qmd))
 - Actively promote the use of reporting guidelines and good research
   reporting practices through an education and
-  [training](https://www.equator-network.org/category/events/) programme
+  [training](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school/) programme
 - Assist in the
-  [development](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000217),
+  [development](https://doi.org/10.1371/journal.pmed.1000217),
   dissemination and implementation of robust reporting guidelines
 - Support journals, universities and other organisations in [implementing
   reporting guidelines](/toolkits/using-guidelines-in-journals/index.qmd)
