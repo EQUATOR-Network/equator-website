@@ -1,4 +1,5 @@
 ---
+title: "EQUATOR Network: what we do and how we are organised"
 listing:
     id: listing
     contents: 
@@ -8,8 +9,6 @@ listing:
     image-align: left
     sort: order
 ---
-
-# EQUATOR Network: what we do and how we are organised
 
 The EQUATOR Network is an “umbrella” organisation that brings together researchers, medical journal editors, peer reviewers, developers of reporting guidelines, research funding bodies and other collaborators with mutual interest in improving the quality of research publications and of research itself.
 

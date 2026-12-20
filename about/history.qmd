@@ -1,4 +1,6 @@
-## History
+---
+title: History
+---
 
 The EQUATOR programme grew out of the work of CONSORT and other guideline development groups. The **project** **began in March 2006**. Initially funded for one year by the UK NHS National Knowledge Service, the project had three major objectives: to map the current status of all activities aimed at preparing and disseminating guidelines on reporting health research studies, identify key individuals working in the area, and establish relationships with potential key stakeholders.
 
