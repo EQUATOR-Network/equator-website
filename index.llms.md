@@ -11,6 +11,8 @@ everyone can understand and use your work.
 
 [› View popular reporting guidelines](#general-reporting-guidelines)
 
+[› Reporting guideline translations](about/reporting-guidelines-translations.llms.md)
+
 [› What are reporting guidelines?](#sec-what-are-rgs)
 
 [› About The EQUATOR Network](#about-equator)
