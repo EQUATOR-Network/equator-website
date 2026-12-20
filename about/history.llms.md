@@ -6,7 +6,7 @@ The EQUATOR Network held its **first international working meeting** in Oxford i
 
 ![](images/clipboard-1066517522.png)
 
-Before the first EQUATOR meeting, we searched the literature to identify published reporting guidelines and surveyed authors to examine how the guidelines were developed and to identify problems encountered during their development (see [Simera et al, PLoS Med 2008](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.00%200139 "PLoS")). The survey results and meeting discussions helped us to prioritise the main activities for a successful start to the EQUATOR Network’s efforts to improve the quality of reporting of health research.
+Before the first EQUATOR meeting, we searched the literature to identify published reporting guidelines and surveyed authors to examine how the guidelines were developed and to identify problems encountered during their development (see [Simera et al, PLoS Med 2008](https://doi.org/10.1371/journal.pmed.0050139). The survey results and meeting discussions helped us to prioritise the main activities for a successful start to the EQUATOR Network’s efforts to improve the quality of reporting of health research.
 
 The EQUATOR Network was officially launched at its **inaugural meeting in London** in June 2008.
 
