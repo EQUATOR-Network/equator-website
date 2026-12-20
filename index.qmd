@@ -312,7 +312,7 @@ and [US](/about/international-equator-centres.html#usa-equator-centre).
 
 ::: logos
 ![University of Birmingham logo](assets/logos/birmingham.png) ![University
-of Oxford logo](assets/logos/oxford.svg) ![Ottowa Hospital
+of Oxford logo](assets/logos/oxford.svg) ![Ottawa Hospital
 logo](assets/logos/ottawa.png){.logo-bigger} ![Bond University
 logo](assets/logos/bond.svg) ![Université Paris Cité
 logo](assets/logos/paris.jpeg) ![Hong Kong Baptist University

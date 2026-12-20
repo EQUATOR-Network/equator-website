@@ -60,7 +60,7 @@ c. When published, online articles don't have pages and PDF pages won't correspo
 
 Conversely, if you specify which section, paragraph, table, figure, or supplement contains a reporting guideline item, editors, peer reviewers, and future readers will easily be able to find it.
 
-If you have chosen not to report an item, explain why. You can do this in the checklist, or as a note below it. Otherwise editors or peer reviewers may chase you for this information, thereby delaying publication. These explanations will also help future evidence reviewers – who commonly use reporting guidelines when assessing the the quality of reporting and risk of bias – meaning your article may be more likely to be included in their reviews.
+If you have chosen not to report an item, explain why. You can do this in the checklist, or as a note below it. Otherwise editors or peer reviewers may chase you for this information, thereby delaying publication. These explanations will also help future evidence reviewers – who commonly use reporting guidelines when assessing the quality of reporting and risk of bias – meaning your article may be more likely to be included in their reviews.
 
 As with reporting guidelines, checklists do not dictate how research should be conducted nor how manuscripts should be structured. 
 
