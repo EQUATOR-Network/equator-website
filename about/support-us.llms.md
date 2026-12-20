@@ -1,5 +1,3 @@
-## How to support EQUATOR
-
 > *By supporting the EQUATOR Network’s effort and by promoting the use of its resources you can significantly contribute to the wider implementation of reporting guidelines.*
 
 The EQUATOR Network aims to improve the reliability and value of health research literature by promoting responsible research reporting and the use of reporting guidelines for health research studies.
