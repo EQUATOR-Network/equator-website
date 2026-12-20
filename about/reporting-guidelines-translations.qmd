@@ -20,7 +20,7 @@ we only list translations for the updated reporting guideline.
 If you have translated a reporting guideline or are aware of one that we
 have not listed here please [let us know](/about/contact.qmd). The EQUATOR
 Network does not translate reporting guidelines. If you are aware of a
-translation we have not listed please [let us know](/about/contact-us.qmd)
+translation we have not listed please [let us know](/about/contact.qmd).
 
 Translations are grouped by language. For each one you can see whether it
 is available as a:
