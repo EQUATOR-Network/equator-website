@@ -12,7 +12,9 @@ Reporting foundation and large language models in medical research
 
 **Relevant URLs** **(full-text if available)**
 
-Read the [full text](https://doi.org/10.4274/dir.2026.263812) of REFINE.
+Read the [full text](https://doi.org/10.4274/dir.2026.263812) of REFINE.\
+\
+Complete an interactive [REFINE checklist](https://refinechecklist.github.io/refine/checklist.html), which you can save and upload when submitting your paper to a journal
 
 **PubMed ID**
 
@@ -40,7 +42,7 @@ Read the [full text](https://doi.org/10.4274/dir.2026.263812) of REFINE.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Mese I, Akinci D’Antonoli T, Bluethgen C, Bressem K, Cuocolo R, Chaudhari A, Tejani AS, Isaac A, Ponsiglione A, Meddeb A, Khosravi B, Le Guellec B, Kahn CE Jr, Suh CH, Pinto Dos Santos D, Koh DM, Tzanis E, Kotter E, Colak E, Kitamura F, Busch F, Nensa F, Yang G, Müller H, Kather JN, Nawabi J, Kleesiek J, Zhong J, Santinha J, Haubold J, de Almeida JG, Lekadir K, Marias K, Reiner LN, Maier-Hein L, Moy L, Adams LC, Martí-Bonmatí L, Paschali M, Moassefi M, Dietzel M, Huisman M, Ingrisch M, Klontzas ME, Papanikolaou N, Diaz O, Kuriki P, Seeböck P, Rouzrokh P, Strotzer QD, Park SH, Faghani S, Tayebi Arasteh S, Kim SH, Venugopal VK, Kim W, Kocak B. Reporting checklist for foundation and large language models in medical research (REFINE): an international consensus guideline. Diagn Interv Radiol. 2026 Feb 26. PMID: [41742713](https://pubmed.ncbi.nlm.nih.gov/41742713/)
+Mese I, Akinci D’Antonoli T, Bluethgen C, Bressem K, Cuocolo R, Chaudhari A, Tejani AS, Isaac A, Ponsiglione A, Meddeb A, Khosravi B, Le Guellec B, Kahn CE Jr, Suh CH, Pinto Dos Santos D, Koh DM, Tzanis E, Kotter E, Colak E, Kitamura F, Busch F, Nensa F, Yang G, Müller H, Kather JN, Nawabi J, Kleesiek J, Zhong J, Santinha J, Haubold J, de Almeida JG, Lekadir K, Marias K, Reiner LN, Maier-Hein L, Moy L, Adams LC, Martí-Bonmatí L, Paschali M, Moassefi M, Dietzel M, Huisman M, Ingrisch M, Klontzas ME, Papanikolaou N, Diaz O, Kuriki P, Seeböck P, Rouzrokh P, Strotzer QD, Park SH, Faghani S, Tayebi Arasteh S, Kim SH, Venugopal VK, Kim W, Kocak B. Reporting checklist for foundation and large language models in medical research (REFINE): an international consensus guideline. Diagn Interv Radiol. 2026 Feb 26. PMID: [41742713](https://pubmed.ncbi.nlm.nih.gov/41742713/) [full text](https://doi.org/10.4274/dir.2026.263812)
 
 ## Additional information
 
