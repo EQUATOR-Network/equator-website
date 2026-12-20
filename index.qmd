@@ -52,6 +52,8 @@ guidelines](reporting-guidelines/index.qmd){.btn-action-primary .btn-action
 
 [[›]{.chevron} View popular reporting guidelines](#general-reporting-guidelines){.modern-link}
 
+[[›]{.chevron} Reporting guideline translations](/about/reporting-guidelines-translations.qmd){.modern-link}
+
 [[›]{.chevron} What are reporting guidelines?](#sec-what-are-rgs){.modern-link}
 
 [[›]{.chevron} About The EQUATOR Network](#about-equator){.modern-link}
