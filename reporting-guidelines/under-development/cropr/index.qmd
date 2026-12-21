@@ -1,5 +1,5 @@
 ---
-title: "Checklist for reporting of co-production research"
+title: "Checklist for reporting of co-production research (CROPR)"
 contact-name: "Sarah Morton"
 contact-email: "Sarah.morton@ed.ac.uk"
 date-registered: "21 December 2026"
