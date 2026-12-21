@@ -26,7 +26,9 @@ Since its founding, the EQUATOR Network has been a trusted source for reporting 
 
 \- **Improved look:** a clean and modern feel to the website
 
-**Future plans for 2027** We will hopefully have some of the pages translated into a different languages.
+**Future plans for 2027**
+
+We will hopefully have some of the pages translated into a different languages.
 
 If you are looking for a translation of a reporting guideline, see our list of available [translations](../../../about/reporting-guidelines-translations.llms.md).
 
