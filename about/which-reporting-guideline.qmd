@@ -52,8 +52,8 @@ Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT 2025.
 
 | If your analysis plan is for... | Use |
 |:--|:--|
-| A clinical trial | [Statistical analysis plans in clinical trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
-| An early phase trial (phase I or non-randomised phase II) | [Early phase extension](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
+| A clinical trial | [SAPS for clinical trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
+| An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
 | An observational study | [SAPI](/reporting-guidelines/sapi/index.qmd) |
 
 ## Primary research {#primary}
@@ -90,8 +90,8 @@ Many extensions were written for CONSORT 2010. Use them alongside CONSORT 2025.
 | If you are reporting... | Use |
 |:--|:--|
 | A cohort, case-control or cross-sectional study | [STROBE](/reporting-guidelines/strobe/index.qmd) |
-| An observational study using routinely collected health data, such as electronic health records | [RECORD](/reporting-guidelines/record/index.qmd), with [STROBE](/reporting-guidelines/strobe/index.qmd) |
-| A genetic association study | [STREGA](/reporting-guidelines/strobe-strega/index.qmd), with [STROBE](/reporting-guidelines/strobe/index.qmd) |
+| An observational study using routinely collected health data, such as electronic health records | [RECORD](/reporting-guidelines/record/index.qmd) |
+| A genetic association study | [STREGA](/reporting-guidelines/strobe-strega/index.qmd) |
 
 ::: {.callout-note collapse="true"}
 ## Does your study need a STROBE or RECORD extension?
@@ -139,9 +139,9 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | If you are reporting... | Use |
 |:--|:--|
 | A systematic review, with or without meta-analysis | [PRISMA](/reporting-guidelines/prisma/index.qmd) |
-| A meta-analysis of observational studies in epidemiology | [MOOSE](/reporting-guidelines/moose/index.qmd), alongside [PRISMA](/reporting-guidelines/prisma/index.qmd) |
+| A meta-analysis of observational studies in epidemiology | [MOOSE](/reporting-guidelines/moose/index.qmd) |
 | A scoping review | [PRISMA-ScR](/reporting-guidelines/prisma-scr/index.qmd) |
-| A clinical practice guideline | [AGREE Reporting Checklist](/reporting-guidelines/agree/index.qmd) |
+| A clinical practice guideline | [AGREE](/reporting-guidelines/agree/index.qmd) |
 
 ::: {.callout-note collapse="true"}
 ## Does your review need a PRISMA extension?
