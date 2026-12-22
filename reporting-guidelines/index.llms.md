@@ -1,4 +1,6 @@
-Search the table below to find a reporting guideline that is appropriate for your research. You can also use our [guide](../about/which-reporting-guideline.llms.md) to help your choose a reporting guideline by study stage and design.
+Search the table below to find a reporting guideline that is appropriate for your research.
+
+You can also use our [guide](../about/which-reporting-guideline.llms.md) to help you choose an appropriate reporting guideline by study stage and design.
 
 Translations of some key reporting guidelines can be found [here](../about/reporting-guidelines-translations.llms.md). You can search reporting guidelines under development [here](../reporting-guidelines/under-development/index.llms.md).
 
