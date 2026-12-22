@@ -118,14 +118,14 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-- Systematic reviews/Meta-analyses/Reviews
+# - Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 
 clinical-specialty:
@@ -171,7 +171,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-# - No clinical specialty specified
+- No clinical specialty specified
 
 report-section:
 # - Abstract
@@ -198,11 +198,26 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 
 keyword:
-# - No keywords specified
+- analytical epidemiology
+- case control
+- case-control
+- checklist
+- checklists
+- cohort
+- cross sectional
+- epidemiology
+- observational
+- observational studies
+- observational study
+- STROBE
+- STROBE statement
+- Metabolomic
+- STROBE-MetEpi
+
 ---
 
 {{< include ../_template.qmd >}}

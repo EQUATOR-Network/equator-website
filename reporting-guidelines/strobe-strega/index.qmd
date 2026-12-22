@@ -1,7 +1,7 @@
 ---
 # REQUIRED FIELDS
 title: 'STrengthening the REporting of Genetic Association Studies (STREGA) : An Extension of the STROBE Statement.'
-aliaes:
+aliases:
   - /reporting-guidelines/strega/
 acronym: STREGA
 provided-for: Reporting the results of genetic association studies
