@@ -46,17 +46,16 @@ community-created recommendations that ensure <br> [everyone]{#typewriter-words
 :::
 
 ::: hero-buttons
-[Search 700+ reporting
-guidelines](reporting-guidelines/index.qmd){.btn-action-primary .btn-action
-.btn-primary .btn .btn-lg role="button"}
+::: hero-actions
+[Search 700+ reporting guidelines](reporting-guidelines/index.qmd){.btn-action-primary .btn-action .btn-primary .btn .btn-lg role="button"}
+[Help me choose a guideline](about/which-reporting-guideline.qmd){.btn .btn-lg .btn-choose role="button"}
+:::
+
+[[›]{.chevron} What are reporting guidelines?](#sec-what-are-rgs){.modern-link}
 
 [[›]{.chevron} View popular reporting guidelines](#general-reporting-guidelines){.modern-link}
 
 [[›]{.chevron} Reporting guideline translations](/about/reporting-guidelines-translations.qmd){.modern-link}
-
-[[›]{.chevron} What are reporting guidelines?](#sec-what-are-rgs){.modern-link}
-
-[[›]{.chevron} About The EQUATOR Network](#about-equator){.modern-link}
 
 [[›]{.chevron} Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline){.modern-link}
 :::
@@ -350,9 +349,10 @@ The UK Centre is run by Professor Gary Collins, Department of Applied Health Sci
 ::: {.content-block .center}
 ### Ready to use a reporting guideline?
 
-[Search reporting guidelines](/reporting-guidelines){.btn-action-primary
-.btn-action .btn-primary .btn .btn-lg .margin-right-1 .search-shortcut
-role="button"}
+::: hero-actions
+[Search reporting guidelines](/reporting-guidelines){.btn-action-primary .btn-action .btn-primary .btn .btn-lg .search-shortcut role="button"}
+[Help me choose a guideline](about/which-reporting-guideline.qmd){.btn .btn-lg .btn-choose role="button"}
+:::
 :::
 ::::
 :::::
