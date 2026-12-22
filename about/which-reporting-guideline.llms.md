@@ -38,8 +38,8 @@ For other study designs, [search all reporting guidelines](../reporting-guidelin
 
 | If your analysis plan is for… | Use |
 |:---|:---|
-| A clinical trial | [Statistical analysis plans in clinical trials](../reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.llms.md) |
-| An early phase trial (phase I or non-randomised phase II) | [Early phase extension](../reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.llms.md) |
+| A clinical trial | [SAPS for clinical trials](../reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.llms.md) |
+| An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](../reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.llms.md) |
 | An observational study | [SAPI](../reporting-guidelines/sapi/index.llms.md) |
 
 ## Primary research
@@ -75,8 +75,8 @@ For other study designs, [search all reporting guidelines](../reporting-guidelin
 | If you are reporting… | Use |
 |:---|:---|
 | A cohort, case-control or cross-sectional study | [STROBE](../reporting-guidelines/strobe/index.llms.md) |
-| An observational study using routinely collected health data, such as electronic health records | [RECORD](../reporting-guidelines/record/index.llms.md), with [STROBE](../reporting-guidelines/strobe/index.llms.md) |
-| A genetic association study | [STREGA](../reporting-guidelines/strobe-strega/index.llms.md), with [STROBE](../reporting-guidelines/strobe/index.llms.md) |
+| An observational study using routinely collected health data, such as electronic health records | [RECORD](../reporting-guidelines/record/index.llms.md) |
+| A genetic association study | [STREGA](../reporting-guidelines/strobe-strega/index.llms.md) |
 
 > **NOTE:**
 >
@@ -123,9 +123,9 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | If you are reporting… | Use |
 |:---|:---|
 | A systematic review, with or without meta-analysis | [PRISMA](../reporting-guidelines/prisma/index.llms.md) |
-| A meta-analysis of observational studies in epidemiology | [MOOSE](../reporting-guidelines/moose/index.llms.md), alongside [PRISMA](../reporting-guidelines/prisma/index.llms.md) |
+| A meta-analysis of observational studies in epidemiology | [MOOSE](../reporting-guidelines/moose/index.llms.md) |
 | A scoping review | [PRISMA-ScR](../reporting-guidelines/prisma-scr/index.llms.md) |
-| A clinical practice guideline | [AGREE Reporting Checklist](../reporting-guidelines/agree/index.llms.md) |
+| A clinical practice guideline | [AGREE](../reporting-guidelines/agree/index.llms.md) |
 
 > **NOTE:**
 >
