@@ -97,10 +97,10 @@ that may better fit your research.]{.lead}
 {{< include _partials/_index_table.qmd >}}
 :::
 
-[Search 700+ reporting
-guidelines](/reporting-guidelines){.btn-action-primary .btn-action
-.btn-primary .btn .btn-lg .search-shortcut role="button"
-style="margin: 1rem 0 1rem 0;"}
+::: {.hero-actions style="margin-top: 1rem;"}
+[Search 700+ reporting guidelines](/reporting-guidelines){.btn-action-primary .btn-action .btn-primary .btn .btn-lg .search-shortcut role="button"}
+[Help me choose a guideline](about/which-reporting-guideline.qmd){.btn .btn-lg .btn-choose role="button"}
+:::
 
 :::: publisher-logos
 Reporting guidelines are widely endorsed by leading medical journals,
