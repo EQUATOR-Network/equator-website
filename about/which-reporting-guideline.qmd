@@ -5,6 +5,8 @@ description: "A guide to choosing a reporting guideline by study stage and desig
 css: /assets/css/guideline-finder.css
 toc: true
 toc-depth: 3
+tbl-colwidths: [65,35]
+back-to-top-navigation: true
 ---
 
 Choose where you are in your research, then find the description that best matches your study. Check the guideline's page for the current checklist and for any extensions.
@@ -20,6 +22,8 @@ Choose where you are in your research, then find the description that best match
 [**I am bringing evidence together**<br>Reviews, meta-analyses and clinical practice guidelines](#secondary)
 :::
 :::
+
+Or [search all reporting guidelines](/reporting-guidelines/index.qmd).
 
 ::: {.callout-tip}
 ## More than one guideline may apply
@@ -56,7 +60,9 @@ Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT 2025.
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
 | An observational study | [SAPI](/reporting-guidelines/sapi/index.qmd) |
 
-## Primary research {#primary}
+## Reporting my own study {#primary}
+
+Jump to: [clinical trials](#clinical-trials), [observational studies](#observational-studies), [prediction, diagnosis and prognosis](#prediction-diagnosis-and-prognosis), [qualitative research](#qualitative-research) or [other study types](#other-study-types).
 
 ### Clinical trials
 
@@ -134,14 +140,14 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | An economic evaluation of a health intervention | [CHEERS](/reporting-guidelines/cheers/index.qmd) |
 | Health estimates for multiple populations, such as global burden of disease | [GATHER](/reporting-guidelines/gather/index.qmd) |
 
-## Secondary research {#secondary}
+## Bringing evidence together {#secondary}
 
 | If you are reporting... | Use |
 |:--|:--|
 | A systematic review, with or without meta-analysis | [PRISMA](/reporting-guidelines/prisma/index.qmd) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](/reporting-guidelines/moose/index.qmd) |
 | A scoping review | [PRISMA-ScR](/reporting-guidelines/prisma-scr/index.qmd) |
-| A clinical practice guideline | [AGREE](/reporting-guidelines/agree/index.qmd) |
+| A clinical practice guideline | [AGREE Reporting Checklist](/reporting-guidelines/agree/index.qmd) or [RIGHT](https://www.equator-network.org/reporting-guidelines/right-statement/) |
 
 ::: {.callout-note collapse="true"}
 ## Does your review need a PRISMA extension?
