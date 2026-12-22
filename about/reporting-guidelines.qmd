@@ -38,7 +38,7 @@ They break the writing process into manageable pieces. Read the guidance before 
 
 You decide how best to arrange information, and whether to present it in the article body, in a figure or table, or in a supplement. 
 
-To learn more about writing skills, develop good writing habits, and how to use reporting guidelines, see our [training](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school). 
+To learn more about writing skills, develop good writing habits, and how to use reporting guidelines, see you [resources for authors](/toolkits/writing-research/index.qmd) and our [training courses](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school)
 
 <!-- [Read more about writing guides](writing-using-reporting-guidelines.qmd) -->
 
@@ -66,5 +66,5 @@ As with reporting guidelines, checklists do not dictate how research should be c
 
 ## Writing applications and protocols using reporting guidelines {#writing-applications}
 
-A few reporting guidelines specifically cater to protocols, but most are for writing academic articles. Nevertheless, all reporting guidelines can be used to write protocols or grant applications – just use the methods items. Although reporting guidelines don't dictate how research should be designed or conducted, using them to write a protocol or application helps authors consider decisions they will encounter and to document their thoughts. 
+A few reporting guidelines specifically cater to [protocols](about/which-reporting-guideline.html#protocols), but most are for writing academic articles. Nevertheless, all reporting guidelines can be used to write protocols or grant applications – just use the methods items. Although reporting guidelines don't dictate how research should be designed or conducted, using them to write a protocol or application helps authors consider decisions they will encounter and to document their thoughts. 
 
