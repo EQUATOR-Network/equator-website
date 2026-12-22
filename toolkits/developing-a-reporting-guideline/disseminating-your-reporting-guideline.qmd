@@ -1,4 +1,6 @@
-# Disseminating your reporting guideline
+---
+title: Disseminating your reporting guideline
+---
 
 Published reporting guidelines need to be easily accessible to their users. We strongly encourage publishing as an open-access article or in an open-access journal that allows the checklist to be freely used. If you choose to publish behind a paywall, we strongly encourage you to arrange with the journal beforehand that at least the checklist is provided in an open-access and free-to-use manner. Read our paper [Reporting guidelines should be free to publish, read, and use](https://doi.org/10.7189/jogh.10.0203107).
 

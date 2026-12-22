@@ -1,4 +1,6 @@
-# Four possible implementation routes
+---
+title: Four possible implementation routes
+---
 
 We offer tools and support for four major routes for implementation that
 cover the majority of reporting guideline policies. We strongly encourage

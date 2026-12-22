@@ -1,4 +1,6 @@
-# Writing up and publishing your reporting guideline
+---
+title: Writing up and publishing your reporting guideline
+---
 
 ## Write the reporting guideline
 

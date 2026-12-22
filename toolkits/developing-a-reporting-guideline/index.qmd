@@ -1,4 +1,6 @@
-# How to develop a reporting guideline
+---
+title: How to develop a reporting guideline
+---
 
 Welcome to our toolkit for developing a reporting guideline!
 

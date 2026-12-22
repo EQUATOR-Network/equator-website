@@ -1,4 +1,6 @@
-# Let us know when your reporting guideline is published
+---
+title: Let us know when your reporting guideline is published
+---
 
 Once your reporting guideline is published, please tell us. The EQUATOR
 Network regularly searches the literature for new guidelines, but we can't

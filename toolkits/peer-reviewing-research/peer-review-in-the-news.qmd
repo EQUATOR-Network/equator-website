@@ -1,4 +1,6 @@
-# Peer review in the news and literature
+---
+title: Peer review in the news and literature
+---
 
 ## EQUATOR Network research on peer review
 

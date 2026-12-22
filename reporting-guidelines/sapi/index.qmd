@@ -198,12 +198,12 @@ report-section:
 # - Protocol-whole report
 # - Research recommendations
 # - Results
-# - Statistical analysis plan-whole report
+- Statistical analysis plan-whole report
 # - Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 
 keyword:

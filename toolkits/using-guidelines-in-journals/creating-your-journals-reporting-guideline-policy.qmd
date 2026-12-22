@@ -1,4 +1,6 @@
-# Creating your journal’s reporting guideline policy
+---
+title: Creating your journal’s reporting guideline policy
+---
 
 Every journal has a different set of needs and its own submission and
 administrative workflow. You’ll want to develop a reporting guideline

@@ -1,4 +1,6 @@
-# Identifying the need for a new reporting guideline
+---
+title: Identifying the need for a new reporting guideline
+---
 
 Before developing a new reporting guideline, we suggest you consider four questions:
 

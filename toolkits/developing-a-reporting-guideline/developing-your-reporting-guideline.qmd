@@ -1,4 +1,6 @@
-# Developing your reporting guideline
+---
+title: Developing your reporting guideline
+---
 
 Experienced guideline developers suggest holding a face-to-face or online
 consensus meeting. Before the meeting, they suggest running pre-meeting

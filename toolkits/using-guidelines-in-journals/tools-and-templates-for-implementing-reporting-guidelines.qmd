@@ -1,4 +1,6 @@
-# Tools and templates for implementing reporting guidelines
+---
+title: Tools and templates for implementing reporting guidelines
+---
 
 ## We produce tools and templates for you to easily implement reporting guidelines in your existing journal workflow
 

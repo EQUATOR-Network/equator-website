@@ -1,16 +1,16 @@
 ---
 # REQUIRED FIELDS
 title: Guidelines for the Content of Statistical Analysis Plans in Clinical Trials
-acronym: ''
-provided-for: Reporting of statistical analysis plans (SAPs) for clinical trials.
+acronym: 'SAPS for clinical trials'
+provided-for: |-
+  Reporting of statistical analysis plans (SAPs) for clinical trials.
 rg-doi: '10.1001/jama.2017.18556'
 pmid-id: '[29260229](https://pubmed.ncbi.nlm.nih.gov/29260229/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/29260229/
 relevant-urls: |-
-  Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of SAPI.
+  Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of the guidance.
 full-bibliographic-reference: |-
   Gamble C, Krishan A, Stocken D, Lewis S, Juszczak E, Doré C, Williamson PR, Altman DG, Montgomery A, Lim P, Berlin J, Senn S, Day S, Barbachano Y, Loder E. Guidelines for the Content of Statistical Analysis Plans in Clinical Trials. JAMA. 2017; 318: 2337-2343. PMID: [29260229](https://pubmed.ncbi.nlm.nih.gov/29260229/) [full text](http://www.doi.org/10.1001/jama.2017.18556)
-
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -52,6 +52,7 @@ categories:
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
+
 clinical-specialty:
 # - Allergy
 # - Anaesthesia

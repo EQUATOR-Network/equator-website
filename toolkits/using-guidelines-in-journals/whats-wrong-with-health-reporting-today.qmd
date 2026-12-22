@@ -1,4 +1,6 @@
-# What’s wrong with health reporting today?
+---
+title: What’s wrong with health reporting today?
+---
 
 ## “Reporting research is as important a part of a study as its design or analysis”
 

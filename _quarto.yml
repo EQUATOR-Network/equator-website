@@ -42,6 +42,8 @@ website:
             href: about/reporting-guidelines.qmd
           - text: Search reporting guidelines
             href: reporting-guidelines/index.qmd
+          - text: Which reporting guideline should I use?
+            href: about/which-reporting-guideline.qmd
           - text: Search reporting guidelines under development
             href: reporting-guidelines/under-development/index.qmd
           - text: Reporting guideline translations

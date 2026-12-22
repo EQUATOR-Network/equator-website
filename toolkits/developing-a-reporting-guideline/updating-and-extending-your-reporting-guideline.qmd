@@ -1,4 +1,6 @@
-# Updating and extending your reporting guideline
+---
+title: Updating and extending your reporting guideline
+---
 
 ## Measure your guideline’s impact
 

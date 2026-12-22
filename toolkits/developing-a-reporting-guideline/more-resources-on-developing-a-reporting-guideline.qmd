@@ -1,4 +1,6 @@
-# More resources on developing a reporting guideline
+---
+title: More resources on developing a reporting guideline
+---
 
 The EQUATOR team [published guidance on developing a reporting
 guideline](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000217)

@@ -1,4 +1,6 @@
-# How poor reporting affects you
+---
+title: How poor reporting affects you
+---
 
 Poor reporting creates waste on the same appalling scale at every level of
 health research. As the volume of health-related literature continues to

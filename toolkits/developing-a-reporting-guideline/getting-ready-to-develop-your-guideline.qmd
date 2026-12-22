@@ -1,4 +1,6 @@
-# Getting ready to develop your guideline
+---
+title: Getting ready to develop your guideline
+---
 
 ## Set up your executive group
 
