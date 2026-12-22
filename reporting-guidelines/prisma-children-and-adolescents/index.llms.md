@@ -4,7 +4,7 @@
 
 **Reporting guideline acronym**
 
-PRISMA-Children and Adolsecents
+PRISMA-Children and Adolescents
 
 **Provided for**
 

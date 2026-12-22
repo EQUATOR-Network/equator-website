@@ -40,7 +40,7 @@ Where a guideline has more than one translation file (for example a checklist an
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20Chinese_0.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) | [PDF](https://equator-network.org/reporting-guidelines/care/CARE-checklist-Chinese-2013.pdf) | – | – |
 | [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Chinese_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Chinese_v2.docx) | – |
-| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](https://equator-network.org/reporting-guidelines/reporting-items-for-updated-clinical-guidelines-checkup/CheckUp_Chinese.pdf) | – | – |
+| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](../reporting-guidelines/checkup/CheckUp_Chinese.pdf) | – | – |
 | [CHEERS](../reporting-guidelines/cheers/) 2022 |  |  | [Web page](http://www.doi.org/10.3760/cma.j.issn.1007-9742.2022.08.110) |
 | [CONSORT for Chinese Herbal Medicine](../reporting-guidelines/consort-chm/) (Traditional Chinese) | – | – | [Web page](https://www.ncbi.nlm.nih.gov/pubmed/28654988) |
 | [CONSORT for Chinese Herbal Medicine](../reporting-guidelines/consort-chm/) (Simplified Chinese) | – | – | [Web page](https://www.ncbi.nlm.nih.gov/pubmed/28654957) |
@@ -58,7 +58,7 @@ Where a guideline has more than one translation file (for example a checklist an
 | [RIGHT](../reporting-guidelines/right-statement/) statement | [PDF](https://www.right-statement.org/country/chinese_hans_checklist.pdf) | – | – |
 | [RIGHT](../reporting-guidelines/right-statement/) statement explanation & elaboration | [PDF](https://www.right-statement.org/country/chinese_hans_ee.pdf) | – | – |
 | [SAGER](../reporting-guidelines/sager-guidelines/) guidelines | [PDF](https://ease.org.uk/wp-content/uploads/2019/10/SAGER%E6%8C%87%E5%8D%97.pdf) | – | – |
-| [STROBE](../reporting-guidelines/strobe/) statement | [PDF](https://www.equator-network.org/wp-content/uploads/2015/10/STROBE-Chinese.pdf) | – | – |
+| [STROBE](../reporting-guidelines/strobe/) statement | [PDF](../reporting-guidelines/strobe/STROBE-Chinese.pdf) | – | – |
 | [TIDieR](../reporting-guidelines/tidier/) statement paper | [PDF](http://www.tidierguide.org/assets/docs/TIDieR%20Chinese%20Translation.pdf) | – | – |
 | [TRIPOD+AI](../reporting-guidelines/tripod/) checklist | – | [Word](https://www.tripod-statement.org/wp-content/uploads/2025/01/TRIPODAI-Checklist-Chinese-Translation.docx) | – |
 | [TRIPOD+AI](../reporting-guidelines/tripod/) abstracts checklist | – | [Word](https://www.tripod-statement.org/wp-content/uploads/2025/01/TRIPODAI-Abstract-Chinese-Translation.docx) | – |
@@ -77,7 +77,7 @@ Where a guideline has more than one translation file (for example a checklist an
 |:---|:--:|:--:|:--:|
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20Dutch.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) | [PDF](https://equator-network.org/reporting-guidelines/care/CARE-checklist-Dutch-2013.pdf) | – | – |
-| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](https://equator-network.org/reporting-guidelines/reporting-items-for-updated-clinical-guidelines-checkup/CheckUp2017_Dutch.pdf) | – | – |
+| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](../reporting-guidelines/checkup/CheckUp2017_Dutch.pdf) | – | – |
 | [CHEERS](../reporting-guidelines/cheers/) 2022 | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/38400836/) |
 
 ## Finnish
@@ -94,7 +94,7 @@ Where a guideline has more than one translation file (for example a checklist an
 | [CARE](../reporting-guidelines/care/) | [PDF](https://equator-network.org/reporting-guidelines/care/CARE-checklist-French-2013.pdf) | – | – |
 | [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_FR_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_FR_v2.docx) | – |
 | [CHEERS](../reporting-guidelines/cheers/) 2022 | – | – | [Web page](https://canjhealthtechnol.ca/index.php/cjht/article/view/754) |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/FR-CRISP-Reporting-Checklist-2024.pdf) | [Word](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/FR-CRISP-Reporting-Checklist-2024.docx) | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/FR-CRISP-Reporting-Checklist-2024.pdf) | [Word](../reporting-guidelines/crisp/FR-CRISP-Reporting-Checklist-2024.docx) | – |
 | [GATHER](../reporting-guidelines/gather/) statement | – | – | [Web page](https://www.who.int/fr/publications/m/item/lignes-directrices-pour-une-pr-sentation-exacte-et-transparente-des-estimations-sanitaires---d-claration---gather) |
 | [GATHER](../reporting-guidelines/gather/) statement checklist | – | [Word](http://gather-statement.org/download/gather-checklist-french-docx/) | [Web page](https://www.who.int/fr/publications/m/item/gather-checklist) |
 | [PRISMA 2020](../reporting-guidelines/prisma/) checklist | – | [Word](https://www.prisma-statement.org/s/PRISMA_2020_checklist_fr-b26g.docx) | – |
@@ -118,7 +118,7 @@ Where a guideline has more than one translation file (for example a checklist an
 |:---|:--:|:--:|:--:|
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20German.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) | [PDF](https://equator-network.org/reporting-guidelines/care/CARE-checklist-German-2013.pdf) | – | – |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP_Checklist_German_Deutsch.pdf) | [Word](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP_Checklist_German_Deutsch.docx) | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/CRISP_Checklist_German_Deutsch.pdf) | [Word](../reporting-guidelines/crisp/CRISP_Checklist_German_Deutsch.docx) | – |
 | [DELPHISTAR](../reporting-guidelines/delphistar/) checklist | [PDF](https://www.ph-gmuend.de/fileadmin/redakteure/ph-gmuend/download/hochschule/fakultaeten/fakultaet_I/institut_gesundheitswissenschaften/Forschungsmethoden_in_der_Gesundheitsfoerderung/delphi/RG_DELPHISTAR_ger__004_.pdf) | [Word](https://www.ph-gmuend.de/fileadmin/redakteure/ph-gmuend/download/hochschule/fakultaeten/fakultaet_I/institut_gesundheitswissenschaften/Forschungsmethoden_in_der_Gesundheitsfoerderung/delphi/RG_DELPHISTAR_ger__004_.docx) | – |
 | [RECORD](../reporting-guidelines/record/) statement | [PDF](http://www.record-statement.org/Files/pubs/2016%20-%20ZEFQ%20-%20RECORD.pdf) | – | – |
 | [RIGHT](../reporting-guidelines/right-statement/) statement | [PDF](https://www.right-statement.org/country/german_checklist.pdf) | – | – |
@@ -135,7 +135,7 @@ Where a guideline has more than one translation file (for example a checklist an
 
 | Reporting guideline | PDF | Word | Web page |
 |:---|:--:|:--:|:--:|
-| [AGREE](../reporting-guidelines/agree/) | – | [Word](https://equator-network.org/reporting-guidelines/the-agree-reporting-checklist-a-tool-to-improve-reporting-of-clinical-practice-guidelines/Italian-AGREE-Reporting-Checklist.doc) | – |
+| [AGREE](../reporting-guidelines/agree/) | – | [Word](../reporting-guidelines/agree/Italian-AGREE-Reporting-Checklist.doc) | – |
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20Italian.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) 2013 | [PDF](http://www.evidence.it/articoli/pdf/e1000147.pdf) | – | – |
 | [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Italian_v2.docx) | – |
@@ -234,7 +234,7 @@ Where a guideline has more than one translation file (for example a checklist an
 |:---|:--:|:--:|:--:|
 | [COREQ](../reporting-guidelines/coreq/) | – | – | [Web page](https://www.scielo.br/j/ape/a/sprbhNSRB86SB7gQsrNnH7n/?lang=en) |
 | [COSMIN](../reporting-guidelines/cosmin/) | [PDF](https://www.cosmin.nl/wp-content/uploads/RG_BRPt.pdf) |  |  |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP_Checklist_Brazilian_Portuguese.pdf) | [Word](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP_Checklist_Brazilian_Portuguese.docx) | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/CRISP_Checklist_Brazilian_Portuguese.pdf) | [Word](../reporting-guidelines/crisp/CRISP_Checklist_Brazilian_Portuguese.docx) | – |
 | [PRISMA-COSMIN](../reporting-guidelines/prisma-cosmin/) checklist | [PDF](https://www.prisma-statement.org/s/PRISMA-COSMIN-checklist_Brasil.pdf) | – | – |
 | [PRISMA-COSMIN](../reporting-guidelines/prisma-cosmin/) explanation & elaboration | [PDF](https://www.prisma-statement.org/s/PRISMA-COSMIN_EE_Brasil.pdf) | – | – |
 | [PRISMA 2020](../reporting-guidelines/prisma/) statement paper | [PDF](https://www.prisma-statement.org/s/PRISMA-2020-statement-BRAZILIAN-PORTUGUESE.pdf) | – | – |
@@ -255,9 +255,9 @@ Where a guideline has more than one translation file (for example a checklist an
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%20guidelines%202.0%20-%20Spanish.pdf) | – | – |
 | [CARE](../reporting-guidelines/care/) | [PDF](https://equator-network.org/reporting-guidelines/care/CARE-checklist-Spanish-2013.pdf) | – | – |
 | [CEDRIC-HIV](../reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Spanish_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Spanish_v2.docx) | – |
-| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](https://equator-network.org/reporting-guidelines/reporting-items-for-updated-clinical-guidelines-checkup/CheckUp2017_Spanish.pdf) | – | – |
+| [CheckUp](../reporting-guidelines/checkup/) checklist | [PDF](../reporting-guidelines/checkup/CheckUp2017_Spanish.pdf) | – | – |
 | [CHEERS](../reporting-guidelines/cheers/) 2022 | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/35031081) |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP-Checklist-Espanol.pdf) | [Word](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP_Checklist_Espanol.docx) | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/CRISP-Checklist-Espanol.pdf) | [Word](../reporting-guidelines/crisp/CRISP_Checklist_Espanol.docx) | – |
 | [CONSORT-AI](../reporting-guidelines/consort-ai/) | – | – | [Web page](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10863743/) |
 | [COREQ](../reporting-guidelines/coreq/) | – | – | [Web page](http://scielo.sld.cu/scielo.php?script=sci_arttext&pid=S0864-03192023000100046&lng=es&nrm=iso) |
 | [DECIDE-AI](../reporting-guidelines/decide-ai/) | [PDF](https://equator-network.org/reporting-guidelines/decide-ai/DECIDE-AI-Spanish.pdf) | – | – |
@@ -282,7 +282,7 @@ Where a guideline has more than one translation file (for example a checklist an
 |:---|:--:|:--:|:--:|
 | [ARRIVE](../reporting-guidelines/arrive/) guideline 2.0 | [PDF](https://arriveguidelines.org/sites/arrive/files/documents/ARRIVE%202.0%20Z-card%20inside%20%28Turkish%29%20-%20Website%20FINAL_0.pdf) | – | – |
 | [CHEERS](../reporting-guidelines/cheers/) 2022 | – | – | [Web page](https://www.turkiyeklinikleri.com/inpress_article/tr-konsolide-saglik-ekonomisi-degerlendirme-raporlama-standartlari-turkce-saglik-hizmetlerinin-ekonomikdegerlendirmesinde-raporlama-standartlarinin-turkiye-uyarlamasi-104015.html) |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP-Checklist-Turkish-final-2024.10.1-1.pdf) | [Word](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP-Checklist-Turkish-final-2024.10.1.docx) | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/CRISP-Checklist-Turkish-final-2024.10.1-1.pdf) | [Word](../reporting-guidelines/crisp/CRISP-Checklist-Turkish-final-2024.10.1.docx) | – |
 | [PRISMA 2020](../reporting-guidelines/prisma/) checklist | [PDF](https://www.prisma-statement.org/s/PRISMA-2020-checklist-Turkish-version.pdf) | – | – |
 | [PRISMA 2020](../reporting-guidelines/prisma/) for abstracts checklist | [PDF](https://www.prisma-statement.org/s/PRISMA-2020-for-Abstract-checklist-Turkish-version.pdf) | – | – |
 | [SAGER](../reporting-guidelines/sager-guidelines/) guidelines | [PDF](https://ease.org.uk/wp-content/uploads/2020/02/EASE-SAGER-guidelines-Turkish.pdf) | – | – |

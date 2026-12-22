@@ -48,11 +48,15 @@ English
 
 **Study design**
 
-- Systematic reviews/Meta-analyses/Reviews
+- Observational studies
 
 **Clinical area**
 
+- No clinical specialty specified
+
 **Applies to the whole report or to individual sections of the report?**
+
+- Whole report
 
 **Reporting guideline website URL**
 

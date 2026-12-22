@@ -1,6 +1,6 @@
 This extension of the SPIRIT reporting guideline will help authors report the environmental impacts of the clinical interventions being tested in randomised controlled trials, considering the progression of climate change. According to developers, If clinical outcomes show no significant differences, the results of environmental outcomes could be crucial in determining which intervention to choose. The environmental considerations of the possible environmental effects of trial interventions must already be included at the protocol stage.
 
-This project is linked to the development of the CONSORT extension for environmental outcomes in clinical trials, also-registered [here](https://www.equator-network.org/library/reporting-guidelines-under-development/reporting-guidelines-under-development-for-clinical-trials/#ENVIRONC).
+This project is linked to the development of the CONSORT extension for environmental outcomes in clinical trials, also-registered [here](../../../reporting-guidelines/under-development/reporting-guideline-for-environmental-outcomes-in-clinical-trials-consort-extension/index.llms.md).
 
 Representatives of the CONSORT-SPIRIT Executive Group, recently involved in CONSORT and SPIRIT update, are involved in the project.
 

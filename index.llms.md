@@ -7,15 +7,13 @@
 community-created recommendations that ensure\
 everyone can understand and use your work.
 
-[Search 700+ reporting guidelines](reporting-guidelines/index.llms.md)
+[Search 700+ reporting guidelines](reporting-guidelines/index.llms.md) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
+
+[› What are reporting guidelines?](#sec-what-are-rgs)
 
 [› View popular reporting guidelines](#general-reporting-guidelines)
 
 [› Reporting guideline translations](about/reporting-guidelines-translations.llms.md)
-
-[› What are reporting guidelines?](#sec-what-are-rgs)
-
-[› About The EQUATOR Network](#about-equator)
 
 [› Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline)
 
@@ -27,7 +25,7 @@ These reporting guidelines apply to general, common types of healthcare research
 
 [TABLE]
 
-[Search 700+ reporting guidelines](./reporting-guidelines)
+[Search 700+ reporting guidelines](./reporting-guidelines) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
 
 Reporting guidelines are widely endorsed by leading medical journals, including:
 
@@ -113,7 +111,7 @@ We have centers in the [UK](about/uk-equator-centre.llms.md) (our head office), 
 
 The UK EQUATOR Centre is the headquarters of the EQUATOR Network.
 
-The UK Centre is run by Professor Gary Collins, Department of Applied Health Sciences, based at Birmingham University, with collaboration from colleagues at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford. The UK EQUATOR Centre maintains this website, a database of reporting guidelines, and works with other organisations to promote transparent reporting and other good research practices. Alongside clinical and meta-research, we specialise in training researchers how to write.
+The UK Centre is run by Professor Gary Collins, Department of Applied Health Sciences, based at University of Birmingham, with collaboration from colleagues at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford. The UK EQUATOR Centre maintains this website, a database of reporting guidelines, and works with other organisations to promote transparent reporting and other good research practices. Alongside clinical and meta-research, we specialise in training researchers how to write.
 
 #### UK EQUATOR Centre Staff
 
@@ -143,4 +141,4 @@ Associate Professor
 
 ### Ready to use a reporting guideline?
 
-[Search reporting guidelines](./reporting-guidelines)
+[Search reporting guidelines](./reporting-guidelines) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
