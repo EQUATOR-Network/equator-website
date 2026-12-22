@@ -130,6 +130,16 @@ td p {
     border-color: var(--green-dark, #004721);
 }
 
+.btn.btn-choose:active {
+    color: var(--green-dark, #004721);
+    background: var(--green-very-light, #e8f7ef);
+    border-color: var(--green-dark, #004721);
+}
+.btn-choose:focus-visible {
+    outline: 3px solid var(--green-dark, #004721);
+    outline-offset: 2px;
+}
+
 .content-block.center .hero-actions p {
     justify-content: center;
 }
