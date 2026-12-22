@@ -9,6 +9,8 @@ Primary research of all designs](#primary)
 [**I am bringing evidence together**\
 Reviews, meta-analyses and clinical practice guidelines](#secondary)
 
+Or [search all reporting guidelines](../reporting-guidelines/index.llms.md).
+
 > **TIP:**
 >
 > For example, a randomised trial with an economic evaluation may need both [CONSORT](../reporting-guidelines/consort/index.llms.md) and [CHEERS](../reporting-guidelines/cheers/index.llms.md). Start with the guideline for your main study design, then add others that cover particular methods or data.
@@ -42,7 +44,9 @@ For other study designs, [search all reporting guidelines](../reporting-guidelin
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](../reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.llms.md) |
 | An observational study | [SAPI](../reporting-guidelines/sapi/index.llms.md) |
 
-## Primary research
+## Reporting my own study
+
+Jump to: [clinical trials](#clinical-trials), [observational studies](#observational-studies), [prediction, diagnosis and prognosis](#prediction-diagnosis-and-prognosis), [qualitative research](#qualitative-research) or [other study types](#other-study-types).
 
 ### Clinical trials
 
@@ -118,14 +122,14 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | An economic evaluation of a health intervention | [CHEERS](../reporting-guidelines/cheers/index.llms.md) |
 | Health estimates for multiple populations, such as global burden of disease | [GATHER](../reporting-guidelines/gather/index.llms.md) |
 
-## Secondary research
+## Bringing evidence together
 
 | If you are reporting… | Use |
 |:---|:---|
 | A systematic review, with or without meta-analysis | [PRISMA](../reporting-guidelines/prisma/index.llms.md) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](../reporting-guidelines/moose/index.llms.md) |
 | A scoping review | [PRISMA-ScR](../reporting-guidelines/prisma-scr/index.llms.md) |
-| A clinical practice guideline | [AGREE](../reporting-guidelines/agree/index.llms.md) |
+| A clinical practice guideline | [AGREE Reporting Checklist](../reporting-guidelines/agree/index.llms.md) or [RIGHT](https://www.equator-network.org/reporting-guidelines/right-statement/) |
 
 > **NOTE:**
 >

@@ -1,7 +1,17 @@
 /* Colour variables come from colours.css, imported by main.css */
+/* Equal-height start boxes. Quarto wraps each link in a <p>, so the column
+   and the paragraph both need to pass their height down to the link. */
+.finder-start {
+    grid-auto-rows: 1fr; /* also keeps boxes equal when stacked on mobile */
+    margin-bottom: 1rem;
+}
+.finder-start > div,
+.finder-start > div > p {
+    display: grid;
+    margin: 0;
+}
 .finder-start a {
     display: block;
-    height: 100%;
     padding: 1.25rem;
     background: var(--blue-light);
     color: var(--blue-dark);
@@ -12,6 +22,8 @@
 .finder-start a:focus-visible {
     background: var(--green-very-light);
     color: var(--green-dark);
+    outline: 2px solid var(--green-dark);
+    outline-offset: 2px;
 }
 .finder-start strong { font-size: 1.2rem; }
 #quarto-document-content h2 {
@@ -24,6 +36,5 @@
 }
 #quarto-document-content table td,
 #quarto-document-content table th {
-    width: 50%;
     padding: 0.6rem 0.75rem;
 }
