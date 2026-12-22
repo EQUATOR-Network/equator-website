@@ -1,5 +1,3 @@
-# The EQUATOR Network register of reporting guidelines under development
-
 The EQUATOR Network provides a space for registering [reporting guidelines that are currently under development](../../reporting-guidelines/under-development/index.llms.md) around the world.
 
 We encourage researchers to register the development of reporting guidelines and extensions here for free and also to keep the register entry up to date by contacting us to update it with the latest progress.

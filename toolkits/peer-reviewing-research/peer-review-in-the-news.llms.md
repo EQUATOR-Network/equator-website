@@ -1,5 +1,3 @@
-# Peer review in the news and literature
-
 ## EQUATOR Network research on peer review
 
 In 2012, Allison Hurst and Doug Altman of the UK EQUATOR Centre investigated how journals talked about reporting guidelines to their peer reviewers. [They found](https://www.ncbi.nlm.nih.gov/pubmed/22558178) that around 35% of journals offered freely accessible online instructions about their peer review process and, of those, about half mentioned reporting guidelines.

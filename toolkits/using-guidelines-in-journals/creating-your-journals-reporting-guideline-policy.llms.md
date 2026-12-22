@@ -1,5 +1,3 @@
-# Creating your journal’s reporting guideline policy
-
 Every journal has a different set of needs and its own submission and administrative workflow. You’ll want to develop a reporting guideline policy that works for your journal. We suggest working through these seven steps to develop a coherent policy, working with your editorial team, authors, and reviewers.
 
 ## 1. What are your journal’s needs?

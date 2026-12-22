@@ -1,12 +1,10 @@
-# Reporting guidelines and journals: fact & fiction
-
-We’ve spoken to editors and publishers about why they haven’t implemented reporting guidelines yet. Here are some common reasons why you might be hesitating about taking up the GoodReports challenge. For each common misgiving, read evidence for the positive impact of using reporting guidelines, the impact of not using them, and the tools we offer you to overcome any barriers you encounter. [This short article](https://www.csescienceeditor.org/article/the-equator-network-supporting-editors-in-publishing-well-reported-health-research/) in *Science Editor* also explains how reporting guidelines can support the work that journal editors do.
+We’ve spoken to editors and publishers about why they haven’t implemented reporting guidelines yet. For each common misgiving, read evidence for the positive impact of using reporting guidelines, the impact of not using them, and the tools we offer you to overcome any barriers you encounter.
 
 ## What are reporting guidelines supposed to accomplish?
 
 Reporting guidelines are here to make all of our lives easier – author, reader, peer reviewer, journal, and systematic reviewer.
 
-A weight of evidence has found that a staggering number of the health research articles published each year are not fit for purpose. They do not include enough information about the study for a reader to properly understand and evaluate it, or for a researcher to replicate it, or for a systematic reviewer to include it in a review.  The work thus cannot be added to the body of clinical evidence used for clinical decision-making and is wasted.
+A weight of evidence has found that a staggering number of the health research articles published each year are not fit for purpose. They do not include enough information about the study for a reader to properly understand and evaluate it, or for a researcher to replicate it, or for a systematic reviewer to include it in a review. The work thus cannot be added to the body of clinical evidence used for clinical decision-making and is wasted.
 
 Our current publishing and academic reward systems is clearly insufficient for treating this problem.
 

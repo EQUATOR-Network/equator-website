@@ -1,5 +1,3 @@
-# Peer review training and resources
-
 In 2015, BioMed Central launched [a blog series](http://blogs.biomedcentral.com/bmcblog/tag/how-to-peer-review/) on peer review for beginners, covering issues such as how to evaluate whether you should take on a particular review, how to approach the review, and how to re-review.
 
 *BMC Medicine* commissioned a series of training articles from research methodology experts to provide [tips for reviewers](https://www.biomedcentral.com/collections/peerreviewtips).

@@ -1,5 +1,3 @@
-# Four possible implementation routes
-
 We offer tools and support for four major routes for implementation that cover the majority of reporting guideline policies. We strongly encourage the use of the require routes wherever possible, as these routes result in much better improvements in reporting.
 
 There is no require route without an enforcement step. Conceptually, there is no difference between simply endorsing and requiring without enforcement. Authors receive mixed messages when journals claim to require reporting guidelines but do nothing to check whether these guidelines are actually followed. To create cultural change, we need to standardise how we talk about reporting guidelines and give authors a consistent message about what they can expect for their use.

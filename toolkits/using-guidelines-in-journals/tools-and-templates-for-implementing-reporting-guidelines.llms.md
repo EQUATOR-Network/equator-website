@@ -1,5 +1,3 @@
-# Tools and templates for implementing reporting guidelines
-
 ## We produce tools and templates for you to easily implement reporting guidelines in your existing journal workflow
 
 If you would like to share your journal’s templates and tools for inclusion in this toolkit, please [contact us](../../about/contact.llms.md). We’d also love to hear whether these tools are useful in your journal!

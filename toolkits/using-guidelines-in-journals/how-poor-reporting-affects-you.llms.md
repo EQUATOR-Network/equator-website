@@ -1,5 +1,3 @@
-# How poor reporting affects you
-
 Poor reporting creates waste on the same appalling scale at every level of health research. As the volume of health-related literature continues to explode:
 
 - Academics keeping up with the literature are wasting their time reading published bad reports – you don’t know it’s bad until you’ve read it

@@ -1,5 +1,3 @@
-# Launch and promote your journal’s reporting guideline policy
-
 Once you’ve designed your reporting guideline policy, you’ll need to let your readers, authors, and reviewers know about it. You could launch your policy using:
 
 - [An editorial](#sec-publish-editorial)

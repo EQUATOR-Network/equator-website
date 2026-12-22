@@ -1,5 +1,3 @@
-# How to develop a reporting guideline
-
 Welcome to our toolkit for developing a reporting guideline!
 
 Using the resources you find here will help you decide whether a new reporting guideline is needed and write a useful and useable guideline.

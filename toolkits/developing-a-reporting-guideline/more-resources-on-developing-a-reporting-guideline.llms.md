@@ -1,5 +1,3 @@
-# More resources on developing a reporting guideline
-
 The EQUATOR team [published guidance on developing a reporting guideline](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1000217) in 2010. It draws on the team’s extensive experience in the development of reporting guidelines and offers practical guidance to scientists considering developing new guidelines or extending and updating existing guidance. The guidance also draws on [the results of a survey of reporting guideline developers](https://www.ncbi.nlm.nih.gov/pubmed/18578566) conducted by the EQUATOR team in 2008 and [an early description of the process of developing a reporting guideline](https://www.ncbi.nlm.nih.gov/pubmed/16464421), published in Spanish in 2005.
 
 The [GREET reporting guideline](https://www.equator-network.org/reporting-guidelines/greet/) development team used the EQUATOR guidance when developing their guideline. Their [protocol published in *BMC Medical Education*](https://bmcmededuc.biomedcentral.com/articles/10.1186/1472-6920-13-9) is a good example of a robust plan for a reporting guideline.

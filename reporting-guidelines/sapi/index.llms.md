@@ -64,7 +64,7 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Statistical analysis plan-whole report
 
 **Reporting guideline website URL**
 

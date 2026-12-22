@@ -1,5 +1,3 @@
-# Writing up and publishing your reporting guideline
-
 ## Write the reporting guideline
 
 We suggest publishing the guideline in a short (~2,000 words) paper detailing the need for a new guideline, the development process, and introducing the reporting guidance statement and/or checklist.

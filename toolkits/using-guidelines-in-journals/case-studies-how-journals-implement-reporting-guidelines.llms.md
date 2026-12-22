@@ -1,5 +1,3 @@
-# Case studies: How journals implement reporting guidelines
-
 Some editors have shared with us their experience of setting up policies and procedures aiming to improve transparency and accuracy of research reporting in their journal. The contributions below describe first hand personal experience and provide valuable practical information for other colleagues contemplating the same activity.
 
 **\*\*\*\*\***

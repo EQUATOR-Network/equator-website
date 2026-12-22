@@ -1,5 +1,3 @@
-# Updating and extending your reporting guideline
-
 ## Measure your guideline’s impact
 
 We recommend assessing the impact of reporting guidelines. An external evaluation of your guideline’s impact is preferable. This could be done by encouraging journals that choose to endorse your guideline to measure its impact on the papers either submitted to or published by that journal.

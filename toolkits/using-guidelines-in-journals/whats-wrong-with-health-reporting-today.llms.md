@@ -1,5 +1,3 @@
-# What’s wrong with health reporting today?
-
 ## “Reporting research is as important a part of a study as its design or analysis”
 
 The Declaration of Helsinki states that researchers, editors and publishers have ethical obligations when the results of research are published. It stresses the completeness and accuracy of the reporting of human research. However, the evidence shows that we are far from this ideal:

@@ -1,5 +1,3 @@
-# Identifying the need for a new reporting guideline
-
 Before developing a new reporting guideline, we suggest you consider four questions:
 
 ## 1. Are research reports in this particular area reported badly?

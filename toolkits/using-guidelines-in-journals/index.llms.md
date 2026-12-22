@@ -1,5 +1,3 @@
-# How to integrate reporting guidelines in your journal’s workflow
-
 Thank you for exploring the world of reporting guidelines and journals. Wherever your journal is in the journey to fight research waste, we’re here to support you with tools and resources. This toolkit will help you:
 
 - Get practical resources to facilitate the incorporation of reporting guidelines into your journal

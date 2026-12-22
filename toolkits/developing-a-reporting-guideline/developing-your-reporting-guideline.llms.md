@@ -1,5 +1,3 @@
-# Developing your reporting guideline
-
 Experienced guideline developers suggest holding a face-to-face or online consensus meeting. Before the meeting, they suggest running pre-meeting activities to generate a list of potential reporting-related items for discussing and prioritising at the meeting. The meeting is also used to plan the writing process and set the publication and dissemination strategy.
 
 ## Pre-meeting: Identify and invite participants

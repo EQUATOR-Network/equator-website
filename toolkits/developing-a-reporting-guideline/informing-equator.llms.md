@@ -1,5 +1,3 @@
-# Let us know when your reporting guideline is published
-
 Once your reporting guideline is published, please tell us. The EQUATOR Network regularly searches the literature for new guidelines, but we can’t catch everything, particularly guidelines published in smaller journals, in languages other than English, or without “reporting guideline” in the title or abstract. Hearing directly from you means your guideline can be added to our database quickly and accurately.
 
 ## Why it’s worth telling us

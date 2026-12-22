@@ -1,5 +1,3 @@
-# Welcome to our toolkit for peer reviewing health research!
-
 ## Using the resources you find here will help you decide whether a research manuscript contains enough detail to judge its quality
 
 - [Learn about using reporting guidelines to help your peer review](#sec-PRandRG)

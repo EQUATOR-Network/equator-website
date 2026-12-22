@@ -4,13 +4,15 @@
 
 **Reporting guideline acronym**
 
+SAPS for clinical trials
+
 **Provided for**
 
 Reporting of statistical analysis plans (SAPs) for clinical trials.
 
 **Relevant URLs** **(full-text if available)**
 
-Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of SAPI.
+Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of the guidance.
 
 **PubMed ID**
 

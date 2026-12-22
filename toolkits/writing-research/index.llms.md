@@ -1,5 +1,3 @@
-# How to write a great research paper using reporting guidelines
-
 ## Using the resources you find here will set you on the right road to writing a great research paper using reporting guidelines
 
 When published, your article will start a new independent life. It will be read and critically appraised, and it may contribute to systematic reviews, inform clinical guidelines, and influence clinical practice.
@@ -39,6 +37,8 @@ Entries in the database contain
 - links translations (where available)
 
 - any other resources (e.g., links to similar reporting guidelines)
+
+You can also use our [guide](../../about/which-reporting-guideline.llms.md) to help your choose a reporting guideline by study stage and design.
 
 ## Why are reporting guidelines so helpful?
 

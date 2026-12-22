@@ -1,5 +1,3 @@
-# Getting ready to develop your guideline
-
 ## Set up your executive group
 
 Developing a robust reporting guideline needs input from a wide range of stakeholders with differing areas of expertise. We suggest establishing a core ‘executive’ group to oversee guideline development and consulting with a much wider group throughout the development process. Ideally your executive group will include people from different organisations and countries, and will represent the stakeholder groups you will later engage with, including, for example:
