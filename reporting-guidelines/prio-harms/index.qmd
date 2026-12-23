@@ -7,8 +7,8 @@ acronym: PRIO-harms
 provided-for: Reporting overviews of systematic reviews (OoSRs) to promote a more
   balanced reporting of benefits and harms.
 rg-doi: ''
-pmid-id: '[29037888](https://www.ncbi.nlm.nih.gov/pubmed/29037888)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29037888
+pmid-id: '[29037888](https://pubmed.ncbi.nlm.nih.gov/29037888/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29037888/
 relevant-urls: ''
 full-bibliographic-reference: 'Bougioukas KI, Liakos A, Tsapas A, Ntzani E, Haidich
   AB. Preferred Reporting Items for Overviews of systematic reviews including harms

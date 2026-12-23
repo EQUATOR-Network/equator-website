@@ -5,8 +5,8 @@ title: 'SCCT guidelines for the interpretation and reporting of coronary CT angi
 acronym: ''
 provided-for: Reporting of cardiac CT angiography (CTA) studies.
 rg-doi: ''
-pmid-id: '[25301040](http://www.ncbi.nlm.nih.gov/pubmed/25301040)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25301040
+pmid-id: '[25301040](https://pubmed.ncbi.nlm.nih.gov/25301040/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25301040/
 relevant-urls: ''
 full-bibliographic-reference: 'Leipsic J, Abbara S, Achenbach S, Cury R, Earls JP,
   Mancini GJ, Nieman K, Pontone G, Raff GL. SCCT guidelines for the interpretation

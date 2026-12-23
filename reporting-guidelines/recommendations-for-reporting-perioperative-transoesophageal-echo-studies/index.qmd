@@ -4,8 +4,8 @@ title: Recommendations for reporting perioperative transoesophageal echo studies
 acronym: ''
 provided-for: Reporting perioperative transoesophageal echo studies
 rg-doi: ''
-pmid-id: '[20530602](http://www.ncbi.nlm.nih.gov/pubmed/20530602)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20530602
+pmid-id: '[20530602](https://pubmed.ncbi.nlm.nih.gov/20530602/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20530602/
 relevant-urls: ''
 full-bibliographic-reference: Feneck R, Kneeshaw J, Fox K, Bettex D, Erb J, Flaschkampf
   F, Guarracino F, Ranucci M, Seeberger M, Sloth E, Tschernich H, Wouters P, Zamorano

@@ -5,8 +5,8 @@ title: 'Reporting Guidelines for Health Care Simulation Research: Extensions to 
 acronym: ''
 provided-for: Reporting simulation-based research (SBR) studies.
 rg-doi: ''
-pmid-id: '[27465839](http://www.ncbi.nlm.nih.gov/pubmed/27465839)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27465839
+pmid-id: '[27465839](https://pubmed.ncbi.nlm.nih.gov/27465839/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27465839/
 relevant-urls: 'The full-text of this reporting guideline is available at: <http://advancesinsimulation.biomedcentral.com/articles/10.1186/s41077-016-0025-y>'
 full-bibliographic-reference: 'Cheng A, Kessler D, Mackinnon R, Chang TP, Nadkarni
   VM, Hunt EA, Duval-Arnould J, Lin Y, Cook DA, Pusic M, Hui J, Moher D, Egger M,

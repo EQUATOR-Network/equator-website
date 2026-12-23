@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting standards to facilitate consistency and transparency when
   developing a new model of the foot and ankle.
 rg-doi: ''
-pmid-id: '[22832021](http://www.ncbi.nlm.nih.gov/pubmed/22832021)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22832021
+pmid-id: '[22832021](https://pubmed.ncbi.nlm.nih.gov/22832021/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22832021/
 relevant-urls: ''
 full-bibliographic-reference: Bishop C, Paul G, Thewlis D. Recommendations for the
   reporting of foot and ankle models. J Biomech. 2012;45(13):2185-2194.

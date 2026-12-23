@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Documenting subjective results for clinical orthopedic studies in veterinary
   medicine
 rg-doi: ''
-pmid-id: '[21133952]( http://www.ncbi.nlm.nih.gov/pubmed/21133952)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21133952
+pmid-id: '[21133952]( https://pubmed.ncbi.nlm.nih.gov/21133952/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21133952/
 relevant-urls: ''
 full-bibliographic-reference: Cook JL, Evans R, Conzemius MG, Lascelles BD, McIlwraith
   CW, Pozzi A, Clegg P, Innes J, Schulz K, Houlton J, Fortier L, Cross AR, Hayashi

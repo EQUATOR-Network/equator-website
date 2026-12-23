@@ -4,8 +4,8 @@ title: Protecting the power of interventions through proper reporting
 acronym: ''
 provided-for: Reporting of interventions in research reports
 rg-doi: ''
-pmid-id: '[21840555](http://www.ncbi.nlm.nih.gov/pubmed/21840555)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21840555
+pmid-id: '[21840555](https://pubmed.ncbi.nlm.nih.gov/21840555/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21840555/
 relevant-urls: ''
 full-bibliographic-reference: Conn VS, Groves PS. Protecting the power of interventions
   through proper reporting. Nurs Outlook. 2011;59(6):318-325.

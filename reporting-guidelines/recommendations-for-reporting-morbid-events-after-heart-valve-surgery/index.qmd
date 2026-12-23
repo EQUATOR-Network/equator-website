@@ -4,8 +4,8 @@ title: Recommendations for reporting morbid events after heart valve surgery
 acronym: ''
 provided-for: Reporting morbid events after heart valve surgery
 rg-doi: ''
-pmid-id: '[15700427](http://www.ncbi.nlm.nih.gov/pubmed/15700427)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15700427
+pmid-id: '[15700427](https://pubmed.ncbi.nlm.nih.gov/15700427/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15700427/
 relevant-urls: ''
 full-bibliographic-reference: Horstkotte D, Lengyel M, Mistiaen WP, Piper C, Voller
   H; Working Group on Infection, Thrombosis, Embolism and Bleeding of the Society

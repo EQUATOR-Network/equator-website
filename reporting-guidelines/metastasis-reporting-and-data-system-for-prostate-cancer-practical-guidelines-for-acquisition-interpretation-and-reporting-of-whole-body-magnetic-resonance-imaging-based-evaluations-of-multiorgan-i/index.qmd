@@ -8,8 +8,8 @@ provided-for: To promote standardisation and diminish variations in the acquisit
   interpretation, and reporting of whole-body MRI scans for use in advanced prostate
   cancer
 rg-doi: ''
-pmid-id: '[27317091](https://www.ncbi.nlm.nih.gov/pubmed/27317091)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27317091
+pmid-id: '[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27317091/
 relevant-urls: ''
 full-bibliographic-reference: 'Padhani AR, Lecouvet FE, Tunariu N, Koh DM, De Keyzer
   F, Collins DJ, Sala E, Schlemmer HP, Petralia G, Vargas HA, Fanti S, Tombal HB,

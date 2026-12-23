@@ -4,8 +4,8 @@ title: 'Capturing momentary, self-report data: a proposal for reporting guidelin
 acronym: ''
 provided-for: Reporting Ecological Momentary Assessment (EMA) studies.
 rg-doi: ''
-pmid-id: '[12173681](http://www.ncbi.nlm.nih.gov/pubmed/12173681)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/12173681
+pmid-id: '[12173681](https://pubmed.ncbi.nlm.nih.gov/12173681/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/12173681/
 relevant-urls: ''
 full-bibliographic-reference: 'Stone AA, Shiffman S. Capturing momentary, self-report
   data: a proposal for reporting guidelines. Ann Behav Med. 2002; 24(3):236-243.'

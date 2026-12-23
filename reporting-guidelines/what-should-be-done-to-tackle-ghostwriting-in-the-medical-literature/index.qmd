@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Acknowledging professional medical writers and their funding source
   in the medical literature
 rg-doi: ''
-pmid-id: '[19192943](http://www.ncbi.nlm.nih.gov/pubmed/19192943)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19192943
+pmid-id: '[19192943](https://pubmed.ncbi.nlm.nih.gov/19192943/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19192943/
 relevant-urls: ''
 full-bibliographic-reference: Gotzsche PC, Kassirer JP, Woolley KL, Wager E, Jacobs
   A, Gertel A, Hamilton C. What should be done to tackle ghostwriting in the medical

@@ -5,8 +5,8 @@ title: Reporting standards for carotid interventions from the Society for Vascul
 acronym: ''
 provided-for: Data and outcomes related to the treatment of carotid artery disease
 rg-doi: ''
-pmid-id: '[21609800](http://www.ncbi.nlm.nih.gov/pubmed/21609800)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21609800
+pmid-id: '[21609800](https://pubmed.ncbi.nlm.nih.gov/21609800/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21609800/
 relevant-urls: ''
 full-bibliographic-reference: Timaran CH, McKinsey JF, Schneider PA, Littooy F. Reporting
   standards for carotid interventions from the Society for Vascular Surgery. J Vasc

@@ -5,8 +5,8 @@ title: Preliminary core set of domains and reporting requirements for longitudin
 acronym: ''
 provided-for: Longitudinal observational studies in rheumatology
 rg-doi: ''
-pmid-id: '[9972992](http://www.ncbi.nlm.nih.gov/pubmed/9972992)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/9972992
+pmid-id: '[9972992](https://pubmed.ncbi.nlm.nih.gov/9972992/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/9972992/
 relevant-urls: ''
 full-bibliographic-reference: Wolfe F, Lassere M, van der HD, Stucki G, Suarez-Almazor
   M, Pincus T, Eberhardt K, Kvien TK, Symmons D, Silman A, van Riel P, Tugwell P,

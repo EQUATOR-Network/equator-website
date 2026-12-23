@@ -6,8 +6,8 @@ title: Can the Brighton Collaboration case definitions be used to improve the qu
 acronym: ''
 provided-for: Definitions for reporting adverse events following immunizations
 rg-doi: ''
-pmid-id: '[20434547](http://www.ncbi.nlm.nih.gov/pubmed/20434547)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20434547
+pmid-id: '[20434547](https://pubmed.ncbi.nlm.nih.gov/20434547/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20434547/
 relevant-urls: ''
 full-bibliographic-reference: Gold MS, Gidudu J, Erlewyn-Lajeunesse M, Law B; Brighton
   Collaboration Working Group on Anaphylaxis. Can the Brighton Collaboration case

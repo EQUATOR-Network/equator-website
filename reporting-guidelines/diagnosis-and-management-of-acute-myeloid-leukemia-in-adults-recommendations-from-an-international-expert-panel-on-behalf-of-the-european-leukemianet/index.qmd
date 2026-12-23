@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting system for correlation of cytogenetic and molecular genetic
   data with clinical data
 rg-doi: ''
-pmid-id: '[19880497](http://www.ncbi.nlm.nih.gov/pubmed/19880497)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19880497
+pmid-id: '[19880497](https://pubmed.ncbi.nlm.nih.gov/19880497/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19880497/
 relevant-urls: ''
 full-bibliographic-reference: 'Döhner H, Estey EH, Amadori S, Appelbaum FR, Büchner
   T, Burnett AK, Dombret H, Fenaux P, Grimwade D, Larson RA, Lo-Coco F, Naoe T, Niederwieser

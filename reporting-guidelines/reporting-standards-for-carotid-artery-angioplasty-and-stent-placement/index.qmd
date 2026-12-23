@@ -4,8 +4,8 @@ title: Reporting standards for carotid artery angioplasty and stent placement
 acronym: ''
 provided-for: Trials involving carotid artery angioplasty and stent placement
 rg-doi: ''
-pmid-id: '[15105523](http://www.ncbi.nlm.nih.gov/pubmed/15105523)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15105523
+pmid-id: '[15105523](https://pubmed.ncbi.nlm.nih.gov/15105523/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15105523/
 relevant-urls: ''
 full-bibliographic-reference: Higashida RT, Meyers PM, Phatouros CC, Connors JJ, III,
   Barr JD, Sacks D; Technology Assessment Committees of the American Society of Interventional;

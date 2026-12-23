@@ -5,8 +5,8 @@ title: 'Improving the quality of Web surveys: the Checklist for Reporting Result
 acronym: CHERRIES
 provided-for: Reporting Web-based surveys
 rg-doi: ''
-pmid-id: '[15471760](http://www.ncbi.nlm.nih.gov/pubmed/15471760)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15471760
+pmid-id: '[15471760](https://pubmed.ncbi.nlm.nih.gov/15471760/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15471760/
 relevant-urls: ''
 full-bibliographic-reference: 'Eysenbach G. Improving the quality of Web surveys:
   the Checklist for Reporting Results of Internet E-Surveys (CHERRIES). J Med Internet

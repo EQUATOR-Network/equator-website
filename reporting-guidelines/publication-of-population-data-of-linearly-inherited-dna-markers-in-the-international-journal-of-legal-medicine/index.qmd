@@ -5,8 +5,8 @@ title: Publication of population data of linearly inherited DNA markers in the I
 acronym: ''
 provided-for: Reporting of population studies on haploid DNA markers
 rg-doi: ''
-pmid-id: '[20652581]( http://www.ncbi.nlm.nih.gov/pubmed/20652581)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20652581
+pmid-id: '[20652581]( https://pubmed.ncbi.nlm.nih.gov/20652581/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20652581/
 relevant-urls: ''
 full-bibliographic-reference: Parson W, Roewer L. Publication of population data of
   linearly inherited DNA markers in the International Journal of Legal Medicine. Int

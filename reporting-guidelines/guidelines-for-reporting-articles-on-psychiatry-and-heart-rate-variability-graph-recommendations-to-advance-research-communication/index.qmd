@@ -5,8 +5,8 @@ title: 'Guidelines for Reporting Articles on Psychiatry and Heart rate variabili
 acronym: GRAPH
 provided-for: Reporting articles on psychiatry and heart rate variability.
 rg-doi: ''
-pmid-id: '[27163204](http://www.ncbi.nlm.nih.gov/pubmed/27163204)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27163204
+pmid-id: '[27163204](https://pubmed.ncbi.nlm.nih.gov/27163204/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27163204/
 relevant-urls: 'This guideline is freely available in full-text at: <https://www.nature.com/articles/tp201673>'
 full-bibliographic-reference: 'Quintana DS, Alvares GA, Heathers JA. Guidelines for
   Reporting Articles on Psychiatry and Heart rate variability (GRAPH): recommendations

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting low-level laser therapy (LLLT)/photomedicine dose and beam
   parameters in clinical and laboratory studies
 rg-doi: ''
-pmid-id: '[22107486](http://www.ncbi.nlm.nih.gov/pubmed/22107486)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22107486
+pmid-id: '[22107486](https://pubmed.ncbi.nlm.nih.gov/22107486/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22107486/
 relevant-urls: ''
 full-bibliographic-reference: Jenkins PA, Carroll JD. How to report low-level laser
   therapy (LLLT)/photomedicine dose and beam parameters in clinical and laboratory

@@ -5,8 +5,8 @@ title: 'Diarrhea: case definition and guidelines for collection, analysis, and p
 acronym: ''
 provided-for: Definition of diarrhea as an adverse event following immunization
 rg-doi: ''
-pmid-id: '[21130754](http://www.ncbi.nlm.nih.gov/pubmed/21130754)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21130754
+pmid-id: '[21130754](https://pubmed.ncbi.nlm.nih.gov/21130754/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21130754/
 relevant-urls: ''
 full-bibliographic-reference: 'Gidudu J, Sack DA, Pina M, Hudson MJ, Kohl KS, Bishop
   P, Chatterjee A, Chiappini E, Compingbutra A, da Costa C, Fernandopulle R, Fischer

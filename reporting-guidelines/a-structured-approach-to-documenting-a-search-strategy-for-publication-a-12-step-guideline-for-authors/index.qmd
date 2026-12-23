@@ -5,8 +5,8 @@ title: 'A structured approach to documenting a search strategy for publication: 
 acronym: ''
 provided-for: Reporting search strategies for literature reviews
 rg-doi: ''
-pmid-id: '[22633885](http://www.ncbi.nlm.nih.gov/pubmed/22633885)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22633885
+pmid-id: '[22633885](https://pubmed.ncbi.nlm.nih.gov/22633885/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22633885/
 relevant-urls: ''
 full-bibliographic-reference: 'Kable AK, Pich J, Maslin-Prothero SE. A structured
   approach to documenting a search strategy for publication: a 12 step guideline for

@@ -6,8 +6,8 @@ acronym: MIBO
 provided-for: Reporting of clinical studies evaluating platelet-rich plasma (PRP)
   and mesenchymal stem cells (MSCs).
 rg-doi: ''
-pmid-id: '[28509821](https://www.ncbi.nlm.nih.gov/pubmed/28509821)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28509821
+pmid-id: '[28509821](https://pubmed.ncbi.nlm.nih.gov/28509821/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28509821/
 relevant-urls: ''
 full-bibliographic-reference: 'Murray IR, Geeslin AG, Goudie EB, Petrigliano FA, LaPrade
   RF. Minimum Information for Studies Evaluating Biologics in Orthopaedics (MIBO):
@@ -23,7 +23,7 @@ website-url: ''
 additional-languages: ''
 additional-information: 'Murray IR, Murray AD, Geeslin AG, Goudie EB, White TO, Petrigliano
   FA, LaPrade RF. Infographic: we need minimum reporting standards for biologics.
-  Br J Sports Med. 2017. PMID: [28831016](https://www.ncbi.nlm.nih.gov/pubmed/28831016)'
+  Br J Sports Med. 2017. PMID: [28831016](https://pubmed.ncbi.nlm.nih.gov/28831016/)'
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

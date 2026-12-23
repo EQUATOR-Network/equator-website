@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting essential elements and pathologic parameters for nonneoplastic
   kidney biopsy reports
 rg-doi: ''
-pmid-id: '[22798541](http://www.ncbi.nlm.nih.gov/pubmed/22798541)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22798541
+pmid-id: '[22798541](https://pubmed.ncbi.nlm.nih.gov/22798541/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22798541/
 relevant-urls: ''
 full-bibliographic-reference: Chang A, Gibson IW, Cohen AH, Weening JJ, Jennette JC,
   Fogo AB; Renal Pathology Society. A position paper on standardizing the nonneoplastic

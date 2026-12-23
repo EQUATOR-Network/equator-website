@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Clinical trials for patients in the state of a rising prostate-specific
   antigen
 rg-doi: ''
-pmid-id: '[14752077](http://www.ncbi.nlm.nih.gov/pubmed/14752077)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14752077
+pmid-id: '[14752077](https://pubmed.ncbi.nlm.nih.gov/14752077/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14752077/
 relevant-urls: ''
 full-bibliographic-reference: 'Scher HI, Eisenberger M, D''Amico AV, Halabi S, Small
   EJ, Morris M, Kattan MW, Roach M, Kantoff P, Pienta KJ, Carducci MA, Agus D, Slovin

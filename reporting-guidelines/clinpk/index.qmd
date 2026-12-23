@@ -4,8 +4,8 @@ title: 'Reporting Guidelines for Clinical Pharmacokinetic Studies: The Clin PK S
 acronym: ClinPK
 provided-for: Reporting clinical pharmacokinetic studies
 rg-doi: ''
-pmid-id: '[25637173](http://www.ncbi.nlm.nih.gov/pubmed/25637173)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25637173
+pmid-id: '[25637173](https://pubmed.ncbi.nlm.nih.gov/25637173/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25637173/
 relevant-urls: ''
 full-bibliographic-reference: 'Kanji S, Hayes M, Ling A, Shamseer L, Chant C, Edwards
   DJ, Edwards S, Ensom MH, Foster DR, Hardy B, Kiser TH, la Porte C, Roberts JA, Shulman

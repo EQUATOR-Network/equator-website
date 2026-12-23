@@ -4,8 +4,8 @@ title: 'Medical abortion reporting of efficacy: the MARE guidelines.'
 acronym: MARE-C & MARE-S
 provided-for: Reporting early medical abortion efficacy studies.
 rg-doi: ''
-pmid-id: '[27129936](http://www.ncbi.nlm.nih.gov/pubmed/27129936)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27129936
+pmid-id: '[27129936](https://pubmed.ncbi.nlm.nih.gov/27129936/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27129936/
 relevant-urls: ''
 full-bibliographic-reference: 'Creinin MD, Chen MJ. Medical abortion reporting of
   efficacy: the MARE guidelines. Contraception. 2016.'

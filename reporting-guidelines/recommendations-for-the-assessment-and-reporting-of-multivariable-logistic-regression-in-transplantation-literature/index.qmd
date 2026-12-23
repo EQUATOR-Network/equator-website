@@ -5,8 +5,8 @@ title: Recommendations for the assessment and reporting of multivariable logisti
 acronym: ''
 provided-for: Multivariable logistic regression in organ transplantation
 rg-doi: ''
-pmid-id: '[20642690](http://www.ncbi.nlm.nih.gov/pubmed/20642690)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20642690
+pmid-id: '[20642690](https://pubmed.ncbi.nlm.nih.gov/20642690/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20642690/
 relevant-urls: ''
 full-bibliographic-reference: Kalil AC, Mattei J, Florescu DF, Sun J, Kalil RS. Recommendations
   for the assessment and reporting of multivariable logistic regression in transplantation

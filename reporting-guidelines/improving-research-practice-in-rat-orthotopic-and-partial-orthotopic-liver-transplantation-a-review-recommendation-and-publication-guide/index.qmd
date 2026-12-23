@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting in vivo experiments in the field of experimental transplantation
   research, with a special focus on rat OLT and P-OLT.
 rg-doi: ''
-pmid-id: '[26228574](http://www.ncbi.nlm.nih.gov/pubmed/26228574)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26228574
+pmid-id: '[26228574](https://pubmed.ncbi.nlm.nih.gov/26228574/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26228574/
 relevant-urls: ''
 full-bibliographic-reference: 'Czigány Z, Iwasaki J, Yagi S, Nagai K, Szijártó A,
   Uemoto S, Tolba RH. Improving Research Practice in Rat Orthotopic and Partial Orthotopic

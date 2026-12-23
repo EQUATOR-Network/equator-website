@@ -5,8 +5,8 @@ title: 'Graphics and statistics for cardiology: designing effective tables for p
 acronym: ''
 provided-for: Reporting data in tables and graphs.
 rg-doi: ''
-pmid-id: '[29030423](https://www.ncbi.nlm.nih.gov/pubmed/29030423)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29030423
+pmid-id: '[29030423](https://pubmed.ncbi.nlm.nih.gov/29030423/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29030423/
 relevant-urls: ''
 full-bibliographic-reference: 'Boers M. Graphics and statistics for cardiology: designing
   effective tables for presentation and publication. Heart. 2017.'

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting case studies of poisoned patients undergoing extracorporeal
   treatments.
 rg-doi: ''
-pmid-id: '[24890576](http://www.ncbi.nlm.nih.gov/pubmed/24890576)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/24890576
+pmid-id: '[24890576](https://pubmed.ncbi.nlm.nih.gov/24890576/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/24890576/
 relevant-urls: ''
 full-bibliographic-reference: 'Lavergne V, Ouellet G, Bouchard J, Galvao T, Kielstein
   JT, Roberts DM, Kanji S, Mowry JB, Calello DP, Hoffman RS, Gosselin S, Nolin TD,

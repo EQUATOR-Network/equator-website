@@ -7,8 +7,8 @@ provided-for: Reporting the key resources used to produce the scientific finding
   reported in the biomedical literature such as antibodies, model organisms, and software
   projects.
 rg-doi: ''
-pmid-id: '[24032093](https://www.ncbi.nlm.nih.gov/pubmed/24032093)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/24032093
+pmid-id: '[24032093](https://pubmed.ncbi.nlm.nih.gov/24032093/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/24032093/
 relevant-urls: |-
   The full-text of this reporting guideline is freely available at: <https://peerj.com/articles/148/>
 
@@ -28,12 +28,12 @@ additional-languages: ''
 additional-information: 'The Resource Identification Portal is available at: <http://scicrunch.com/resources>'
 relevant-editorials: 'Bandrowski AE, Martone ME. RRIDs: A Simple Step toward Improving
   Reproducibility through Rigor and Transparency of Experimental Methods. Neuron.
-  2016;90(3):434-6. PMID: [27151636](https://www.ncbi.nlm.nih.gov/pubmed/27151636)'
+  2016;90(3):434-6. PMID: [27151636](https://pubmed.ncbi.nlm.nih.gov/27151636/)'
 primary-guideline: ''
 other: |-
   Read about this initiative:
 
-  Bandrowski A, Brush M, Grethe JS et al. The Resource Identification Initiative: A cultural shift in publishing [version 2; referees: 2 approved]. F1000Research 2015, 4:134. PMID: [26594330](https://www.ncbi.nlm.nih.gov/pubmed/26594330)
+  Bandrowski A, Brush M, Grethe JS et al. The Resource Identification Initiative: A cultural shift in publishing [version 2; referees: 2 approved]. F1000Research 2015, 4:134. PMID: [26594330](https://pubmed.ncbi.nlm.nih.gov/26594330/)
 other-relevant-research: ''
 sticky: false
 downloads: ''

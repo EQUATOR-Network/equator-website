@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting diagnostic, pretherapeutic and/or peritherapeutic clinical
   absorbed dose assessments
 rg-doi: ''
-pmid-id: '[20799035]( http://www.ncbi.nlm.nih.gov/pubmed/20799035)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20799035
+pmid-id: '[20799035]( https://pubmed.ncbi.nlm.nih.gov/20799035/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20799035/
 relevant-urls: ''
 full-bibliographic-reference: 'Lassmann M, Chiesa C, Flux G, Bardiès M; EANM Dosimetry
   Committee. EANM Dosimetry Committee guidance document: good practice of clinical

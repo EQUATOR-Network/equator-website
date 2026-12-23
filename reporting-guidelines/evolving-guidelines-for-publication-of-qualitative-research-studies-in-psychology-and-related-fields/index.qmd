@@ -5,8 +5,8 @@ title: Evolving guidelines for publication of qualitative research studies in ps
 acronym: ''
 provided-for: Qualitative research in psychology
 rg-doi: ''
-pmid-id: '[10532145](http://www.ncbi.nlm.nih.gov/pubmed/10532145)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10532145
+pmid-id: '[10532145](https://pubmed.ncbi.nlm.nih.gov/10532145/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10532145/
 relevant-urls: ''
 full-bibliographic-reference: Elliott R, Fischer CT, Rennie DL. Evolving guidelines
   for publication of qualitative research studies in psychology and related fields.

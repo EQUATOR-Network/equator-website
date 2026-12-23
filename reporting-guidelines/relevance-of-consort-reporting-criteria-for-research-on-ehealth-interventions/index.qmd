@@ -4,8 +4,8 @@ title: Relevance of CONSORT reporting criteria for research on eHealth intervent
 acronym: ''
 provided-for: Research on eHealth interventions
 rg-doi: ''
-pmid-id: '[20843621](http://www.ncbi.nlm.nih.gov/pubmed/20843621)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20843621
+pmid-id: '[20843621](https://pubmed.ncbi.nlm.nih.gov/20843621/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20843621/
 relevant-urls: ''
 full-bibliographic-reference: Baker TB, Gustafson DH, Shaw B, Hawkins R, Pingree S,
   Roberts L, Strecher V. Relevance of CONSORT reporting criteria for research on eHealth

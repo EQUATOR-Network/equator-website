@@ -5,8 +5,8 @@ title: Standardized reporting guidelines for emergency department syncope risk-s
 acronym: ''
 provided-for: Reporting emergency department syncope risk-stratification research
 rg-doi: ''
-pmid-id: '[22687184](http://www.ncbi.nlm.nih.gov/pubmed/22687184)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22687184
+pmid-id: '[22687184](https://pubmed.ncbi.nlm.nih.gov/22687184/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22687184/
 relevant-urls: ''
 full-bibliographic-reference: Sun BC, Thiruganasambandamoorthy V, Cruz JD; Consortium
   to Standardize ED Syncope Risk Stratification Reporting. Standardized reporting

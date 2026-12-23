@@ -4,8 +4,8 @@ title: Methodological challenges when using actigraphy in research
 acronym: ''
 provided-for: Actigraphy information to include in research reports
 rg-doi: ''
-pmid-id: '[18400460](http://www.ncbi.nlm.nih.gov/pubmed/18400460)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18400460
+pmid-id: '[18400460](https://pubmed.ncbi.nlm.nih.gov/18400460/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18400460/
 relevant-urls: ''
 full-bibliographic-reference: Berger AM, Wielgus KK, Young-McCaughan S, Fischer P,
   Farr L, Lee KA. Methodological challenges when using actigraphy in research. J Pain

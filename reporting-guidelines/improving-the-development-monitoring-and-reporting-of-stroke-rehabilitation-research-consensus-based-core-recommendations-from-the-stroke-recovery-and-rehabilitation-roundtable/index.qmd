@@ -6,8 +6,8 @@ title: 'Improving the Development, Monitoring and Reporting of Stroke Rehabilita
 acronym: ''
 provided-for: Reporting of interventions in stroke rehabilitation research.
 rg-doi: ''
-pmid-id: '[29233072](https://www.ncbi.nlm.nih.gov/pubmed/29233072)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29233072
+pmid-id: '[29233072](https://pubmed.ncbi.nlm.nih.gov/29233072/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29233072/
 relevant-urls: ''
 full-bibliographic-reference: 'Walker MF, Hoffmann TC, Brady MC, Dean CM, Eng JJ,
   Farrin AJ, Felix C, Forster A, Langhorne P, Lynch EA, Radford KA, Sunnerhagen KS,

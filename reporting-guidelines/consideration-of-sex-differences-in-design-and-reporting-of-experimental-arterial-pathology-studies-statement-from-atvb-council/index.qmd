@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting sex as a biological variable in animal models of atherosclerosis,
   thoracic and abdominal aortic aneurysms, and peripheral arterial disease.
 rg-doi: ''
-pmid-id: '[29301789](https://www.ncbi.nlm.nih.gov/pubmed/29301789)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29301789
+pmid-id: '[29301789](https://pubmed.ncbi.nlm.nih.gov/29301789/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29301789/
 relevant-urls: ''
 full-bibliographic-reference: Robinet P, Milewicz DM, Cassis LA, Leeper NJ, Lu HS,
   Smith JD. Consideration of Sex Differences in Design and Reporting of Experimental

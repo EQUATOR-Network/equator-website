@@ -4,8 +4,8 @@ title: 'Meta-analysis of individual participant data: rationale, conduct, and re
 acronym: ''
 provided-for: Meta-analysis of individual participant data
 rg-doi: ''
-pmid-id: '[20139215](http://www.ncbi.nlm.nih.gov/pubmed/20139215)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20139215
+pmid-id: '[20139215](https://pubmed.ncbi.nlm.nih.gov/20139215/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20139215/
 relevant-urls: ''
 full-bibliographic-reference: 'Riley RD, Lambert PC, Abo-Zaid G. Meta-analysis of
   individual participant data: rationale, conduct, and reporting. BMJ. 2010;340:c221.'

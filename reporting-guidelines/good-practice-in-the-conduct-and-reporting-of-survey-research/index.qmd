@@ -4,8 +4,8 @@ title: Good practice in the conduct and reporting of survey research
 acronym: ''
 provided-for: Conduct and reporting of survey research
 rg-doi: ''
-pmid-id: '[12803354](http://www.ncbi.nlm.nih.gov/pubmed/12803354)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/12803354
+pmid-id: '[12803354](https://pubmed.ncbi.nlm.nih.gov/12803354/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/12803354/
 relevant-urls: ''
 full-bibliographic-reference: Kelley K, Clark B, Brown V, Sitzia J. Good practice
   in the conduct and reporting of survey research. Int J Qual Health Care. 2003;15(3):261-266.

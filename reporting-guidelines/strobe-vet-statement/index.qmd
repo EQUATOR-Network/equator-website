@@ -6,8 +6,8 @@ aliases:
 acronym: STROBE-Vet
 provided-for: Reporting of observational studies in veterinary research related to animal health, production, welfare, and food safety.
 rg-doi: '10.1016/j.prevetmed.2016.09.005'
-pmid-id: '[27836042](https://www.ncbi.nlm.nih.gov/pubmed/27836042)'
-pmid-url: 'https://www.ncbi.nlm.nih.gov/pubmed/27836042'
+pmid-id: '[27836042](https://pubmed.ncbi.nlm.nih.gov/27836042/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/27836042/'
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.prevetmed.2016.09.005) of STROBE-VET.
 full-bibliographic-reference: |-
@@ -15,13 +15,13 @@ full-bibliographic-reference: |-
 
   This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.
 
-  Prev Vet Med. 2016;134:188-196. PMID: [27836042](https://www.ncbi.nlm.nih.gov/pubmed/27836042) [full text](https://doi.org/10.1016/j.prevetmed.2016.09.005)
+  Prev Vet Med. 2016;134:188-196. PMID: [27836042](https://pubmed.ncbi.nlm.nih.gov/27836042/) [full text](https://doi.org/10.1016/j.prevetmed.2016.09.005)
 
-  J Vet Intern Med. 2016 Nov;30(6):1887-1895. PMID: [27859753](https://www.ncbi.nlm.nih.gov/pubmed/27859753) [full text](https://doi.org/10.1111/jvim.14574)
+  J Vet Intern Med. 2016 Nov;30(6):1887-1895. PMID: [27859753](https://pubmed.ncbi.nlm.nih.gov/27859753/) [full text](https://doi.org/10.1111/jvim.14574)
 
-  Zoonoses Public Health. 2016 Dec;63(8):651-661. PMID: [27873478](https://www.ncbi.nlm.nih.gov/pubmed/27873478) [full text](https://doi.org/10.1111/zph.12314)
+  Zoonoses Public Health. 2016 Dec;63(8):651-661. PMID: [27873478](https://pubmed.ncbi.nlm.nih.gov/27873478/) [full text](https://doi.org/10.1111/zph.12314)
 
-  J Food Prot. 2016 Dec;79(12):2211-2219. PMID: [28221964](https://www.ncbi.nlm.nih.gov/pubmed/28221964) [full text](https://doi.org/10.4315/0362-028x.jfp-16-016)
+  J Food Prot. 2016 Dec;79(12):2211-2219. PMID: [28221964](https://pubmed.ncbi.nlm.nih.gov/28221964/) [full text](https://doi.org/10.4315/0362-028x.jfp-16-016)
 
 
 # OPTIONAL FIELDS
@@ -31,9 +31,9 @@ explanation-and-elaboration-papers: |-
 
   The explanation and elaboration paper for this guideline was published simultaneously in 2 journals. You can read the explanation and elaboration paper in any of these journals using the links below.
 
-  J Vet Intern Med. 2016 Nov;30(6):1896-1928. PMID: [27859752](https://www.ncbi.nlm.nih.gov/pubmed/27859752)
+  J Vet Intern Med. 2016 Nov;30(6):1896-1928. PMID: [27859752](https://pubmed.ncbi.nlm.nih.gov/27859752/)
 
-  Zoonoses Public Health. 2016 Dec;63(8):662-698. PMID: [27873473](https://www.ncbi.nlm.nih.gov/pubmed/27873473)
+  Zoonoses Public Health. 2016 Dec;63(8):662-698. PMID: [27873473](https://pubmed.ncbi.nlm.nih.gov/27873473/)
 guideline-history: ''
 relevant-more: ''
 website-url: <https://strobevet-statement.org/>

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: The establishment, analysis and presentation of data from biologics
   registers in rheumatology
 rg-doi: ''
-pmid-id: '[20525843]( http://www.ncbi.nlm.nih.gov/pubmed/20525843)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20525843
+pmid-id: '[20525843]( https://pubmed.ncbi.nlm.nih.gov/20525843/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20525843/
 relevant-urls: ''
 full-bibliographic-reference: Dixon WG, Carmona L, Finckh A, Hetland ML, Kvien TK,
   Landewe R, Listing J, Nicola PJ, Tarp U, Zink A, Askling J. EULAR points to consider

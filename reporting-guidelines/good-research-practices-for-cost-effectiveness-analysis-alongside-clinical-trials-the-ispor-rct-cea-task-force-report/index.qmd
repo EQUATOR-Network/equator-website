@@ -5,8 +5,8 @@ title: 'Good research practices for cost-effectiveness analysis alongside clinic
 acronym: ''
 provided-for: Cost-effectiveness analysis alongside clinical trials
 rg-doi: ''
-pmid-id: '[16176491](http://www.ncbi.nlm.nih.gov/pubmed/16176491)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16176491
+pmid-id: '[16176491](https://pubmed.ncbi.nlm.nih.gov/16176491/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16176491/
 relevant-urls: ''
 full-bibliographic-reference: 'Ramsey S, Willke R, Briggs A, Brown R, Buxton M, Chawla
   A, Cook J, Glick H, Liljas B, Petitti D, Reed S. Good research practices for cost-effectiveness

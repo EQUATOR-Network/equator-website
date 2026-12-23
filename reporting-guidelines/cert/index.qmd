@@ -6,8 +6,8 @@ aliases:
 acronym: CERT
 provided-for: Reporting exercise programs in clinical trials
 rg-doi: ''
-pmid-id: '[27149962](https://www.ncbi.nlm.nih.gov/pubmed/27149962)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27149962
+pmid-id: '[27149962](https://pubmed.ncbi.nlm.nih.gov/27149962/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27149962/
 relevant-urls: ''
 full-bibliographic-reference: 'Slade SC, Dionne CE, Underwood M, Buchbinder R, Beck
   B, Bennell K, Brosseau L, Costa L, Cramp F, Cup E, Feehan L, Ferreira M, Forbes
@@ -22,12 +22,12 @@ full-bibliographic-reference: 'Slade SC, Dionne CE, Underwood M, Buchbinder R, B
 rg-language: English
 explanation-and-elaboration-papers: 'Slade SC, Dionne CE, Underwood M, Buchbinder
   R. Consensus on Exercise Reporting Template (CERT): Explanation and Elaboration
-  Statement. Br J Sports Med. 2016. PMID: [27707738](https://www.ncbi.nlm.nih.gov/pubmed/27707738)'
+  Statement. Br J Sports Med. 2016. PMID: [27707738](https://pubmed.ncbi.nlm.nih.gov/27707738/)'
 guideline-history: ''
 relevant-more: |-
   **Specialised**
 
-  [**Therapeutic exercise interventions**](/reporting-guidelines/improving-the-reporting-of-therapeutic-exercise-interventions-in-rehabilitation-research/): Page P, Hoogenboom B, Voight M.Improving the reporting of therapeutic exercise interventions in rehabilitation research. Int J Sports Phys Ther. 2017;12(2):297-304. PMID: [28515984](https://www.ncbi.nlm.nih.gov/pubmed/28515984)
+  [**Therapeutic exercise interventions**](/reporting-guidelines/improving-the-reporting-of-therapeutic-exercise-interventions-in-rehabilitation-research/): Page P, Hoogenboom B, Voight M.Improving the reporting of therapeutic exercise interventions in rehabilitation research. Int J Sports Phys Ther. 2017;12(2):297-304. PMID: [28515984](https://pubmed.ncbi.nlm.nih.gov/28515984/)
 website-url: ''
 additional-languages: The CERT Explanation and Elaboration Statement is also available
   in [Italian (PDF)](Articolo_CERT.pdf).

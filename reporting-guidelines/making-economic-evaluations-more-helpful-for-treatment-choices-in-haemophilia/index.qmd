@@ -4,8 +4,8 @@ title: Making economic evaluations more helpful for treatment choices in haemoph
 acronym: ''
 provided-for: Reporting and conduct of economic evaluations within haemophilia.
 rg-doi: ''
-pmid-id: '[28111847](https://www.ncbi.nlm.nih.gov/pubmed/28111847)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28111847
+pmid-id: '[28111847](https://pubmed.ncbi.nlm.nih.gov/28111847/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28111847/
 relevant-urls: ''
 full-bibliographic-reference: Drummond M, Houwing N, Slothuus U, Giangrande P. Making
   economic evaluations more helpful for treatment choices in haemophilia. Haemophilia.

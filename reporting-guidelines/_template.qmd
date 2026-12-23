@@ -40,7 +40,7 @@
 :::
 
 ::: {.g-col-12 .g-col-md-8 .notranslate data-content="{{< meta pmid-id >}}"}
-[{{< meta pmid-id >}}](http://www.ncbi.nlm.nih.gov/pubmed/{{< meta pmid-id >}})
+[{{< meta pmid-id >}}](https://pubmed.ncbi.nlm.nih.gov/{{< meta pmid-id >}}/)
 :::
 
 <!-- row -->

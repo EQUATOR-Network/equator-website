@@ -6,8 +6,8 @@ aliases:
 acronym: CORDES
 provided-for: Reporting surgical treatment in women with deep endometriosis.
 rg-doi: ''
-pmid-id: '[27094477](http://www.ncbi.nlm.nih.gov/pubmed/27094477)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27094477
+pmid-id: '[27094477](https://pubmed.ncbi.nlm.nih.gov/27094477/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27094477/
 relevant-urls: ''
 full-bibliographic-reference: 'Vanhie A, Meuleman C, Tomassetti C, Timmerman D, D''Hoore
   A, Wolthuis A, Van Cleynenbreugel B, Dancet E, Van den Broeck U, Tsaltas J, Renner

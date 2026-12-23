@@ -4,8 +4,8 @@ title: Recommendations for reporting economic evaluations of haemophilia prophyl
 acronym: ''
 provided-for: Economic evaluations of haemophilia prophylaxis
 rg-doi: ''
-pmid-id: '[18005148](http://www.ncbi.nlm.nih.gov/pubmed/18005148)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18005148
+pmid-id: '[18005148](https://pubmed.ncbi.nlm.nih.gov/18005148/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18005148/
 relevant-urls: ''
 full-bibliographic-reference: 'Nicholson A, Berger K, Bohn R, Carcao M, Fischer K,
   Gringeri A,  Hoots K, Mantovani L, Schramm W, van Hout BA, Willan AR, Feldman BM.

@@ -6,8 +6,8 @@ title: 'Standardization of pathologic evaluation and reporting of postneoadjuvan
 acronym: ''
 provided-for: Reporting of postneoadjuvant systemic therapy breast cancer specimens
 rg-doi: ''
-pmid-id: '[26205180](https://www.ncbi.nlm.nih.gov/pubmed/26205180)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/26205180
+pmid-id: '[26205180](https://pubmed.ncbi.nlm.nih.gov/26205180/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26205180/
 relevant-urls: ''
 full-bibliographic-reference: 'Provenzano E, Bossuyt V, Viale G, Cameron D, Badve
   S, Denkert C, MacGrogan G, Penault-Llorca F, Boughey J, Curigliano G, Dixon JM,

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting of machine learning predictive model specifications and results
   in biomedical research.
 rg-doi: ''
-pmid-id: '[27986644](https://www.ncbi.nlm.nih.gov/pubmed/27986644)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27986644
+pmid-id: '[27986644](https://pubmed.ncbi.nlm.nih.gov/27986644/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27986644/
 relevant-urls: ''
 full-bibliographic-reference: 'Luo W, Phung D, Tran T, Gupta S, Rana S, Karmakar C,
   Shilton A, Yearwood J, Dimitrova N, Ho TB, Venkatesh S, Berk M. Guidelines for Developing

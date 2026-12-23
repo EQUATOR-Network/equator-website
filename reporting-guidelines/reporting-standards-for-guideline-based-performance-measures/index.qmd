@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting standards for guideline-based performance measure development
   and re-evaluation.
 rg-doi: ''
-pmid-id: '[26772173](http://www.ncbi.nlm.nih.gov/pubmed/26772173)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26772173
+pmid-id: '[26772173](https://pubmed.ncbi.nlm.nih.gov/26772173/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26772173/
 relevant-urls: 'The full-text of this reporting guideline is freely available from:
   <http://implementationscience.biomedcentral.com/articles/10.1186/s13012-015-0369-z>'
 full-bibliographic-reference: Nothacker M, Stokes T, Shaw B, Lindsay P, Sipilä R,

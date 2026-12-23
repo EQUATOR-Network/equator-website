@@ -4,8 +4,8 @@ title: 'Core Outcome Set -STAndards for Reporting: The COS-STAR Statement'
 acronym: COS-STAR
 provided-for: Reporting core outcome set studies
 rg-doi: ''
-pmid-id: '[27755541](https://www.ncbi.nlm.nih.gov/pubmed/27755541)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27755541
+pmid-id: '[27755541](https://pubmed.ncbi.nlm.nih.gov/27755541/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27755541/
 relevant-urls: ''
 full-bibliographic-reference: 'Kirkham JJ, Gorst S, Altman DG, Blazeby JM, Clarke
   M, Devane D, Gargon E, Moher D, Schmitt J, Tugwell P, Tunis S, Williamson PR. Core

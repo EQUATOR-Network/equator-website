@@ -4,8 +4,8 @@ title: RAMESES  II reporting standards for realist evaluations
 acronym: RAMESES II
 provided-for: Reporting realist evaluations.
 rg-doi: ''
-pmid-id: '[27342217](http://www.ncbi.nlm.nih.gov/pubmed/27342217)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27342217
+pmid-id: '[27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27342217/
 relevant-urls: 'This reporting guideline is freely available in full-text at: <https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-016-0643-1>'
 full-bibliographic-reference: Wong G, Westhorp G, Manzano A, Greenhalgh J, Jagosh
   J, Greenhalgh T. RAMESES II reporting standards for realist evaluations.  BMC Med.
@@ -22,7 +22,7 @@ additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
-other: 'Read the protocol for development of this guideline: [RAMESES II protocol](http://www.ncbi.nlm.nih.gov/pubmed/26238395)'
+other: 'Read the protocol for development of this guideline: [RAMESES II protocol](https://pubmed.ncbi.nlm.nih.gov/26238395/)'
 other-relevant-research: ''
 sticky: false
 downloads: ''

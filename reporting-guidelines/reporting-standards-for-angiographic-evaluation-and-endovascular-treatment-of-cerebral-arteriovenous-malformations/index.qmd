@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting radiological evaluation and endovascular treatment of cerebral
   arteriovenous malformations
 rg-doi: ''
-pmid-id: '[22131440](http://www.ncbi.nlm.nih.gov/pubmed/22131440)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22131440
+pmid-id: '[22131440](https://pubmed.ncbi.nlm.nih.gov/22131440/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22131440/
 relevant-urls: ''
 full-bibliographic-reference: Jayaraman MV, Meyers PM, Derdeyn CP, Fraser JF, Hirsch
   JA, Hussain MS, Blackham KA, Eskey CJ, Jensen ME, Moran CJ, Prestigiacomo CJ, Rasmussen

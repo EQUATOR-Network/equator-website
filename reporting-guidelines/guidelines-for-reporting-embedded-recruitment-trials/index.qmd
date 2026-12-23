@@ -4,8 +4,8 @@ title: Guidelines for reporting embedded recruitment trials
 acronym: ''
 provided-for: Reporting embedded recruitment trials.
 rg-doi: ''
-pmid-id: '[26767365](http://www.ncbi.nlm.nih.gov/pubmed/26767365)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26767365
+pmid-id: '[26767365](https://pubmed.ncbi.nlm.nih.gov/26767365/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26767365/
 relevant-urls: 'The full-text of this reporting guideline is available from: <http://trialsjournal.biomedcentral.com/articles/10.1186/s13063-015-1126-y>'
 full-bibliographic-reference: Madurasinghe VW; Sandra Eldridge on behalf of MRC START
   Group and Gordon Forbes on behalf of the START Expert Consensus Group. Guidelines

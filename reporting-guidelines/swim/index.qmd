@@ -6,13 +6,13 @@ aliases:
 acronym: SWiM
 provided-for: Reporting synthesis without meta-analysis in systematic reviews of interventions.
 rg-doi: '10.1136/bmj.l6890'
-pmid-id: '[31948937](https://www.ncbi.nlm.nih.gov/pubmed/31948937)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/31948937
+pmid-id: '[31948937](https://pubmed.ncbi.nlm.nih.gov/31948937/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/31948937/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1136/bmj.l6890) of SWiM \
   
   Complete an interactive [SWiM checklist](swim-checklist.qmd), which you can save and upload when submitting your paper to a journal.
-full-bibliographic-reference: 'Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann-Boyce J, Ryan R, Shepperd S, Thomas J, Welch V, Thomson H. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ 2020;368:l6890. PMID: [31948937](https://www.ncbi.nlm.nih.gov/pubmed/31948937) [full text](https://doi.org/10.1136/bmj.l6890)'
+full-bibliographic-reference: 'Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann-Boyce J, Ryan R, Shepperd S, Thomas J, Welch V, Thomson H. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ 2020;368:l6890. PMID: [31948937](https://pubmed.ncbi.nlm.nih.gov/31948937/) [full text](https://doi.org/10.1136/bmj.l6890)'
 
 # OPTIONAL FIELDS
 rg-language: English

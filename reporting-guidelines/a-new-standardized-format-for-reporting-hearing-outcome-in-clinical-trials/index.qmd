@@ -4,8 +4,8 @@ title: A new standardized format for reporting hearing outcome in clinical trial
 acronym: ''
 provided-for: Reporting hearing outcomes in clinical trials
 rg-doi: ''
-pmid-id: '[22931898](http://www.ncbi.nlm.nih.gov/pubmed/22931898)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22931898
+pmid-id: '[22931898](https://pubmed.ncbi.nlm.nih.gov/22931898/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22931898/
 relevant-urls: ''
 full-bibliographic-reference: Gurgel RK, Jackler RK, Dobie RA, Popelka GR. A new standardized
   format for reporting hearing outcome in clinical trials. Otolaryngol Head Neck Surg.

@@ -7,8 +7,8 @@ provided-for: Reporting clinical studies and research on the use of ablation met
   for the treatment of benign bone tumors and metastases involving bone and soft tissues
   beyond the liver and lung
 rg-doi: ''
-pmid-id: '[19864161](http://www.ncbi.nlm.nih.gov/pubmed/19864161)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19864161
+pmid-id: '[19864161](https://pubmed.ncbi.nlm.nih.gov/19864161/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19864161/
 relevant-urls: ''
 full-bibliographic-reference: Callstrom MR, York JD, Gaba RC, Gemmete JJ, Gervais
   DA, Millward SF, Brown DB, Dupuy D, Goldberg SN, Kundu S, Rose SC, Thomas JJ, Cardella

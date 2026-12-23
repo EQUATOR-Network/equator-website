@@ -25,7 +25,7 @@ full-bibliographic-reference: |-
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: ''
-guideline-history: 'Staniszewska S, Brett J, Mockford C, Barber R. The GRIPP checklist: strengthening the quality of patient and public involvement reporting in research. Int J Technol Assess Health Care. 2011 Oct;27(4):391-9. PMID: [22004782](https://www.ncbi.nlm.nih.gov/pubmed/22004782)'
+guideline-history: 'Staniszewska S, Brett J, Mockford C, Barber R. The GRIPP checklist: strengthening the quality of patient and public involvement reporting in research. Int J Technol Assess Health Care. 2011 Oct;27(4):391-9. PMID: [22004782](https://pubmed.ncbi.nlm.nih.gov/22004782/)'
 relevant-more: ''
 website-url: ''
 additional-languages: |-

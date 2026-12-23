@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Common terminology criteria for paediatric reporting of adverse events
   in oncology trials
 rg-doi: ''
-pmid-id: '[27650708](https://www.ncbi.nlm.nih.gov/pubmed/27650708)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27650708
+pmid-id: '[27650708](https://pubmed.ncbi.nlm.nih.gov/27650708/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27650708/
 relevant-urls: ''
 full-bibliographic-reference: 'Reeve BB, McFatrich M, Pinheiro LC, Weaver MS, Sung
   L, Withycombe JS, Baker JN, Mack JW, Waldron MK, Gibson D, Tomlinson D, Freyer DR,

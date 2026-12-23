@@ -5,8 +5,8 @@ title: Conducting and reporting case series and audits–author guidelines for a
 acronym: ''
 provided-for: Case series and audits of acupuncture
 rg-doi: ''
-pmid-id: '[16430126]( http://www.ncbi.nlm.nih.gov/pubmed/16430126)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16430126
+pmid-id: '[16430126]( https://pubmed.ncbi.nlm.nih.gov/16430126/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16430126/
 relevant-urls: ''
 full-bibliographic-reference: White A. Conducting and reporting case series and audits--author
   guidelines for acupuncture in medicine. Acupunct Med. 2005;23(4):181-187.

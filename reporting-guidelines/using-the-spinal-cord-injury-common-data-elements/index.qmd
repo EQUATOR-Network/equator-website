@@ -4,8 +4,8 @@ title: Using the spinal cord injury common data elements
 acronym: ''
 provided-for: Reporting common data elements for spinal cord injury
 rg-doi: ''
-pmid-id: '[22408366](http://www.ncbi.nlm.nih.gov/pubmed/22408366)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22408366
+pmid-id: '[22408366](https://pubmed.ncbi.nlm.nih.gov/22408366/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22408366/
 relevant-urls: ''
 full-bibliographic-reference: Biering-Sørensen F, Charlifue S, Devivo MJ, Grinnon
   ST, Kleitman N, Lu Y, Odenkirchen J. Using the Spinal Cord Injury Common Data Elements.

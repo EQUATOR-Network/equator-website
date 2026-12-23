@@ -6,8 +6,8 @@ aliases:
 acronym: REMARK
 provided-for: Tumour marker prognostic studies
 rg-doi: '10.1038/sj.bjc.6602678'
-pmid-id: '[16106245](http://www.ncbi.nlm.nih.gov/pubmed/16106245)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16106245
+pmid-id: '[16106245](https://pubmed.ncbi.nlm.nih.gov/16106245/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16106245/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1038/sj.bjc.6602678) of REMARK \
   
@@ -18,7 +18,7 @@ full-bibliographic-reference: |-
 
   This guideline was published simultaneously in 7 journals. You can read the guideline in any of these journals using the links below. \
 
-  Br J Cancer. 2005; 93: 387-391 PMID: [16106245](http://www.ncbi.nlm.nih.gov/pubmed/16106245) [full text](https://doi.org/10.1038/sj.bjc.6602678).
+  Br J Cancer. 2005; 93: 387-391 PMID: [16106245](https://pubmed.ncbi.nlm.nih.gov/16106245/) [full text](https://doi.org/10.1038/sj.bjc.6602678).
 
   Breast Cancer Res Treat. 2006; 100: 229-235. PMID: [16932852](https://pubmed.ncbi.nlm.nih.gov/16932852/) [full text](https://doi.org/10.1007/s10549-006-9242-8)
 
@@ -38,13 +38,13 @@ full-bibliographic-reference: |-
   
   This explanation and elaboration was published simultaneously in 2 journals
 
-  BMC Med. 2012;10:51. PMID: [22642691](http://www.ncbi.nlm.nih.gov/pubmed/22642691) [full text](https://doi.org/10.1186/1741-7015-10-51)
+  BMC Med. 2012;10:51. PMID: [22642691](https://pubmed.ncbi.nlm.nih.gov/22642691/) [full text](https://doi.org/10.1186/1741-7015-10-51)
 
   PLoS Med. 9: e1001216. PMID: [22675273](https://pubmed.ncbi.nlm.nih.gov/22675273/) [full-text](https://doi.org/10.1371/journal.pmed.1001216)\
   
     **Abridged explanation and elaboration** \
 
-  Sauerbrei W, Taube SE, McShane LM, Cavenagh MM, Altman DG. Reporting Recommendations for Tumor Marker Prognostic Studies (REMARK): An Abridged Explanation and Elaboration. J Natl Cancer Inst. 2018. PMID: [29873743](https://www.ncbi.nlm.nih.gov/pubmed/29873743) [full text](https://doi.org/10.1093/jnci/djy088) 
+  Sauerbrei W, Taube SE, McShane LM, Cavenagh MM, Altman DG. Reporting Recommendations for Tumor Marker Prognostic Studies (REMARK): An Abridged Explanation and Elaboration. J Natl Cancer Inst. 2018. PMID: [29873743](https://pubmed.ncbi.nlm.nih.gov/29873743/) [full text](https://doi.org/10.1093/jnci/djy088) 
 guideline-history: ''
 
 # OPTIONAL FIELDS

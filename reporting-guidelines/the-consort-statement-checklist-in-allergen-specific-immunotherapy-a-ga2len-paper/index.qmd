@@ -5,8 +5,8 @@ title: 'The CONSORT statement checklist in allergen-specific immunotherapy: a GA
 acronym: ''
 provided-for: Trials in allergen-specific immunotherapy
 rg-doi: ''
-pmid-id: '[19860788](http://www.ncbi.nlm.nih.gov/pubmed/19860788)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19860788
+pmid-id: '[19860788](https://pubmed.ncbi.nlm.nih.gov/19860788/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19860788/
 relevant-urls: ''
 full-bibliographic-reference: 'Bousquet PJ, Brozek J, Bachert C, Bieber T, Bonini
   S, Burney P, et al. The CONSORT statement checklist in allergen-specific immunotherapy:

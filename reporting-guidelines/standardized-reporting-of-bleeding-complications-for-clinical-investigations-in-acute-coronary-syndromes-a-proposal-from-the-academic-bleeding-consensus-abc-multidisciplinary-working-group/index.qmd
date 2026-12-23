@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting of bleeding complications for clinical investigations in acute
   coronary syndromes
 rg-doi: ''
-pmid-id: '[19958852](http://www.ncbi.nlm.nih.gov/pubmed/19958852)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19958852
+pmid-id: '[19958852](https://pubmed.ncbi.nlm.nih.gov/19958852/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19958852/
 relevant-urls: ''
 full-bibliographic-reference: 'Rao SV, Eikelboom J, Steg PG, Lincoff AM, Weintraub
   WS, Bassand JP, Rao AK, Gibson CM, Petersen JL, Mehran R, Manoukian SV, Charnigo

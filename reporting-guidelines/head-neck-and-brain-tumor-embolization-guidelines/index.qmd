@@ -4,8 +4,8 @@ title: Head, neck, and brain tumor embolization guidelines
 acronym: ''
 provided-for: Reporting embolisation treatment of vascular head, neck and brain tumours
 rg-doi: ''
-pmid-id: '[22539531](http://www.ncbi.nlm.nih.gov/pubmed/22539531)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22539531
+pmid-id: '[22539531](https://pubmed.ncbi.nlm.nih.gov/22539531/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22539531/
 relevant-urls: ''
 full-bibliographic-reference: Duffis EJ, Gandhi CD, Prestigiacomo CJ, Abruzzo T, Albuquerque
   F, Bulsara KR, Derdeyn CP, Fraser JF, Hirsch JA, Hussain MS, Do HM, Jayaraman MV,

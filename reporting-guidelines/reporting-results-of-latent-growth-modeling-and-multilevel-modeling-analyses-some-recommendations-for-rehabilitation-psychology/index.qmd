@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting the findings from studies where multilevel modeling (MLM)
   and latent growth modeling (LGM) have been used to analyze the data
 rg-doi: ''
-pmid-id: '[20804271](http://www.ncbi.nlm.nih.gov/pubmed/20804271)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20804271
+pmid-id: '[20804271](https://pubmed.ncbi.nlm.nih.gov/20804271/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20804271/
 relevant-urls: ''
 full-bibliographic-reference: 'Jackson DL. Reporting results of latent growth modeling
   and multilevel modeling analyses: some recommendations for rehabilitation psychology.

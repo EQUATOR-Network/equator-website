@@ -4,8 +4,8 @@ title: 'Revealing the wood and the trees: reporting qualitative research'
 acronym: ''
 provided-for: Presenting qualitative research for publication
 rg-doi: ''
-pmid-id: '[19642963](http://www.ncbi.nlm.nih.gov/pubmed/19642963)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19642963
+pmid-id: '[19642963](https://pubmed.ncbi.nlm.nih.gov/19642963/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19642963/
 relevant-urls: ''
 full-bibliographic-reference: 'Blignault I, Ritchie J. Revealing the wood and the
   trees: reporting qualitative research. Health Promot J Austr. 2009;20(2):140-145.'

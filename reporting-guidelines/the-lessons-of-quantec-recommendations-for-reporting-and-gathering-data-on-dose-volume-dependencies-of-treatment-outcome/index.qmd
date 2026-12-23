@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting and gathering data on dose-volume dependencies of treatment
   outcome
 rg-doi: ''
-pmid-id: '[20171512](http://www.ncbi.nlm.nih.gov/pubmed/20171512)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20171512
+pmid-id: '[20171512](https://pubmed.ncbi.nlm.nih.gov/20171512/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20171512/
 relevant-urls: ''
 full-bibliographic-reference: 'Jackson A, Marks LB, Bentzen SM, Eisbruch A, Yorke
   ED, Ten Haken RK, Constine LS, Deasy JO. The lessons of QUANTEC: recommendations

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting definitions, methodological and statistical issues for phase
   3 clinical trials in chronic myeloid leukemia
 rg-doi: ''
-pmid-id: '[22508936](http://www.ncbi.nlm.nih.gov/pubmed/22508936)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22508936
+pmid-id: '[22508936](https://pubmed.ncbi.nlm.nih.gov/22508936/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22508936/
 relevant-urls: ''
 full-bibliographic-reference: 'Guilhot J, Baccarani M, Clark RE, Cervantes F, Guilhot
   F, Hochhaus A, Kulikov S, Mayer J, Petzer AL, Rosti G, Rousselot P, Saglio G, Saussele

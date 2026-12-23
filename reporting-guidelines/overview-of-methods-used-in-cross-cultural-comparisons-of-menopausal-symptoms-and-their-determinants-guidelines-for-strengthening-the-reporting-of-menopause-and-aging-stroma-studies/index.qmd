@@ -6,8 +6,8 @@ title: 'Overview of methods used in cross-cultural comparisons of menopausal sym
 acronym: STROMA
 provided-for: Menopause and aging studies
 rg-doi: ''
-pmid-id: '[21840143](http://www.ncbi.nlm.nih.gov/pubmed/21840143)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21840143
+pmid-id: '[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21840143/
 relevant-urls: ''
 full-bibliographic-reference: 'Melby MK, Sievert LL, Anderson D, Obermeyer CM. Overview
   of methods used in cross-cultural comparisons of menopausal symptoms and their determinants:

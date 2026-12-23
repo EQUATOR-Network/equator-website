@@ -5,8 +5,8 @@ title: Calibration methods used in cancer simulation models and suggested report
 acronym: ''
 provided-for: Calibration methods used in cancer simulation models
 rg-doi: ''
-pmid-id: '[19663525](http://www.ncbi.nlm.nih.gov/pubmed/19663525)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19663525
+pmid-id: '[19663525](https://pubmed.ncbi.nlm.nih.gov/19663525/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19663525/
 relevant-urls: ''
 full-bibliographic-reference: Stout NK, Knudsen AB, Kong CY, McMahon PM, Gazelle GS.
   Calibration methods used in cancer simulation models and suggested reporting guidelines.

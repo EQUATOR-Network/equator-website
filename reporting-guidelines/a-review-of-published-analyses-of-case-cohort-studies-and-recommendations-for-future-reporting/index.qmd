@@ -4,12 +4,12 @@ title: A review of published analyses of case-cohort studies and recommendations
 acronym: ''
 provided-for: Reporting of case-cohort studies.
 rg-doi: ''
-pmid-id: '[24972092](https://www.ncbi.nlm.nih.gov/pubmed/24972092)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/24972092
+pmid-id: '[24972092](https://pubmed.ncbi.nlm.nih.gov/24972092/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/24972092/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1371/journal.pone.0101176)
 full-bibliographic-reference: |-
-  Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published analyses of case-cohort studies and recommendations for future reporting. PLoS One. 2014;9(6):e101176. PMID: [24972092](https://www.ncbi.nlm.nih.gov/pubmed/24972092) [full text](https://doi.org/10.1371/journal.pone.0101176)
+  Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published analyses of case-cohort studies and recommendations for future reporting. PLoS One. 2014;9(6):e101176. PMID: [24972092](https://pubmed.ncbi.nlm.nih.gov/24972092/) [full text](https://doi.org/10.1371/journal.pone.0101176)
 
 # OPTIONAL FIELDS
 rg-language: English

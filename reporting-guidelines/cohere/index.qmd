@@ -5,8 +5,8 @@ acronym: COHERE
 provided-for: Reporting of observational and interventional One Health studies that
   employ epidemiological methods.
 rg-doi: ''
-pmid-id: '[28825424](https://www.ncbi.nlm.nih.gov/pubmed/28825424)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28825424
+pmid-id: '[28825424](https://pubmed.ncbi.nlm.nih.gov/28825424/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28825424/
 relevant-urls: ''
 full-bibliographic-reference: Davis MF, Rankin SC, Schurer JM, Cole S, Conti L, Rabinowitz
   P; COHERE Expert Review Group. Checklist for One Health Epidemiological Reporting

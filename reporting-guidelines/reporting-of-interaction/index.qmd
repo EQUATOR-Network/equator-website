@@ -4,8 +4,8 @@ title: Reporting of interaction
 acronym: ''
 provided-for: Reporting of interaction effects
 rg-doi: ''
-pmid-id: '[21757954](http://www.ncbi.nlm.nih.gov/pubmed/21757954)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21757954
+pmid-id: '[21757954](https://pubmed.ncbi.nlm.nih.gov/21757954/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21757954/
 relevant-urls: ''
 full-bibliographic-reference: de Jager DJ, de Mutsert R, Jager KJ, Zoccali C, Dekker
   FW. Reporting of interaction. Nephron Clin Pract. 2011;119(2):c158-161.

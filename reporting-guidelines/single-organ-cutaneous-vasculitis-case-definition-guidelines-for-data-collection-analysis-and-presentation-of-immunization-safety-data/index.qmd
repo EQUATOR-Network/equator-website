@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Case definitions and guidelines for data collection, analysis, and presentation
   of single organ cutaneous vasculitis as an adverse event following immunisation.
 rg-doi: ''
-pmid-id: '[28029543](https://www.ncbi.nlm.nih.gov/pubmed/28029543)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28029543
+pmid-id: '[28029543](https://pubmed.ncbi.nlm.nih.gov/28029543/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28029543/
 relevant-urls: ''
 full-bibliographic-reference: 'Zanoni G, Girolomoni G, Bonetto C, Trotta F, Häusermann
   P, Opri R, Bonhoeffer J; Brighton Collaboration Single Organ Cutaneous Vasculitis

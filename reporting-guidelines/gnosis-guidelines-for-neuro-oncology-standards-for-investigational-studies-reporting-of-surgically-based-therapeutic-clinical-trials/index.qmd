@@ -5,8 +5,8 @@ title: 'GNOSIS : Guidelines for Neuro -Oncology : Standards for Investigational 
 acronym: GNOSIS
 provided-for: Surgically-based therapeutic clinical trials
 rg-doi: ''
-pmid-id: '[17146595](http://www.ncbi.nlm.nih.gov/pubmed/17146595)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17146595
+pmid-id: '[17146595](https://pubmed.ncbi.nlm.nih.gov/17146595/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/17146595/
 relevant-urls: ''
 full-bibliographic-reference: 'Chang S, Vogelbaum M, Lang FF, Haines S, Kunwar S,
   Chiocca EA, Olivi A, Quinones-Hinojosa A, Parsa A, Warnick R; American Association

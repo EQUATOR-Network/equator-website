@@ -4,8 +4,8 @@ title: A new manner of reporting pressure results after glaucoma surgery
 acronym: ''
 provided-for: Reporting pressure results after glaucoma surgery.
 rg-doi: ''
-pmid-id: '[22259232](http://www.ncbi.nlm.nih.gov/pubmed/22259232)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22259232
+pmid-id: '[22259232](https://pubmed.ncbi.nlm.nih.gov/22259232/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22259232/
 relevant-urls: ''
 full-bibliographic-reference: Bordeianu CD, Ticu CE. A new manner of reporting pressure
   results after glaucoma surgery. Clin Ophthalmol. 2012;6:23-31.

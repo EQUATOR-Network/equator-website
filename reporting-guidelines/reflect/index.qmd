@@ -15,13 +15,13 @@ full-bibliographic-reference: |-
 
   This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.
 
-  Zoonoses Public Health. 2010;57(2):95-104. PMID: [20070653](http://www.ncbi.nlm.nih.gov/pubmed/20070653)
+  Zoonoses Public Health. 2010;57(2):95-104. PMID: [20070653](https://pubmed.ncbi.nlm.nih.gov/20070653/)
 
-  J Food Prot. 2010;73(1):132-139. PMID: [20051216](http://www.ncbi.nlm.nih.gov/pubmed/20051216)
+  J Food Prot. 2010;73(1):132-139. PMID: [20051216](https://pubmed.ncbi.nlm.nih.gov/20051216/)
 
-  J Vet Intern Med. 2010;24(1):57-64. PMID: [20002546](http://www.ncbi.nlm.nih.gov/pubmed/20002546)
+  J Vet Intern Med. 2010;24(1):57-64. PMID: [20002546](https://pubmed.ncbi.nlm.nih.gov/20002546/)
 
-  Prev Vet Med. 2010;93(1):11-18. PMID: [19926151](http://www.ncbi.nlm.nih.gov/pubmed/19926151)
+  Prev Vet Med. 2010;93(1):11-18. PMID: [19926151](https://pubmed.ncbi.nlm.nih.gov/19926151/)
 
 
 # OPTIONAL FIELDS
@@ -29,9 +29,9 @@ rg-language: English
 explanation-and-elaboration-papers: |-
   Sargeant JM, O'Connor AM, Gardner IA, Dickson JS, Torrence ME; Consensus Meeting Participants. The REFLECT statement: reporting guidelines for randomized controlled trials in livestock and food safety: explanation and elaboration. Zoonoses Public Health. 2010;57(2):105-136. PMID: [20070652
 
-  ](http://www.ncbi.nlm.nih.gov/pubmed/20070652)
+  ](https://pubmed.ncbi.nlm.nih.gov/20070652/)
 
-  Sargeant JM, O'Connor AM, Gardner IA, Dickson JS, Torrence ME, Dohoo IR, Lefebvre SL, Morley PS, Ramirez A, Snedeker K. The REFLECT statement: reporting guidelines for randomized controlled trials in livestock and food safety: explanation and elaboration. J Food Prot. 2010;73(3):579-603. PMID: [20202349](http://www.ncbi.nlm.nih.gov/pubmed/20202349)
+  Sargeant JM, O'Connor AM, Gardner IA, Dickson JS, Torrence ME, Dohoo IR, Lefebvre SL, Morley PS, Ramirez A, Snedeker K. The REFLECT statement: reporting guidelines for randomized controlled trials in livestock and food safety: explanation and elaboration. J Food Prot. 2010;73(3):579-603. PMID: [20202349](https://pubmed.ncbi.nlm.nih.gov/20202349/)
 guideline-history: ''
 relevant-more: ''
 website-url: ''

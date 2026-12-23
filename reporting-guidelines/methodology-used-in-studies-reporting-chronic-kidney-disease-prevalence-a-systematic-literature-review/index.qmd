@@ -5,8 +5,8 @@ title: 'Methodology used in studies reporting chronic kidney disease prevalence:
 acronym: ''
 provided-for: Reporting of chronic kidney disease prevalence studies.
 rg-doi: ''
-pmid-id: '[26209739](http://www.ncbi.nlm.nih.gov/pubmed/26209739)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26209739
+pmid-id: '[26209739](https://pubmed.ncbi.nlm.nih.gov/26209739/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26209739/
 relevant-urls: ''
 full-bibliographic-reference: 'Brück K, Jager KJ, Dounousi E, Kainz A, Nitsch D, Ärnlöv
   J, Rothenbacher D, Browne G, Capuano V, Ferraro PM, Ferrieres J, Gambaro G, Guessous

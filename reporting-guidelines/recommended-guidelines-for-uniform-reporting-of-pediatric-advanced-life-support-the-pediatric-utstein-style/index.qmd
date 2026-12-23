@@ -5,8 +5,8 @@ title: 'Recommended guidelines for uniform reporting of pediatric advanced life 
 acronym: ''
 provided-for: Paediatric advanced life support
 rg-doi: ''
-pmid-id: '[7574133](http://www.ncbi.nlm.nih.gov/pubmed/7574133)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/7574133
+pmid-id: '[7574133](https://pubmed.ncbi.nlm.nih.gov/7574133/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/7574133/
 relevant-urls: ''
 full-bibliographic-reference: 'Zaritsky A, Nadkarni V, Hazinski MF, Foltin G, Quan
   L, Wright J, Fiser D, Zideman D, O''Malley P, Chameides L. Recommended guidelines

@@ -5,8 +5,8 @@ title: Recommendations for uniform reporting of data following major trauma–th
 acronym: ''
 provided-for: Reporting of data following trauma
 rg-doi: ''
-pmid-id: '[10617327](http://www.ncbi.nlm.nih.gov/pubmed/10617327)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10617327
+pmid-id: '[10617327](https://pubmed.ncbi.nlm.nih.gov/10617327/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10617327/
 relevant-urls: ''
 full-bibliographic-reference: Dick WF, Baskett PJ. Recommendations for uniform reporting
   of data following major trauma--the Utstein style. A report of a working party of

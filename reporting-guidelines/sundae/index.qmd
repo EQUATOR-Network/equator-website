@@ -6,12 +6,12 @@ aliases:
 acronym: SUNDAE
 provided-for: Reporting of patient decision aid evaluation studies.
 rg-doi: '10.1136/bmjqs-2017-006986'
-pmid-id: '[29269567](https://www.ncbi.nlm.nih.gov/pubmed/29269567)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29269567
+pmid-id: '[29269567](https://pubmed.ncbi.nlm.nih.gov/29269567/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29269567/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1136/bmjqs-2017-006986) of SUNDAE.
 full-bibliographic-reference: |-
-  Sepucha KR, Abhyankar P, Hoffman AS, Bekker HL, LeBlanc A, Levin CA, Ropka M, Shaffer VA, Sheridan SL, Stacey D, Stalmeier P, Vo H, Wills CE, Thomson R. Standards for UNiversal reporting of patient Decision Aid Evaluation studies: the development of SUNDAE Checklist. BMJ Qual Saf. 2018; 27: 380-388. PMID: [29269567](https://www.ncbi.nlm.nih.gov/pubmed/29269567) [full text](https://doi.org/10.1136/bmjqs-2017-006986)
+  Sepucha KR, Abhyankar P, Hoffman AS, Bekker HL, LeBlanc A, Levin CA, Ropka M, Shaffer VA, Sheridan SL, Stacey D, Stalmeier P, Vo H, Wills CE, Thomson R. Standards for UNiversal reporting of patient Decision Aid Evaluation studies: the development of SUNDAE Checklist. BMJ Qual Saf. 2018; 27: 380-388. PMID: [29269567](https://pubmed.ncbi.nlm.nih.gov/29269567/) [full text](https://doi.org/10.1136/bmjqs-2017-006986)
 
 
 # OPTIONAL FIELDS
@@ -19,7 +19,7 @@ rg-language: English
 explanation-and-elaboration-papers: |-
   Hoffman AS, Sepucha KR, Abhyankar P, Sheridan S, Bekker H, LeBlanc A, Levin C, Ropka M, Shaffer V, Stacey D, Stalmeier P, Vo H, Wills C, Thomson R. Explanation and elaboration of the Standards for UNiversal reporting of patient Decision Aid Evaluations (SUNDAE) guidelines: examples of reporting SUNDAE items from patient decision aid evaluation literature. BMJ Qual Saf. 2018. PMID: [29467235
 
-  ](https://www.ncbi.nlm.nih.gov/pubmed/29467235)Access the full-text at: <http://qualitysafety.bmj.com/content/early/2018/02/21/bmjqs-2017-006985.long>
+  ](https://pubmed.ncbi.nlm.nih.gov/29467235/)Access the full-text at: <http://qualitysafety.bmj.com/content/early/2018/02/21/bmjqs-2017-006985.long>
 guideline-history: ''
 relevant-more: ''
 website-url: ''

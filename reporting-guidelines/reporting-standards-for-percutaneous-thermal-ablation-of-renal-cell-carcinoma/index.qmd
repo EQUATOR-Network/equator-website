@@ -4,8 +4,8 @@ title: Reporting standards for percutaneous thermal ablation of renal cell carci
 acronym: ''
 provided-for: Percutaneous thermal ablation of primary renal cell carcinoma
 rg-doi: ''
-pmid-id: '[19560028](http://www.ncbi.nlm.nih.gov/pubmed/19560028)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19560028
+pmid-id: '[19560028](https://pubmed.ncbi.nlm.nih.gov/19560028/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19560028/
 relevant-urls: ''
 full-bibliographic-reference: Clark TW, Millward SF, Gervais DA, Goldberg SN, Grassi
   CJ, Kinney TB, Phillips DA, Sacks D, Cardella JF; Technology Assessment Committee
@@ -19,7 +19,7 @@ explanation-and-elaboration-papers: ''
 guideline-history: 'Clark TW, Millward SF, Gervais DA, Goldberg SN, Grassi CJ, Kinney
   TB, Phillips DA, Sacks D, Cardella JF. Reporting standards for percutaneous thermal
   ablation of renal cell carcinoma. J Vasc Interv Radiol. 2006;17(10):1563-1570. PMID:
-  [17056998](http://www.ncbi.nlm.nih.gov/pubmed/17056998)'
+  [17056998](https://pubmed.ncbi.nlm.nih.gov/17056998/)'
 relevant-more: ''
 website-url: ''
 additional-languages: ''

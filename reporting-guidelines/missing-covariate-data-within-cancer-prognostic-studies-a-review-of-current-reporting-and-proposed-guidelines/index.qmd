@@ -5,8 +5,8 @@ title: 'Missing covariate data within cancer prognostic studies: a review of cur
 acronym: ''
 provided-for: Presenting prognostic studies with missing covariate data
 rg-doi: ''
-pmid-id: '[15188004](http://www.ncbi.nlm.nih.gov/pubmed/15188004)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15188004
+pmid-id: '[15188004](https://pubmed.ncbi.nlm.nih.gov/15188004/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15188004/
 relevant-urls: ''
 full-bibliographic-reference: 'Burton A, Altman DG. Missing covariate data within
   cancer prognostic studies: a review of current reporting and proposed guidelines.

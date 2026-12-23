@@ -5,8 +5,8 @@ title: 'Guidance for reporting intervention development studies in health resear
 acronym: GUIDED
 provided-for: Reporting of intervention development studies.
 rg-doi: ''
-pmid-id: '[32273313](https://www.ncbi.nlm.nih.gov/pubmed/32273313)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/32273313
+pmid-id: '[32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32273313/
 relevant-urls: 'The full-text of this reporting guideline is freely available at:
   <https://bmjopen.bmj.com/content/10/4/e033516>'
 full-bibliographic-reference: 'Duncan E, O''Cathain A, Rousseau N, Croot L, Sworn

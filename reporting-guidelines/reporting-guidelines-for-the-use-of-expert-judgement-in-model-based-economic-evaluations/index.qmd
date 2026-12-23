@@ -7,8 +7,8 @@ provided-for: 'Reporting two types of study design to use expert judgement in mo
   EE: (i) an expert elicitation study requiring 16 reporting criteria; and (ii) a
   Delphi study to collate expert opinion requiring 11 reporting criteria.'
 rg-doi: ''
-pmid-id: '[27364887](https://www.ncbi.nlm.nih.gov/pubmed/27364887)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27364887
+pmid-id: '[27364887](https://pubmed.ncbi.nlm.nih.gov/27364887/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27364887/
 relevant-urls: ''
 full-bibliographic-reference: Iglesias CP, Thompson A, Rogowski WH, Payne K. Reporting
   Guidelines for the Use of Expert Judgement in Model-Based Economic Evaluations.

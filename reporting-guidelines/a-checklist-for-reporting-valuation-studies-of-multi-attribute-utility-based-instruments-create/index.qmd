@@ -5,8 +5,8 @@ title: A Checklist for Reporting Valuation Studies of Multi -Attribute Utility -
 acronym: CREATE
 provided-for: Reporting valuation studies of multi-attribute utility instruments (MAUIs).
 rg-doi: ''
-pmid-id: '[26026667](https://www.ncbi.nlm.nih.gov/pubmed/26026667)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/26026667
+pmid-id: '[26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26026667/
 relevant-urls: ''
 full-bibliographic-reference: Xie F, Pickard AS, Krabbe PF, Revicki D, Viney R, Devlin
   N, Feeny D. A Checklist for Reporting Valuation Studies of Multi-Attribute Utility-Based

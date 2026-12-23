@@ -23,7 +23,7 @@ additional-languages: ''
 additional-information: 'Albrecht L, Archibald M, Arseneau D, Scott SD. Development
   of a checklist to assess the quality of reporting of knowledge translation interventions
   using the Workgroup for Intervention Development and Evaluation Research (WIDER)
-  recommendations. Implement Sci. 2013;8:52. PMID: [23680355](http://www.ncbi.nlm.nih.gov/pubmed/23680355)'
+  recommendations. Implement Sci. 2013;8:52. PMID: [23680355](https://pubmed.ncbi.nlm.nih.gov/23680355/)'
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

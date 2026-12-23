@@ -5,8 +5,8 @@ title: Evaluating the quality of reporting occupational therapy randomized contr
 acronym: ''
 provided-for: Occupational therapy randomised controlled trials
 rg-doi: ''
-pmid-id: '[16596926](http://www.ncbi.nlm.nih.gov/pubmed/16596926)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16596926
+pmid-id: '[16596926](https://pubmed.ncbi.nlm.nih.gov/16596926/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16596926/
 relevant-urls: ''
 full-bibliographic-reference: Moberg-Mogren E, Nelson D. Evaluating the quality of
   reporting occupational therapy randomized controlled trials by expanding the CONSORT

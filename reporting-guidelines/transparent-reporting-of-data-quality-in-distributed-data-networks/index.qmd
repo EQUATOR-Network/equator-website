@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting of data quality measures for studies that use observational
   clinical and administrative data.
 rg-doi: ''
-pmid-id: '[25992385](http://www.ncbi.nlm.nih.gov/pubmed/25992385)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25992385
+pmid-id: '[25992385](https://pubmed.ncbi.nlm.nih.gov/25992385/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25992385/
 relevant-urls: ''
 full-bibliographic-reference: Kahn MG, Brown JS, Chun AT, Davidson BN, Meeker D, Ryan
   PB, Schilling LM, Weiskopf NG, Williams AE, Zozus MN. Transparent reporting of data

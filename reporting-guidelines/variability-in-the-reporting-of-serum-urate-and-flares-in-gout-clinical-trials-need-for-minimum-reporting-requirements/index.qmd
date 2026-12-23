@@ -5,8 +5,8 @@ title: 'Variability in the Reporting of Serum Urate and Flares in Gout Clinical 
 acronym: ''
 provided-for: Reporting of serum urate and gout flares in gout clinical trials.
 rg-doi: ''
-pmid-id: '[29247147](https://www.ncbi.nlm.nih.gov/pubmed/29247147)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29247147
+pmid-id: '[29247147](https://pubmed.ncbi.nlm.nih.gov/29247147/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29247147/
 relevant-urls: ''
 full-bibliographic-reference: 'Stamp LK, Morillon MB, Taylor WJ, Dalbeth N, Singh
   JA, Lassere M, Christensen R. Variability in the Reporting of Serum Urate and Flares

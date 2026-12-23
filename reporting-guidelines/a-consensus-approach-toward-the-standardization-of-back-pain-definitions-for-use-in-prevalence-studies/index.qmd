@@ -6,8 +6,8 @@ acronym: DOLBaPP
 provided-for: Standardising definitions of low back pain for epidemiological prevalence
   studies
 rg-doi: ''
-pmid-id: '[18165754](http://www.ncbi.nlm.nih.gov/pubmed/18165754)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18165754
+pmid-id: '[18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18165754/
 relevant-urls: The full-text of the definitions of low back pain prevalence is available
   from the [DOLBaPP website](https://www.backpaindefs.org/index.html).
 full-bibliographic-reference: Dionne CE, Dunn KM, Croft PR, Nachemson AL, Buchbinder

@@ -4,8 +4,8 @@ title: A guide for the design and conduct of self-administered surveys of clinic
 acronym: ''
 provided-for: The design and conduct of self-administered surveys of clinicians
 rg-doi: ''
-pmid-id: '[18663204](http://www.ncbi.nlm.nih.gov/pubmed/18663204)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18663204
+pmid-id: '[18663204](https://pubmed.ncbi.nlm.nih.gov/18663204/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18663204/
 relevant-urls: ''
 full-bibliographic-reference: Burns KE, Duffett M, Kho ME, Meade MO, Adhikari NK,
   Sinuff T, Cook DJ; ACCADEMY Group. A guide for the design and conduct of self-administered

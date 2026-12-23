@@ -4,8 +4,8 @@ title: Statistics in medicine–reporting of subgroup analyses in clinical trial
 acronym: ''
 provided-for: Subgroup analyses in clinical trials
 rg-doi: ''
-pmid-id: '[18032770](http://www.ncbi.nlm.nih.gov/pubmed/18032770)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18032770
+pmid-id: '[18032770](https://pubmed.ncbi.nlm.nih.gov/18032770/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18032770/
 relevant-urls: ''
 full-bibliographic-reference: Wang R, Lagakos SW, Ware JH, Hunter DJ, Drazen JM. Statistics
   in medicine--reporting of subgroup analyses in clinical trials. N Engl J Med. 2007;357(21):2189-2194.

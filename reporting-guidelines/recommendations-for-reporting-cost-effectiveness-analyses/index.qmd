@@ -5,8 +5,8 @@ title: 'Recommendations for Conduct, Methodological Practices, and Reporting of 
 acronym: ''
 provided-for: Reporting of cost-effectiveness analyses.
 rg-doi: ''
-pmid-id: '[27623463](https://www.ncbi.nlm.nih.gov/pubmed/27623463)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27623463
+pmid-id: '[27623463](https://pubmed.ncbi.nlm.nih.gov/27623463/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27623463/
 relevant-urls: ''
 full-bibliographic-reference: 'Sanders GD, Neumann PJ, Basu A, Brock DW, Feeny D,
   Krahn M, Kuntz KM, Meltzer DO, Owens DK, Prosser LA, Salomon JA, Sculpher MJ, Trikalinos
@@ -20,7 +20,7 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: 'Siegel JE, Weinstein MC, Russell LB, Gold MR. Recommendations
   for reporting cost-effectiveness analyses. Panel on Cost-Effectiveness in Health
-  and Medicine. JAMA. 1996;276(16):1339-1341. PMID: [8861994](http://www.ncbi.nlm.nih.gov/pubmed/8861994)'
+  and Medicine. JAMA. 1996;276(16):1339-1341. PMID: [8861994](https://pubmed.ncbi.nlm.nih.gov/8861994/)'
 relevant-more: ''
 website-url: ''
 additional-languages: ''

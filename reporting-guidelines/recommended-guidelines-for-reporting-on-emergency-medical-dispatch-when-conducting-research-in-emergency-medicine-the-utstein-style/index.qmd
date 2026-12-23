@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting results from studies in emergency medicine and prehospital
   care
 rg-doi: ''
-pmid-id: '[18805620](http://www.ncbi.nlm.nih.gov/pubmed/18805620)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18805620
+pmid-id: '[18805620](https://pubmed.ncbi.nlm.nih.gov/18805620/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18805620/
 relevant-urls: ''
 full-bibliographic-reference: 'Castren M, Karlsten R, Lippert F, Christensen EF, Bovim
   E, Kvam AM, Robertson-Steel I, Overton J, Kraft T, Engerstrom L, Garcia-Castrill

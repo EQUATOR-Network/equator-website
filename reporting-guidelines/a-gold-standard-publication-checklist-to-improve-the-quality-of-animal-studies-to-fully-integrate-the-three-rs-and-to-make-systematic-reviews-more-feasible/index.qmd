@@ -5,8 +5,8 @@ title: A gold standard publication checklist to improve the quality of animal st
 acronym: GSPC
 provided-for: Reporting studies that have included animal experimentation
 rg-doi: ''
-pmid-id: '[20507187](http://www.ncbi.nlm.nih.gov/pubmed/20507187)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20507187
+pmid-id: '[20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20507187/
 relevant-urls: ''
 full-bibliographic-reference: Hooijmans CR, Leenaars M, Ritskes-Hoitinga M. A gold
   standard publication checklist to improve the quality of animal studies, to fully

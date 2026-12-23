@@ -4,8 +4,8 @@ title: 'Documenting Clinical and Laboratory Images in Publications: The CLIP Pri
 acronym: CLIP Principles
 provided-for: Clinical and laboratory images in publications
 rg-doi: ''
-pmid-id: '[22670027](http://www.ncbi.nlm.nih.gov/pubmed/22670027)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22670027
+pmid-id: '[22670027](https://pubmed.ncbi.nlm.nih.gov/22670027/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22670027/
 relevant-urls: ''
 full-bibliographic-reference: 'Lang TA, Talerico C, Siontis GCM. Documenting Clinical
   and Laboratory Images in Publications: The CLIP Principles. Chest. 2012;141(6):1626-1632.'

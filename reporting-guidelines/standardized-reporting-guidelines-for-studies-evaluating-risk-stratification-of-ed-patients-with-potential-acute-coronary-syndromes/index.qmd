@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Studies involving emergency department (ED) patients with potential
   acute coronary syndromes (ACS)
 rg-doi: ''
-pmid-id: '[15576525](http://www.ncbi.nlm.nih.gov/pubmed/15576525)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15576525
+pmid-id: '[15576525](https://pubmed.ncbi.nlm.nih.gov/15576525/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15576525/
 relevant-urls: ''
 full-bibliographic-reference: Hollander JE, Blomkalns AL, Brogan GX, Diercks DB, Field
   JM, Garvey JL, Gibler WB, Henry TD, Hoekstra JW, Holroyd BR, Hong Y, Kirk JD, O'Neil

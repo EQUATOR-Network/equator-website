@@ -5,8 +5,8 @@ title: 'RECORDS : Improved reporting of Monte Carlo Radiation transport studies:
 acronym: RECORDS
 provided-for: Reporting of Monte Carlo studies in the medical physics literature.
 rg-doi: ''
-pmid-id: '[29178605](https://www.ncbi.nlm.nih.gov/pubmed/29178605)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29178605
+pmid-id: '[29178605](https://pubmed.ncbi.nlm.nih.gov/29178605/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29178605/
 relevant-urls: ''
 full-bibliographic-reference: 'Sechopoulos I, Rogers DWO, Bazalova-Carter M, Bolch
   WE, Heath EC, McNitt-Gray MF, Sempau J, Williamson JF. RECORDS: Improved reporting

@@ -5,8 +5,8 @@ title: Guidelines for assessment of bone microstructure in rodents using micro-c
 acronym: ''
 provided-for: Reporting of microCT-derived bone morphometry and density measurements
 rg-doi: ''
-pmid-id: '[20533309](http://www.ncbi.nlm.nih.gov/pubmed/20533309)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20533309
+pmid-id: '[20533309](https://pubmed.ncbi.nlm.nih.gov/20533309/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20533309/
 relevant-urls: ''
 full-bibliographic-reference: Bouxsein ML, Boyd SK, Christiansen BA, Guldberg RE,
   Jepsen KJ, Müller R. Guidelines for assessment of bone microstructure in rodents

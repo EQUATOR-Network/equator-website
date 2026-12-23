@@ -5,8 +5,8 @@ title: The standard of reporting of health-related quality of life in clinical c
 acronym: ''
 provided-for: Reporting of health-related quality of life in clinical cancer trials
 rg-doi: ''
-pmid-id: '[10812316](http://www.ncbi.nlm.nih.gov/pubmed/10812316)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10812316
+pmid-id: '[10812316](https://pubmed.ncbi.nlm.nih.gov/10812316/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10812316/
 relevant-urls: ''
 full-bibliographic-reference: Lee CW, Chi KN. The standard of reporting of health-related
   quality of life in clinical cancer trials. J Clin Epidemiol. 2000;53(5):451-458.

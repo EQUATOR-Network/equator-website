@@ -5,8 +5,8 @@ title: 'Characteristics of funding of clinical trials: cross-sectional survey an
 acronym: ''
 provided-for: Reporting of randomised controlled trial funding information.
 rg-doi: ''
-pmid-id: '[28982811](https://www.ncbi.nlm.nih.gov/pubmed/28982811)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28982811
+pmid-id: '[28982811](https://pubmed.ncbi.nlm.nih.gov/28982811/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28982811/
 relevant-urls: ''
 full-bibliographic-reference: 'Hakoum MB, Jouni N, Abou-Jaoude EA, Hasbani DJ, Abou-Jaoude
   EA, Lopes LC, Khaldieh M, Hammoud MZ, Al-Gibbawi M, Anouti S, Guyatt G, Akl EA.

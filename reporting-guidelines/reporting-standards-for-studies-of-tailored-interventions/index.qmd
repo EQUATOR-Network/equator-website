@@ -4,8 +4,8 @@ title: Reporting standards for studies of tailored interventions
 acronym: ''
 provided-for: Studies of tailored interventions
 rg-doi: ''
-pmid-id: '[22156230](http://www.ncbi.nlm.nih.gov/pubmed/22156230)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22156230
+pmid-id: '[22156230](https://pubmed.ncbi.nlm.nih.gov/22156230/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22156230/
 relevant-urls: ''
 full-bibliographic-reference: Harrington NG, Noar SM. Reporting standards for studies
   of tailored interventions. Health Educ Res. 2012;27(2):331-342.

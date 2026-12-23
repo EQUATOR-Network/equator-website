@@ -5,8 +5,8 @@ title: 'Reporting and presenting information retrieval processes: the need for o
 acronym: ''
 provided-for: Information retrieval processes in health technology assessment
 rg-doi: ''
-pmid-id: '[20942989](http://www.ncbi.nlm.nih.gov/pubmed/20942989)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20942989
+pmid-id: '[20942989](https://pubmed.ncbi.nlm.nih.gov/20942989/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20942989/
 relevant-urls: ''
 full-bibliographic-reference: 'Niederstadt C, Droste S. Reporting and presenting information
   retrieval processes: the need for optimizing common practice in health technology

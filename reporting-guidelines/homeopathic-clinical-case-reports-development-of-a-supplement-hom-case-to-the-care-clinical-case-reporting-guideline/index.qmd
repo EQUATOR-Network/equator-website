@@ -5,8 +5,8 @@ title: 'Homeopathic clinical case reports: Development of a supplement (HOM-CASE
 acronym: HOM-CASE
 provided-for: Reporting clinical case reports in homeopathy.
 rg-doi: ''
-pmid-id: '[27062953](http://www.ncbi.nlm.nih.gov/pubmed/27062953)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27062953
+pmid-id: '[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27062953/
 relevant-urls: ''
 full-bibliographic-reference: 'van Haselen RA. Homeopathic clinical case reports:
   Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline.

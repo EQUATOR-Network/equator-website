@@ -5,8 +5,8 @@ title: 'Systems Perspective of Amazon Mechanical Turk for Organizational Researc
 acronym: ''
 provided-for: Reporting MTurk data
 rg-doi: ''
-pmid-id: '[28848474](https://www.ncbi.nlm.nih.gov/pubmed/28848474)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28848474
+pmid-id: '[28848474](https://pubmed.ncbi.nlm.nih.gov/28848474/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28848474/
 relevant-urls: ''
 full-bibliographic-reference: 'Keith MG, Tay L, Harms PD. Systems Perspective of Amazon
   Mechanical Turk for Organizational Research: Review and Recommendations. Front Psychol.

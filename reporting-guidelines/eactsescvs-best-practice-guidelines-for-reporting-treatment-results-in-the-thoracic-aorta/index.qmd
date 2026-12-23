@@ -5,8 +5,8 @@ title: EACTS / ESCVS best practice guidelines for reporting treatment results in
 acronym: ''
 provided-for: Reporting results of treatment in the thoracic aorta
 rg-doi: ''
-pmid-id: '[19339194](http://www.ncbi.nlm.nih.gov/pubmed/19339194)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19339194
+pmid-id: '[19339194](https://pubmed.ncbi.nlm.nih.gov/19339194/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19339194/
 relevant-urls: ''
 full-bibliographic-reference: Turina MI, Shennib H, Dunning J, Cheng D, Martin J,
   Muneretto C, Schueler S, von Segesser L, Sergeant PT; EACTS/ESCVS committee. EACTS/ESCVS

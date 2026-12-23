@@ -5,8 +5,8 @@ title: Guidance to develop individual dose recommendations for patients on chron
 acronym: ''
 provided-for: Reporting of pharmacokinetics in case reports of haemodialysis patients.
 rg-doi: ''
-pmid-id: '[28447486](https://www.ncbi.nlm.nih.gov/pubmed/28447486)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28447486
+pmid-id: '[28447486](https://pubmed.ncbi.nlm.nih.gov/28447486/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28447486/
 relevant-urls: ''
 full-bibliographic-reference: Gotta V, Dao K, Rodieux F, Buclin T, Livio F, Pfister
   M. Guidance to develop individual dose recommendations for patients on chronic hemodialysis.

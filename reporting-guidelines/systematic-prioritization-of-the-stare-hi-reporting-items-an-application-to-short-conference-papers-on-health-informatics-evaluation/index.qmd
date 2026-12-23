@@ -5,8 +5,8 @@ title: Systematic prioritization of the STARE-HI reporting items. An application
 acronym: STARE-HI Conference papers
 provided-for: Short conference papers on health informatics evaluation
 rg-doi: ''
-pmid-id: '[21373719](http://www.ncbi.nlm.nih.gov/pubmed/21373719)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21373719
+pmid-id: '[21373719](https://pubmed.ncbi.nlm.nih.gov/21373719/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21373719/
 relevant-urls: ''
 full-bibliographic-reference: de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby
   M, Nykanen P. Systematic prioritization of the STARE-HI reporting items. An application
@@ -19,7 +19,7 @@ explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: 'Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M.
   STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int
-  J Med Inform 2009;78(1):1-9. PMID: [18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696)'
+  J Med Inform 2009;78(1):1-9. PMID: [18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/)'
 website-url: ''
 additional-languages: ''
 additional-information: ''

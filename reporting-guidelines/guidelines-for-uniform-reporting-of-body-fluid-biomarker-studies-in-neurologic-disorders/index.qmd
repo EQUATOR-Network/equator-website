@@ -5,8 +5,8 @@ title: Guidelines for uniform reporting of body fluid biomarker studies in neuro
 acronym: ''
 provided-for: Reporting body fluid biomarker research studies in neurologic disorders.
 rg-doi: ''
-pmid-id: '[25150289](http://www.ncbi.nlm.nih.gov/pubmed/25150289)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25150289
+pmid-id: '[25150289](https://pubmed.ncbi.nlm.nih.gov/25150289/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25150289/
 relevant-urls: ''
 full-bibliographic-reference: Gnanapavan S, Hegen H, Khalil M, Hemmer B, Franciotta
   D, Hughes S, Hintzen R, Jeromin A, Havrdova E, Tumani H, Bertolotto A, Comabella

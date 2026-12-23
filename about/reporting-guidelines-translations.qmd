@@ -68,8 +68,8 @@ checklist and an explanation paper), each is listed separately.
 | [CEDRIC-HIV](/reporting-guidelines/cedric-hiv/) | [PDF](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Chinese_v2.pdf) | [Word](http://cedric-hiv.com/wp-content/uploads/2023/08/CEDRIC-HIV_Chinese_v2.docx) | – |
 | [CheckUp](/reporting-guidelines/checkup/) checklist | [PDF](/reporting-guidelines/checkup/CheckUp_Chinese.pdf) | – | – |
 | [CHEERS](/reporting-guidelines/cheers/) 2022 |  |  | [Web page](http://www.doi.org/10.3760/cma.j.issn.1007-9742.2022.08.110) |
-| [CONSORT for Chinese Herbal Medicine](/reporting-guidelines/consort-chm/) (Traditional Chinese) | – | – | [Web page](https://www.ncbi.nlm.nih.gov/pubmed/28654988) |
-| [CONSORT for Chinese Herbal Medicine](/reporting-guidelines/consort-chm/) (Simplified Chinese) | – | – | [Web page](https://www.ncbi.nlm.nih.gov/pubmed/28654957) |
+| [CONSORT for Chinese Herbal Medicine](/reporting-guidelines/consort-chm/) (Traditional Chinese) | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/28654988/) |
+| [CONSORT for Chinese Herbal Medicine](/reporting-guidelines/consort-chm/) (Simplified Chinese) | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/28654957/) |
 | [COSMIN](/reporting-guidelines/cosmin/) | [PDF](https://www.cosmin.nl/wp-content/uploads/Chinese-version3.1-COSMIN-Reporting-Guideline-202207.pdf) |  |  |
 | [CRISP](/reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP-Checklist-Chinese-Version.pdf) | – | – |
 | [CRISP](/reporting-guidelines/crisp/) checklist explanation & examples | – | – | [Web page](https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2024.A0025) |

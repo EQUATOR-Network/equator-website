@@ -5,8 +5,8 @@ title: 'Systematic reviews and meta-analysis of preclinical studies: why perform
 acronym: ''
 provided-for: Reporting systematic reviews and meta-analyses of animal studies.
 rg-doi: ''
-pmid-id: '[24549183](http://www.ncbi.nlm.nih.gov/pubmed/24549183)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/24549183
+pmid-id: '[24549183](https://pubmed.ncbi.nlm.nih.gov/24549183/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/24549183/
 relevant-urls: ''
 full-bibliographic-reference: 'Sena ES, Currie GL, McCann SK, Macleod MR, Howells
   DW. Systematic reviews and meta-analysis of preclinical studies: why perform them

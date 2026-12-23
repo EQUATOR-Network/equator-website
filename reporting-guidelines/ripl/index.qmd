@@ -6,8 +6,8 @@ aliases:
 acronym: RIPL
 provided-for: Reporting of patent landscapes.
 rg-doi: ''
-pmid-id: '[30412195](https://www.ncbi.nlm.nih.gov/pubmed/30412195)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/30412195
+pmid-id: '[30412195](https://pubmed.ncbi.nlm.nih.gov/30412195/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30412195/
 relevant-urls: ''
 full-bibliographic-reference: Smith JA, Arshad Z, Trippe A, Collins GS, Brindley DA,
   Carr AJ. The Reporting Items for Patent Landscapes statement. Nat Biotechnol. 2018;36(11):1043-1047.
@@ -23,7 +23,7 @@ additional-languages: ''
 additional-information: |-
   Read the background paper by the reporting guideline authors assessing the quality of reporting in patent landscapes in the life sciences:
 
-  Smith JA, Arshad Z, Thomas H, Carr AJ, Brindley DA. Evidence of insufficient quality of reporting in patent landscapes in the life sciences. Nat Biotechnol. 2017;35(3): 210-214. PMID: [28267720](https://www.ncbi.nlm.nih.gov/pubmed/28267720)
+  Smith JA, Arshad Z, Thomas H, Carr AJ, Brindley DA. Evidence of insufficient quality of reporting in patent landscapes in the life sciences. Nat Biotechnol. 2017;35(3): 210-214. PMID: [28267720](https://pubmed.ncbi.nlm.nih.gov/28267720/)
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

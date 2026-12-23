@@ -5,8 +5,8 @@ title: Recommendations for improving the quality of reporting clinical electroch
 acronym: ''
 provided-for: Reporting clinical trial results on electrochemotherapy
 rg-doi: ''
-pmid-id: '[27069444](https://www.ncbi.nlm.nih.gov/pubmed/27069444)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27069444
+pmid-id: '[27069444](https://pubmed.ncbi.nlm.nih.gov/27069444/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27069444/
 relevant-urls: ''
 full-bibliographic-reference: Campana LG, Clover AJ, Valpione S, Quaglino P, Gehl
   J, Kunte C, Snoj M, Cemazar M, Rossi CR, Miklavcic D, Sersa G. Recommendations for

@@ -8,8 +8,8 @@ provided-for: Reporting of individual MRI studies in men with prostate cancer on
   surveillance and for reporting the outcomes of cohorts of men with prostate cancer
   having MRI on active surveillance
 rg-doi: ''
-pmid-id: '[27349615](https://www.ncbi.nlm.nih.gov/pubmed/27349615)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27349615
+pmid-id: '[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27349615/
 relevant-urls: ''
 full-bibliographic-reference: 'Moore CM, Giganti F, Albertsen P, Allen C, Bangma C,
   Briganti A, Carroll P, Haider M, Kasivisvanathan V, Kirkham A, Klotz L, Ouzzane

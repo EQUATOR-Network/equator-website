@@ -5,8 +5,8 @@ title: 'Consensus statement: Defining minimal criteria for reporting the systemi
 acronym: ''
 provided-for: Reporting the systemic inflammatory response to cardiopulmonary bypass
 rg-doi: ''
-pmid-id: '[19131308](http://www.ncbi.nlm.nih.gov/pubmed/19131308)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19131308
+pmid-id: '[19131308](https://pubmed.ncbi.nlm.nih.gov/19131308/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19131308/
 relevant-urls: ''
 full-bibliographic-reference: 'Landis RC, Arrowsmith JE, Baker RA, de Somer F, Dobkowski
   WB, Fisher G, Jonas RA, Likosky DS, Murkin JM, Poullis M, Stump DA, Verrier ED.

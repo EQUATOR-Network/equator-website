@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting clinical in-hospital cardiopulmonary resuscitation (CPR) events
   in dogs and cats.
 rg-doi: ''
-pmid-id: '[26744261](http://www.ncbi.nlm.nih.gov/pubmed/26744261)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26744261
+pmid-id: '[26744261](https://pubmed.ncbi.nlm.nih.gov/26744261/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26744261/
 relevant-urls: ''
 full-bibliographic-reference: 'Boller M, Fletcher DJ, Brainard BM, Haskins S, Hopper
   K, Nadkarni VM, Morley PT, McMichael M, Nishimura R, Robben JH, Rozanski E, Rudloff

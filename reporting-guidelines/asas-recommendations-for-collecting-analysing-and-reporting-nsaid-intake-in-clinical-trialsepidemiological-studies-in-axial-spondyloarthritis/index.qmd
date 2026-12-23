@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting NSAID intake in clinical trials/epidemiological studies in
   axial spondyloarthritis
 rg-doi: ''
-pmid-id: '[20829199](http://www.ncbi.nlm.nih.gov/pubmed/20829199)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20829199
+pmid-id: '[20829199](https://pubmed.ncbi.nlm.nih.gov/20829199/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20829199/
 relevant-urls: ''
 full-bibliographic-reference: Dougados M, Simon P, Braun J, Burgos-Vargas R, Maksymowych
   WP, Sieper J, van der Heijde D. ASAS recommendations for collecting, analysing and

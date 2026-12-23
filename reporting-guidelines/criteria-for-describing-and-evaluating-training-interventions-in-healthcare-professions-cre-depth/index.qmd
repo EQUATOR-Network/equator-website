@@ -5,8 +5,8 @@ title: Criteria for describing and evaluating training interventions in healthca
 acronym: ''
 provided-for: Reporting criteria for descriptions of training interventions in healthcare.
 rg-doi: ''
-pmid-id: '[31689586](https://www.ncbi.nlm.nih.gov/pubmed/31689586)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/31689586
+pmid-id: '[31689586](https://pubmed.ncbi.nlm.nih.gov/31689586/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/31689586/
 relevant-urls: ''
 full-bibliographic-reference: Van Hecke A, Duprez V, Pype P, Beeckman D, Verhaeghe
   S. Criteria for describing and evaluating training interventions in healthcare professions

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: For improving how the results of animal research are reported in manuscripts
   and grant applications.
 rg-doi: ''
-pmid-id: '[23060188](http://www.ncbi.nlm.nih.gov/pubmed/23060188)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/23060188
+pmid-id: '[23060188](https://pubmed.ncbi.nlm.nih.gov/23060188/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/23060188/
 relevant-urls: ''
 full-bibliographic-reference: 'Landis SC, Amara SG, Asadullah K, Austin CP, Blumenstein
   R, Bradley EW, Crystal RG, Darnell RB, Ferrante RJ, Fillit H, Finkelstein R, Fisher

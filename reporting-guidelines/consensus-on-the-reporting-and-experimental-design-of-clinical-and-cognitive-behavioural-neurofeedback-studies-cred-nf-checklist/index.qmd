@@ -5,8 +5,8 @@ title: Consensus on the reporting and experimental design of clinical and cognit
 acronym: CRED-nf checklist
 provided-for: Reporting of clinical and cognitive-behavioural neurofeedback experiments.
 rg-doi: ''
-pmid-id: '[32176800](https://www.ncbi.nlm.nih.gov/pubmed/32176800)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/32176800
+pmid-id: '[32176800](https://pubmed.ncbi.nlm.nih.gov/32176800/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32176800/
 relevant-urls: ''
 full-bibliographic-reference: Ros T, Enriquez-Geppert S, Zotev V, Young KD, Wood G,
   Whitfield-Gabrieli S, Wan F, Vuilleumier P, Vialatte F, Van De Ville D, Todder D,

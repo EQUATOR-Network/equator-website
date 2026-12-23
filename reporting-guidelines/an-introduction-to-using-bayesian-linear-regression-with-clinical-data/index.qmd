@@ -4,8 +4,8 @@ title: An introduction to using Bayesian linear regression with clinical data
 acronym: ''
 provided-for: Reporting Bayesian methods in psychology research studies.
 rg-doi: ''
-pmid-id: '[28081861](https://www.ncbi.nlm.nih.gov/pubmed/28081861)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28081861
+pmid-id: '[28081861](https://pubmed.ncbi.nlm.nih.gov/28081861/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28081861/
 relevant-urls: ''
 full-bibliographic-reference: Baldwin SA, Larson MJ. An introduction to using Bayesian
   linear regression with clinical data. Behav Res Ther. 2016.

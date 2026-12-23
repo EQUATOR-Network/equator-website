@@ -5,8 +5,8 @@ title: 'Definition and classification of intraoperative complications (CLASSIC) 
 acronym: ''
 provided-for: Definition and classification of intraoperative complications.
 rg-doi: ''
-pmid-id: '[25665678](http://www.ncbi.nlm.nih.gov/pubmed/25665678)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25665678
+pmid-id: '[25665678](https://pubmed.ncbi.nlm.nih.gov/25665678/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25665678/
 relevant-urls: ''
 full-bibliographic-reference: 'Rosenthal R, Hoffmann H, Clavien PA, Bucher HC, Dell-Kuster
   S. Definition and classification of intraoperative complications (CLASSIC): Delphi

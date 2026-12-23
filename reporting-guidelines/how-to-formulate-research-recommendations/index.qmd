@@ -4,8 +4,8 @@ title: How to formulate research recommendations
 acronym: ''
 provided-for: Formulating research recommendations
 rg-doi: ''
-pmid-id: '[17038740](http://www.ncbi.nlm.nih.gov/pubmed/17038740)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17038740
+pmid-id: '[17038740](https://pubmed.ncbi.nlm.nih.gov/17038740/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/17038740/
 relevant-urls: ''
 full-bibliographic-reference: 'Brown P, Brunnhuber K, Chalkidou K, Chalmers I, Clarke
   M, Fenton M, Forbes C, Glanville J, Hicks NJ, Moody J, Twaddle S, Timimi H, Young

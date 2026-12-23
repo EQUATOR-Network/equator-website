@@ -12,11 +12,11 @@ full-bibliographic-reference: |-
 
   This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.
 
-  BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://www.ncbi.nlm.nih.gov/pubmed/30709371)
+  BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/)
 
-  J Adv Nurs. 2019. PMID: [30644123](https://www.ncbi.nlm.nih.gov/pubmed/30644123)
+  J Adv Nurs. 2019. PMID: [30644123](https://pubmed.ncbi.nlm.nih.gov/30644123/)
 
-  Psychooncology. 2019. PMID: [30644150](https://www.ncbi.nlm.nih.gov/pubmed/30644150)
+  Psychooncology. 2019. PMID: [30644150](https://pubmed.ncbi.nlm.nih.gov/30644150/)
 
   Review of Education, 2019.[doi.org/10.1002/rev3.3147](https://onlinelibrary.wiley.com/doi/10.1002/rev3.3147)
 

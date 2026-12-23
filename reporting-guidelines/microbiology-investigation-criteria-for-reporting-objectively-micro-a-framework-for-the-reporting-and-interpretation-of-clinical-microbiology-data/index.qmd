@@ -5,8 +5,8 @@ title: 'Microbiology Investigation Criteria for Reporting Objectively (MICRO) : 
 acronym: MICRO
 provided-for: Reports of studies involving human clinical microbiology data.
 rg-doi: ''
-pmid-id: '[30922309](https://www.ncbi.nlm.nih.gov/pubmed/30922309)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/30922309
+pmid-id: '[30922309](https://pubmed.ncbi.nlm.nih.gov/30922309/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30922309/
 relevant-urls: 'The MICRO reporting framework is freely available to access at: <https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-019-1301-1>'
 full-bibliographic-reference: 'Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul
   T, Cusack TP, Ling CL, Hopkins J, Roberts T, Limmathurotsakul D, Cooper BS, Dunachie

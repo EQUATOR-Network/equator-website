@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting the results of clinical dopamine transporter (DAT) single
   photon emission computed tomography (SPECT) studies using I-labelled radiopharmaceuticals
 rg-doi: ''
-pmid-id: '[19838702]( http://www.ncbi.nlm.nih.gov/pubmed/19838702)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19838702
+pmid-id: '[19838702]( https://pubmed.ncbi.nlm.nih.gov/19838702/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19838702/
 relevant-urls: ''
 full-bibliographic-reference: Darcourt J, Booij J, Tatsch K, Varrone A, Vander Borght
   T, Kapucu OL, Någren K, Nobili F, Walker Z, Van Laere K. EANM procedure guidelines

@@ -5,8 +5,8 @@ title: Standardization of uveitis nomenclature for reporting clinical data. Resu
 acronym: ''
 provided-for: Standardization of uveitis nomenclature for reporting clinical data
 rg-doi: ''
-pmid-id: '[16196117](http://www.ncbi.nlm.nih.gov/pubmed/16196117)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16196117
+pmid-id: '[16196117](https://pubmed.ncbi.nlm.nih.gov/16196117/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16196117/
 relevant-urls: ''
 full-bibliographic-reference: Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization
   of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature

@@ -8,8 +8,8 @@ acronym: ''
 provided-for: Reporting MRI evaluation of response after neoadjuvant radiotherapy
   in soft tissue sarcoma
 rg-doi: ''
-pmid-id: '[26802529](https://www.ncbi.nlm.nih.gov/pubmed/26802529)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/26802529
+pmid-id: '[26802529](https://pubmed.ncbi.nlm.nih.gov/26802529/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26802529/
 relevant-urls: ''
 full-bibliographic-reference: Messiou C, Bonvalot S, Gronchi A, Vanel D, Meyer M,
   Robinson P, Morosi C, Bloem JL, Terrier PH, Lazar A, Le Péchoux C, Wardelman E,

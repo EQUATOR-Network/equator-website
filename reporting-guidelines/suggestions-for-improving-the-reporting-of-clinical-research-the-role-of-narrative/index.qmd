@@ -5,8 +5,8 @@ title: 'Suggestions for improving the reporting of clinical research: the role o
 acronym: ''
 provided-for: Narrative in reports of medical research
 rg-doi: ''
-pmid-id: '[15795727](http://www.ncbi.nlm.nih.gov/pubmed/15795727)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15795727
+pmid-id: '[15795727](https://pubmed.ncbi.nlm.nih.gov/15795727/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15795727/
 relevant-urls: ''
 full-bibliographic-reference: 'Schriger DL. Suggestions for improving the reporting
   of clinical research: the role of narrative. Ann Emerg Med. 2005;45(4):437-443.'
