@@ -7,8 +7,6 @@
 community-created recommendations that ensure\
 everyone can understand and use your work.
 
-[Search 700+ reporting guidelines](reporting-guidelines/index.llms.md) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
-
 [› What are reporting guidelines?](#sec-what-are-rgs)
 
 [› View popular reporting guidelines](#general-reporting-guidelines)
@@ -16,6 +14,8 @@ everyone can understand and use your work.
 [› Reporting guideline translations](about/reporting-guidelines-translations.llms.md)
 
 [› Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline)
+
+[Search reporting guidelines](reporting-guidelines/index.llms.md) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
 
 ![Blurred background colours](assets/images/radial1.svg) ![Blurred background colours](assets/images/radial2.svg)
 
