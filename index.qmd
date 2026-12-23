@@ -301,7 +301,7 @@ reviewers](/toolkits/peer-reviewing-research/index.qmd), and [reporting
 guideline
 developers](/toolkits/developing-a-reporting-guideline/index.qmd).
 
-We have centers in the [UK](/about/uk-equator-centre.qmd) (our head
+We have centres in the [UK](/about/uk-equator-centre.qmd) (our head
 office),
 [Canada](/about/international-equator-centres.html#canadian-equator-centre),
 [Australia](/about/international-equator-centres.html#australasian-equator-centre),

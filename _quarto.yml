@@ -135,6 +135,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     theme: cosmo
     css: /assets/css/main.css
     toc: true
