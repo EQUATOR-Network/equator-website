@@ -16,7 +16,7 @@ The full-text of this reporting guideline is available at:<https://link.springer
 
 **PubMed ID**
 
-[30116862](http://www.ncbi.nlm.nih.gov/pubmed/30116862)
+[30116862](https://pubmed.ncbi.nlm.nih.gov/30116862/)
 
 **Downloads**
 

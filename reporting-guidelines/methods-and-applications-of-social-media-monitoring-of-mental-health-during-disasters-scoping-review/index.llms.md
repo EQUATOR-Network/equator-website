@@ -14,7 +14,7 @@ Reporting of social media monitoring of mental health during disasters research.
 
 **PubMed ID**
 
-[35225815](http://www.ncbi.nlm.nih.gov/pubmed/35225815)
+[35225815](https://pubmed.ncbi.nlm.nih.gov/35225815/)
 
 **Downloads**
 

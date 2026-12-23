@@ -14,7 +14,7 @@ Reporting of social media analytics in emergency care research.
 
 **PubMed ID**
 
-[30013707](http://www.ncbi.nlm.nih.gov/pubmed/30013707)
+[30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/)
 
 **Downloads**
 

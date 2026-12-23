@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1002/ajmg.a.31195).
 
 **PubMed ID**
 
-[16575896](http://www.ncbi.nlm.nih.gov/pubmed/16575896)
+[16575896](https://pubmed.ncbi.nlm.nih.gov/16575896/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1002/ajmg.a.31195).
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bookman E, Langehorne A, Eckfeldt J, Glass K, Jarvik G, Klag M, Koski G, Motulsky A, Wilfond B, Manolio T, Fabsitz R, Luepker R, V. Reporting genetic results in research studies: summary and recommendations of an NHLBI working group. Am J Med Genet A. 2006;140(10):1033-1040. PMID: [16575896](http://www.ncbi.nlm.nih.gov/pubmed/16575896) [full text](https://doi.org/10.1002/ajmg.a.31195)
+Bookman E, Langehorne A, Eckfeldt J, Glass K, Jarvik G, Klag M, Koski G, Motulsky A, Wilfond B, Manolio T, Fabsitz R, Luepker R, V. Reporting genetic results in research studies: summary and recommendations of an NHLBI working group. Am J Med Genet A. 2006;140(10):1033-1040. PMID: [16575896](https://pubmed.ncbi.nlm.nih.gov/16575896/) [full text](https://doi.org/10.1002/ajmg.a.31195)
 
 ## Additional information
 

@@ -14,7 +14,7 @@ Reporting studies evaluating therapies related to stromal vascular fraction (SVF
 
 **PubMed ID**
 
-[37662694](http://www.ncbi.nlm.nih.gov/pubmed/37662694)
+[37662694](https://pubmed.ncbi.nlm.nih.gov/37662694/)
 
 **Downloads**
 

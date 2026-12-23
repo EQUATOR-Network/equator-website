@@ -12,7 +12,7 @@ Reporting heart rate (HR) and heart rate variability (HRV) studies.
 
 **PubMed ID**
 
-[38873876](http://www.ncbi.nlm.nih.gov/pubmed/38873876)
+[38873876](https://pubmed.ncbi.nlm.nih.gov/38873876/)
 
 **Downloads**
 

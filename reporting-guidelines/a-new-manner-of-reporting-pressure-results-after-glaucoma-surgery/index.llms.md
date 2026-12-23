@@ -12,7 +12,7 @@ Reporting pressure results after glaucoma surgery.
 
 **PubMed ID**
 
-[22259232](http://www.ncbi.nlm.nih.gov/pubmed/22259232)
+[22259232](https://pubmed.ncbi.nlm.nih.gov/22259232/)
 
 **Downloads**
 

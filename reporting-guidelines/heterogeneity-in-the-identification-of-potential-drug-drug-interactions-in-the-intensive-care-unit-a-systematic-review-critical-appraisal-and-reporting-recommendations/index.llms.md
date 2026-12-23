@@ -14,7 +14,7 @@ Reporting of potential drug-drug interaction (pDDI) frequency studies in the int
 
 **PubMed ID**
 
-[34957573](http://www.ncbi.nlm.nih.gov/pubmed/34957573)
+[34957573](https://pubmed.ncbi.nlm.nih.gov/34957573/)
 
 **Downloads**
 

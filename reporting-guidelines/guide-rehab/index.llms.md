@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1136/bmjebm-2025-113997) of GUIDE-Rehab.
 
 **PubMed ID**
 
-[41390170](http://www.ncbi.nlm.nih.gov/pubmed/41390170)
+[41390170](https://pubmed.ncbi.nlm.nih.gov/41390170/)
 
 **Downloads**
 

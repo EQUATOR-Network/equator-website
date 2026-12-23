@@ -12,7 +12,7 @@ Reporting of OSCE studies in medical education
 
 **PubMed ID**
 
-[19330670](http://www.ncbi.nlm.nih.gov/pubmed/19330670)
+[19330670](https://pubmed.ncbi.nlm.nih.gov/19330670/)
 
 **Downloads**
 

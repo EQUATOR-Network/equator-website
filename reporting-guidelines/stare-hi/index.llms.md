@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002) of STARE-HI
 
 **PubMed ID**
 
-[18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696)
+[18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002) of STARE-HI
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform. 2009;78(1):1-9. PMID: [18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696) [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002)
+Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform. 2009;78(1):1-9. PMID: [18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/) [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002)
 
 ## Additional information
 
@@ -73,4 +73,4 @@ English
 ## Related reporting guidelines
 
 **Specialised**\
-**STARE-HI Conference papers**: de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby M, Nykanen P. Systematic prioritization of the STARE-HI reporting items. An application to short conference papers on health informatics evaluation. Methods Inf Med. 2012;51(2):104-111. PMID: [21373719](http://www.ncbi.nlm.nih.gov/pubmed/21373719)
+**STARE-HI Conference papers**: de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby M, Nykanen P. Systematic prioritization of the STARE-HI reporting items. An application to short conference papers on health informatics evaluation. Methods Inf Med. 2012;51(2):104-111. PMID: [21373719](https://pubmed.ncbi.nlm.nih.gov/21373719/)

@@ -12,7 +12,7 @@ Reporting of exercise therapies in clinical trials
 
 **PubMed ID**
 
-[18628711](http://www.ncbi.nlm.nih.gov/pubmed/18628711)
+[18628711](https://pubmed.ncbi.nlm.nih.gov/18628711/)
 
 **Downloads**
 

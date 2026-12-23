@@ -16,7 +16,7 @@ Access the [READUS-PV checklist](https://readus-statement.org/readus-statement/)
 
 **PubMed ID**
 
-[38713346](http://www.ncbi.nlm.nih.gov/pubmed/38713346)
+[38713346](https://pubmed.ncbi.nlm.nih.gov/38713346/)
 
 **Downloads**
 

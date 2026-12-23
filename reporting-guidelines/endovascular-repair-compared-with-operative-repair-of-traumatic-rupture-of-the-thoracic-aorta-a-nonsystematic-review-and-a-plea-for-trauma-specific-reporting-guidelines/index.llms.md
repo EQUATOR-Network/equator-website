@@ -12,7 +12,7 @@ Reporting the outcomes of treatment for blunt aortic repair
 
 **PubMed ID**
 
-[21986746](http://www.ncbi.nlm.nih.gov/pubmed/21986746)
+[21986746](https://pubmed.ncbi.nlm.nih.gov/21986746/)
 
 **Downloads**
 

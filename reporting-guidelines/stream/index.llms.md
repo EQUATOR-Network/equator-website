@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1111/jep.70207) of STREAM.
 
 **PubMed ID**
 
-[40652557](http://www.ncbi.nlm.nih.gov/pubmed/40652557)
+[40652557](https://pubmed.ncbi.nlm.nih.gov/40652557/)
 
 **Downloads**
 

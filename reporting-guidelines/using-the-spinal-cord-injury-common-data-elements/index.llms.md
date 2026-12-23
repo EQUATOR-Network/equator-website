@@ -12,7 +12,7 @@ Reporting common data elements for spinal cord injury
 
 **PubMed ID**
 
-[22408366](http://www.ncbi.nlm.nih.gov/pubmed/22408366)
+[22408366](https://pubmed.ncbi.nlm.nih.gov/22408366/)
 
 **Downloads**
 

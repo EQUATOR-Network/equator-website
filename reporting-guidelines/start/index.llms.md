@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.eururo.2013.03.030) of START.
 
 **PubMed ID**
 
-[23537686](http://www.ncbi.nlm.nih.gov/pubmed/23537686)
+[23537686](https://pubmed.ncbi.nlm.nih.gov/23537686/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1016/j.eururo.2013.03.030) of START.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Moore CM, Kasivisvanathan V, Eggener S, Emberton M, Fütterer JJ, Gill IS, Grubb Iii RL, Hadaschik B, Klotz L, Margolis DJ, Marks LS, Melamed J, Oto A, Palmer SL, Pinto P, Puech P, Punwani S, Rosenkrantz AB, Schoots IG, Simon R, Taneja SS, Turkbey B, Ukimura O, van der Meulen J, Villers A, Watanabe Y; START Consortium. Standards of reporting for MRI-targeted biopsy studies (START) of the prostate: recommendations from an International Working Group. Eur Urol. 2013;64(4):544-552. PMID: [23537686](http://www.ncbi.nlm.nih.gov/pubmed/23537686) [full text](https://doi.org/10.1016/j.eururo.2013.03.030)
+Moore CM, Kasivisvanathan V, Eggener S, Emberton M, Fütterer JJ, Gill IS, Grubb Iii RL, Hadaschik B, Klotz L, Margolis DJ, Marks LS, Melamed J, Oto A, Palmer SL, Pinto P, Puech P, Punwani S, Rosenkrantz AB, Schoots IG, Simon R, Taneja SS, Turkbey B, Ukimura O, van der Meulen J, Villers A, Watanabe Y; START Consortium. Standards of reporting for MRI-targeted biopsy studies (START) of the prostate: recommendations from an International Working Group. Eur Urol. 2013;64(4):544-552. PMID: [23537686](https://pubmed.ncbi.nlm.nih.gov/23537686/) [full text](https://doi.org/10.1016/j.eururo.2013.03.030)
 
 ## Additional information
 

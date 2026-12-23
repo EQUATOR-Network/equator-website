@@ -16,7 +16,7 @@ The [PRIBA checklist](https://www.sciencedirect.com/science/article/pii/S2405844
 
 **PubMed ID**
 
-[37292336](http://www.ncbi.nlm.nih.gov/pubmed/37292336)
+[37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/)
 
 **Downloads**
 

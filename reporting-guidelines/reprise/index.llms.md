@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s12874-019-0889-3) of REPRISE.
 
 **PubMed ID**
 
-[31883517](http://www.ncbi.nlm.nih.gov/pubmed/31883517)
+[31883517](https://pubmed.ncbi.nlm.nih.gov/31883517/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ Reporting the chemical composition of medicinal plant extracts used in pharmacol
 
 **PubMed ID**
 
-[36176427](http://www.ncbi.nlm.nih.gov/pubmed/36176427)
+[36176427](https://pubmed.ncbi.nlm.nih.gov/36176427/)
 
 **Downloads**
 

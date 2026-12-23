@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s12874-023-01888-7) of TRIPLE C.
 
 **PubMed ID**
 
-[37179308](http://www.ncbi.nlm.nih.gov/pubmed/37179308)
+[37179308](https://pubmed.ncbi.nlm.nih.gov/37179308/)
 
 **Downloads**
 

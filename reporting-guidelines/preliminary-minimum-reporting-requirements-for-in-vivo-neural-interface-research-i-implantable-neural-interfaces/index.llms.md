@@ -14,7 +14,7 @@ Reporting of in vivo research involving implantable neural interfaces (NIs).
 
 **PubMed ID**
 
-[33997788](http://www.ncbi.nlm.nih.gov/pubmed/33997788)
+[33997788](https://pubmed.ncbi.nlm.nih.gov/33997788/)
 
 **Downloads**
 

@@ -100,7 +100,7 @@ Complete an interactive Spanish version of the [GRIPP2 checklist short form](../
 
 **Previous versions of this guideline / Guideline history**
 
-Staniszewska S, Brett J, Mockford C, Barber R. The GRIPP checklist: strengthening the quality of patient and public involvement reporting in research. Int J Technol Assess Health Care. 2011 Oct;27(4):391-9. PMID: [22004782](https://www.ncbi.nlm.nih.gov/pubmed/22004782)
+Staniszewska S, Brett J, Mockford C, Barber R. The GRIPP checklist: strengthening the quality of patient and public involvement reporting in research. Int J Technol Assess Health Care. 2011 Oct;27(4):391-9. PMID: [22004782](https://pubmed.ncbi.nlm.nih.gov/22004782/)
 
 **Other**
 

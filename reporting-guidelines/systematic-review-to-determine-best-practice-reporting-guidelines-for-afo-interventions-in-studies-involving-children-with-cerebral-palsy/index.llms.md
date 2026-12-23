@@ -12,7 +12,7 @@ Reporting ankle-foot orthosis (AFO) intervention studies in children with cerebr
 
 **PubMed ID**
 
-[20384548](http://www.ncbi.nlm.nih.gov/pubmed/20384548)
+[20384548](https://pubmed.ncbi.nlm.nih.gov/20384548/)
 
 **Downloads**
 

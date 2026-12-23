@@ -18,7 +18,7 @@ Complete an interactice [TRIPOD-LLM checklist](https://tripod-llm.vercel.app/), 
 
 **PubMed ID**
 
-[39779929](http://www.ncbi.nlm.nih.gov/pubmed/39779929)
+[39779929](https://pubmed.ncbi.nlm.nih.gov/39779929/)
 
 **Downloads**
 

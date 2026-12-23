@@ -20,7 +20,7 @@ Complete an interactive [PRIOR](../../reporting-guidelines/prior/prior-checklist
 
 **PubMed ID**
 
-[35944924](http://www.ncbi.nlm.nih.gov/pubmed/35944924)
+[35944924](https://pubmed.ncbi.nlm.nih.gov/35944924/)
 
 **Downloads**
 

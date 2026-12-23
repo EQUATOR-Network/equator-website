@@ -18,7 +18,7 @@ Complete an interactive [ENTREQ checklist](../../reporting-guidelines/entreq/ENT
 
 **PubMed ID**
 
-[23185978](http://www.ncbi.nlm.nih.gov/pubmed/23185978)
+[23185978](https://pubmed.ncbi.nlm.nih.gov/23185978/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ Download the ENTREQ checlist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checkli
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in reporting the synthesis of qualitative research: ENTREQ. BMC Med Res Methodol. 2012;12(1):181. PMID: [23185978](http://www.ncbi.nlm.nih.gov/pubmed/23185978) [full text](https://doi.org/10.1186/1471-2288-12-181)
+Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in reporting the synthesis of qualitative research: ENTREQ. BMC Med Res Methodol. 2012;12(1):181. PMID: [23185978](https://pubmed.ncbi.nlm.nih.gov/23185978/) [full text](https://doi.org/10.1186/1471-2288-12-181)
 
 ## Additional information
 

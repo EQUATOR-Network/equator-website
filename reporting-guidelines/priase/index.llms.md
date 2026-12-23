@@ -16,7 +16,7 @@ The full-text of the PRIASE 2021 guideline is freely available at: <https://onli
 
 **PubMed ID**
 
-[33450080](http://www.ncbi.nlm.nih.gov/pubmed/33450080)
+[33450080](https://pubmed.ncbi.nlm.nih.gov/33450080/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of machine learning (ML) analyses.
 
 **PubMed ID**
 
-[33079589](http://www.ncbi.nlm.nih.gov/pubmed/33079589)
+[33079589](https://pubmed.ncbi.nlm.nih.gov/33079589/)
 
 **Downloads**
 

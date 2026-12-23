@@ -12,7 +12,7 @@ Reporting of psychological network analyses.
 
 **PubMed ID**
 
-[35404629](http://www.ncbi.nlm.nih.gov/pubmed/35404629)
+[35404629](https://pubmed.ncbi.nlm.nih.gov/35404629/)
 
 **Downloads**
 

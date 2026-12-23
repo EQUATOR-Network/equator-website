@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1002/oby.22928) of RICORS.
 
 **PubMed ID**
 
-[32841524](http://www.ncbi.nlm.nih.gov/pubmed/32841524)
+[32841524](https://pubmed.ncbi.nlm.nih.gov/32841524/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Best practice in the preparation and submission of manuscripts describing sponso
 
 **PubMed ID**
 
-[20569069](http://www.ncbi.nlm.nih.gov/pubmed/20569069)
+[20569069](https://pubmed.ncbi.nlm.nih.gov/20569069/)
 
 **Downloads**
 

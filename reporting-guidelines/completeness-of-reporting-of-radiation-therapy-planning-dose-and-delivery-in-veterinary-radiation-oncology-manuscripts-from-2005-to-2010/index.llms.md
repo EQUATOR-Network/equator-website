@@ -12,7 +12,7 @@ Reporting of radiotherapy treatments in studies in clinical veterinary radiation
 
 **PubMed ID**
 
-[22092592](http://www.ncbi.nlm.nih.gov/pubmed/22092592)
+[22092592](https://pubmed.ncbi.nlm.nih.gov/22092592/)
 
 **Downloads**
 

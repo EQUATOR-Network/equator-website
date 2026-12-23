@@ -16,7 +16,7 @@ The the full-text of this reporting guideline is available at: <https://jamanetw
 
 **PubMed ID**
 
-[29411037](http://www.ncbi.nlm.nih.gov/pubmed/29411037)
+[29411037](https://pubmed.ncbi.nlm.nih.gov/29411037/)
 
 **Downloads**
 
@@ -86,7 +86,7 @@ Nat Med. 2025.[PMID: 40295741](https://pubmed.ncbi.nlm.nih.gov/40295741)\
 PLoS Med. 2025; 22(4): e1004587.[PMID: 40294521](https://pubmed.ncbi.nlm.nih.gov/40294521/)\
 \
 \*\*Specialised\
-[SPIRIT-TCM](../../reporting-guidelines/standard-protocol-items-for-clinical-trials-with-traditional-chinese-medicine-spirit-tcm-extension-2018/)\*\*: Dai L, Cheng CW, Tian R, Zhong LL, Li YP, Lyu AP, Chan AW, Shang HC, Bian ZX. Standard Protocol Items for Clinical Trials with Traditional Chinese Medicine 2018: Recommendations, Explanation and Elaboration (SPIRIT-TCM Extension 2018). Chin J Integr Med. 2019;25(1):71-79. PMID: [30484022](https://www.ncbi.nlm.nih.gov/pubmed/30484022)\
+[SPIRIT-TCM](../../reporting-guidelines/standard-protocol-items-for-clinical-trials-with-traditional-chinese-medicine-spirit-tcm-extension-2018/)\*\*: Dai L, Cheng CW, Tian R, Zhong LL, Li YP, Lyu AP, Chan AW, Shang HC, Bian ZX. Standard Protocol Items for Clinical Trials with Traditional Chinese Medicine 2018: Recommendations, Explanation and Elaboration (SPIRIT-TCM Extension 2018). Chin J Integr Med. 2019;25(1):71-79. PMID: [30484022](https://pubmed.ncbi.nlm.nih.gov/30484022/)\
 \
 [**SPENT 2019**](../../reporting-guidelines/spirit-extension-n-of-1-trials-spent-2019/): Porcino AJ, Shamseer L, Chan A-W, Kravitz RL, Orkin A, Punja S, Ravaud P, Schmid CH, Vohra S; on behalf of the SPENT group. SPIRIT extension and elaboration for n-of-1 trials: SPENT 2019 checklist. BMJ 2020; 368. [Link to full-text](https://www.bmj.com/content/368/bmj.m122).\
 \

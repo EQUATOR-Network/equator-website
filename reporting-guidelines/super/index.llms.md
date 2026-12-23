@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.21037/hbsn-22-509) of SUPER.
 
 **PubMed ID**
 
-[37601001](http://www.ncbi.nlm.nih.gov/pubmed/37601001)
+[37601001](https://pubmed.ncbi.nlm.nih.gov/37601001/)
 
 **Downloads**
 

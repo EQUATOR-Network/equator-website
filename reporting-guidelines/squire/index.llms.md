@@ -18,7 +18,7 @@ Complete an interactive [SQUIRE-2.0 checklist](../../reporting-guidelines/squire
 
 **PubMed ID**
 
-[26369893](http://www.ncbi.nlm.nih.gov/pubmed/26369893)
+[26369893](https://pubmed.ncbi.nlm.nih.gov/26369893/)
 
 **Downloads**
 
@@ -48,13 +48,13 @@ Ogrinc G, Davies L, Goodman D, Batalden P, Davidoff F, Stevens D. SQUIRE 2.0 (St
 \
 This guideline was published simultaneously in 7 journals. You can read the guideline in any of these journals using the links below.\
 \
-BMJ Qual Saf. 2016; 25: 986-992. PMID: [26369893](http://www.ncbi.nlm.nih.gov/pubmed/26369893) [full text](https://doi.org/10.1136/bmjqs-2015-004411)\
-J Nurs Care Qual. 2016; 31: 1-8. PMID: [26429125](http://www.ncbi.nlm.nih.gov/pubmed/26429125) [full text](https://doi.org/10.1097/ncq.0000000000000153)\
-Am J Crit Care. 2015; 24: 466-473. PMID: [26523003](http://www.ncbi.nlm.nih.gov/pubmed/26523003) [full text](https://doi.org/10.4037/ajcc2015455)\
-Perm J. 2015; 19: 65-70. PMID: [26517437](http://www.ncbi.nlm.nih.gov/pubmed/26517437) [full text](https://doi.org/10.7812/tpp/15-141)\
-J Surg Res. 2016; 200: 676-682. PMID: [26515734](http://www.ncbi.nlm.nih.gov/pubmed/26515734) [full text](https://doi.org/10.1016/j.jss.2015.09.015)\
-J Contin Educ Nurs. 2015; 46: 501-507. PMID: [26509402](http://www.ncbi.nlm.nih.gov/pubmed/26509402) [full text](https://doi.org/10.3928/00220124-20151020-02)\
-J Am Coll Surg. 2016; 222: 317-323. PMID: [26385723](http://www.ncbi.nlm.nih.gov/pubmed/26385723) [full text](https://doi.org/10.1016/j.jamcollsurg.2015.07.456)\
+BMJ Qual Saf. 2016; 25: 986-992. PMID: [26369893](https://pubmed.ncbi.nlm.nih.gov/26369893/) [full text](https://doi.org/10.1136/bmjqs-2015-004411)\
+J Nurs Care Qual. 2016; 31: 1-8. PMID: [26429125](https://pubmed.ncbi.nlm.nih.gov/26429125/) [full text](https://doi.org/10.1097/ncq.0000000000000153)\
+Am J Crit Care. 2015; 24: 466-473. PMID: [26523003](https://pubmed.ncbi.nlm.nih.gov/26523003/) [full text](https://doi.org/10.4037/ajcc2015455)\
+Perm J. 2015; 19: 65-70. PMID: [26517437](https://pubmed.ncbi.nlm.nih.gov/26517437/) [full text](https://doi.org/10.7812/tpp/15-141)\
+J Surg Res. 2016; 200: 676-682. PMID: [26515734](https://pubmed.ncbi.nlm.nih.gov/26515734/) [full text](https://doi.org/10.1016/j.jss.2015.09.015)\
+J Contin Educ Nurs. 2015; 46: 501-507. PMID: [26509402](https://pubmed.ncbi.nlm.nih.gov/26509402/) [full text](https://doi.org/10.3928/00220124-20151020-02)\
+J Am Coll Surg. 2016; 222: 317-323. PMID: [26385723](https://pubmed.ncbi.nlm.nih.gov/26385723/) [full text](https://doi.org/10.1016/j.jamcollsurg.2015.07.456)\
 \
 **Explanation and Elaboration**\
 Goodman D, Ogrinc G, Davies L, Baker GR, Barnsteiner J, Foster TC, Gali K, Hilden J, Horwitz L, Kaplan HC, Leis J, Matulis JC, Michie S, Miltner R, Neily J, Nelson WA, Niedner M, Oliver B, Rutman L, Thomson R, Thor J. Explanation and elaboration of the SQUIRE (Standards for Quality Improvement Reporting Excellence) Guidelines, V.2.0: examples of SQUIRE elements in the healthcare improvement literature. BMJ Qual Saf. 2016;25(12):e7. PMID: [27076505](https://pubmed.ncbi.nlm.nih.gov/27076505/) [full text](https://doi.org/10.1136/bmjqs-2015-004480)
@@ -90,13 +90,13 @@ The SQUIRE reporting guideline was originally published in 2008.\
 \
 Davidoff F, Batalden P, Stevens D, Ogrinc G, Mooney S. Publication guidelines for quality improvement in health care: evolution of the SQUIRE project.\
 \
-Qual Saf Health Care. 2008;17 Suppl 1:i3-i9. PMID: [18836063](http://www.ncbi.nlm.nih.gov/pubmed/18836063)\
-BMJ. 2009; 338:a3152. PMID: [19153129](http://www.ncbi.nlm.nih.gov/pubmed/19153129)\
-Jt Comm J Qual Patient Saf. 2008;34(11):681-687. PMID: [19025090](http://www.ncbi.nlm.nih.gov/pubmed/19025090)\
-Ann Intern Med. 2008;149(9):670-676. PMID: [18981488](http://www.ncbi.nlm.nih.gov/pubmed/18981488)\
-J Gen Intern Med. 2008;23(12):2125-2130. PMID: [18830766](http://www.ncbi.nlm.nih.gov/pubmed/18830766)\
+Qual Saf Health Care. 2008;17 Suppl 1:i3-i9. PMID: [18836063](https://pubmed.ncbi.nlm.nih.gov/18836063/)\
+BMJ. 2009; 338:a3152. PMID: [19153129](https://pubmed.ncbi.nlm.nih.gov/19153129/)\
+Jt Comm J Qual Patient Saf. 2008;34(11):681-687. PMID: [19025090](https://pubmed.ncbi.nlm.nih.gov/19025090/)\
+Ann Intern Med. 2008;149(9):670-676. PMID: [18981488](https://pubmed.ncbi.nlm.nih.gov/18981488/)\
+J Gen Intern Med. 2008;23(12):2125-2130. PMID: [18830766](https://pubmed.ncbi.nlm.nih.gov/18830766/)\
 \
-Ogrinc G, Mooney SE, Estrada C, Foster T, Goldmann D, Hall LW, Huizinga MM, Liu SK, Mills P, Neily J, Nelson W, Pronovost PJ, Provost L, Rubenstein LV, Speroff T, Splaine M, Thomson R, Tomolo AM, Watts B. The SQUIRE (Standards for QUality Improvement Reporting Excellence) guidelines for quality improvement reporting: explanation and elaboration. Qual Saf Health Care. 2008;17 Suppl 1:i13-32. PMID: [18836062](http://www.ncbi.nlm.nih.gov/pubmed/18836062)
+Ogrinc G, Mooney SE, Estrada C, Foster T, Goldmann D, Hall LW, Huizinga MM, Liu SK, Mills P, Neily J, Nelson W, Pronovost PJ, Provost L, Rubenstein LV, Speroff T, Splaine M, Thomson R, Tomolo AM, Watts B. The SQUIRE (Standards for QUality Improvement Reporting Excellence) guidelines for quality improvement reporting: explanation and elaboration. Qual Saf Health Care. 2008;17 Suppl 1:i13-32. PMID: [18836062](https://pubmed.ncbi.nlm.nih.gov/18836062/)
 
 **Other**
 

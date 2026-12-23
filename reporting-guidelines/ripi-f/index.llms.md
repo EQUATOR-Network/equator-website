@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.jclinepi.2022.07.013) of RIPI-f.
 
 **PubMed ID**
 
-[35926822](http://www.ncbi.nlm.nih.gov/pubmed/35926822)
+[35926822](https://pubmed.ncbi.nlm.nih.gov/35926822/)
 
 **Downloads**
 

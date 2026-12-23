@@ -14,7 +14,7 @@ Reporting mixed methods research in rehabilitation and health science.
 
 **PubMed ID**
 
-[37672215](http://www.ncbi.nlm.nih.gov/pubmed/37672215)
+[37672215](https://pubmed.ncbi.nlm.nih.gov/37672215/)
 
 **Downloads**
 

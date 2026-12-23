@@ -14,7 +14,7 @@ Reporting laboratory animals’ genetic makeup in research studies.
 
 **PubMed ID**
 
-[38956430](http://www.ncbi.nlm.nih.gov/pubmed/38956430)
+[38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting literature searches.
 
 **PubMed ID**
 
-[17082834](http://www.ncbi.nlm.nih.gov/pubmed/17082834)
+[17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/)
 
 **Downloads**
 

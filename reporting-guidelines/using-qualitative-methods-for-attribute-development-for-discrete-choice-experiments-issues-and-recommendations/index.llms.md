@@ -12,7 +12,7 @@ Reporting of attribute development for discrete choice experiments
 
 **PubMed ID**
 
-[21557381](http://www.ncbi.nlm.nih.gov/pubmed/21557381)
+[21557381](https://pubmed.ncbi.nlm.nih.gov/21557381/)
 
 **Downloads**
 

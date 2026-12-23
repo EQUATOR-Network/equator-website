@@ -14,7 +14,7 @@ Reporting implementation outcomes research.
 
 **PubMed ID**
 
-[35135566](http://www.ncbi.nlm.nih.gov/pubmed/35135566)
+[35135566](https://pubmed.ncbi.nlm.nih.gov/35135566/)
 
 **Downloads**
 

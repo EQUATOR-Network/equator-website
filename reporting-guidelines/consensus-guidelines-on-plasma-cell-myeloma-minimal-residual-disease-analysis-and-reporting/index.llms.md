@@ -12,7 +12,7 @@ Flow cytometry minimal residual disease analysis and reporting in multiple myelo
 
 **PubMed ID**
 
-[25619868](http://www.ncbi.nlm.nih.gov/pubmed/25619868)
+[25619868](https://pubmed.ncbi.nlm.nih.gov/25619868/)
 
 **Downloads**
 

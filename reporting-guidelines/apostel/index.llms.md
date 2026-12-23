@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1212/wnl.0000000000012125) of APOSTEL 2.
 
 **PubMed ID**
 
-[33910937](http://www.ncbi.nlm.nih.gov/pubmed/33910937)
+[33910937](https://pubmed.ncbi.nlm.nih.gov/33910937/)
 
 **Downloads**
 

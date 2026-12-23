@@ -14,7 +14,7 @@ Immunogenomic data reporting and analysis
 
 **PubMed ID**
 
-[21988720](http://www.ncbi.nlm.nih.gov/pubmed/21988720)
+[21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/)
 
 **Downloads**
 

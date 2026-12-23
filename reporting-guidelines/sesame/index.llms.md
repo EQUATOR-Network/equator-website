@@ -16,7 +16,7 @@ Reporting adverse events and medical error
 
 **PubMed ID**
 
-[42725443](http://www.ncbi.nlm.nih.gov/pubmed/42725443)
+[42725443](https://pubmed.ncbi.nlm.nih.gov/42725443/)
 
 **Downloads**
 

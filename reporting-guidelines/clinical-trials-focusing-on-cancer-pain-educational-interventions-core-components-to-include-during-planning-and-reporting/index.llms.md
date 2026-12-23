@@ -12,7 +12,7 @@ Clinical trials in cancer pain educational interventions
 
 **PubMed ID**
 
-[20541899](http://www.ncbi.nlm.nih.gov/pubmed/20541899)
+[20541899](https://pubmed.ncbi.nlm.nih.gov/20541899/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Adverse drug reactions and adverse events from traditional Chinese medicine
 
 **PubMed ID**
 
-[21349035](http://www.ncbi.nlm.nih.gov/pubmed/21349035)
+[21349035](https://pubmed.ncbi.nlm.nih.gov/21349035/)
 
 **Downloads**
 

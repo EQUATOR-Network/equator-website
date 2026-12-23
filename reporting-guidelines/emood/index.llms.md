@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1038/s41398-019-0484-8) of eMOOD.
 
 **PubMed ID**
 
-[31175283](http://www.ncbi.nlm.nih.gov/pubmed/31175283)
+[31175283](https://pubmed.ncbi.nlm.nih.gov/31175283/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1038/s41398-019-0484-8) of eMOOD.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Faurholt-Jepsen M, Geddes JR, Goodwin GM, Bauer M, Duffy A, Vedel Kessing L, Saunders K. Reporting guidelines on remotely collected electronic mood data in mood disorder (eMOOD) - recommendations. Transl Psychiatry. 2019;9(1):162. PMID: [31175283](https://www.ncbi.nlm.nih.gov/pubmed/31175283) [full text](https://doi.org/10.1038/s41398-019-0484-8)
+Faurholt-Jepsen M, Geddes JR, Goodwin GM, Bauer M, Duffy A, Vedel Kessing L, Saunders K. Reporting guidelines on remotely collected electronic mood data in mood disorder (eMOOD) - recommendations. Transl Psychiatry. 2019;9(1):162. PMID: [31175283](https://pubmed.ncbi.nlm.nih.gov/31175283/) [full text](https://doi.org/10.1038/s41398-019-0484-8)
 
 ## Additional information
 

@@ -12,7 +12,7 @@ Cost-effectiveness analysis alongside clinical trials
 
 **PubMed ID**
 
-[16176491](http://www.ncbi.nlm.nih.gov/pubmed/16176491)
+[16176491](https://pubmed.ncbi.nlm.nih.gov/16176491/)
 
 **Downloads**
 

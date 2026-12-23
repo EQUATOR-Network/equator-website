@@ -12,7 +12,7 @@ Reporting of actigraphy in paediatric research studies.
 
 **PubMed ID**
 
-[22424706](http://www.ncbi.nlm.nih.gov/pubmed/22424706)
+[22424706](https://pubmed.ncbi.nlm.nih.gov/22424706/)
 
 **Downloads**
 

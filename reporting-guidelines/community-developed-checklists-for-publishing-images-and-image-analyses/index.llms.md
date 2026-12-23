@@ -14,7 +14,7 @@ Access the reporting guideline [checklists](https://quarep-limi.github.io/WG12_c
 
 **PubMed ID**
 
-[37710020](http://www.ncbi.nlm.nih.gov/pubmed/37710020)
+[37710020](https://pubmed.ncbi.nlm.nih.gov/37710020/)
 
 **Downloads**
 

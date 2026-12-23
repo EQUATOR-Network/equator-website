@@ -17,7 +17,7 @@ The full-text of this reporting guideline is available at:\
 
 **PubMed ID**
 
-[31399058](http://www.ncbi.nlm.nih.gov/pubmed/31399058)
+[31399058](https://pubmed.ncbi.nlm.nih.gov/31399058/)
 
 **Downloads**
 

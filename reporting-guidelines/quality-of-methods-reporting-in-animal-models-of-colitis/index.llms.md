@@ -12,7 +12,7 @@ Reporting the results of animal models of colitis.
 
 **PubMed ID**
 
-[25989337](http://www.ncbi.nlm.nih.gov/pubmed/25989337)
+[25989337](https://pubmed.ncbi.nlm.nih.gov/25989337/)
 
 **Downloads**
 

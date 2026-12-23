@@ -12,7 +12,7 @@ Documenting subjective results for clinical orthopedic studies in veterinary med
 
 **PubMed ID**
 
-[21133952](http://www.ncbi.nlm.nih.gov/pubmed/21133952)
+[21133952](https://pubmed.ncbi.nlm.nih.gov/21133952/)
 
 **Downloads**
 

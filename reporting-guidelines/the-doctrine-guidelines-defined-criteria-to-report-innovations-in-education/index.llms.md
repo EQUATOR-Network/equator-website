@@ -14,7 +14,7 @@ Reporting of educational innovations in curriculum development.
 
 **PubMed ID**
 
-[35171122](http://www.ncbi.nlm.nih.gov/pubmed/35171122)
+[35171122](https://pubmed.ncbi.nlm.nih.gov/35171122/)
 
 **Downloads**
 

@@ -18,7 +18,7 @@ Complete an interactive [RECORD-PE](../../reporting-guidelines/record-pe/record-
 
 **PubMed ID**
 
-[30429167](http://www.ncbi.nlm.nih.gov/pubmed/30429167)
+[30429167](https://pubmed.ncbi.nlm.nih.gov/30429167/)
 
 **Downloads**
 
@@ -84,4 +84,4 @@ Simplified Chinese: [Part 1 (PDF)](https://docs.google.com/viewer?url=http://www
 ## Related reporting guidelines
 
 **Generic**\
-[**RECORD**](../../reporting-guidelines/record/): Benchimol EI, Smeeth L, Guttmann A, Harron K, Moher D, Petersen I, Sørensen HT, von Elm E, Langan SM; RECORD Working Committee. The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. PLoS Med. 2015;12(10):e1001885. PMID: [26440803](http://www.ncbi.nlm.nih.gov/pubmed/26440803)
+[**RECORD**](../../reporting-guidelines/record/): Benchimol EI, Smeeth L, Guttmann A, Harron K, Moher D, Petersen I, Sørensen HT, von Elm E, Langan SM; RECORD Working Committee. The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) Statement. PLoS Med. 2015;12(10):e1001885. PMID: [26440803](https://pubmed.ncbi.nlm.nih.gov/26440803/)

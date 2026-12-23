@@ -12,7 +12,7 @@ Reporting the physiological state of patients at the induction for surgery, the 
 
 **PubMed ID**
 
-[20547575](http://www.ncbi.nlm.nih.gov/pubmed/20547575)
+[20547575](https://pubmed.ncbi.nlm.nih.gov/20547575/)
 
 **Downloads**
 

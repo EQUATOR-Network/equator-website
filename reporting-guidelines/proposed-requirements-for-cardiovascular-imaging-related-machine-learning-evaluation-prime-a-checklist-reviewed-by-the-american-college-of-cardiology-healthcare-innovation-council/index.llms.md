@@ -14,7 +14,7 @@ Reporting of machine learning (ML) models in cardiovascular imaging studies.
 
 **PubMed ID**
 
-[32912474](http://www.ncbi.nlm.nih.gov/pubmed/32912474)
+[32912474](https://pubmed.ncbi.nlm.nih.gov/32912474/)
 
 **Downloads**
 

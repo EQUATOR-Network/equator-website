@@ -14,7 +14,7 @@ Read the [full-text](https://doi.org/10.1186/s12889-015-2300-6)
 
 **PubMed ID**
 
-[26403082](http://www.ncbi.nlm.nih.gov/pubmed/26403082)
+[26403082](https://pubmed.ncbi.nlm.nih.gov/26403082/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full-text](https://doi.org/10.1186/s12889-015-2300-6)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Borek AJ, Abraham C, Smith JR, Greaves CJ, Tarrant M. A checklist to improve reporting of group-based behaviour-change interventions. BMC Public Health. 2015;15(1):963. PMID: [26403082](http://www.ncbi.nlm.nih.gov/pubmed/26403082) [full-text](https://doi.org/10.1186/s12889-015-2300-6)
+Borek AJ, Abraham C, Smith JR, Greaves CJ, Tarrant M. A checklist to improve reporting of group-based behaviour-change interventions. BMC Public Health. 2015;15(1):963. PMID: [26403082](https://pubmed.ncbi.nlm.nih.gov/26403082/) [full-text](https://doi.org/10.1186/s12889-015-2300-6)
 
 ## Additional information
 

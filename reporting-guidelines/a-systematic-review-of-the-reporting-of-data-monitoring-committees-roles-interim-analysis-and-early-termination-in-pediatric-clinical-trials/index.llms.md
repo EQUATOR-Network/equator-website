@@ -12,7 +12,7 @@ Reporting of Data Monitoring Committees’ roles, interim analysis and early ter
 
 **PubMed ID**
 
-[20003383](http://www.ncbi.nlm.nih.gov/pubmed/20003383)
+[20003383](https://pubmed.ncbi.nlm.nih.gov/20003383/)
 
 **Downloads**
 

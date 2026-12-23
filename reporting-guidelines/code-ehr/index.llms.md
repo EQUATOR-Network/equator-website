@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/s2589-7500(22)00151-0) of CODE-EHR
 
 **PubMed ID**
 
-[36050271](http://www.ncbi.nlm.nih.gov/pubmed/36050271)
+[36050271](https://pubmed.ncbi.nlm.nih.gov/36050271/)
 
 **Downloads**
 

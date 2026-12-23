@@ -12,7 +12,7 @@ Reporting hearing outcomes in clinical trials
 
 **PubMed ID**
 
-[22931898](http://www.ncbi.nlm.nih.gov/pubmed/22931898)
+[22931898](https://pubmed.ncbi.nlm.nih.gov/22931898/)
 
 **Downloads**
 

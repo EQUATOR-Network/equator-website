@@ -12,7 +12,7 @@ Reporting histopathology-based studies.
 
 **PubMed ID**
 
-[38763419](http://www.ncbi.nlm.nih.gov/pubmed/38763419)
+[38763419](https://pubmed.ncbi.nlm.nih.gov/38763419/)
 
 **Downloads**
 

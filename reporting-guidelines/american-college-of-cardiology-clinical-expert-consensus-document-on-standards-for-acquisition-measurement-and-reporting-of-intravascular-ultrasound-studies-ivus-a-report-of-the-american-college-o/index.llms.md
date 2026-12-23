@@ -12,7 +12,7 @@ Intravascular ultrasound studies (IVUS)
 
 **PubMed ID**
 
-[11300468](http://www.ncbi.nlm.nih.gov/pubmed/11300468)
+[11300468](https://pubmed.ncbi.nlm.nih.gov/11300468/)
 
 **Downloads**
 

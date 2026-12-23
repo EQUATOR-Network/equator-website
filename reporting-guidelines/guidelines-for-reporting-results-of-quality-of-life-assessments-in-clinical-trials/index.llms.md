@@ -12,7 +12,7 @@ Quality of life assessments in clinical trials
 
 **PubMed ID**
 
-[8973129](http://www.ncbi.nlm.nih.gov/pubmed/8973129)
+[8973129](https://pubmed.ncbi.nlm.nih.gov/8973129/)
 
 **Downloads**
 

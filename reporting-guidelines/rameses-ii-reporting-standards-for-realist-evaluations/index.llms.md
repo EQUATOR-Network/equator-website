@@ -16,7 +16,7 @@ This reporting guideline is freely available in full-text at: <https://bmcmedici
 
 **PubMed ID**
 
-[27342217](http://www.ncbi.nlm.nih.gov/pubmed/27342217)
+[27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/)
 
 **Downloads**
 
@@ -71,7 +71,7 @@ English
 
 **Other**
 
-Read the protocol for development of this guideline: [RAMESES II protocol](http://www.ncbi.nlm.nih.gov/pubmed/26238395)
+Read the protocol for development of this guideline: [RAMESES II protocol](https://pubmed.ncbi.nlm.nih.gov/26238395/)
 
 **Additional Information**
 

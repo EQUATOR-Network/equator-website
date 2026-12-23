@@ -12,7 +12,7 @@ Reporting the results of studies using novel markers in risk assessment
 
 **PubMed ID**
 
-[19364974](http://www.ncbi.nlm.nih.gov/pubmed/19364974)
+[19364974](https://pubmed.ncbi.nlm.nih.gov/19364974/)
 
 **Downloads**
 

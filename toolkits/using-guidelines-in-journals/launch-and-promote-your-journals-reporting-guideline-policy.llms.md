@@ -22,11 +22,11 @@ An editorial is a great opportunity to introduce your new reporting guideline po
 
 Here are a few examples of editorials explaining a journal’s reporting guideline policy:
 
-- Lovell DP. Commentary: statistics for biomarkers. Biomarkers. 2012; 17(3):193-200. PMID: [22332747](http://www.ncbi.nlm.nih.gov/pubmed/22332747)
-- Sweet JJ. Editorial. EQUATOR – reporting guidelines for “Enhancing the QUality and Transparency Of health Research”. 2014; 28(4):547-548. Clin Neuropsychol. PMID: [24983313](http://www.ncbi.nlm.nih.gov/pubmed/24983313)
-- Tong A, Craig JC. Horses for courses: promoting transparent reporting of qualitative research in AJKD. Am J Kidney Dis. 2014; 63(1):1-3. PMID: [24360221](http://www.ncbi.nlm.nih.gov/pubmed/24360221)
-- McLeroy KR, Northridge ME, Balcazar H, Greenberg MR, Landers SJ. Reporting guidelines and the American Journal of Public Health’s adoption of Preferred Reporting Items for Systematic reviews and Meta-Analyses. Am J Public Health. 2012; 102(5):780-784. PMID: [22420806](http://www.ncbi.nlm.nih.gov/pubmed/22420806)
-- Chan L, Heinemann AW, Roberts J. Elevating the quality of disability and rehabilitation research: mandatory use of the reporting guidelines. Am J Occup Ther. 2014; 68(2):127-129. PMID: [24581397](http://www.ncbi.nlm.nih.gov/pubmed/24581397).
+- Lovell DP. Commentary: statistics for biomarkers. Biomarkers. 2012; 17(3):193-200. PMID: [22332747](https://pubmed.ncbi.nlm.nih.gov/22332747/)
+- Sweet JJ. Editorial. EQUATOR – reporting guidelines for “Enhancing the QUality and Transparency Of health Research”. 2014; 28(4):547-548. Clin Neuropsychol. PMID: [24983313](https://pubmed.ncbi.nlm.nih.gov/24983313/)
+- Tong A, Craig JC. Horses for courses: promoting transparent reporting of qualitative research in AJKD. Am J Kidney Dis. 2014; 63(1):1-3. PMID: [24360221](https://pubmed.ncbi.nlm.nih.gov/24360221/)
+- McLeroy KR, Northridge ME, Balcazar H, Greenberg MR, Landers SJ. Reporting guidelines and the American Journal of Public Health’s adoption of Preferred Reporting Items for Systematic reviews and Meta-Analyses. Am J Public Health. 2012; 102(5):780-784. PMID: [22420806](https://pubmed.ncbi.nlm.nih.gov/22420806/)
+- Chan L, Heinemann AW, Roberts J. Elevating the quality of disability and rehabilitation research: mandatory use of the reporting guidelines. Am J Occup Ther. 2014; 68(2):127-129. PMID: [24581397](https://pubmed.ncbi.nlm.nih.gov/24581397/).
 
 ## Instructions for Authors
 
@@ -36,7 +36,7 @@ Here are a few examples of editorials explaining a journal’s reporting guideli
 
 Regardless of which implementation route you select, we encourage you to alert your peer reviewers to reporting guidelines. They are an excellent tool for identifying whether an article includes all of the information the reviewer needs to properly judge an article.
 
-In 2012, [we found](https://www.ncbi.nlm.nih.gov/pubmed/22558178) that around 35% of journals offered freely accessible online instructions about their peer review process and, of those, about half mention reporting guidelines. [We’ve written a toolkit](../../toolkits/peer-reviewing-research/) to help peer reviewers to use reporting guidelines as a first step in judging a manuscript.
+In 2012, [we found](https://pubmed.ncbi.nlm.nih.gov/22558178/) that around 35% of journals offered freely accessible online instructions about their peer review process and, of those, about half mention reporting guidelines. [We’ve written a toolkit](../../toolkits/peer-reviewing-research/) to help peer reviewers to use reporting guidelines as a first step in judging a manuscript.
 
 [**Download template paragraphs (Word)**](EQUATOR-Network-Toolkits-Instructions-to-reviewers-template.docx) to add to your Instructions for Reviewers. There are paragraphs for each implementation route. Editors may like to use just the first short paragraph or two to explain their policy. Publishers may like to also use the additional explanations. If you have selected certain guidelines for your journal, there are also sentences introducing key guidelines.
 

@@ -12,7 +12,7 @@ Reporting of infectious complications in immunosuppression trials in recipients 
 
 **PubMed ID**
 
-[16426310](http://www.ncbi.nlm.nih.gov/pubmed/16426310)
+[16426310](https://pubmed.ncbi.nlm.nih.gov/16426310/)
 
 **Downloads**
 

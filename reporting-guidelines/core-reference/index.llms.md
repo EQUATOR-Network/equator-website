@@ -18,7 +18,7 @@ The CORE Reference Manual and Mapping Tool can be downloaded from:\
 
 **PubMed ID**
 
-[29451540](http://www.ncbi.nlm.nih.gov/pubmed/29451540)
+[29451540](https://pubmed.ncbi.nlm.nih.gov/29451540/)
 
 **Downloads**
 

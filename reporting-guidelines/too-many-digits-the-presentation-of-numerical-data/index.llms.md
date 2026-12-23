@@ -14,7 +14,7 @@ The full-text of this reporting guideline is freely available from: <http://adc.
 
 **PubMed ID**
 
-[25877157](http://www.ncbi.nlm.nih.gov/pubmed/25877157)
+[25877157](https://pubmed.ncbi.nlm.nih.gov/25877157/)
 
 **Downloads**
 

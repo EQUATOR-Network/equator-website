@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.3390/brainsci11121596)
 
 **PubMed ID**
 
-[34942898](http://www.ncbi.nlm.nih.gov/pubmed/34942898)
+[34942898](https://pubmed.ncbi.nlm.nih.gov/34942898/)
 
 **Downloads**
 

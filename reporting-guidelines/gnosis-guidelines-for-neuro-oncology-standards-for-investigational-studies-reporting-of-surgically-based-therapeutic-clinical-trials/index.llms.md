@@ -14,7 +14,7 @@ Surgically-based therapeutic clinical trials
 
 **PubMed ID**
 
-[17146595](http://www.ncbi.nlm.nih.gov/pubmed/17146595)
+[17146595](https://pubmed.ncbi.nlm.nih.gov/17146595/)
 
 **Downloads**
 

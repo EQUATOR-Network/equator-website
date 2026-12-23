@@ -12,7 +12,7 @@ Reporting of data creation in real-world evidence (RWE) research.
 
 **PubMed ID**
 
-[37227772](http://www.ncbi.nlm.nih.gov/pubmed/37227772)
+[37227772](https://pubmed.ncbi.nlm.nih.gov/37227772/)
 
 **Downloads**
 

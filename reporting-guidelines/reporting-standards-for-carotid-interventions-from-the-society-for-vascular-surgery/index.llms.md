@@ -12,7 +12,7 @@ Data and outcomes related to the treatment of carotid artery disease
 
 **PubMed ID**
 
-[21609800](http://www.ncbi.nlm.nih.gov/pubmed/21609800)
+[21609800](https://pubmed.ncbi.nlm.nih.gov/21609800/)
 
 **Downloads**
 

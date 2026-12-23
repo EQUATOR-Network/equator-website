@@ -12,7 +12,7 @@ Studies of tailored interventions
 
 **PubMed ID**
 
-[22156230](http://www.ncbi.nlm.nih.gov/pubmed/22156230)
+[22156230](https://pubmed.ncbi.nlm.nih.gov/22156230/)
 
 **Downloads**
 

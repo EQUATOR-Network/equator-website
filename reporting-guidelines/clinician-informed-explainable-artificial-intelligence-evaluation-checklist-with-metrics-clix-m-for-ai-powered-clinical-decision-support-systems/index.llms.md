@@ -17,7 +17,7 @@ The CLIX-M checklist is available in the [supplementary information.](https://st
 
 **PubMed ID**
 
-[40517152](http://www.ncbi.nlm.nih.gov/pubmed/40517152)
+[40517152](https://pubmed.ncbi.nlm.nih.gov/40517152/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting applied adaptive design methodology in randomised controlled trials.
 
 **PubMed ID**
 
-[28720094](http://www.ncbi.nlm.nih.gov/pubmed/28720094)
+[28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/)
 
 **Downloads**
 

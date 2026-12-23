@@ -12,7 +12,7 @@ The discussion section of scientific papers
 
 **PubMed ID**
 
-[10231230](http://www.ncbi.nlm.nih.gov/pubmed/10231230)
+[10231230](https://pubmed.ncbi.nlm.nih.gov/10231230/)
 
 **Downloads**
 

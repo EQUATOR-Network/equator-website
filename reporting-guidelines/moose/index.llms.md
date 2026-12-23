@@ -14,7 +14,7 @@ Meta-analysis of observational studies in epidemiology
 
 **PubMed ID**
 
-[10789670](http://www.ncbi.nlm.nih.gov/pubmed/10789670)
+[10789670](https://pubmed.ncbi.nlm.nih.gov/10789670/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Meta-analysis of observational studies in epidemiology
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, Rennie D, Moher D, Becker BJ, Sipe TA, Thacker SB. Meta-analysis of observational studies in epidemiology: a proposal for reporting. Meta-analysis Of Observational Studies in Epidemiology (MOOSE) group. JAMA. 2000; 283(15):2008-2012. PMID: [10789670](http://www.ncbi.nlm.nih.gov/pubmed/10789670) [full text](http://www.doi.org/10.1001/jama.283.15.2008)
+Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, Rennie D, Moher D, Becker BJ, Sipe TA, Thacker SB. Meta-analysis of observational studies in epidemiology: a proposal for reporting. Meta-analysis Of Observational Studies in Epidemiology (MOOSE) group. JAMA. 2000; 283(15):2008-2012. PMID: [10789670](https://pubmed.ncbi.nlm.nih.gov/10789670/) [full text](http://www.doi.org/10.1001/jama.283.15.2008)
 
 ## Additional information
 

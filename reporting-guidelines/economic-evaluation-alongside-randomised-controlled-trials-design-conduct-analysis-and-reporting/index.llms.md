@@ -12,7 +12,7 @@ Economic evaluation alongside randomised controlled trials
 
 **PubMed ID**
 
-[21474510](http://www.ncbi.nlm.nih.gov/pubmed/21474510)
+[21474510](https://pubmed.ncbi.nlm.nih.gov/21474510/)
 
 **Downloads**
 

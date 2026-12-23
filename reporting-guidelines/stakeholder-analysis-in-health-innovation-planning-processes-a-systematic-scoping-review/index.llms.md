@@ -14,7 +14,7 @@ Reporting of stakeholder analyses.
 
 **PubMed ID**
 
-[32829927](http://www.ncbi.nlm.nih.gov/pubmed/32829927)
+[32829927](https://pubmed.ncbi.nlm.nih.gov/32829927/)
 
 **Downloads**
 

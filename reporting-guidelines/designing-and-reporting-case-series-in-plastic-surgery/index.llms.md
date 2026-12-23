@@ -12,7 +12,7 @@ Reporting of case series in plastic surgery
 
 **PubMed ID**
 
-[21544010](http://www.ncbi.nlm.nih.gov/pubmed/21544010)
+[21544010](https://pubmed.ncbi.nlm.nih.gov/21544010/)
 
 **Downloads**
 

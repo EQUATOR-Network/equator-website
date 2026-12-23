@@ -14,7 +14,7 @@ Reporting of clinical practice guidelines where acupuncture is the main interven
 
 **PubMed ID**
 
-[34091023](http://www.ncbi.nlm.nih.gov/pubmed/34091023)
+[34091023](https://pubmed.ncbi.nlm.nih.gov/34091023/)
 
 **Downloads**
 
@@ -76,7 +76,7 @@ Tang C, Lu L, Duan Y, Zhang Y, Zhou Q, Luo X, Chen Y, Xu N. Developing an extens
 ## Related reporting guidelines
 
 **Generic**\
-[**RIGHT Statement**](../../reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://www.ncbi.nlm.nih.gov/pubmed/27893062)\
+[**RIGHT Statement**](../../reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)\
 **Specialised**\
 [**RIGHT-TCM**](../../reporting-guidelines/the-right-extension-statement-for-traditional-chinese-medicine-development-recommendations-and-explanation/): Xie R, Xia Y, Chen Y, Li H, Shang H, Kuang X, Xia L, Guo Y. The RIGHT Extension Statement for Traditional Chinese Medicine: Development, Recommendations, and Explanation. Pharmacol Res. 2020;160:105178. PMID: [32889127](https://pubmed.ncbi.nlm.nih.gov/32889127)\
 [**RIGHT-PVG**](../../reporting-guidelines/the-reporting-checklist-for-public-versions-of-guidelines-right-pvg/): Wang X, Chen Y, Akl EA, Tokalić R, Marušić A, Qaseem A, Falck-Ytter Y, Lee MS, Siedler M, Barber SL, Zhang M, Chan ESY, Estill J, Kwong JSW, Okumura A, Zhou Q, Yang K, Norris SL; RIGHT working group. The reporting checklist for public versions of guidelines: RIGHT-PVG. Implement Sci. 2021;16(1):10. PMID: [33430911](https://pubmed.ncbi.nlm.nih.gov/33430911/)\

@@ -12,7 +12,7 @@ Communicating company sponsored medical research
 
 **PubMed ID**
 
-[36037471](http://www.ncbi.nlm.nih.gov/pubmed/36037471)
+[36037471](https://pubmed.ncbi.nlm.nih.gov/36037471/)
 
 **Downloads**
 
@@ -64,7 +64,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-GPP 2022 replaces GPP3 \[Battisti et al. 2015: PMID: [26259067](http://www.ncbi.nlm.nih.gov/pubmed/26259067)\], GPP2 \[Graf et al. 2009; PMID: [19946142](http://www.ncbi.nlm.nih.gov/pubmed/19946142)\] and GPP \[Wager et al. 2003; PMID: [12814125](http://www.ncbi.nlm.nih.gov/pubmed/12814125)\].
+GPP 2022 replaces GPP3 \[Battisti et al. 2015: PMID: [26259067](https://pubmed.ncbi.nlm.nih.gov/26259067/)\], GPP2 \[Graf et al. 2009; PMID: [19946142](https://pubmed.ncbi.nlm.nih.gov/19946142/)\] and GPP \[Wager et al. 2003; PMID: [12814125](https://pubmed.ncbi.nlm.nih.gov/12814125/)\].
 
 **Other**
 

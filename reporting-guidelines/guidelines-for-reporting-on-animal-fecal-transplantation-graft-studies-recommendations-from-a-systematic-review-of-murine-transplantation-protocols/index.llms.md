@@ -16,7 +16,7 @@ Reporting of preclinical fecal microbiota transplant (FMT) studies.
 
 **PubMed ID**
 
-[34586011](http://www.ncbi.nlm.nih.gov/pubmed/34586011)
+[34586011](https://pubmed.ncbi.nlm.nih.gov/34586011/)
 
 **Downloads**
 

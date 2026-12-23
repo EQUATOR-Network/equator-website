@@ -15,7 +15,7 @@ Checklists have been developed for reporting the trial design and for reporting 
 
 **PubMed ID**
 
-[37982521](http://www.ncbi.nlm.nih.gov/pubmed/37982521)
+[37982521](https://pubmed.ncbi.nlm.nih.gov/37982521/)
 
 **Downloads**
 

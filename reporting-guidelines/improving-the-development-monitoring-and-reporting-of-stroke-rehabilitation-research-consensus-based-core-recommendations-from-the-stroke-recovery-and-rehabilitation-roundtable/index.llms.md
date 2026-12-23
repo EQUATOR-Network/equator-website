@@ -12,7 +12,7 @@ Reporting of interventions in stroke rehabilitation research.
 
 **PubMed ID**
 
-[29233072](http://www.ncbi.nlm.nih.gov/pubmed/29233072)
+[29233072](https://pubmed.ncbi.nlm.nih.gov/29233072/)
 
 **Downloads**
 

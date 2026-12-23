@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1097/js9.0000000000001268) of STROCSS.
 
 **PubMed ID**
 
-[38445501](http://www.ncbi.nlm.nih.gov/pubmed/38445501)
+[38445501](https://pubmed.ncbi.nlm.nih.gov/38445501/)
 
 **Downloads**
 
@@ -75,9 +75,9 @@ Agha R, Mathew G; STROCSS Group. STROCSS 2021: Strengthening the reporting of co
 Int J Surg. 2021:106165. PMID: [34774726](https://pubmed.ncbi.nlm.nih.gov/34774726/)\
 Ann Med Surg (Lond). 2021;72:103026. PMID: [34820121](https://pubmed.ncbi.nlm.nih.gov/34820121/)\
 **STROCSS 2019**\
-Agha R, Abdall-Razak A, Crossley E, Dowlut N, Iosifidis C, Mathew G. STROCSS 2019 Guideline: Strengthening the reporting of cohort studies in surgery. Int J Surg. 2019;72:156-165. PMID: [31704426](https://www.ncbi.nlm.nih.gov/pubmed/31704426)\
+Agha R, Abdall-Razak A, Crossley E, Dowlut N, Iosifidis C, Mathew G. STROCSS 2019 Guideline: Strengthening the reporting of cohort studies in surgery. Int J Surg. 2019;72:156-165. PMID: [31704426](https://pubmed.ncbi.nlm.nih.gov/31704426/)\
 **STROCSS 2017**\
-Agha RA, Borrelli MR, Vella-Baldacchino M, Thavayogan R, Orgill DP; STROCSS Group. The STROCSS statement: Strengthening the Reporting of Cohort Studies in Surgery. Int J Surg. 2017;46:198–202. PMID: [28890409](https://www.ncbi.nlm.nih.gov/pubmed/28890409)
+Agha RA, Borrelli MR, Vella-Baldacchino M, Thavayogan R, Orgill DP; STROCSS Group. The STROCSS statement: Strengthening the Reporting of Cohort Studies in Surgery. Int J Surg. 2017;46:198–202. PMID: [28890409](https://pubmed.ncbi.nlm.nih.gov/28890409/)
 
 **Other**
 

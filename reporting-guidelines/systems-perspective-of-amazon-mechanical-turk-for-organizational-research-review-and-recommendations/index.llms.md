@@ -12,7 +12,7 @@ Reporting MTurk data
 
 **PubMed ID**
 
-[28848474](http://www.ncbi.nlm.nih.gov/pubmed/28848474)
+[28848474](https://pubmed.ncbi.nlm.nih.gov/28848474/)
 
 **Downloads**
 

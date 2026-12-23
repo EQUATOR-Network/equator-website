@@ -12,7 +12,7 @@ Reporting clinically relevant and more informative adverse event information in 
 
 **PubMed ID**
 
-[27697753](http://www.ncbi.nlm.nih.gov/pubmed/27697753)
+[27697753](https://pubmed.ncbi.nlm.nih.gov/27697753/)
 
 **Downloads**
 

@@ -37,12 +37,12 @@ Reporting of studies that map onto generic preference-based outcome measures.
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Petrou S, Rivero-Arias O, Dakin H, Longworth L, Oppe M, Froud R, Gray A. Preferred reporting items for studies mapping onto preference-based outcome measures: The MAPS statement.\
-J Med Econ. 2015;1-7. PMID: [26295698](http://www.ncbi.nlm.nih.gov/pubmed/26295698)\
-Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](http://www.ncbi.nlm.nih.gov/pubmed/26235547)\
-Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](http://www.ncbi.nlm.nih.gov/pubmed/26232268)\
-Pharmacoeconomics. 2015. PMID: [26232201](http://www.ncbi.nlm.nih.gov/pubmed/26232201)\
-Appl Health Econ Health Policy. 2015. PMID: [26231987](http://www.ncbi.nlm.nih.gov/pubmed/26231987)\
-Qual Life Res. 2015. PMID: [26231589](http://www.ncbi.nlm.nih.gov/pubmed/26231589)\
+J Med Econ. 2015;1-7. PMID: [26295698](https://pubmed.ncbi.nlm.nih.gov/26295698/)\
+Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](https://pubmed.ncbi.nlm.nih.gov/26235547/)\
+Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](https://pubmed.ncbi.nlm.nih.gov/26232268/)\
+Pharmacoeconomics. 2015. PMID: [26232201](https://pubmed.ncbi.nlm.nih.gov/26232201/)\
+Appl Health Econ Health Policy. 2015. PMID: [26231987](https://pubmed.ncbi.nlm.nih.gov/26231987/)\
+Qual Life Res. 2015. PMID: [26231589](https://pubmed.ncbi.nlm.nih.gov/26231589/)\
 Medical Decision Making. 2015. [Full-text article](http://mdm.sagepub.com/content/35/6/NP1.full)
 
 ## Additional information

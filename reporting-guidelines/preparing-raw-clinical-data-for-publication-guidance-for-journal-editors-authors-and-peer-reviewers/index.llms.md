@@ -35,8 +35,8 @@ De-identifying datasets to ensure patient privacy when sharing clinical research
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Hrynaszkiewicz I, Norton ML, Vickers AJ, Altman DG. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers.\
-BMJ. 2010;340:c181. PMID: [20110312](http://www.ncbi.nlm.nih.gov/pubmed/20110312)\
-Trials. 2010;11:9 PMID: [20113465](http://www.ncbi.nlm.nih.gov/pubmed/20113465)
+BMJ. 2010;340:c181. PMID: [20110312](https://pubmed.ncbi.nlm.nih.gov/20110312/)\
+Trials. 2010;11:9 PMID: [20113465](https://pubmed.ncbi.nlm.nih.gov/20113465/)
 
 ## Additional information
 

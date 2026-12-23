@@ -16,7 +16,7 @@ The checklists are available from the [CEDRIC-HIV website](http://cedric-hiv.com
 
 **PubMed ID**
 
-[37716367](http://www.ncbi.nlm.nih.gov/pubmed/37716367)
+[37716367](https://pubmed.ncbi.nlm.nih.gov/37716367/)
 
 **Downloads**
 

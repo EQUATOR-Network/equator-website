@@ -14,7 +14,7 @@ Reporting of descriptive oral epidemiologic studies of common oral conditions.
 
 **PubMed ID**
 
-[39639484](http://www.ncbi.nlm.nih.gov/pubmed/39639484)
+[39639484](https://pubmed.ncbi.nlm.nih.gov/39639484/)
 
 **Downloads**
 

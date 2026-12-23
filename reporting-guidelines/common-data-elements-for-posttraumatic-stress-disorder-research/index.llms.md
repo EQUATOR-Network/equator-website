@@ -12,7 +12,7 @@ Reporting data elements in posttraumatic stress disorder research
 
 **PubMed ID**
 
-[21044712](http://www.ncbi.nlm.nih.gov/pubmed/21044712)
+[21044712](https://pubmed.ncbi.nlm.nih.gov/21044712/)
 
 **Downloads**
 

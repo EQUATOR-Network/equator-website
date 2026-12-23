@@ -12,7 +12,7 @@ Narrative in reports of medical research
 
 **PubMed ID**
 
-[15795727](http://www.ncbi.nlm.nih.gov/pubmed/15795727)
+[15795727](https://pubmed.ncbi.nlm.nih.gov/15795727/)
 
 **Downloads**
 

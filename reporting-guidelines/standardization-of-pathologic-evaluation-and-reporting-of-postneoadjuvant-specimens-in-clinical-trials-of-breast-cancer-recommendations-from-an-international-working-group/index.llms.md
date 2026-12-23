@@ -12,7 +12,7 @@ Reporting of postneoadjuvant systemic therapy breast cancer specimens
 
 **PubMed ID**
 
-[26205180](http://www.ncbi.nlm.nih.gov/pubmed/26205180)
+[26205180](https://pubmed.ncbi.nlm.nih.gov/26205180/)
 
 **Downloads**
 

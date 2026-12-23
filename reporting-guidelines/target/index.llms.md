@@ -16,7 +16,7 @@ Download the checklist [here](https://target-guideline.org/files/TARGET_checklis
 
 **PubMed ID**
 
-[40903028](http://www.ncbi.nlm.nih.gov/pubmed/40903028)
+[40903028](https://pubmed.ncbi.nlm.nih.gov/40903028/)
 
 **Downloads**
 

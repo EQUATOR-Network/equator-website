@@ -12,7 +12,7 @@ Reporting of data following trauma
 
 **PubMed ID**
 
-[10617327](http://www.ncbi.nlm.nih.gov/pubmed/10617327)
+[10617327](https://pubmed.ncbi.nlm.nih.gov/10617327/)
 
 **Downloads**
 

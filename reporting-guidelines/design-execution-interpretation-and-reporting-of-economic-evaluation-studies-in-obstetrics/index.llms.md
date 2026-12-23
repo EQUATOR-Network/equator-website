@@ -12,7 +12,7 @@ Economic evaluation studies in obstetrics
 
 **PubMed ID**
 
-[15507923](http://www.ncbi.nlm.nih.gov/pubmed/15507923)
+[15507923](https://pubmed.ncbi.nlm.nih.gov/15507923/)
 
 **Downloads**
 

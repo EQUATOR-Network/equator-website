@@ -14,7 +14,7 @@ Biospecimen reporting
 
 **PubMed ID**
 
-[21433001](http://www.ncbi.nlm.nih.gov/pubmed/21433001)
+[21433001](https://pubmed.ncbi.nlm.nih.gov/21433001/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting clinical case reports in homeopathy.
 
 **PubMed ID**
 
-[27062953](http://www.ncbi.nlm.nih.gov/pubmed/27062953)
+[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)
 
 **Downloads**
 

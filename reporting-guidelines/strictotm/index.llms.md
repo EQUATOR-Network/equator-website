@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1111/jebm.12522) STRICTOTM
 
 **PubMed ID**
 
-[36918992](http://www.ncbi.nlm.nih.gov/pubmed/36918992)
+[36918992](https://pubmed.ncbi.nlm.nih.gov/36918992/)
 
 **Downloads**
 

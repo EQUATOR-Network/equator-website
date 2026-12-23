@@ -12,7 +12,7 @@ For improving how the results of animal research are reported in manuscripts and
 
 **PubMed ID**
 
-[23060188](http://www.ncbi.nlm.nih.gov/pubmed/23060188)
+[23060188](https://pubmed.ncbi.nlm.nih.gov/23060188/)
 
 **Downloads**
 

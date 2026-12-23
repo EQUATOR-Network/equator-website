@@ -12,7 +12,7 @@ Reporting of patient-reported outcomes in low back pain trials
 
 **PubMed ID**
 
-[21596600](http://www.ncbi.nlm.nih.gov/pubmed/21596600)
+[21596600](https://pubmed.ncbi.nlm.nih.gov/21596600/)
 
 **Downloads**
 

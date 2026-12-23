@@ -12,7 +12,7 @@ Reporting scoping review protocols.
 
 **PubMed ID**
 
-[35102103](http://www.ncbi.nlm.nih.gov/pubmed/35102103)
+[35102103](https://pubmed.ncbi.nlm.nih.gov/35102103/)
 
 **Downloads**
 

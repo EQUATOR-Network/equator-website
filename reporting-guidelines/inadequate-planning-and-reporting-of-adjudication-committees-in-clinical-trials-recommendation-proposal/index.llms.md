@@ -12,7 +12,7 @@ Reporting of adjudication committees in clinical trials
 
 **PubMed ID**
 
-[19135860](http://www.ncbi.nlm.nih.gov/pubmed/19135860)
+[19135860](https://pubmed.ncbi.nlm.nih.gov/19135860/)
 
 **Downloads**
 

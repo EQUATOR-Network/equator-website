@@ -16,7 +16,7 @@ Download the [SAMPL Guidelines (PDF)](SAMPL-Guidelines-6-27-13.pdf)
 
 **PubMed ID**
 
-[25441757](http://www.ncbi.nlm.nih.gov/pubmed/25441757)
+[25441757](https://pubmed.ncbi.nlm.nih.gov/25441757/)
 
 **Downloads**
 

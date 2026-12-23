@@ -12,7 +12,7 @@ Meta-analysis of individual participant data
 
 **PubMed ID**
 
-[20139215](http://www.ncbi.nlm.nih.gov/pubmed/20139215)
+[20139215](https://pubmed.ncbi.nlm.nih.gov/20139215/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Trials in allergen-specific immunotherapy
 
 **PubMed ID**
 
-[19860788](http://www.ncbi.nlm.nih.gov/pubmed/19860788)
+[19860788](https://pubmed.ncbi.nlm.nih.gov/19860788/)
 
 **Downloads**
 

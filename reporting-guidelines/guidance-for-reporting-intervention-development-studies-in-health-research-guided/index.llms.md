@@ -16,7 +16,7 @@ The full-text of this reporting guideline is freely available at: <https://bmjop
 
 **PubMed ID**
 
-[32273313](http://www.ncbi.nlm.nih.gov/pubmed/32273313)
+[32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/)
 
 **Downloads**
 

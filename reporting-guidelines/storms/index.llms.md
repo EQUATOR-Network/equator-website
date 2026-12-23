@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1038/s41591-021-01552-x) of STORMS.
 
 **PubMed ID**
 
-[34789871](http://www.ncbi.nlm.nih.gov/pubmed/34789871)
+[34789871](https://pubmed.ncbi.nlm.nih.gov/34789871/)
 
 **Downloads**
 

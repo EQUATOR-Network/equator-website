@@ -14,7 +14,7 @@ The JARS reporting guidelines are available in full-text at <https://content.apa
 
 **PubMed ID**
 
-[29345485](http://www.ncbi.nlm.nih.gov/pubmed/29345485)
+[29345485](https://pubmed.ncbi.nlm.nih.gov/29345485/)
 
 **Downloads**
 

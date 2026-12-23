@@ -12,7 +12,7 @@ Reporting sex as a biological variable in animal models of atherosclerosis, thor
 
 **PubMed ID**
 
-[29301789](http://www.ncbi.nlm.nih.gov/pubmed/29301789)
+[29301789](https://pubmed.ncbi.nlm.nih.gov/29301789/)
 
 **Downloads**
 

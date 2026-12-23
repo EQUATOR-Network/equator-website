@@ -14,7 +14,7 @@ Reporting and design of cost-effectiveness analyses (CEAs) of diagnostics.
 
 **PubMed ID**
 
-[34719752](http://www.ncbi.nlm.nih.gov/pubmed/34719752)
+[34719752](https://pubmed.ncbi.nlm.nih.gov/34719752/)
 
 **Downloads**
 

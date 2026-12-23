@@ -15,7 +15,7 @@ Table 4 presents an extension to the Strengthening the reporting of observationa
 
 **PubMed ID**
 
-[34119350](http://www.ncbi.nlm.nih.gov/pubmed/34119350)
+[34119350](https://pubmed.ncbi.nlm.nih.gov/34119350/)
 
 **Downloads**
 

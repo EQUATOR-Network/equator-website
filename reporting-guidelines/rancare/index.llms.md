@@ -16,7 +16,7 @@ The full-text of the RANCARE guideline is freely available at:[https://doi.org/ 
 
 **PubMed ID**
 
-[33386768](http://www.ncbi.nlm.nih.gov/pubmed/33386768)
+[33386768](https://pubmed.ncbi.nlm.nih.gov/33386768/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting case reports in the specialty of Endodontology.
 
 **PubMed ID**
 
-[32090342](http://www.ncbi.nlm.nih.gov/pubmed/32090342)
+[32090342](https://pubmed.ncbi.nlm.nih.gov/32090342/)
 
 **Downloads**
 
@@ -73,6 +73,6 @@ English
 **Additional Information**
 
 The protocol for guideline development is available at:\
-Nagendrababu V, Chong BS, McCabe P, Shah PK, Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. Guidelines for reporting the quality of clinical case reports in Endodontics: a development protocol. Int Endod J. 2019 Jun;52(6):775-778. PMID: [30586165](https://www.ncbi.nlm.nih.gov/pubmed/30586165)
+Nagendrababu V, Chong BS, McCabe P, Shah PK, Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. Guidelines for reporting the quality of clinical case reports in Endodontics: a development protocol. Int Endod J. 2019 Jun;52(6):775-778. PMID: [30586165](https://pubmed.ncbi.nlm.nih.gov/30586165/)
 
 ## Related reporting guidelines

@@ -71,6 +71,6 @@ English
 **Additional Information**
 
 A viewpoint article about this reporting guideline is available at:\
-Agarwal S, Lefevre AE, Labrique AB. A Call to Digital Health Practitioners: New Guidelines Can Help Improve the Quality of Digital Health Evidence. JMIR Mhealth Uhealth. 2017;5(10):e136. PMID: [28986340](https://www.ncbi.nlm.nih.gov/pubmed/28986340)
+Agarwal S, Lefevre AE, Labrique AB. A Call to Digital Health Practitioners: New Guidelines Can Help Improve the Quality of Digital Health Evidence. JMIR Mhealth Uhealth. 2017;5(10):e136. PMID: [28986340](https://pubmed.ncbi.nlm.nih.gov/28986340/)
 
 ## Related reporting guidelines

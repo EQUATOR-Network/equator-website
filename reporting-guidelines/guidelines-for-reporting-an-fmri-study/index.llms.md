@@ -12,7 +12,7 @@ Reporting of methods and results in functional magnetic resonance imaging studie
 
 **PubMed ID**
 
-[18191585](http://www.ncbi.nlm.nih.gov/pubmed/18191585)
+[18191585](https://pubmed.ncbi.nlm.nih.gov/18191585/)
 
 **Downloads**
 

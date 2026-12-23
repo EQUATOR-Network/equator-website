@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1111/acem.70069) of the SPUR recommendat
 
 **PubMed ID**
 
-[40471049](http://www.ncbi.nlm.nih.gov/pubmed/40471049)
+[40471049](https://pubmed.ncbi.nlm.nih.gov/40471049/)
 
 **Downloads**
 

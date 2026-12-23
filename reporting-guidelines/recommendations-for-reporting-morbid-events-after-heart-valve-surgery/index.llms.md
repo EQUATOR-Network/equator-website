@@ -12,7 +12,7 @@ Reporting morbid events after heart valve surgery
 
 **PubMed ID**
 
-[15700427](http://www.ncbi.nlm.nih.gov/pubmed/15700427)
+[15700427](https://pubmed.ncbi.nlm.nih.gov/15700427/)
 
 **Downloads**
 

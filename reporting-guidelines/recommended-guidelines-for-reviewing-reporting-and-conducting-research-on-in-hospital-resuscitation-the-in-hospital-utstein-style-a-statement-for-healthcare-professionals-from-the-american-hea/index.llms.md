@@ -12,7 +12,7 @@ Reporting research on in-hospital resuscitation
 
 **PubMed ID**
 
-[9141159](http://www.ncbi.nlm.nih.gov/pubmed/9141159)
+[9141159](https://pubmed.ncbi.nlm.nih.gov/9141159/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of prognostic studies in veterinary oncology
 
 **PubMed ID**
 
-[20664014](http://www.ncbi.nlm.nih.gov/pubmed/20664014)
+[20664014](https://pubmed.ncbi.nlm.nih.gov/20664014/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Research on eHealth interventions
 
 **PubMed ID**
 
-[20843621](http://www.ncbi.nlm.nih.gov/pubmed/20843621)
+[20843621](https://pubmed.ncbi.nlm.nih.gov/20843621/)
 
 **Downloads**
 

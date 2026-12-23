@@ -18,7 +18,7 @@ Online resources for STARBIV can be found [here](https://biologicalvariation.eu/
 
 **PubMed ID**
 
-[38965828](http://www.ncbi.nlm.nih.gov/pubmed/38965828)
+[38965828](https://pubmed.ncbi.nlm.nih.gov/38965828/)
 
 **Downloads**
 

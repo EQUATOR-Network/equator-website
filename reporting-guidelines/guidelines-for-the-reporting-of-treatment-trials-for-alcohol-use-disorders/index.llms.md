@@ -12,7 +12,7 @@ Reporting results of alcohol treatment trials.
 
 **PubMed ID**
 
-[26259958](http://www.ncbi.nlm.nih.gov/pubmed/26259958)
+[26259958](https://pubmed.ncbi.nlm.nih.gov/26259958/)
 
 **Downloads**
 

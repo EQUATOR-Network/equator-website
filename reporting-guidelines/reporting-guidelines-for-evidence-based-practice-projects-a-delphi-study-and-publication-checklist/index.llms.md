@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1111/wvn.12748)
 
 **PubMed ID**
 
-[39367549](http://www.ncbi.nlm.nih.gov/pubmed/39367549)
+[39367549](https://pubmed.ncbi.nlm.nih.gov/39367549/)
 
 **Downloads**
 

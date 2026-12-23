@@ -12,7 +12,7 @@ Reporting case series data
 
 **PubMed ID**
 
-[15860297](http://www.ncbi.nlm.nih.gov/pubmed/15860297)
+[15860297](https://pubmed.ncbi.nlm.nih.gov/15860297/)
 
 **Downloads**
 

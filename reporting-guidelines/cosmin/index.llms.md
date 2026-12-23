@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1007/s11136-025-03950-x) of COSMIN
 
 **PubMed ID**
 
-[40153128](http://www.ncbi.nlm.nih.gov/pubmed/40153128)
+[40153128](https://pubmed.ncbi.nlm.nih.gov/40153128/)
 
 **Downloads**
 

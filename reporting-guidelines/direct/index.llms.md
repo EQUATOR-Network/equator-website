@@ -14,7 +14,7 @@ Reporting of discrete choice experiments (DCEs) in health research.
 
 **PubMed ID**
 
-[39227559](http://www.ncbi.nlm.nih.gov/pubmed/39227559)
+[39227559](https://pubmed.ncbi.nlm.nih.gov/39227559/)
 
 **Downloads**
 

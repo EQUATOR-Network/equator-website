@@ -17,7 +17,7 @@ The REPORT-PFP checklist is freely available from the [International Patellofemo
 
 **PubMed ID**
 
-[34127482](http://www.ncbi.nlm.nih.gov/pubmed/34127482)
+[34127482](https://pubmed.ncbi.nlm.nih.gov/34127482/)
 
 **Downloads**
 

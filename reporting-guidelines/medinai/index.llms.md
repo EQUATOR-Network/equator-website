@@ -18,7 +18,7 @@ Complete an interactive [MedinAI checklist](https://labcoral.org/en/medinai/#che
 
 **PubMed ID**
 
-[40202573](http://www.ncbi.nlm.nih.gov/pubmed/40202573)
+[40202573](https://pubmed.ncbi.nlm.nih.gov/40202573/)
 
 **Downloads**
 

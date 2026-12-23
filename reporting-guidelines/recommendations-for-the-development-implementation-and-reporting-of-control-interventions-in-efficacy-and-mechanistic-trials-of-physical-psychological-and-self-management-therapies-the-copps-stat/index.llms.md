@@ -17,7 +17,7 @@ Reporting of control interventions in efficacy and mechanistic trials of physica
 
 **PubMed ID**
 
-[37230508](http://www.ncbi.nlm.nih.gov/pubmed/37230508)
+[37230508](https://pubmed.ncbi.nlm.nih.gov/37230508/)
 
 **Downloads**
 

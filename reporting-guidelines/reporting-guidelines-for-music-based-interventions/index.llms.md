@@ -15,7 +15,7 @@ Reporting music-based interventions
 
 **PubMed ID**
 
-[40528854](http://www.ncbi.nlm.nih.gov/pubmed/40528854)
+[40528854](https://pubmed.ncbi.nlm.nih.gov/40528854/)
 
 **Downloads**
 
@@ -67,8 +67,8 @@ English
 **Previous versions of this guideline / Guideline history**
 
 Robb SL, Carpenter JS, Burns DS. Reporting guidelines for music-based interventions.\
-J Health Psychol. 2011;16(2):342-352. PMID: [20709884](http://www.ncbi.nlm.nih.gov/pubmed/20709884)\
-Music Med. 2011;3(4):271-279. PMID: [23646227](http://www.ncbi.nlm.nih.gov/pubmed/23646227)
+J Health Psychol. 2011;16(2):342-352. PMID: [20709884](https://pubmed.ncbi.nlm.nih.gov/20709884/)\
+Music Med. 2011;3(4):271-279. PMID: [23646227](https://pubmed.ncbi.nlm.nih.gov/23646227/)
 
 **Other**
 

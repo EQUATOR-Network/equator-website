@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.jclinepi.2020.07.011)
 
 **PubMed ID**
 
-[32707072](http://www.ncbi.nlm.nih.gov/pubmed/32707072)
+[32707072](https://pubmed.ncbi.nlm.nih.gov/32707072/)
 
 **Downloads**
 

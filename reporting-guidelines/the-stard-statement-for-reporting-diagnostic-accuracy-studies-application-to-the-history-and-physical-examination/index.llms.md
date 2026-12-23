@@ -12,7 +12,7 @@ Diagnostic accuracy studies of the history and physical examination
 
 **PubMed ID**
 
-[18347878](http://www.ncbi.nlm.nih.gov/pubmed/18347878)
+[18347878](https://pubmed.ncbi.nlm.nih.gov/18347878/)
 
 **Downloads**
 

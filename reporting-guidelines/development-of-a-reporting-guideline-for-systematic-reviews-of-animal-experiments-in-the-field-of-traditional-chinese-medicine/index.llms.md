@@ -14,7 +14,7 @@ Reporting of systematic reviews and meta-analysis of animal experiments in the f
 
 **PubMed ID**
 
-[35775104](http://www.ncbi.nlm.nih.gov/pubmed/35775104)
+[35775104](https://pubmed.ncbi.nlm.nih.gov/35775104/)
 
 **Downloads**
 

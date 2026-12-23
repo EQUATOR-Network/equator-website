@@ -12,7 +12,7 @@ Point and interval estimates of effect sizes for case-controls design in neurops
 
 **PubMed ID**
 
-[20936548](http://www.ncbi.nlm.nih.gov/pubmed/20936548)
+[20936548](https://pubmed.ncbi.nlm.nih.gov/20936548/)
 
 **Downloads**
 

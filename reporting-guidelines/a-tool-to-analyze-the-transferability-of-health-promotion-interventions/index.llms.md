@@ -47,7 +47,7 @@ English
 **Availability in additional languages**
 
 This reporting guideline has also been published in French:\
-Cambon L, Minary L, Ridde V, Alla F. \[ASTAIRE: Tool for the analysis of the transferability and facilitation of the adaptation of interventions in health promotion, V2-2014\]. Sante Publique. 2014;26(6):787-794. PMID: [25629673](http://www.ncbi.nlm.nih.gov/pubmed/25629673)
+Cambon L, Minary L, Ridde V, Alla F. \[ASTAIRE: Tool for the analysis of the transferability and facilitation of the adaptation of interventions in health promotion, V2-2014\]. Sante Publique. 2014;26(6):787-794. PMID: [25629673](https://pubmed.ncbi.nlm.nih.gov/25629673/)
 
 **Study design**
 

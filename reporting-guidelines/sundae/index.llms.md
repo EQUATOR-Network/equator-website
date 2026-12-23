@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1136/bmjqs-2017-006986) of SUNDAE.
 
 **PubMed ID**
 
-[29269567](http://www.ncbi.nlm.nih.gov/pubmed/29269567)
+[29269567](https://pubmed.ncbi.nlm.nih.gov/29269567/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1136/bmjqs-2017-006986) of SUNDAE.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Sepucha KR, Abhyankar P, Hoffman AS, Bekker HL, LeBlanc A, Levin CA, Ropka M, Shaffer VA, Sheridan SL, Stacey D, Stalmeier P, Vo H, Wills CE, Thomson R. Standards for UNiversal reporting of patient Decision Aid Evaluation studies: the development of SUNDAE Checklist. BMJ Qual Saf. 2018; 27: 380-388. PMID: [29269567](https://www.ncbi.nlm.nih.gov/pubmed/29269567) [full text](https://doi.org/10.1136/bmjqs-2017-006986)
+Sepucha KR, Abhyankar P, Hoffman AS, Bekker HL, LeBlanc A, Levin CA, Ropka M, Shaffer VA, Sheridan SL, Stacey D, Stalmeier P, Vo H, Wills CE, Thomson R. Standards for UNiversal reporting of patient Decision Aid Evaluation studies: the development of SUNDAE Checklist. BMJ Qual Saf. 2018; 27: 380-388. PMID: [29269567](https://pubmed.ncbi.nlm.nih.gov/29269567/) [full text](https://doi.org/10.1136/bmjqs-2017-006986)
 
 ## Additional information
 

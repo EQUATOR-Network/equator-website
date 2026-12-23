@@ -12,7 +12,7 @@ Preclinical testing of purported acute stroke therapies
 
 **PubMed ID**
 
-[19246690](http://www.ncbi.nlm.nih.gov/pubmed/19246690)
+[19246690](https://pubmed.ncbi.nlm.nih.gov/19246690/)
 
 **Downloads**
 

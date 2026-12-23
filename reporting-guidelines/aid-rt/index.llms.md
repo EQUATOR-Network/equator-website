@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.phro.2026.100940) of AID-RT.
 
 **PubMed ID**
 
-[41858751](http://www.ncbi.nlm.nih.gov/pubmed/41858751)
+[41858751](https://pubmed.ncbi.nlm.nih.gov/41858751/)
 
 **Downloads**
 

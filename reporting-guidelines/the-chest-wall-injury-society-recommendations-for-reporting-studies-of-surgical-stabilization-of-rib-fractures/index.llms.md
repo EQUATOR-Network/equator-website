@@ -12,7 +12,7 @@ Reporting of studies of surgical stabilization of rib fractures (SSRF).
 
 **PubMed ID**
 
-[33795145](http://www.ncbi.nlm.nih.gov/pubmed/33795145)
+[33795145](https://pubmed.ncbi.nlm.nih.gov/33795145/)
 
 **Downloads**
 

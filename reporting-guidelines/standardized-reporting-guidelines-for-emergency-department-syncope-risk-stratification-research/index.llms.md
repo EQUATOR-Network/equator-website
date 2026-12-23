@@ -12,7 +12,7 @@ Reporting emergency department syncope risk-stratification research
 
 **PubMed ID**
 
-[22687184](http://www.ncbi.nlm.nih.gov/pubmed/22687184)
+[22687184](https://pubmed.ncbi.nlm.nih.gov/22687184/)
 
 **Downloads**
 

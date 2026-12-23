@@ -14,7 +14,7 @@ Bayesian analysis of a clinical study
 
 **PubMed ID**
 
-[15718115](http://www.ncbi.nlm.nih.gov/pubmed/15718115)
+[15718115](https://pubmed.ncbi.nlm.nih.gov/15718115/)
 
 **Downloads**
 

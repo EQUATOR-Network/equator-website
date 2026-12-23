@@ -12,7 +12,7 @@ Conduct and reporting of survey research
 
 **PubMed ID**
 
-[12803354](http://www.ncbi.nlm.nih.gov/pubmed/12803354)
+[12803354](https://pubmed.ncbi.nlm.nih.gov/12803354/)
 
 **Downloads**
 

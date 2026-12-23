@@ -14,7 +14,7 @@ Reporting of thematic analysis.
 
 **PubMed ID**
 
-[38469804](http://www.ncbi.nlm.nih.gov/pubmed/38469804)
+[38469804](https://pubmed.ncbi.nlm.nih.gov/38469804/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting of studies using frequency domain and time-frequency domain analyses o
 
 **PubMed ID**
 
-[35398913](http://www.ncbi.nlm.nih.gov/pubmed/35398913)
+[35398913](https://pubmed.ncbi.nlm.nih.gov/35398913/)
 
 **Downloads**
 

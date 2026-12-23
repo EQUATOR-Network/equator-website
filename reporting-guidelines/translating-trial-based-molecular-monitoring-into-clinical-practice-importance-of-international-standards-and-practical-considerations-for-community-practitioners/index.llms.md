@@ -12,7 +12,7 @@ Reporting of BCR-ABL molecular testing.
 
 **PubMed ID**
 
-[21723805](http://www.ncbi.nlm.nih.gov/pubmed/21723805)
+[21723805](https://pubmed.ncbi.nlm.nih.gov/21723805/)
 
 **Downloads**
 

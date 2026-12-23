@@ -12,7 +12,7 @@ Reporting of cardiac CT angiography (CTA) studies.
 
 **PubMed ID**
 
-[25301040](http://www.ncbi.nlm.nih.gov/pubmed/25301040)
+[25301040](https://pubmed.ncbi.nlm.nih.gov/25301040/)
 
 **Downloads**
 

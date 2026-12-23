@@ -12,7 +12,7 @@ Scientific reporting of proteomic biomarker data
 
 **PubMed ID**
 
-[20739680](http://www.ncbi.nlm.nih.gov/pubmed/20739680)
+[20739680](https://pubmed.ncbi.nlm.nih.gov/20739680/)
 
 **Downloads**
 

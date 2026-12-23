@@ -12,7 +12,7 @@ The design and analysis of prognostic factor studies in non-small cell lung canc
 
 **PubMed ID**
 
-[20233996](http://www.ncbi.nlm.nih.gov/pubmed/20233996)
+[20233996](https://pubmed.ncbi.nlm.nih.gov/20233996/)
 
 **Downloads**
 

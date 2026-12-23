@@ -18,7 +18,7 @@ Complete an interactive [TRIPOD-SRMA checklist](../../reporting-guidelines/tripo
 
 **PubMed ID**
 
-[37137496](http://www.ncbi.nlm.nih.gov/pubmed/37137496)
+[37137496](https://pubmed.ncbi.nlm.nih.gov/37137496/)
 
 **Downloads**
 

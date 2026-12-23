@@ -16,7 +16,7 @@ The checklist is available in [Supplemental File 3 (PDF)](https://static-content
 
 **PubMed ID**
 
-[38478350](http://www.ncbi.nlm.nih.gov/pubmed/38478350)
+[38478350](https://pubmed.ncbi.nlm.nih.gov/38478350/)
 
 **Downloads**
 
@@ -75,4 +75,4 @@ English
 ## Related reporting guidelines
 
 **Generic**\
-[**StaRI**](../../reporting-guidelines/stari-statement/): Pinnock H, Barwick M, Carpenter CR, Eldridge S, Grandes G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh A, Taylor SJC, for the StaRI group. Standards for Reporting Implementation Studies (StaRI) statement. BMJ. 2017;356:i6795. PMID: [28264797](https://www.ncbi.nlm.nih.gov/pubmed/28264797)
+[**StaRI**](../../reporting-guidelines/stari-statement/): Pinnock H, Barwick M, Carpenter CR, Eldridge S, Grandes G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh A, Taylor SJC, for the StaRI group. Standards for Reporting Implementation Studies (StaRI) statement. BMJ. 2017;356:i6795. PMID: [28264797](https://pubmed.ncbi.nlm.nih.gov/28264797/)

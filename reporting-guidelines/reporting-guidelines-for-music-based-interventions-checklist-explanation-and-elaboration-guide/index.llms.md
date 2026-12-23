@@ -12,7 +12,7 @@ Reporting of music-based interventions
 
 **PubMed ID**
 
-[\[40837149\](https://pubmed.ncbi.nlm.nih.gov/40837149/](http://www.ncbi.nlm.nih.gov/pubmed/%5B40837149%5D(https://pubmed.ncbi.nlm.nih.gov/40837149/)
+[\[40837149\](https://pubmed.ncbi.nlm.nih.gov/40837149/](https://pubmed.ncbi.nlm.nih.gov/%5B40837149%5D(https://pubmed.ncbi.nlm.nih.gov/40837149//)
 
 **Downloads**
 

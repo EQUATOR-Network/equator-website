@@ -12,7 +12,7 @@ Clinical trials in systemic light-chain amyloidosis
 
 **PubMed ID**
 
-[22475872](http://www.ncbi.nlm.nih.gov/pubmed/22475872)
+[22475872](https://pubmed.ncbi.nlm.nih.gov/22475872/)
 
 **Downloads**
 

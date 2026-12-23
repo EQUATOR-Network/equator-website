@@ -14,7 +14,7 @@ Reporting intervention description across studies assessing the impact of clinic
 
 **PubMed ID**
 
-[25676042](http://www.ncbi.nlm.nih.gov/pubmed/25676042)
+[25676042](https://pubmed.ncbi.nlm.nih.gov/25676042/)
 
 **Downloads**
 
@@ -66,7 +66,7 @@ English
 **Previous versions of this guideline / Guideline history**
 
 An earlier version of this reporting guideline was published in 2013:\
-Correr CJ, Melchiors AC, de Souza TT, Rotta I, Salgado TM, Fernandez-Llimos F. A tool to characterize the components of pharmacist interventions in clinical pharmacy services: the DEPICT project. Ann Pharmacother. 2013;47(7-8):946-952. PMID: [23757389](http://www.ncbi.nlm.nih.gov/pubmed/23757389)
+Correr CJ, Melchiors AC, de Souza TT, Rotta I, Salgado TM, Fernandez-Llimos F. A tool to characterize the components of pharmacist interventions in clinical pharmacy services: the DEPICT project. Ann Pharmacother. 2013;47(7-8):946-952. PMID: [23757389](https://pubmed.ncbi.nlm.nih.gov/23757389/)
 
 **Other**
 

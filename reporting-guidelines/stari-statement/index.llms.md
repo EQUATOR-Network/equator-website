@@ -16,7 +16,7 @@ The StaRI Statement is freely available to access at: <http://www.bmj.com/conten
 
 **PubMed ID**
 
-[28264797](http://www.ncbi.nlm.nih.gov/pubmed/28264797)
+[28264797](https://pubmed.ncbi.nlm.nih.gov/28264797/)
 
 **Downloads**
 

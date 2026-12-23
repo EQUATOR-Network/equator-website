@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s12916-016-0690-7) of REST.
 
 **PubMed ID**
 
-[27677259](http://www.ncbi.nlm.nih.gov/pubmed/27677259)
+[27677259](https://pubmed.ncbi.nlm.nih.gov/27677259/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1186/s12916-016-0690-7) of REST.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Launay E, Cohen JF, Bossuyt PM, Buekens P, Deeks J, Dye T, Feltbower R, Ferrari A, Kramer M, Leeflang M, Moher D, Moons KG, von Elm E, Ravaud P, Chalumeau M. Reporting studies on time to diagnosis: proposal of a guideline by an international panel (REST). BMC Med. 2016;14(1):146. PMID: [27677259](https://www.ncbi.nlm.nih.gov/pubmed/27677259) [full text](https://doi.org/10.1186/s12916-016-0690-7)
+Launay E, Cohen JF, Bossuyt PM, Buekens P, Deeks J, Dye T, Feltbower R, Ferrari A, Kramer M, Leeflang M, Moher D, Moons KG, von Elm E, Ravaud P, Chalumeau M. Reporting studies on time to diagnosis: proposal of a guideline by an international panel (REST). BMC Med. 2016;14(1):146. PMID: [27677259](https://pubmed.ncbi.nlm.nih.gov/27677259/) [full text](https://doi.org/10.1186/s12916-016-0690-7)
 
 ## Additional information
 

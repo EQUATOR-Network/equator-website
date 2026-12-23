@@ -14,7 +14,7 @@ Reporting of evidence-based practice quality improvement initiatives
 
 **PubMed ID**
 
-[40937903](http://www.ncbi.nlm.nih.gov/pubmed/40937903)
+[40937903](https://pubmed.ncbi.nlm.nih.gov/40937903/)
 
 **Downloads**
 

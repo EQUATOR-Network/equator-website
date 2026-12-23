@@ -12,7 +12,7 @@ Studies validating administrative data identification algorithms
 
 **PubMed ID**
 
-[21194889](http://www.ncbi.nlm.nih.gov/pubmed/21194889)
+[21194889](https://pubmed.ncbi.nlm.nih.gov/21194889/)
 
 **Downloads**
 

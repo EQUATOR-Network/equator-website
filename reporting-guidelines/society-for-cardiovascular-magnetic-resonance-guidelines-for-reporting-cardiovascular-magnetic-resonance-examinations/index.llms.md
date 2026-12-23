@@ -12,7 +12,7 @@ Cardiac and vascular imaging findings related to the performance of cardiovascul
 
 **PubMed ID**
 
-[19257889](http://www.ncbi.nlm.nih.gov/pubmed/19257889)
+[19257889](https://pubmed.ncbi.nlm.nih.gov/19257889/)
 
 **Downloads**
 

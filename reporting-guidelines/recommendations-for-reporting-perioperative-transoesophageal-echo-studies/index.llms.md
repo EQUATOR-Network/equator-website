@@ -12,7 +12,7 @@ Reporting perioperative transoesophageal echo studies
 
 **PubMed ID**
 
-[20530602](http://www.ncbi.nlm.nih.gov/pubmed/20530602)
+[20530602](https://pubmed.ncbi.nlm.nih.gov/20530602/)
 
 **Downloads**
 

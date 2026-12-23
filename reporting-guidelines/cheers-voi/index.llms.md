@@ -14,7 +14,7 @@ Reporting economic evaluations that include a value of information (VOI) analysi
 
 **PubMed ID**
 
-[37414276](http://www.ncbi.nlm.nih.gov/pubmed/37414276)
+[37414276](https://pubmed.ncbi.nlm.nih.gov/37414276/)
 
 **Downloads**
 

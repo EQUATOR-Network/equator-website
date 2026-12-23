@@ -12,7 +12,7 @@ Standards for balanced reporting on websites and in newspapers.
 
 **PubMed ID**
 
-[22421558](http://www.ncbi.nlm.nih.gov/pubmed/22421558)
+[22421558](https://pubmed.ncbi.nlm.nih.gov/22421558/)
 
 **Downloads**
 

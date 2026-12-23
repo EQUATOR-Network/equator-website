@@ -18,7 +18,7 @@ Complete an interactive [DELPHISTAR checklist](../../reporting-guidelines/delphi
 
 **PubMed ID**
 
-[39186713](http://www.ncbi.nlm.nih.gov/pubmed/39186713)
+[39186713](https://pubmed.ncbi.nlm.nih.gov/39186713/)
 
 **Downloads**
 

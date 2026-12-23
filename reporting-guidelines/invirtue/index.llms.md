@@ -17,7 +17,7 @@ The INVIRTUE checklist can be found [here](https://journals.sagepub.com/doi/10.1
 
 **PubMed ID**
 
-[42558141](http://www.ncbi.nlm.nih.gov/pubmed/42558141)
+[42558141](https://pubmed.ncbi.nlm.nih.gov/42558141/)
 
 **Downloads**
 

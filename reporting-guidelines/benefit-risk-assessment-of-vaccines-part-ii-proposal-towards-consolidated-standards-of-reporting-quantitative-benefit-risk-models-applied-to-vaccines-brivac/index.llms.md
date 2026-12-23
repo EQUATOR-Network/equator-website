@@ -17,7 +17,7 @@ The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1
 
 **PubMed ID**
 
-[32918682](http://www.ncbi.nlm.nih.gov/pubmed/32918682)
+[32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)
 
 **Downloads**
 

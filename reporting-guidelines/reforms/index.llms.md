@@ -14,7 +14,7 @@ Reporting machine learning (ML) based science.
 
 **PubMed ID**
 
-[38691601](http://www.ncbi.nlm.nih.gov/pubmed/38691601)
+[38691601](https://pubmed.ncbi.nlm.nih.gov/38691601/)
 
 **Downloads**
 

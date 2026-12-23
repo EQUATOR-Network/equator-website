@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1093/bjs/znag117) of SMART.
 
 **PubMed ID**
 
-[42832559](http://www.ncbi.nlm.nih.gov/pubmed/42832559)
+[42832559](https://pubmed.ncbi.nlm.nih.gov/42832559/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ The SMART checklist is available [here](https://express-licences.bristol.ac.uk/p
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Olivier JB, Macefield RC, Coyle M, Avery KNL, Blencowe NS, Elliott D. Concise stakeholder-informed tool for reporting modifications to innovative surgical procedures and devices: Surgical ModificAtion Reporting Tool (SMART) checklist. Br J Surg 2026; 113: znag117. PMID: [42832559](http://www.ncbi.nlm.nih.gov/pubmed/42832559) [full text](https://doi.org/10.1093/bjs/znag117)
+Olivier JB, Macefield RC, Coyle M, Avery KNL, Blencowe NS, Elliott D. Concise stakeholder-informed tool for reporting modifications to innovative surgical procedures and devices: Surgical ModificAtion Reporting Tool (SMART) checklist. Br J Surg 2026; 113: znag117. PMID: [42832559](https://pubmed.ncbi.nlm.nih.gov/42832559/) [full text](https://doi.org/10.1093/bjs/znag117)
 
 ## Additional information
 

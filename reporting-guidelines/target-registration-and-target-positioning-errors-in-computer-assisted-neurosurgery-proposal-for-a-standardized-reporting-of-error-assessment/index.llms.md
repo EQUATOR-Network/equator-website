@@ -12,7 +12,7 @@ Reporting criteria for error analysis/accuracy evaluation in computer-assisted n
 
 **PubMed ID**
 
-[19565464](http://www.ncbi.nlm.nih.gov/pubmed/19565464)
+[19565464](https://pubmed.ncbi.nlm.nih.gov/19565464/)
 
 **Downloads**
 

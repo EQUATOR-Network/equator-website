@@ -12,7 +12,7 @@ Percutaneous interventions for permanent hemodialysis access
 
 **PubMed ID**
 
-[14514859](http://www.ncbi.nlm.nih.gov/pubmed/14514859)
+[14514859](https://pubmed.ncbi.nlm.nih.gov/14514859/)
 
 **Downloads**
 
@@ -68,7 +68,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-Gray RJ, Sacks D, Martin LG, Trerotola SO. Reporting standards for percutaneous interventions in dialysis access. Technology Assessment Committee. J Vasc Interv Radiol. 1999; 10(10):1405-1415. PMID: [10584659](http://www.ncbi.nlm.nih.gov/pubmed/10584659)
+Gray RJ, Sacks D, Martin LG, Trerotola SO. Reporting standards for percutaneous interventions in dialysis access. Technology Assessment Committee. J Vasc Interv Radiol. 1999; 10(10):1405-1415. PMID: [10584659](https://pubmed.ncbi.nlm.nih.gov/10584659/)
 
 **Other**
 

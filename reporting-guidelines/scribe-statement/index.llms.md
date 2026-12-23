@@ -38,15 +38,15 @@ Reporting single-case research.
 
 Tate RL, Perdices M, Rosenkoetter U, Shadish W, Vohra S, Barlow DH, Horner R, Kazdin A, Kratochwill T, McDonald S, Sampson M, Shamseer L, Togher L, Albin R, Backman C, Douglas J, Evans JJ, Gast D, Manolov R, Mitchell G, Nickels L, Nikles J, Ownsworth T, Rose M, Schmid CH and Wilson B. The Single-Case Reporting Guideline In BEhavioural Interventions (SCRIBE) 2016 Statement.\
 This guideline was published simultaneously in 9 journals. You can read the guideline in any of these journals using the links below.\
-J Clin Epidemiol. 2016;73:142-152. PMID: [27101888](http://www.ncbi.nlm.nih.gov/pubmed/27101888)\
+J Clin Epidemiol. 2016;73:142-152. PMID: [27101888](https://pubmed.ncbi.nlm.nih.gov/27101888/)\
 Arch Sci Psychol. 2016;4(1):1-9. doi: [10.1037/arc0000026](http://psycnet.apa.org/journals/arc/4/1/1.html)\
-Aphasiology. 2016;30(7):862-876. PMID: [27279674](http://www.ncbi.nlm.nih.gov/pubmed/27279674)\
-Phys Ther. 2016;96(7):e1-e10. PMID: [27371692](http://www.ncbi.nlm.nih.gov/pubmed/27371692)\
+Aphasiology. 2016;30(7):862-876. PMID: [27279674](https://pubmed.ncbi.nlm.nih.gov/27279674/)\
+Phys Ther. 2016;96(7):e1-e10. PMID: [27371692](https://pubmed.ncbi.nlm.nih.gov/27371692/)\
 Am J Occup Ther. 2016;70(4):7004320010p1-11. PMID: \[27294998\
-\](http://www.ncbi.nlm.nih.gov/pubmed/27294998)J Sch Psychol. 2016;56:133-142. PMID: [27268573](http://www.ncbi.nlm.nih.gov/pubmed/27268573)\
+\](https://pubmed.ncbi.nlm.nih.gov/27294998/)J Sch Psychol. 2016;56:133-142. PMID: [27268573](https://pubmed.ncbi.nlm.nih.gov/27268573/)\
 Can J Occup Ther. 2016;83(3):184-195. PMID: \[27231387\
-\](http://www.ncbi.nlm.nih.gov/pubmed/27231387)Evid Based Commun Assess Interv. 2016;10(1):44-58. PMID: \[27499802\
-\](http://www.ncbi.nlm.nih.gov/pubmed/27499802)Neuropsychol Rehabil. 2016:1-15. PMID: [27499422](http://www.ncbi.nlm.nih.gov/pubmed/27499422)
+\](https://pubmed.ncbi.nlm.nih.gov/27231387/)Evid Based Commun Assess Interv. 2016;10(1):44-58. PMID: \[27499802\
+\](https://pubmed.ncbi.nlm.nih.gov/27499802/)Neuropsychol Rehabil. 2016:1-15. PMID: [27499422](https://pubmed.ncbi.nlm.nih.gov/27499422/)
 
 ## Additional information
 

@@ -16,7 +16,7 @@ Read the [full-text](https://doi.org/10.1136/bmj-2021-068177) of the guidance
 
 **PubMed ID**
 
-[35131744](http://www.ncbi.nlm.nih.gov/pubmed/35131744)
+[35131744](https://pubmed.ncbi.nlm.nih.gov/35131744/)
 
 **Downloads**
 

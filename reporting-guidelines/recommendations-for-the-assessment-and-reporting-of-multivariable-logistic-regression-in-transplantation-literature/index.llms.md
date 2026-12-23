@@ -12,7 +12,7 @@ Multivariable logistic regression in organ transplantation
 
 **PubMed ID**
 
-[20642690](http://www.ncbi.nlm.nih.gov/pubmed/20642690)
+[20642690](https://pubmed.ncbi.nlm.nih.gov/20642690/)
 
 **Downloads**
 

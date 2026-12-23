@@ -14,7 +14,7 @@ Reporting of social accountability (SA) intervention evaluations for health prog
 
 **PubMed ID**
 
-[36042426](http://www.ncbi.nlm.nih.gov/pubmed/36042426)
+[36042426](https://pubmed.ncbi.nlm.nih.gov/36042426/)
 
 **Downloads**
 

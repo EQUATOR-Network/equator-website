@@ -12,7 +12,7 @@ Reporting diagnostic, pretherapeutic and/or peritherapeutic clinical absorbed do
 
 **PubMed ID**
 
-[20799035](http://www.ncbi.nlm.nih.gov/pubmed/20799035)
+[20799035](https://pubmed.ncbi.nlm.nih.gov/20799035/)
 
 **Downloads**
 

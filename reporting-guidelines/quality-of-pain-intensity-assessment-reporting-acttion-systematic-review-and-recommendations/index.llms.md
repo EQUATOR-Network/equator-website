@@ -12,7 +12,7 @@ Reporting pain intensity assessments in human adults.
 
 **PubMed ID**
 
-[25637296](http://www.ncbi.nlm.nih.gov/pubmed/25637296)
+[25637296](https://pubmed.ncbi.nlm.nih.gov/25637296/)
 
 **Downloads**
 

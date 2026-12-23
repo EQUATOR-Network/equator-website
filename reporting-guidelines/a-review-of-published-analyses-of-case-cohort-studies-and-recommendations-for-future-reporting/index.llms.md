@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1371/journal.pone.0101176)
 
 **PubMed ID**
 
-[24972092](http://www.ncbi.nlm.nih.gov/pubmed/24972092)
+[24972092](https://pubmed.ncbi.nlm.nih.gov/24972092/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1371/journal.pone.0101176)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published analyses of case-cohort studies and recommendations for future reporting. PLoS One. 2014;9(6):e101176. PMID: [24972092](https://www.ncbi.nlm.nih.gov/pubmed/24972092) [full text](https://doi.org/10.1371/journal.pone.0101176)
+Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published analyses of case-cohort studies and recommendations for future reporting. PLoS One. 2014;9(6):e101176. PMID: [24972092](https://pubmed.ncbi.nlm.nih.gov/24972092/) [full text](https://doi.org/10.1371/journal.pone.0101176)
 
 ## Additional information
 

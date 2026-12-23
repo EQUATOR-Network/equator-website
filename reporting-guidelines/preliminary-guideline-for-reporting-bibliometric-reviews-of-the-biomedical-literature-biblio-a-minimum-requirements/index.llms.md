@@ -14,7 +14,7 @@ Reporting of bibliometric reviews.
 
 **PubMed ID**
 
-[38102710](http://www.ncbi.nlm.nih.gov/pubmed/38102710)
+[38102710](https://pubmed.ncbi.nlm.nih.gov/38102710/)
 
 **Downloads**
 

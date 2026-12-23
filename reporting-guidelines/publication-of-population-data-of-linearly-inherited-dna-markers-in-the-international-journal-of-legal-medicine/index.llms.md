@@ -12,7 +12,7 @@ Reporting of population studies on haploid DNA markers
 
 **PubMed ID**
 
-[20652581](http://www.ncbi.nlm.nih.gov/pubmed/20652581)
+[20652581](https://pubmed.ncbi.nlm.nih.gov/20652581/)
 
 **Downloads**
 

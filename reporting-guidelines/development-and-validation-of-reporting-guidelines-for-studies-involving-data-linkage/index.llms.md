@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
 
 **PubMed ID**
 
-[21973256](http://www.ncbi.nlm.nih.gov/pubmed/21973256)
+[21973256](https://pubmed.ncbi.nlm.nih.gov/21973256/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bohensky MA, Jolley D, Sundararajan V, Evans S, Ibrahim J, Brand C. Development and validation of reporting guidelines for studies involving data linkage. Aust N Z J Public Health. 2011;35(5):486-489. PMID: [21973256](http://www.ncbi.nlm.nih.gov/pubmed/21973256) [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
+Bohensky MA, Jolley D, Sundararajan V, Evans S, Ibrahim J, Brand C. Development and validation of reporting guidelines for studies involving data linkage. Aust N Z J Public Health. 2011;35(5):486-489. PMID: [21973256](https://pubmed.ncbi.nlm.nih.gov/21973256/) [full text](https://doi.org/10.1111/j.1753-6405.2011.00741.x)
 
 ## Additional information
 

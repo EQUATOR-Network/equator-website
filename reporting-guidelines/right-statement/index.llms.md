@@ -16,7 +16,7 @@ The abstract for the RIGHT Statement is available at: <http://annals.org/aim/art
 
 **PubMed ID**
 
-[27893062](http://www.ncbi.nlm.nih.gov/pubmed/27893062)
+[27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)
 
 **Downloads**
 
@@ -50,7 +50,7 @@ English
 
 **Availability in additional languages**
 
-The RIGHT Statement is also available in [Italian](http://www.evidence.it/articolodettaglio/209/it/512/right-statement-strumento-per-il-reporting-delle-linee-guida-pe/articolo) and in [German](https://www.ncbi.nlm.nih.gov/pubmed/29128430).\
+The RIGHT Statement is also available in [Italian](http://www.evidence.it/articolodettaglio/209/it/512/right-statement-strumento-per-il-reporting-delle-linee-guida-pe/articolo) and in [German](https://pubmed.ncbi.nlm.nih.gov/29128430/).\
 The RIGHT checklist is also available in Chinese (simplified), Chinese (traditional), German, Italian, Japanese.\
 The RIGHT Explanation and Elaboration document is also available in Chinese (simplified).\
 Visit the [RIGHT Statement website translations page](http://www.right-statement.org/translations) to access these translations.

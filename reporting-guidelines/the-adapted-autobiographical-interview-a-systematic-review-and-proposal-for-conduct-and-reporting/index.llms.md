@@ -14,7 +14,7 @@ Reporting of Autobiographical Interview (AI) studies.
 
 **PubMed ID**
 
-[30935946](http://www.ncbi.nlm.nih.gov/pubmed/30935946)
+[30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/)
 
 **Downloads**
 

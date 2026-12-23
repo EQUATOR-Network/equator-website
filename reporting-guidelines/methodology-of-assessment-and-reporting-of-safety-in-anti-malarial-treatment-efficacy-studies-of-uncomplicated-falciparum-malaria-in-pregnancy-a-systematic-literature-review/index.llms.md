@@ -12,7 +12,7 @@ Reporting of pregnancy-related information in anti-malarial efficacy studies.
 
 **PubMed ID**
 
-[29254487](http://www.ncbi.nlm.nih.gov/pubmed/29254487)
+[29254487](https://pubmed.ncbi.nlm.nih.gov/29254487/)
 
 **Downloads**
 

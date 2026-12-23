@@ -14,7 +14,7 @@ Reporting randomised clinical trials in the specialty of Endodontics.
 
 **PubMed ID**
 
-[32196696](http://www.ncbi.nlm.nih.gov/pubmed/32196696)
+[32196696](https://pubmed.ncbi.nlm.nih.gov/32196696/)
 
 **Downloads**
 
@@ -75,6 +75,6 @@ English
 
 The protocol for guideline development is available at:\
 Nagendrababu V, Duncan HF, Bjørndal L, Kvist T, Priya E, Pulikkotil SJ, Jayaraman J, Dummer PMH. Preferred Reporting Items for RAndomized Trials in Endodontics (PRIRATE) guidelines: a development protocol. Int Endod J. 2019;52(7):974-978.\
-PMID: [30702139](https://www.ncbi.nlm.nih.gov/pubmed/30702139)
+PMID: [30702139](https://pubmed.ncbi.nlm.nih.gov/30702139/)
 
 ## Related reporting guidelines

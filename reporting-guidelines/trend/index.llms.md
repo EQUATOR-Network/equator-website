@@ -16,7 +16,7 @@ TREND website: <https://www.cdc.gov/hivpartners/php/trend-statement/index.html>
 
 **PubMed ID**
 
-[14998794](http://www.ncbi.nlm.nih.gov/pubmed/14998794)
+[14998794](https://pubmed.ncbi.nlm.nih.gov/14998794/)
 
 **Downloads**
 

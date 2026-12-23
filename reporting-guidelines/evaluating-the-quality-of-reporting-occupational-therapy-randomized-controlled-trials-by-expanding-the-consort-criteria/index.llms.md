@@ -12,7 +12,7 @@ Occupational therapy randomised controlled trials
 
 **PubMed ID**
 
-[16596926](http://www.ncbi.nlm.nih.gov/pubmed/16596926)
+[16596926](https://pubmed.ncbi.nlm.nih.gov/16596926/)
 
 **Downloads**
 

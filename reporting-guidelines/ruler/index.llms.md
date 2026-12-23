@@ -14,7 +14,7 @@ Reporting studies that apply Rasch Measurement Theory in a rehabilitation contex
 
 **PubMed ID**
 
-[35421395](http://www.ncbi.nlm.nih.gov/pubmed/35421395)
+[35421395](https://pubmed.ncbi.nlm.nih.gov/35421395/)
 
 **Downloads**
 

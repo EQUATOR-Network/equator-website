@@ -16,7 +16,7 @@ The full-text of this reporting guideline is freely available at: <https://nyasp
 
 **PubMed ID**
 
-[29791737](http://www.ncbi.nlm.nih.gov/pubmed/29791737)
+[29791737](https://pubmed.ncbi.nlm.nih.gov/29791737/)
 
 **Downloads**
 

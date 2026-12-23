@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1258/jhsrp.2007.007074) of GRAMMS
 
 **PubMed ID**
 
-[18416914](http://www.ncbi.nlm.nih.gov/pubmed/18416914)
+[18416914](https://pubmed.ncbi.nlm.nih.gov/18416914/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1258/jhsrp.2007.007074) of GRAMMS
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-O’Cathain A, Murphy E, Nicholl J. The quality of mixed methods studies in health services research. J Health Serv Res Policy. 2008;13(2):92-98. PMID: [18416914](http://www.ncbi.nlm.nih.gov/pubmed/18416914) [full text](https://doi.org/10.1258/jhsrp.2007.007074)
+O’Cathain A, Murphy E, Nicholl J. The quality of mixed methods studies in health services research. J Health Serv Res Policy. 2008;13(2):92-98. PMID: [18416914](https://pubmed.ncbi.nlm.nih.gov/18416914/) [full text](https://doi.org/10.1258/jhsrp.2007.007074)
 
 ## Additional information
 

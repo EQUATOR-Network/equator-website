@@ -12,7 +12,7 @@ Percutaneous vertebral augmentation
 
 **PubMed ID**
 
-[19800540](http://www.ncbi.nlm.nih.gov/pubmed/19800540)
+[19800540](https://pubmed.ncbi.nlm.nih.gov/19800540/)
 
 **Downloads**
 

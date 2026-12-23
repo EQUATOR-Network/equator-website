@@ -14,7 +14,7 @@ Reporting of clinical and cognitive-behavioural neurofeedback experiments.
 
 **PubMed ID**
 
-[32176800](http://www.ncbi.nlm.nih.gov/pubmed/32176800)
+[32176800](https://pubmed.ncbi.nlm.nih.gov/32176800/)
 
 **Downloads**
 

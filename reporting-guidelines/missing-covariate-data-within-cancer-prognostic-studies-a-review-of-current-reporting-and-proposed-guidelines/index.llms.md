@@ -12,7 +12,7 @@ Presenting prognostic studies with missing covariate data
 
 **PubMed ID**
 
-[15188004](http://www.ncbi.nlm.nih.gov/pubmed/15188004)
+[15188004](https://pubmed.ncbi.nlm.nih.gov/15188004/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting criteria for descriptions of training interventions in healthcare.
 
 **PubMed ID**
 
-[31689586](http://www.ncbi.nlm.nih.gov/pubmed/31689586)
+[31689586](https://pubmed.ncbi.nlm.nih.gov/31689586/)
 
 **Downloads**
 

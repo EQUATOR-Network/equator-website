@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1007/s40273-023-01333-z) of RETRIEVE.
 
 **PubMed ID**
 
-[38217776](http://www.ncbi.nlm.nih.gov/pubmed/38217776)
+[38217776](https://pubmed.ncbi.nlm.nih.gov/38217776/)
 
 **Downloads**
 

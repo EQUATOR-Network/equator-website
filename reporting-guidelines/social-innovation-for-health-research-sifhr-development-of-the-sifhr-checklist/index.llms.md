@@ -16,7 +16,7 @@ The SIFHR checklist is available to [download as a PDF.](https://doi.org/10.1371
 
 **PubMed ID**
 
-[34516565](http://www.ncbi.nlm.nih.gov/pubmed/34516565)
+[34516565](https://pubmed.ncbi.nlm.nih.gov/34516565/)
 
 **Downloads**
 

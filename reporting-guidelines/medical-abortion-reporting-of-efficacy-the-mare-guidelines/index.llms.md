@@ -14,7 +14,7 @@ Reporting early medical abortion efficacy studies.
 
 **PubMed ID**
 
-[27129936](http://www.ncbi.nlm.nih.gov/pubmed/27129936)
+[27129936](https://pubmed.ncbi.nlm.nih.gov/27129936/)
 
 **Downloads**
 

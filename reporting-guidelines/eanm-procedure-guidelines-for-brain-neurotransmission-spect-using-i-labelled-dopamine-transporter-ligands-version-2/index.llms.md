@@ -12,7 +12,7 @@ Reporting the results of clinical dopamine transporter (DAT) single photon emiss
 
 **PubMed ID**
 
-[19838702](http://www.ncbi.nlm.nih.gov/pubmed/19838702)
+[19838702](https://pubmed.ncbi.nlm.nih.gov/19838702/)
 
 **Downloads**
 

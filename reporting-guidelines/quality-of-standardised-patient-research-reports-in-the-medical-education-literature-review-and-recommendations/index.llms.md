@@ -12,7 +12,7 @@ Reporting the use of standardised patients (SPs) in research
 
 **PubMed ID**
 
-[18298448](http://www.ncbi.nlm.nih.gov/pubmed/18298448)
+[18298448](https://pubmed.ncbi.nlm.nih.gov/18298448/)
 
 **Downloads**
 

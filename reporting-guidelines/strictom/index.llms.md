@@ -14,7 +14,7 @@ Reporting of clinical trials of moxibustion.
 
 **PubMed ID**
 
-[23464647](http://www.ncbi.nlm.nih.gov/pubmed/23464647)
+[23464647](https://pubmed.ncbi.nlm.nih.gov/23464647/)
 
 **Downloads**
 

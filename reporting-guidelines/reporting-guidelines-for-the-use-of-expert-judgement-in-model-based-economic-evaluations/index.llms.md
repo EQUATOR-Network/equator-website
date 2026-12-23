@@ -12,7 +12,7 @@ Reporting two types of study design to use expert judgement in model-based EE: (
 
 **PubMed ID**
 
-[27364887](http://www.ncbi.nlm.nih.gov/pubmed/27364887)
+[27364887](https://pubmed.ncbi.nlm.nih.gov/27364887/)
 
 **Downloads**
 

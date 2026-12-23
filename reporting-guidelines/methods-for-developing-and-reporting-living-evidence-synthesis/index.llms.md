@@ -12,7 +12,7 @@ Reporting living evidence (LE) synthesis.
 
 **PubMed ID**
 
-[36220626](http://www.ncbi.nlm.nih.gov/pubmed/36220626)
+[36220626](https://pubmed.ncbi.nlm.nih.gov/36220626/)
 
 **Downloads**
 

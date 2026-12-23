@@ -12,7 +12,7 @@ Defining, reporting and interpreting nonrandomized studies of treatment effects 
 
 **PubMed ID**
 
-[19793072](http://www.ncbi.nlm.nih.gov/pubmed/19793072)
+[19793072](https://pubmed.ncbi.nlm.nih.gov/19793072/)
 
 **Downloads**
 

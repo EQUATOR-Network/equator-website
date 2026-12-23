@@ -12,7 +12,7 @@ Reporting of studies involving first responder systems, smartphone alerting syst
 
 **PubMed ID**
 
-[38097108](http://www.ncbi.nlm.nih.gov/pubmed/38097108)
+[38097108](https://pubmed.ncbi.nlm.nih.gov/38097108/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ The MICRO reporting framework is freely available to access at: <https://bmcmedi
 
 **PubMed ID**
 
-[30922309](http://www.ncbi.nlm.nih.gov/pubmed/30922309)
+[30922309](https://pubmed.ncbi.nlm.nih.gov/30922309/)
 
 **Downloads**
 

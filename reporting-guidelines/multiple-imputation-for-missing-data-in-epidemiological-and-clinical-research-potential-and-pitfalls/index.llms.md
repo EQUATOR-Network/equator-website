@@ -12,7 +12,7 @@ Analyses affected by missing data and analyses based on multiple imputation
 
 **PubMed ID**
 
-[19564179](http://www.ncbi.nlm.nih.gov/pubmed/19564179)
+[19564179](https://pubmed.ncbi.nlm.nih.gov/19564179/)
 
 **Downloads**
 

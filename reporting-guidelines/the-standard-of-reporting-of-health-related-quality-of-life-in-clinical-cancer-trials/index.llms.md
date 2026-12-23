@@ -12,7 +12,7 @@ Reporting of health-related quality of life in clinical cancer trials
 
 **PubMed ID**
 
-[10812316](http://www.ncbi.nlm.nih.gov/pubmed/10812316)
+[10812316](https://pubmed.ncbi.nlm.nih.gov/10812316/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ The full-text of the definitions of low back pain prevalence is available from t
 
 **PubMed ID**
 
-[18165754](http://www.ncbi.nlm.nih.gov/pubmed/18165754)
+[18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/)
 
 **Downloads**
 

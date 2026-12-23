@@ -38,8 +38,8 @@ Reporting of clinical trials testing infertility treatment.
 
 Harbin Consensus Conference Workshop Group; Conference Chairs, Legro RS, Wu X; Scientific Committee, Barnhart KT, Farquhar C, Fauser BC, Mol B. Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement.\
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://www.ncbi.nlm.nih.gov/pubmed/25217611)\
-Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://www.ncbi.nlm.nih.gov/pubmed/25225072)
+Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/)\
+Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih.gov/25225072/)
 
 ## Additional information
 

@@ -12,7 +12,7 @@ Reporting endovascular treatment of pelvic venous insufficiency
 
 **PubMed ID**
 
-[20494288](http://www.ncbi.nlm.nih.gov/pubmed/20494288)
+[20494288](https://pubmed.ncbi.nlm.nih.gov/20494288/)
 
 **Downloads**
 

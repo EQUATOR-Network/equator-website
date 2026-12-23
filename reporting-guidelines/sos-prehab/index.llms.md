@@ -16,7 +16,7 @@ A downloadable checklist for SOS-Prehab can be found [here](SOS-Prehab-2025-edit
 
 **PubMed ID**
 
-[\<41830558\>](http://www.ncbi.nlm.nih.gov/pubmed/%3C41830558%3E)
+[\<41830558\>](https://pubmed.ncbi.nlm.nih.gov/%3C41830558%3E/)
 
 **Downloads**
 

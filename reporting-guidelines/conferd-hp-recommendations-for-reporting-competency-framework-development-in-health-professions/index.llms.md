@@ -16,7 +16,7 @@ The checklist can be downloaded at the [CONFERD-HP website](http://conferd-guide
 
 **PubMed ID**
 
-[36413510](http://www.ncbi.nlm.nih.gov/pubmed/36413510)
+[36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/)
 
 **Downloads**
 

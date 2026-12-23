@@ -15,7 +15,7 @@ The reporting checklist is available from: <https://www.journalslibrary.nihr.ac.
 
 **PubMed ID**
 
-[26740990](http://www.ncbi.nlm.nih.gov/pubmed/26740990)
+[26740990](https://pubmed.ncbi.nlm.nih.gov/26740990/)
 
 **Downloads**
 

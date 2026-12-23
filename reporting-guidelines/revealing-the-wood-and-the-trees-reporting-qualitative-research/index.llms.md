@@ -12,7 +12,7 @@ Presenting qualitative research for publication
 
 **PubMed ID**
 
-[19642963](http://www.ncbi.nlm.nih.gov/pubmed/19642963)
+[19642963](https://pubmed.ncbi.nlm.nih.gov/19642963/)
 
 **Downloads**
 

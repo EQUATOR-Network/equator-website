@@ -14,7 +14,7 @@ Reporting of pharmacist patient care intervention studies.
 
 **PubMed ID**
 
-[31400991](http://www.ncbi.nlm.nih.gov/pubmed/31400991)
+[31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/)
 
 **Downloads**
 

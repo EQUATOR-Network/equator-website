@@ -20,7 +20,7 @@ Complete an interactive [CHEERS -2022](../../reporting-guidelines/cheers/cheers-
 
 **PubMed ID**
 
-[35017145](http://www.ncbi.nlm.nih.gov/pubmed/35017145)
+[35017145](https://pubmed.ncbi.nlm.nih.gov/35017145/)
 
 **Downloads**
 
@@ -81,7 +81,7 @@ The CHEERS 2022 statement has been translated into [Spanish](https://doi.org/10.
 \
 **CHEERS 2013**\
 \
-The CHEERS Statement (2013) has been translated into [Spanish,](https://www.ncbi.nlm.nih.gov/pubmed/29702767), [Japanese (PDF)](https://www.niph.go.jp/journal/data/62-6/201362060009.pdf) and [Portuguese](https://pubmed.ncbi.nlm.nih.gov/29211152/).
+The CHEERS Statement (2013) has been translated into [Spanish,](https://pubmed.ncbi.nlm.nih.gov/29702767/), [Japanese (PDF)](https://www.niph.go.jp/journal/data/62-6/201362060009.pdf) and [Portuguese](https://pubmed.ncbi.nlm.nih.gov/29211152/).
 
 **Study design**
 
@@ -104,19 +104,19 @@ Husereau D, Drummond M, Petrou S, Carswell C, Moher D, Greenberg D, Augustovski 
 \
 This guideline was published simultaneously in 10 journals.\
 \
-Eur J Health Econ. 2013;14(3):367-372. PMID: [23526140](http://www.ncbi.nlm.nih.gov/pubmed/23526140)\
-Value Health. 2013;16(2):e1-e5. PMID: [23538200](http://www.ncbi.nlm.nih.gov/pubmed/23538200)\
-Clin Ther. 2013;35(4):356-363. PMID: [23537754](http://www.ncbi.nlm.nih.gov/pubmed/23537754)\
-Cost Eff Resour Alloc. 2013;11(1):6. PMID: [23531194](http://www.ncbi.nlm.nih.gov/pubmed/23531194)\
-BMC Med. 2013;11:80. PMID: [23531108](http://www.ncbi.nlm.nih.gov/pubmed/23531108)\
-BMJ. 2013;346:f1049. PMID: [23529982](http://www.ncbi.nlm.nih.gov/pubmed/23529982)\
-Pharmacoeconomics. 2013;31(5):361-367. PMID: [23529207](http://www.ncbi.nlm.nih.gov/pubmed/23529207)\
-J Med Econ. 2013;16(6):713-719. PMID: [23521434](http://www.ncbi.nlm.nih.gov/pubmed/23521434)\
-Int J Technol Assess Health Care. 2013;29(2):117-122. PMID: [23587340](http://www.ncbi.nlm.nih.gov/pubmed/23587340)\
-BJOG. 2013;120(6):765-770. PMID: [23565948](http://www.ncbi.nlm.nih.gov/pubmed/23565948)\
+Eur J Health Econ. 2013;14(3):367-372. PMID: [23526140](https://pubmed.ncbi.nlm.nih.gov/23526140/)\
+Value Health. 2013;16(2):e1-e5. PMID: [23538200](https://pubmed.ncbi.nlm.nih.gov/23538200/)\
+Clin Ther. 2013;35(4):356-363. PMID: [23537754](https://pubmed.ncbi.nlm.nih.gov/23537754/)\
+Cost Eff Resour Alloc. 2013;11(1):6. PMID: [23531194](https://pubmed.ncbi.nlm.nih.gov/23531194/)\
+BMC Med. 2013;11:80. PMID: [23531108](https://pubmed.ncbi.nlm.nih.gov/23531108/)\
+BMJ. 2013;346:f1049. PMID: [23529982](https://pubmed.ncbi.nlm.nih.gov/23529982/)\
+Pharmacoeconomics. 2013;31(5):361-367. PMID: [23529207](https://pubmed.ncbi.nlm.nih.gov/23529207/)\
+J Med Econ. 2013;16(6):713-719. PMID: [23521434](https://pubmed.ncbi.nlm.nih.gov/23521434/)\
+Int J Technol Assess Health Care. 2013;29(2):117-122. PMID: [23587340](https://pubmed.ncbi.nlm.nih.gov/23587340/)\
+BJOG. 2013;120(6):765-770. PMID: [23565948](https://pubmed.ncbi.nlm.nih.gov/23565948/)\
 \
 Explanation & Elaboration (CHEERS 2013)\
-Husereau D, Drummond M, Petrou S, Carswell C, Moher D, Greenberg D, Augustovski F, Briggs AH, Mauskopf J, Loder E; on behalf of the ISPOR Health Economic Evaluation Publication Guidelines - CHEERS Good Reporting Practices Task Force. Consolidated Health Economic Evaluation Reporting Standards (CHEERS)- Explanation and Elaboration: A Report of the ISPOR Health Economic Evaluation Publication Guidelines Good Reporting Practices Task Force. Value Health. 2013;16(2):231-250. PMID: [23538175](http://www.ncbi.nlm.nih.gov/pubmed/23538175)
+Husereau D, Drummond M, Petrou S, Carswell C, Moher D, Greenberg D, Augustovski F, Briggs AH, Mauskopf J, Loder E; on behalf of the ISPOR Health Economic Evaluation Publication Guidelines - CHEERS Good Reporting Practices Task Force. Consolidated Health Economic Evaluation Reporting Standards (CHEERS)- Explanation and Elaboration: A Report of the ISPOR Health Economic Evaluation Publication Guidelines Good Reporting Practices Task Force. Value Health. 2013;16(2):231-250. PMID: [23538175](https://pubmed.ncbi.nlm.nih.gov/23538175/)
 
 **Other**
 

@@ -12,7 +12,7 @@ Reporting radiological evaluation and endovascular treatment of cerebral arterio
 
 **PubMed ID**
 
-[22131440](http://www.ncbi.nlm.nih.gov/pubmed/22131440)
+[22131440](https://pubmed.ncbi.nlm.nih.gov/22131440/)
 
 **Downloads**
 

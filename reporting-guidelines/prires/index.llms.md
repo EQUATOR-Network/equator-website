@@ -14,7 +14,7 @@ Reporting resistance exercise intervention studies.
 
 **PubMed ID**
 
-[38040927](http://www.ncbi.nlm.nih.gov/pubmed/38040927)
+[38040927](https://pubmed.ncbi.nlm.nih.gov/38040927/)
 
 **Downloads**
 

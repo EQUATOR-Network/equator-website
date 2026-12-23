@@ -18,7 +18,7 @@ Complete an interactive [AGREE checklist](../../reporting-guidelines/agree/agree
 
 **PubMed ID**
 
-[26957104](http://www.ncbi.nlm.nih.gov/pubmed/26957104)
+[26957104](https://pubmed.ncbi.nlm.nih.gov/26957104/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ Download the AGREE Checklist [PDF](AGREE-Reporting-Checklist.pdf) / [Word](AGREE
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Brouwers MC, Kerkvliet K, Spithoff K, AGREE Next Steps Consortium. The AGREE Reporting Checklist: a tool to improve reporting of clinical practice guidelines. BMJ. 2016; 352: i1152. PMID: [26957104](https://www.ncbi.nlm.nih.gov/pubmed/26957104) [full text](https://doi.org/10.1136/bmj.i1152)
+Brouwers MC, Kerkvliet K, Spithoff K, AGREE Next Steps Consortium. The AGREE Reporting Checklist: a tool to improve reporting of clinical practice guidelines. BMJ. 2016; 352: i1152. PMID: [26957104](https://pubmed.ncbi.nlm.nih.gov/26957104/) [full text](https://doi.org/10.1136/bmj.i1152)
 
 ## Additional information
 

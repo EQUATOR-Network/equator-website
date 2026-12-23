@@ -14,7 +14,7 @@ Reporting diagnostic accuracy studies in endodontics.
 
 **PubMed ID**
 
-[38669132](http://www.ncbi.nlm.nih.gov/pubmed/38669132)
+[38669132](https://pubmed.ncbi.nlm.nih.gov/38669132/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of interventions in research reports
 
 **PubMed ID**
 
-[21840555](http://www.ncbi.nlm.nih.gov/pubmed/21840555)
+[21840555](https://pubmed.ncbi.nlm.nih.gov/21840555/)
 
 **Downloads**
 

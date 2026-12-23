@@ -12,7 +12,7 @@ Clinical evaluation of new peripheral arterial revascularization devices
 
 **PubMed ID**
 
-[14514855](http://www.ncbi.nlm.nih.gov/pubmed/14514855)
+[14514855](https://pubmed.ncbi.nlm.nih.gov/14514855/)
 
 **Downloads**
 

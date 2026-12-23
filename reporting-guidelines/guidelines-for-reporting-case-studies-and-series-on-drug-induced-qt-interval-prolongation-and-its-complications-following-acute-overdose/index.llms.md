@@ -12,7 +12,7 @@ Reporting of case studies and series on drug-induced QT interval prolongation an
 
 **PubMed ID**
 
-[31018700](http://www.ncbi.nlm.nih.gov/pubmed/31018700)
+[31018700](https://pubmed.ncbi.nlm.nih.gov/31018700/)
 
 **Downloads**
 

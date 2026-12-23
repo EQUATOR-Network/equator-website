@@ -16,7 +16,7 @@ The full-text of this reporting guideline is freely available at:<https://trials
 
 **PubMed ID**
 
-[30744706](http://www.ncbi.nlm.nih.gov/pubmed/30744706)
+[30744706](https://pubmed.ncbi.nlm.nih.gov/30744706/)
 
 **Downloads**
 

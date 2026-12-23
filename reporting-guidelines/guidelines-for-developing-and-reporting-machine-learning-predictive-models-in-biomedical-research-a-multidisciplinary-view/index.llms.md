@@ -12,7 +12,7 @@ Reporting of machine learning predictive model specifications and results in bio
 
 **PubMed ID**
 
-[27986644](http://www.ncbi.nlm.nih.gov/pubmed/27986644)
+[27986644](https://pubmed.ncbi.nlm.nih.gov/27986644/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.homp.2009.09.006) of REHBaR.
 
 **PubMed ID**
 
-[19945681](http://www.ncbi.nlm.nih.gov/pubmed/19945681)
+[19945681](https://pubmed.ncbi.nlm.nih.gov/19945681/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1016/j.homp.2009.09.006) of REHBaR.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Stock-Schroer B, Albrecht H, Betti L, Endler PC, Linde K, Ludtke R, Musial F, van Wijk R, Witt C, Baumgartner S. Reporting experimentsin homeopathic basic research (REHBaR) - a detailed guideline for authors. Homeopathy. 2009;98(4):287-298. PMID: [19945681](http://www.ncbi.nlm.nih.gov/pubmed/19945681) [full text](https://doi.org/10.1016/j.homp.2009.09.006)
+Stock-Schroer B, Albrecht H, Betti L, Endler PC, Linde K, Ludtke R, Musial F, van Wijk R, Witt C, Baumgartner S. Reporting experimentsin homeopathic basic research (REHBaR) - a detailed guideline for authors. Homeopathy. 2009;98(4):287-298. PMID: [19945681](https://pubmed.ncbi.nlm.nih.gov/19945681/) [full text](https://doi.org/10.1016/j.homp.2009.09.006)
 
 ## Additional information
 

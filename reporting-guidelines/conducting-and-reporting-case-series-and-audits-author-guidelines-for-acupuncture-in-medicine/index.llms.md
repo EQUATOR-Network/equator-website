@@ -12,7 +12,7 @@ Case series and audits of acupuncture
 
 **PubMed ID**
 
-[16430126](http://www.ncbi.nlm.nih.gov/pubmed/16430126)
+[16430126](https://pubmed.ncbi.nlm.nih.gov/16430126/)
 
 **Downloads**
 

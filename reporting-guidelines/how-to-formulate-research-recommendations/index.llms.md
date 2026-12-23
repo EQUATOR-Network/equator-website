@@ -12,7 +12,7 @@ Formulating research recommendations
 
 **PubMed ID**
 
-[17038740](http://www.ncbi.nlm.nih.gov/pubmed/17038740)
+[17038740](https://pubmed.ncbi.nlm.nih.gov/17038740/)
 
 **Downloads**
 

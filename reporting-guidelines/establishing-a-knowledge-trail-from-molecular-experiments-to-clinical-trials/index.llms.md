@@ -16,7 +16,7 @@ Further information about GIATE is available from: <http://www.ucl.ac.uk/csm/pro
 
 **PubMed ID**
 
-[21473938](http://www.ncbi.nlm.nih.gov/pubmed/21473938)
+[21473938](https://pubmed.ncbi.nlm.nih.gov/21473938/)
 
 **Downloads**
 

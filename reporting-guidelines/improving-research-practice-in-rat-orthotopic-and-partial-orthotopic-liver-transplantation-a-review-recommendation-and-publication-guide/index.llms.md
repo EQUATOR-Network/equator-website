@@ -12,7 +12,7 @@ Reporting in vivo experiments in the field of experimental transplantation resea
 
 **PubMed ID**
 
-[26228574](http://www.ncbi.nlm.nih.gov/pubmed/26228574)
+[26228574](https://pubmed.ncbi.nlm.nih.gov/26228574/)
 
 **Downloads**
 

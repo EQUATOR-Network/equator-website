@@ -16,7 +16,7 @@ The CLIMBR checklist is available to download from the [Science of Behavior Chan
 
 **PubMed ID**
 
-[37330259](http://www.ncbi.nlm.nih.gov/pubmed/37330259)
+[37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/)
 
 **Downloads**
 

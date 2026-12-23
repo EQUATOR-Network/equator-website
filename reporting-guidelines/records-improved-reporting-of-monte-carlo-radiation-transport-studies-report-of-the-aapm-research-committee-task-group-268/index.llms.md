@@ -14,7 +14,7 @@ Reporting of Monte Carlo studies in the medical physics literature.
 
 **PubMed ID**
 
-[29178605](http://www.ncbi.nlm.nih.gov/pubmed/29178605)
+[29178605](https://pubmed.ncbi.nlm.nih.gov/29178605/)
 
 **Downloads**
 

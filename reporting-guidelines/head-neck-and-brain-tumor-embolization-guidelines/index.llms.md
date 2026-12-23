@@ -12,7 +12,7 @@ Reporting embolisation treatment of vascular head, neck and brain tumours
 
 **PubMed ID**
 
-[22539531](http://www.ncbi.nlm.nih.gov/pubmed/22539531)
+[22539531](https://pubmed.ncbi.nlm.nih.gov/22539531/)
 
 **Downloads**
 

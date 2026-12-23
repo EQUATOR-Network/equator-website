@@ -12,7 +12,7 @@ Reporting of animal experiments modeling human stroke
 
 **PubMed ID**
 
-[18703798](http://www.ncbi.nlm.nih.gov/pubmed/18703798)
+[18703798](https://pubmed.ncbi.nlm.nih.gov/18703798/)
 
 **Downloads**
 

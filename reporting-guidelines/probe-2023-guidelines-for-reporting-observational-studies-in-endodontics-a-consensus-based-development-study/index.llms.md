@@ -16,7 +16,7 @@ Access the [PROBE 2023 checklist](https://pride-endodonticguidelines.org/probe/)
 
 **PubMed ID**
 
-[36416192](http://www.ncbi.nlm.nih.gov/pubmed/36416192)
+[36416192](https://pubmed.ncbi.nlm.nih.gov/36416192/)
 
 **Downloads**
 

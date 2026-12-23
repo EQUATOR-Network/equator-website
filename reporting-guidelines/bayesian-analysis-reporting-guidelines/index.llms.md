@@ -14,7 +14,7 @@ Reporting Bayesian analyses.
 
 **PubMed ID**
 
-[34400814](http://www.ncbi.nlm.nih.gov/pubmed/34400814)
+[34400814](https://pubmed.ncbi.nlm.nih.gov/34400814/)
 
 **Downloads**
 

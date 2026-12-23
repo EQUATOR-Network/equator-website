@@ -16,7 +16,7 @@ Read the full text of the [CRT-estimands guidance](https://www.bmj.com/content/3
 
 **PubMed ID**
 
-[42167774](http://www.ncbi.nlm.nih.gov/pubmed/42167774)
+[42167774](https://pubmed.ncbi.nlm.nih.gov/42167774/)
 
 **Downloads**
 

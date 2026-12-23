@@ -14,7 +14,7 @@ Reporting of clinical artificial intelligence (AI) modelling research.
 
 **PubMed ID**
 
-[32908275](http://www.ncbi.nlm.nih.gov/pubmed/32908275)
+[32908275](https://pubmed.ncbi.nlm.nih.gov/32908275/)
 
 **Downloads**
 

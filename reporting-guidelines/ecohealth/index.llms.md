@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.lanplh.2026.101516) of ECoHealth.
 
 **PubMed ID**
 
-[43154171](http://www.ncbi.nlm.nih.gov/pubmed/43154171)
+[43154171](https://pubmed.ncbi.nlm.nih.gov/43154171/)
 
 **Downloads**
 

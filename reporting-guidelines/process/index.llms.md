@@ -14,7 +14,7 @@ Reporting surgical case series.
 
 **PubMed ID**
 
-[37988417](http://www.ncbi.nlm.nih.gov/pubmed/37988417)
+[37988417](https://pubmed.ncbi.nlm.nih.gov/37988417/)
 
 **Downloads**
 
@@ -68,9 +68,9 @@ English
 
 The PROCESS reporting guideline was originally published in 2016 and updated in 2018 and 2020.\
 2016\
-Agha RA, Fowler AJ, Rajmohan S, Barai I, Orgill DP; PROCESS Group. Preferred reporting of case series in surgery; the PROCESS guidelines. Int J Surg. 2016;36 (Pt A):319-323. PMID: [27770639](https://www.ncbi.nlm.nih.gov/pubmed/27770639)\
+Agha RA, Fowler AJ, Rajmohan S, Barai I, Orgill DP; PROCESS Group. Preferred reporting of case series in surgery; the PROCESS guidelines. Int J Surg. 2016;36 (Pt A):319-323. PMID: [27770639](https://pubmed.ncbi.nlm.nih.gov/27770639/)\
 2018 update\
-Agha RA, Borrelli MR, Farwana R, Koshy K, Fowler A, Orgill DP; SCARE Group. The PROCESS 2018 Statement: Updating Consensus Preferred Reporting Of CasE Series in Surgery (PROCESS) Guidelines. Int J Surg. 2018. PMID: [30359781](https://www.ncbi.nlm.nih.gov/pubmed/30359781)\
+Agha RA, Borrelli MR, Farwana R, Koshy K, Fowler A, Orgill DP; SCARE Group. The PROCESS 2018 Statement: Updating Consensus Preferred Reporting Of CasE Series in Surgery (PROCESS) Guidelines. Int J Surg. 2018. PMID: [30359781](https://pubmed.ncbi.nlm.nih.gov/30359781/)\
 2020 update\
 Agha RA, Sohrabi C, Mathew G, Franchi T, Kerwan A, O’Neill N; PROCESS Group. The PROCESS 2020 Guideline: Updating Consensus Preferred Reporting Of CasE Series in Surgery (PROCESS) Guidelines. Int J Surg. 2020:S1743-9191(20)30779-2. PMID: [33189880](https://pubmed.ncbi.nlm.nih.gov/33189880/)
 

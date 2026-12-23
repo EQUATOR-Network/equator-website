@@ -12,7 +12,7 @@ Subgroup analyses in clinical trials
 
 **PubMed ID**
 
-[18032770](http://www.ncbi.nlm.nih.gov/pubmed/18032770)
+[18032770](https://pubmed.ncbi.nlm.nih.gov/18032770/)
 
 **Downloads**
 

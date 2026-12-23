@@ -12,7 +12,7 @@ Reporting of guidelines.
 
 **PubMed ID**
 
-[34521104](http://www.ncbi.nlm.nih.gov/pubmed/34521104)
+[34521104](https://pubmed.ncbi.nlm.nih.gov/34521104/)
 
 **Downloads**
 

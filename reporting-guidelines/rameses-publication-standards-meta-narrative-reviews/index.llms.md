@@ -13,7 +13,7 @@ Reporting meta-narrative reviews
 **Relevant URLs** **(full-text if available)**
 
 A full report of the RAMESES project is available at:\
-Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](http://www.ncbi.nlm.nih.gov/pubmed/25642521)
+Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
 
 **PubMed ID**
 
@@ -40,8 +40,8 @@ Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidan
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: meta-narrative reviews.\
-BMC Med. 2013;11:20. PMID: [23360661](http://www.ncbi.nlm.nih.gov/pubmed/23360661)\
-J Adv Nurs. 2013;69(5):987–1004. PMID: [23356699](http://www.ncbi.nlm.nih.gov/pubmed/23356699)
+BMC Med. 2013;11:20. PMID: [23360661](https://pubmed.ncbi.nlm.nih.gov/23360661/)\
+J Adv Nurs. 2013;69(5):987–1004. PMID: [23356699](https://pubmed.ncbi.nlm.nih.gov/23356699/)
 
 ## Additional information
 

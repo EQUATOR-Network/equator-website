@@ -12,7 +12,7 @@ Detailed reporting of different aspects of financial conflicts of interest (fCOI
 
 **PubMed ID**
 
-[21686297](http://www.ncbi.nlm.nih.gov/pubmed/21686297)
+[21686297](https://pubmed.ncbi.nlm.nih.gov/21686297/)
 
 **Downloads**
 

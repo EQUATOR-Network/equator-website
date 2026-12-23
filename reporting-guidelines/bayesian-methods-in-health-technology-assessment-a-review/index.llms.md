@@ -14,7 +14,7 @@ Bayesian methods in health technology assessments
 
 **PubMed ID**
 
-[11134920](http://www.ncbi.nlm.nih.gov/pubmed/11134920)
+[11134920](https://pubmed.ncbi.nlm.nih.gov/11134920/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Economic evaluations based on modelling studies
 
 **PubMed ID**
 
-[10186465](http://www.ncbi.nlm.nih.gov/pubmed/10186465)
+[10186465](https://pubmed.ncbi.nlm.nih.gov/10186465/)
 
 **Downloads**
 

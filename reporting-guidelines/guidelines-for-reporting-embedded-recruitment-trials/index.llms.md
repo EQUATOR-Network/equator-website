@@ -14,7 +14,7 @@ The full-text of this reporting guideline is available from: <http://trialsjourn
 
 **PubMed ID**
 
-[26767365](http://www.ncbi.nlm.nih.gov/pubmed/26767365)
+[26767365](https://pubmed.ncbi.nlm.nih.gov/26767365/)
 
 **Downloads**
 

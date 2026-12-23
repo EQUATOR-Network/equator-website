@@ -12,7 +12,7 @@ Graph construction
 
 **PubMed ID**
 
-[16980140](http://www.ncbi.nlm.nih.gov/pubmed/16980140)
+[16980140](https://pubmed.ncbi.nlm.nih.gov/16980140/)
 
 **Downloads**
 

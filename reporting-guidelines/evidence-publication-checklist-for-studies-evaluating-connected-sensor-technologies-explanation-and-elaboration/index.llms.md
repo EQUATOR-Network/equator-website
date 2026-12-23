@@ -16,7 +16,7 @@ Reporting of studies where the primary objective is an evaluation of a digital m
 
 **PubMed ID**
 
-[34179682](http://www.ncbi.nlm.nih.gov/pubmed/34179682)
+[34179682](https://pubmed.ncbi.nlm.nih.gov/34179682/)
 
 **Downloads**
 

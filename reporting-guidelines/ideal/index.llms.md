@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1097/sla.0000000000004180) of IDEAL.
 
 **PubMed ID**
 
-[32649459](http://www.ncbi.nlm.nih.gov/pubmed/32649459)
+[32649459](https://pubmed.ncbi.nlm.nih.gov/32649459/)
 
 **Downloads**
 

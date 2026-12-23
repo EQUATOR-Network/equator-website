@@ -12,7 +12,7 @@ Studies involving emergency department (ED) patients with potential acute corona
 
 **PubMed ID**
 
-[15576525](http://www.ncbi.nlm.nih.gov/pubmed/15576525)
+[15576525](https://pubmed.ncbi.nlm.nih.gov/15576525/)
 
 **Downloads**
 

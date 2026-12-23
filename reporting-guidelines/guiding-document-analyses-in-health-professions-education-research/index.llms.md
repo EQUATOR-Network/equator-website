@@ -14,7 +14,7 @@ Reporting document analysis (DA) research.
 
 **PubMed ID**
 
-[36308050](http://www.ncbi.nlm.nih.gov/pubmed/36308050)
+[36308050](https://pubmed.ncbi.nlm.nih.gov/36308050/)
 
 **Downloads**
 

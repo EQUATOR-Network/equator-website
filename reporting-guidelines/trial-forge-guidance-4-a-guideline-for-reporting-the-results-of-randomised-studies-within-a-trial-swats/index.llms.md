@@ -14,7 +14,7 @@ Reporting the results of randomised Studies Within A Trial (SWATs).
 
 **PubMed ID**
 
-[38475795](http://www.ncbi.nlm.nih.gov/pubmed/38475795)
+[38475795](https://pubmed.ncbi.nlm.nih.gov/38475795/)
 
 **Downloads**
 

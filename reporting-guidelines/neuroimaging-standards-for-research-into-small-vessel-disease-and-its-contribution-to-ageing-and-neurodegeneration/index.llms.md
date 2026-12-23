@@ -14,7 +14,7 @@ Reporting of changes related to small vessel disease (SVD) on neuroimaging
 
 **PubMed ID**
 
-[23867200](http://www.ncbi.nlm.nih.gov/pubmed/23867200)
+[23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/)
 
 **Downloads**
 

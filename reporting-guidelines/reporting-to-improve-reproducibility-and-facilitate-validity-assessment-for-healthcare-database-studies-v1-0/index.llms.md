@@ -36,8 +36,8 @@ Reporting of design and implementation decisions in database studies.
 
 Wang SV, Schneeweiss S, Berger ML, Brown J, de Vries F, Douglas I, Gagne JJ, Gini R, Klungel O, Mullins CD, Nguyen MD, Rassen JA, Smeeth L, Sturkenboom M; joint ISPE‐ISPOR Special Task Force on Real World Evidence in Health Care Decision Making. Reporting to Improve Reproducibility and Facilitate Validity Assessment for Healthcare Database Studies V1.0.\
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-Value Health. 2017;20(8):1009-1022. PMID: [28964431](https://www.ncbi.nlm.nih.gov/pubmed/28964431)\
-Pharmacoepidemiol Drug Saf. 2017;26(9):1018-1032. PMID: [28913963](https://www.ncbi.nlm.nih.gov/pubmed/28913963)
+Value Health. 2017;20(8):1009-1022. PMID: [28964431](https://pubmed.ncbi.nlm.nih.gov/28964431/)\
+Pharmacoepidemiol Drug Saf. 2017;26(9):1018-1032. PMID: [28913963](https://pubmed.ncbi.nlm.nih.gov/28913963/)
 
 ## Additional information
 

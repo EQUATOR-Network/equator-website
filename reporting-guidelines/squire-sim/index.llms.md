@@ -14,7 +14,7 @@ Reporting on simulation-specific elements of healthcare improvement research.
 
 **PubMed ID**
 
-[39162794](http://www.ncbi.nlm.nih.gov/pubmed/39162794)
+[39162794](https://pubmed.ncbi.nlm.nih.gov/39162794/)
 
 **Downloads**
 
@@ -75,13 +75,13 @@ English
 **Generic**\
 [**SQUIRE 2.0**](../../reporting-guidelines/squire/): Ogrinc G, Davies L, Goodman D, Batalden P, Davidoff F, Stevens D. SQUIRE 2.0 (Standards for QUality Improvement Reporting Excellence): revised publication guidelines from a detailed consensus process.\
 \
-BMJ Qual Saf. 2015. PMID: [26369893](http://www.ncbi.nlm.nih.gov/pubmed/26369893)\
-J Nurs Care Qual. 2015. PMID: [26429125](http://www.ncbi.nlm.nih.gov/pubmed/26429125)\
-Am J Crit Care. 2015. PMID: [26523003](http://www.ncbi.nlm.nih.gov/pubmed/26523003)\
-Perm J. 2015. PMID: [26517437](http://www.ncbi.nlm.nih.gov/pubmed/26517437)\
+BMJ Qual Saf. 2015. PMID: [26369893](https://pubmed.ncbi.nlm.nih.gov/26369893/)\
+J Nurs Care Qual. 2015. PMID: [26429125](https://pubmed.ncbi.nlm.nih.gov/26429125/)\
+Am J Crit Care. 2015. PMID: [26523003](https://pubmed.ncbi.nlm.nih.gov/26523003/)\
+Perm J. 2015. PMID: [26517437](https://pubmed.ncbi.nlm.nih.gov/26517437/)\
 J Surg Res. 2015. PMID: 26515734\
-J Contin Educ Nurs. 2015. PMID: [26509402](http://www.ncbi.nlm.nih.gov/pubmed/26509402)\
-J Am Coll Surg. 2016;222(3):317-323. PMID: [26385723](http://www.ncbi.nlm.nih.gov/pubmed/26385723)\
+J Contin Educ Nurs. 2015. PMID: [26509402](https://pubmed.ncbi.nlm.nih.gov/26509402/)\
+J Am Coll Surg. 2016;222(3):317-323. PMID: [26385723](https://pubmed.ncbi.nlm.nih.gov/26385723/)\
 \
 **Specialised**\
 [**SQUIRE-EDU**](../../reporting-guidelines/squire-edu-standards-for-quality-improvement-reporting-excellence-in-education-publication-guidelines-for-educational-improvement/): Ogrinc G, Armstrong GE, Dolansky MA, Singh MK, Davies L. SQUIRE-EDU (Standards for QUality Improvement Reporting Excellence in Education): Publication Guidelines for Educational Improvement. Acad Med. 2019 Oct;94(10):1461-1470. PMID: [30998575](https://pubmed.ncbi.nlm.nih.gov/30998575/)

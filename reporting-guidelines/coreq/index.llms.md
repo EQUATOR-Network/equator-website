@@ -16,7 +16,7 @@ Read the [full-text](https://doi.org/10.1093/intqhc/mzm042) of COREQ.
 
 **PubMed ID**
 
-[17872937](http://www.ncbi.nlm.nih.gov/pubmed/17872937)
+[17872937](https://pubmed.ncbi.nlm.nih.gov/17872937/)
 
 **Downloads**
 
@@ -42,7 +42,7 @@ Download the [COREQ checklist](https://onlinelibrary.wiley.com/pb-assets/assets/
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Tong A, Sainsbury P, Craig J. Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups. Int J Qual Health Care. 2007;19(6):349-357. [17872937](http://www.ncbi.nlm.nih.gov/Pubmed/17872937) [full-text](https://doi.org/10.1093/intqhc/mzm042)
+Tong A, Sainsbury P, Craig J. Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups. Int J Qual Health Care. 2007;19(6):349-357. [17872937](https://pubmed.ncbi.nlm.nih.gov/17872937/) [full-text](https://doi.org/10.1093/intqhc/mzm042)
 
 ## Additional information
 

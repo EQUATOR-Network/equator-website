@@ -12,7 +12,7 @@ Reporting standards to facilitate consistency and transparency when developing a
 
 **PubMed ID**
 
-[22832021](http://www.ncbi.nlm.nih.gov/pubmed/22832021)
+[22832021](https://pubmed.ncbi.nlm.nih.gov/22832021/)
 
 **Downloads**
 

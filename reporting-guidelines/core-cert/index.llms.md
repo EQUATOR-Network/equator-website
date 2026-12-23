@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1519/jsc.0000000000004396) of CORE-CERT.
 
 **PubMed ID**
 
-[36727977](http://www.ncbi.nlm.nih.gov/pubmed/36727977)
+[36727977](https://pubmed.ncbi.nlm.nih.gov/36727977/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.ijlp.2025.102110) of RIGHTCARE-PR
 
 **PubMed ID**
 
-[40446495](http://www.ncbi.nlm.nih.gov/pubmed/40446495)
+[40446495](https://pubmed.ncbi.nlm.nih.gov/40446495/)
 
 **Downloads**
 

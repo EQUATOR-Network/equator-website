@@ -18,7 +18,7 @@ Complete an interactive [GAMER](../../reporting-guidelines/gamer/gamer-checklist
 
 **PubMed ID**
 
-[40360239](http://www.ncbi.nlm.nih.gov/pubmed/40360239)
+[40360239](https://pubmed.ncbi.nlm.nih.gov/40360239/)
 
 **Downloads**
 

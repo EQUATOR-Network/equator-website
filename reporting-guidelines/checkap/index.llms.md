@@ -14,7 +14,7 @@ Reporting Knowledge, Attitude, and Practices (KAP) Studies.
 
 **PubMed ID**
 
-[39068593](http://www.ncbi.nlm.nih.gov/pubmed/39068593)
+[39068593](https://pubmed.ncbi.nlm.nih.gov/39068593/)
 
 **Downloads**
 

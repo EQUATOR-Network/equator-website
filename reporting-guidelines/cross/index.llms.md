@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1007/s11606-021-06737-1) of CROSS.
 
 **PubMed ID**
 
-[33886027](http://www.ncbi.nlm.nih.gov/pubmed/33886027)
+[33886027](https://pubmed.ncbi.nlm.nih.gov/33886027/)
 
 **Downloads**
 

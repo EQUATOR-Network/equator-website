@@ -12,7 +12,7 @@ Reporting clinical in-hospital cardiopulmonary resuscitation (CPR) events in dog
 
 **PubMed ID**
 
-[26744261](http://www.ncbi.nlm.nih.gov/pubmed/26744261)
+[26744261](https://pubmed.ncbi.nlm.nih.gov/26744261/)
 
 **Downloads**
 

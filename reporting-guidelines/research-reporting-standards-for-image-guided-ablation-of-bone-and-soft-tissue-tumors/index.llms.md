@@ -12,7 +12,7 @@ Reporting clinical studies and research on the use of ablation methods for the t
 
 **PubMed ID**
 
-[19864161](http://www.ncbi.nlm.nih.gov/pubmed/19864161)
+[19864161](https://pubmed.ncbi.nlm.nih.gov/19864161/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting case reports in Chinese medicine.
 
 **PubMed ID**
 
-[26729045](http://www.ncbi.nlm.nih.gov/pubmed/26729045)
+[26729045](https://pubmed.ncbi.nlm.nih.gov/26729045/)
 
 **Downloads**
 

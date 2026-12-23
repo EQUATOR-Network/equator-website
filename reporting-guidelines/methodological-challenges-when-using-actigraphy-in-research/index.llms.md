@@ -12,7 +12,7 @@ Actigraphy information to include in research reports
 
 **PubMed ID**
 
-[18400460](http://www.ncbi.nlm.nih.gov/pubmed/18400460)
+[18400460](https://pubmed.ncbi.nlm.nih.gov/18400460/)
 
 **Downloads**
 

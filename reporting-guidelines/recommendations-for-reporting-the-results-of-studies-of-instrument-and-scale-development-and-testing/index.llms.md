@@ -14,7 +14,7 @@ Reporting the results of studies of instrument and scale development and testing
 
 **PubMed ID**
 
-[24684713](http://www.ncbi.nlm.nih.gov/pubmed/24684713)
+[24684713](https://pubmed.ncbi.nlm.nih.gov/24684713/)
 
 **Downloads**
 

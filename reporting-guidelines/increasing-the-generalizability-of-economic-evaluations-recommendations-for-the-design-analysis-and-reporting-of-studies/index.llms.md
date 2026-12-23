@@ -12,7 +12,7 @@ Economic evaluations
 
 **PubMed ID**
 
-[15921055](http://www.ncbi.nlm.nih.gov/pubmed/15921055)
+[15921055](https://pubmed.ncbi.nlm.nih.gov/15921055/)
 
 **Downloads**
 

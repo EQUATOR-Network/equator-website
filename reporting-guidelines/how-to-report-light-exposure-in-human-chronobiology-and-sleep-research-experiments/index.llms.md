@@ -14,7 +14,7 @@ Reporting light exposure and stimulus conditions in chronobiology, sleep researc
 
 **PubMed ID**
 
-[31281903](http://www.ncbi.nlm.nih.gov/pubmed/31281903)
+[31281903](https://pubmed.ncbi.nlm.nih.gov/31281903/)
 
 **Downloads**
 

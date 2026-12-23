@@ -12,7 +12,7 @@ Definition of immunization site pain as an adverse event following immunization
 
 **PubMed ID**
 
-[22521267](http://www.ncbi.nlm.nih.gov/pubmed/22521267)
+[22521267](https://pubmed.ncbi.nlm.nih.gov/22521267/)
 
 **Downloads**
 

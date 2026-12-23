@@ -12,7 +12,7 @@ Reporting of instrumental variable methods in comparative safety and effectivene
 
 **PubMed ID**
 
-[20354968](http://www.ncbi.nlm.nih.gov/pubmed/20354968)
+[20354968](https://pubmed.ncbi.nlm.nih.gov/20354968/)
 
 **Downloads**
 

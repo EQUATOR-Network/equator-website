@@ -12,7 +12,7 @@ Transcatheter therapies for hepatic malignancy
 
 **PubMed ID**
 
-[19560030](http://www.ncbi.nlm.nih.gov/pubmed/19560030)
+[19560030](https://pubmed.ncbi.nlm.nih.gov/19560030/)
 
 **Downloads**
 
@@ -69,7 +69,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-Brown DB, Gould JE, Gervais DA, Goldberg SN, Murthy R, Millward SF, Rilling WS, Geschwind JF, Salem R, Vedantham S, Cardella JF, Soulen MC. Transcatheter Therapy for Hepatic Malignancy: Standardization of Terminology and Reporting Criteria. J Vasc Interv Radiol. 2007;18(12):1469-1478. PMID: [18057279](http://www.ncbi.nlm.nih.gov/pubmed/18057279)
+Brown DB, Gould JE, Gervais DA, Goldberg SN, Murthy R, Millward SF, Rilling WS, Geschwind JF, Salem R, Vedantham S, Cardella JF, Soulen MC. Transcatheter Therapy for Hepatic Malignancy: Standardization of Terminology and Reporting Criteria. J Vasc Interv Radiol. 2007;18(12):1469-1478. PMID: [18057279](https://pubmed.ncbi.nlm.nih.gov/18057279/)
 
 **Other**
 

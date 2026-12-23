@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s40364-014-0027-7) of RIGOR
 
 **PubMed ID**
 
-[25642328](http://www.ncbi.nlm.nih.gov/pubmed/25642328)
+[25642328](https://pubmed.ncbi.nlm.nih.gov/25642328/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1186/s40364-014-0027-7) of RIGOR
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Kerr KF, Meisner A, Thiessen-Philbrook H, Coca SG, Parikh CR. RiGoR: reporting guidelines to address common sources of bias in risk model development. Biomark Res. 2015;3(1):2. PMID: http://www.ncbi.nlm.nih.gov/pubmed/25642328 [full text](https://doi.org/10.1186/s40364-014-0027-7)
+Kerr KF, Meisner A, Thiessen-Philbrook H, Coca SG, Parikh CR. RiGoR: reporting guidelines to address common sources of bias in risk model development. Biomark Res. 2015;3(1):2. PMID: https://pubmed.ncbi.nlm.nih.gov/25642328/ [full text](https://doi.org/10.1186/s40364-014-0027-7)
 
 ## Additional information
 

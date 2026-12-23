@@ -12,7 +12,7 @@ Information retrieval processes in health technology assessment
 
 **PubMed ID**
 
-[20942989](http://www.ncbi.nlm.nih.gov/pubmed/20942989)
+[20942989](https://pubmed.ncbi.nlm.nih.gov/20942989/)
 
 **Downloads**
 

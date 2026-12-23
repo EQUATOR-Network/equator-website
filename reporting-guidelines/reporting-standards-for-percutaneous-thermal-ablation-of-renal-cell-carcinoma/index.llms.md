@@ -12,7 +12,7 @@ Percutaneous thermal ablation of primary renal cell carcinoma
 
 **PubMed ID**
 
-[19560028](http://www.ncbi.nlm.nih.gov/pubmed/19560028)
+[19560028](https://pubmed.ncbi.nlm.nih.gov/19560028/)
 
 **Downloads**
 
@@ -71,7 +71,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-Clark TW, Millward SF, Gervais DA, Goldberg SN, Grassi CJ, Kinney TB, Phillips DA, Sacks D, Cardella JF. Reporting standards for percutaneous thermal ablation of renal cell carcinoma. J Vasc Interv Radiol. 2006;17(10):1563-1570. PMID: [17056998](http://www.ncbi.nlm.nih.gov/pubmed/17056998)
+Clark TW, Millward SF, Gervais DA, Goldberg SN, Grassi CJ, Kinney TB, Phillips DA, Sacks D, Cardella JF. Reporting standards for percutaneous thermal ablation of renal cell carcinoma. J Vasc Interv Radiol. 2006;17(10):1563-1570. PMID: [17056998](https://pubmed.ncbi.nlm.nih.gov/17056998/)
 
 **Other**
 

@@ -16,7 +16,7 @@ Reporting smartphone-delivered ecological momentary assessment (EMA) and interve
 
 **PubMed ID**
 
-[34806995](http://www.ncbi.nlm.nih.gov/pubmed/34806995)
+[34806995](https://pubmed.ncbi.nlm.nih.gov/34806995/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting of intraoperative adverse events (iAEs).
 
 **PubMed ID**
 
-[35177353](http://www.ncbi.nlm.nih.gov/pubmed/35177353)
+[35177353](https://pubmed.ncbi.nlm.nih.gov/35177353/)
 
 **Downloads**
 

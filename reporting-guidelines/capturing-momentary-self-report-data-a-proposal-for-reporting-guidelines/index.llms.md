@@ -12,7 +12,7 @@ Reporting Ecological Momentary Assessment (EMA) studies.
 
 **PubMed ID**
 
-[12173681](http://www.ncbi.nlm.nih.gov/pubmed/12173681)
+[12173681](https://pubmed.ncbi.nlm.nih.gov/12173681/)
 
 **Downloads**
 

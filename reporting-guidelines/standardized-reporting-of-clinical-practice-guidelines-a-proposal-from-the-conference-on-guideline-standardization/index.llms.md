@@ -14,7 +14,7 @@ To support more comprehensive documentation of practice guidelines.
 
 **PubMed ID**
 
-[13679327](http://www.ncbi.nlm.nih.gov/pubmed/13679327)
+[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)
 
 **Downloads**
 

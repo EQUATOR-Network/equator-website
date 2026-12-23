@@ -18,7 +18,7 @@ Complete an interactive [TRIPOD+AI checklist](../../reporting-guidelines/tripod/
 
 **PubMed ID**
 
-[38626948](http://www.ncbi.nlm.nih.gov/pubmed/38626948)
+[38626948](https://pubmed.ncbi.nlm.nih.gov/38626948/)
 
 **Downloads**
 
@@ -53,7 +53,7 @@ Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, Ghassemi M, L
 **Explanation and Elaboration**\
 Please continue to use the TRIPOD 2015 E&E paper until the TRIPOD+AI E&E paper is available:\
 \
-Moons KG, Altman DG, Reitsma JB, Ioannidis JP, Macaskill P, Steyerberg EW, Vickers AJ, Ransohoff DF, Collins GS. Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD): Explanation and Elaboration. Ann Intern Med. 2015;162(1):W1-W73. PMID: [25560730](http://www.ncbi.nlm.nih.gov/pubmed/25560730) [full text](https://doi.org/10.7326/m14-0698)
+Moons KG, Altman DG, Reitsma JB, Ioannidis JP, Macaskill P, Steyerberg EW, Vickers AJ, Ransohoff DF, Collins GS. Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD): Explanation and Elaboration. Ann Intern Med. 2015;162(1):W1-W73. PMID: [25560730](https://pubmed.ncbi.nlm.nih.gov/25560730/) [full text](https://doi.org/10.7326/m14-0698)
 
 ## Additional information
 
@@ -101,17 +101,17 @@ TRIPOD 2015 E&E (Russian) [PDF](Russian-TRIPOD-EE.pdf)
 **TRIPOD 2015**\
 Collins GS, Reitsma JB, Altman DG, Moons KG. Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis (TRIPOD): The TRIPOD statement.\
 \
-Ann Intern Med. 2015;162(1):55-63. PMID: [25560714](http://www.ncbi.nlm.nih.gov/pubmed/25560714) [full text](http://www.doi.org/10.7326/M14-0697)\
-Br J Cancer. 2015 Jan 6. PMID: [25562432](http://www.ncbi.nlm.nih.gov/pubmed/25562432) [full text](http://www.doi.org/10.1038/bjc.2014.639)\
-Circulation. 2015 Jan 13;131(2):211-9. PMID: [25561516](http://www.ncbi.nlm.nih.gov/pubmed/25561516) [full text](http://www.doi.org/10.1161/CIRCULATIONAHA.114.014508)\
-BMJ 2015; 350:g7594. PMID: [25569120](http://www.ncbi.nlm.nih.gov/pubmed/25569120) [full text](http://www.doi.org/10.1136/bmj.g7594)\
-J Clin Epidemiol. 2015 Feb;68(2):134-43. PMID: [25579640](http://www.ncbi.nlm.nih.gov/pubmed/25579640) [full text](http://www.doi.org/10.1016/j.jclinepi.2014.11.010)\
-Eur Urol. 2014 Dec 9. PMID: [25572824](http://www.ncbi.nlm.nih.gov/pubmed/25572824) [full text](https://doi.org/10.1016/j.eururo.2014.11.025)\
-BMC Med. 2015 Jan 6;13(1):1. PMID: [25563062](http://www.ncbi.nlm.nih.gov/pubmed/25563062) [full text](http://www.doi.org/10.1186/s12916-014-0241-z)\
-Eur J Clin Invest. 2015;45(2):204-214. PMID: [25623047](http://www.ncbi.nlm.nih.gov/pubmed/25623047) [full text](http://www.doi.org/10.1111/eci.12376)\
-Br J Surg. 2015;102(3):148-158. PMID: [25627261](http://www.ncbi.nlm.nih.gov/pubmed/25627261) [full text](http://www.doi.org/10.1002/bjs.9736)\
-BJOG. 2015;122(3):434-443. PMID: [25623578](http://www.ncbi.nlm.nih.gov/pubmed/25623578) [full text](http://www.doi.org/10.1111/1471-0528.13244)\
-Diabet Med. 2015;32(2):146-154. PMID: [25600898](http://www.ncbi.nlm.nih.gov/pubmed/25600898) [full text](http://www.doi.org/10.1111/dme.12654)
+Ann Intern Med. 2015;162(1):55-63. PMID: [25560714](https://pubmed.ncbi.nlm.nih.gov/25560714/) [full text](http://www.doi.org/10.7326/M14-0697)\
+Br J Cancer. 2015 Jan 6. PMID: [25562432](https://pubmed.ncbi.nlm.nih.gov/25562432/) [full text](http://www.doi.org/10.1038/bjc.2014.639)\
+Circulation. 2015 Jan 13;131(2):211-9. PMID: [25561516](https://pubmed.ncbi.nlm.nih.gov/25561516/) [full text](http://www.doi.org/10.1161/CIRCULATIONAHA.114.014508)\
+BMJ 2015; 350:g7594. PMID: [25569120](https://pubmed.ncbi.nlm.nih.gov/25569120/) [full text](http://www.doi.org/10.1136/bmj.g7594)\
+J Clin Epidemiol. 2015 Feb;68(2):134-43. PMID: [25579640](https://pubmed.ncbi.nlm.nih.gov/25579640/) [full text](http://www.doi.org/10.1016/j.jclinepi.2014.11.010)\
+Eur Urol. 2014 Dec 9. PMID: [25572824](https://pubmed.ncbi.nlm.nih.gov/25572824/) [full text](https://doi.org/10.1016/j.eururo.2014.11.025)\
+BMC Med. 2015 Jan 6;13(1):1. PMID: [25563062](https://pubmed.ncbi.nlm.nih.gov/25563062/) [full text](http://www.doi.org/10.1186/s12916-014-0241-z)\
+Eur J Clin Invest. 2015;45(2):204-214. PMID: [25623047](https://pubmed.ncbi.nlm.nih.gov/25623047/) [full text](http://www.doi.org/10.1111/eci.12376)\
+Br J Surg. 2015;102(3):148-158. PMID: [25627261](https://pubmed.ncbi.nlm.nih.gov/25627261/) [full text](http://www.doi.org/10.1002/bjs.9736)\
+BJOG. 2015;122(3):434-443. PMID: [25623578](https://pubmed.ncbi.nlm.nih.gov/25623578/) [full text](http://www.doi.org/10.1111/1471-0528.13244)\
+Diabet Med. 2015;32(2):146-154. PMID: [25600898](https://pubmed.ncbi.nlm.nih.gov/25600898/) [full text](http://www.doi.org/10.1111/dme.12654)
 
 **Other**
 
@@ -135,7 +135,7 @@ TRIPOD+AI aims to help authors give a complete, accurate and transparent account
 **Adherence assessment**\
 An adherence assessment form for measuring adherence to the Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD) statement has been developed.\
 \
-Heus P, Damen JAAG, Pajouheshnia R, Scholten RJPM, Reitsma JB, Collins GS, Altman DG, Moons KGM, Hooft L.Uniformity in measuring adherence to reporting guidelines: the example of TRIPOD for assessing completeness of reporting of prediction model studies. BMJ Open. 2019;9(4):e025611. PMID: [31023756](https://www.ncbi.nlm.nih.gov/pubmed/31023756)\
+Heus P, Damen JAAG, Pajouheshnia R, Scholten RJPM, Reitsma JB, Collins GS, Altman DG, Moons KGM, Hooft L.Uniformity in measuring adherence to reporting guidelines: the example of TRIPOD for assessing completeness of reporting of prediction model studies. BMJ Open. 2019;9(4):e025611. PMID: [31023756](https://pubmed.ncbi.nlm.nih.gov/31023756/)\
 \
 The adherence assessment forms are available from: <https://www.tripod-statement.org/adherence/>
 
@@ -150,12 +150,12 @@ The adherence assessment forms are available from: <https://www.tripod-statement
 \
 [**CLAIM**](../../reporting-guidelines/claim): Tejani AS, Klontzas ME, Gatti AA, Mongan JT, Moy L, Park SH, Kahn CE Jr; CLAIM 2024 Update Panel. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 Update. Radiol Artif Intell 2024; 6: e240300. PMID: [38809149](https://pubmed.ncbi.nlm.nih.gov/38809149/)\
 \
-[**TRAM-AI**](../../reporting-guidelines/tram-ai): Bose K, Gupta P, Adams L, Agrawal R, Aboian M, Basu S, Brunak S, Chang K, Chu LC, Cuocolo R, Akinci D’Antonoli T, Fanni SC, Judice de Mattos Farina EM, Gatti AA, Ghodasara S, Gonzales RA, Gupta A, Hoebel K, Hsu W, Jiang Z, Khosravi B, Klontzas ME, Kiosia A, Lalwani N, Langlotz C, Lee H, Moy L, Pal D, Paolucci I, Savage CH, Rangarajan K, Sebro R, Suri A, Tejani A, Wang S, Kahn CE Jr. TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development. Radiol Artif Intell 2026; 8: e260538. PMID: [42905015](https://www.ncbi.nlm.nih.gov/pubmed/42905015)\
+[**TRAM-AI**](../../reporting-guidelines/tram-ai): Bose K, Gupta P, Adams L, Agrawal R, Aboian M, Basu S, Brunak S, Chang K, Chu LC, Cuocolo R, Akinci D’Antonoli T, Fanni SC, Judice de Mattos Farina EM, Gatti AA, Ghodasara S, Gonzales RA, Gupta A, Hoebel K, Hsu W, Jiang Z, Khosravi B, Klontzas ME, Kiosia A, Lalwani N, Langlotz C, Lee H, Moy L, Pal D, Paolucci I, Savage CH, Rangarajan K, Sebro R, Suri A, Tejani A, Wang S, Kahn CE Jr. TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development. Radiol Artif Intell 2026; 8: e260538. PMID: [42905015](https://pubmed.ncbi.nlm.nih.gov/42905015/)\
 \
 [**CONSORT-AI**](../../reporting-guidelines/consort-ai): Liu X, Rivera SC, Moher D, Calvert MJ, Denniston AK; on behalf of the SPIRIT-AI and CONSORT-AI Working Group. Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI Extension. BMJ 2020; 370: m3164. PMID: [32909959](https://pubmed.ncbi.nlm.nih.gov/32909959/)\
 \
 [**SPIRIT-AI**](../../reporting-guidelines/spirit-ai): Rivera SC, Liu X, Chan A-W, Denniston AK, Calvert MJ; on behalf of the SPIRIT-AI and CONSORT-AI Working Group. Guidelines for clinical trial protocols for interventions involving artificial intelligence: the SPIRIT-AI Extension. BMJ 2020;370:m3210. PMID: [32907797](https://pubmed.ncbi.nlm.nih.gov/32907797/)\
 \
-[**REMARK**](../../reporting-guidelines/remark/): McShane LM, Altman DG, Sauerbrei W, Taube SE, Gion M, Clark GM. REporting recommendations for tumour MARKer prognostic studies (REMARK). Br J Cancer. 2005; 93: 387-391 PMID: [16106245](http://www.ncbi.nlm.nih.gov/pubmed/16106245).\
+[**REMARK**](../../reporting-guidelines/remark/): McShane LM, Altman DG, Sauerbrei W, Taube SE, Gion M, Clark GM. REporting recommendations for tumour MARKer prognostic studies (REMARK). Br J Cancer. 2005; 93: 387-391 PMID: [16106245](https://pubmed.ncbi.nlm.nih.gov/16106245/).\
 \
-[**GRIPS**](../../reporting-guidelines/grips): Janssens AC, Ioannidis JP, van Duijn CM, Little J, Khoury MJ; GRIPS Group. Strengthening the reporting of Genetic RIsk Prediction Studies: the GRIPS Statement.BMJ. 2011;16:342:d631. PMID: [21411493](http://www.ncbi.nlm.nih.gov/pubmed/21411493)
+[**GRIPS**](../../reporting-guidelines/grips): Janssens AC, Ioannidis JP, van Duijn CM, Little J, Khoury MJ; GRIPS Group. Strengthening the reporting of Genetic RIsk Prediction Studies: the GRIPS Statement.BMJ. 2011;16:342:d631. PMID: [21411493](https://pubmed.ncbi.nlm.nih.gov/21411493/)

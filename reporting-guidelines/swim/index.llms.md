@@ -18,7 +18,7 @@ Complete an interactive [SWiM checklist](../../reporting-guidelines/swim/swim-ch
 
 **PubMed ID**
 
-[31948937](http://www.ncbi.nlm.nih.gov/pubmed/31948937)
+[31948937](https://pubmed.ncbi.nlm.nih.gov/31948937/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ Download the SWiM checklist [PDF](Synthesis-without-Meta-analysis-SWiM-Checklist
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann-Boyce J, Ryan R, Shepperd S, Thomas J, Welch V, Thomson H. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ 2020;368:l6890. PMID: [31948937](https://www.ncbi.nlm.nih.gov/pubmed/31948937) [full text](https://doi.org/10.1136/bmj.l6890)
+Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann-Boyce J, Ryan R, Shepperd S, Thomas J, Welch V, Thomson H. Synthesis without meta-analysis (SWiM) in systematic reviews: reporting guideline. BMJ 2020;368:l6890. PMID: [31948937](https://pubmed.ncbi.nlm.nih.gov/31948937/) [full text](https://doi.org/10.1136/bmj.l6890)
 
 ## Additional information
 

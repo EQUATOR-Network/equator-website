@@ -14,7 +14,7 @@ Short conference papers on health informatics evaluation
 
 **PubMed ID**
 
-[21373719](http://www.ncbi.nlm.nih.gov/pubmed/21373719)
+[21373719](https://pubmed.ncbi.nlm.nih.gov/21373719/)
 
 **Downloads**
 
@@ -70,4 +70,4 @@ English
 
 ## Related reporting guidelines
 
-Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform 2009;78(1):1-9. PMID: [18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696)
+Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform 2009;78(1):1-9. PMID: [18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/)

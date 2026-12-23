@@ -12,7 +12,7 @@ Reporting disease activity in clinical trials of rheumatoid arthritis
 
 **PubMed ID**
 
-[18791055](http://www.ncbi.nlm.nih.gov/pubmed/18791055)
+[18791055](https://pubmed.ncbi.nlm.nih.gov/18791055/)
 
 **Downloads**
 

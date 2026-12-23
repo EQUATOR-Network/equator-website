@@ -12,7 +12,7 @@ Reporting methodological detail in longitudinal structural brain imaging studies
 
 **PubMed ID**
 
-[29221915](http://www.ncbi.nlm.nih.gov/pubmed/29221915)
+[29221915](https://pubmed.ncbi.nlm.nih.gov/29221915/)
 
 **Downloads**
 

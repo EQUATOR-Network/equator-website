@@ -14,7 +14,7 @@ Clinical and laboratory images in publications
 
 **PubMed ID**
 
-[22670027](http://www.ncbi.nlm.nih.gov/pubmed/22670027)
+[22670027](https://pubmed.ncbi.nlm.nih.gov/22670027/)
 
 **Downloads**
 

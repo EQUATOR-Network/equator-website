@@ -12,7 +12,7 @@ Therapeutic trials in acute myeloid leukaemia (AML)
 
 **PubMed ID**
 
-[14673054](http://www.ncbi.nlm.nih.gov/pubmed/14673054)
+[14673054](https://pubmed.ncbi.nlm.nih.gov/14673054/)
 
 **Downloads**
 

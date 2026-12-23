@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1148/ryai.260538) of TRAM-AI.
 
 **PubMed ID**
 
-[42905015](http://www.ncbi.nlm.nih.gov/pubmed/42905015)
+[42905015](https://pubmed.ncbi.nlm.nih.gov/42905015/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1148/ryai.260538) of TRAM-AI.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bose K, Gupta P, Adams L, Agrawal R, Aboian M, Basu S, Brunak S, Chang K, Chu LC, Cuocolo R, Akinci D’Antonoli T, Fanni SC, Judice de Mattos Farina EM, Gatti AA, Ghodasara S, Gonzales RA, Gupta A, Hoebel K, Hsu W, Jiang Z, Khosravi B, Klontzas ME, Kiosia A, Lalwani N, Langlotz C, Lee H, Moy L, Pal D, Paolucci I, Savage CH, Rangarajan K, Sebro R, Suri A, Tejani A, Wang S, Kahn CE Jr. TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development. Radiol Artif Intell. 2026 Oct 21:e260538 PMID: [42905015](https://www.ncbi.nlm.nih.gov/pubmed/42905015) [full text](https://doi.org/10.1148/ryai.260538).
+Bose K, Gupta P, Adams L, Agrawal R, Aboian M, Basu S, Brunak S, Chang K, Chu LC, Cuocolo R, Akinci D’Antonoli T, Fanni SC, Judice de Mattos Farina EM, Gatti AA, Ghodasara S, Gonzales RA, Gupta A, Hoebel K, Hsu W, Jiang Z, Khosravi B, Klontzas ME, Kiosia A, Lalwani N, Langlotz C, Lee H, Moy L, Pal D, Paolucci I, Savage CH, Rangarajan K, Sebro R, Suri A, Tejani A, Wang S, Kahn CE Jr. TRAM-AI: A Framework for Transparency in Reporting of Medical Imaging Datasets for Artificial Intelligence Development. Radiol Artif Intell. 2026 Oct 21:e260538 PMID: [42905015](https://pubmed.ncbi.nlm.nih.gov/42905015/) [full text](https://doi.org/10.1148/ryai.260538).
 
 ## Additional information
 

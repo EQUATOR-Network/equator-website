@@ -12,7 +12,7 @@ Reporting image-guided irreversible electroporation ablation therapy
 
 **PubMed ID**
 
-[26966472](http://www.ncbi.nlm.nih.gov/pubmed/26966472)
+[26966472](https://pubmed.ncbi.nlm.nih.gov/26966472/)
 
 **Downloads**
 

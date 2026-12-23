@@ -12,7 +12,7 @@ Reporting Bayesian methods in psychology research studies.
 
 **PubMed ID**
 
-[28081861](http://www.ncbi.nlm.nih.gov/pubmed/28081861)
+[28081861](https://pubmed.ncbi.nlm.nih.gov/28081861/)
 
 **Downloads**
 

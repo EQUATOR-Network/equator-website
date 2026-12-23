@@ -12,7 +12,7 @@ Reporting of microCT-derived bone morphometry and density measurements
 
 **PubMed ID**
 
-[20533309](http://www.ncbi.nlm.nih.gov/pubmed/20533309)
+[20533309](https://pubmed.ncbi.nlm.nih.gov/20533309/)
 
 **Downloads**
 

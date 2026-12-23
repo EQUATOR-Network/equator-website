@@ -12,7 +12,7 @@ Standard definitions and endpoints for neoadjuvant clinical trials in breast can
 
 **PubMed ID**
 
-[22652232](http://www.ncbi.nlm.nih.gov/pubmed/22652232)
+[22652232](https://pubmed.ncbi.nlm.nih.gov/22652232/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Citation of bioresources in journal articles
 
 **PubMed ID**
 
-[25855867](http://www.ncbi.nlm.nih.gov/pubmed/25855867)
+[25855867](https://pubmed.ncbi.nlm.nih.gov/25855867/)
 
 **Downloads**
 

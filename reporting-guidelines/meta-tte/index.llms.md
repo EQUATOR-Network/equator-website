@@ -18,7 +18,7 @@ Complete an interactive [META-TTE checklist](../../reporting-guidelines/meta-tte
 
 **PubMed ID**
 
-[43154617](http://www.ncbi.nlm.nih.gov/pubmed/43154617)
+[43154617](https://pubmed.ncbi.nlm.nih.gov/43154617/)
 
 **Downloads**
 

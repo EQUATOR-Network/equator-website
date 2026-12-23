@@ -12,7 +12,7 @@ Reporting ultrasound exposure conditions for bio-effects studies
 
 **PubMed ID**
 
-[21257086](http://www.ncbi.nlm.nih.gov/pubmed/21257086)
+[21257086](https://pubmed.ncbi.nlm.nih.gov/21257086/)
 
 **Downloads**
 

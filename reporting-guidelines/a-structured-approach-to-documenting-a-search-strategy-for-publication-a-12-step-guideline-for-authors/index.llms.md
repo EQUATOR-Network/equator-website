@@ -12,7 +12,7 @@ Reporting search strategies for literature reviews
 
 **PubMed ID**
 
-[22633885](http://www.ncbi.nlm.nih.gov/pubmed/22633885)
+[22633885](https://pubmed.ncbi.nlm.nih.gov/22633885/)
 
 **Downloads**
 

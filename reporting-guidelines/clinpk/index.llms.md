@@ -14,7 +14,7 @@ Reporting clinical pharmacokinetic studies
 
 **PubMed ID**
 
-[25637173](http://www.ncbi.nlm.nih.gov/pubmed/25637173)
+[25637173](https://pubmed.ncbi.nlm.nih.gov/25637173/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of renal artery revascularization RCTs
 
 **PubMed ID**
 
-[14514863](http://www.ncbi.nlm.nih.gov/pubmed/14514863)
+[14514863](https://pubmed.ncbi.nlm.nih.gov/14514863/)
 
 **Downloads**
 

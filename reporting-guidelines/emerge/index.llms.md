@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.7326/m18-0543) of EMERGE.
 
 **PubMed ID**
 
-[29946690](http://www.ncbi.nlm.nih.gov/pubmed/29946690)
+[29946690](https://pubmed.ncbi.nlm.nih.gov/29946690/)
 
 **Downloads**
 
@@ -42,7 +42,7 @@ Read the [full text](https://doi.org/10.7326/m18-0543) of EMERGE.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-De Geest S, Zullig LL, Dunbar-Jacob J, Helmy R, Hughes DA, Wilson IB, Vrijens B. ESPACOMP Medication Adherence Reporting Guideline (EMERGE). Ann Intern Med. 2018;169(1):30-35. PMID: [29946690](https://www.ncbi.nlm.nih.gov/pubmed/29946690) [full text](https://doi.org/10.7326/m18-0543)
+De Geest S, Zullig LL, Dunbar-Jacob J, Helmy R, Hughes DA, Wilson IB, Vrijens B. ESPACOMP Medication Adherence Reporting Guideline (EMERGE). Ann Intern Med. 2018;169(1):30-35. PMID: [29946690](https://pubmed.ncbi.nlm.nih.gov/29946690/) [full text](https://doi.org/10.7326/m18-0543)
 
 ## Additional information
 

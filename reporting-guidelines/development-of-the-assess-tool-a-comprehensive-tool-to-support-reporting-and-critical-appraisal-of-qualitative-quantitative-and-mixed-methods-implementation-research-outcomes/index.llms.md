@@ -16,7 +16,7 @@ Access the [ASSESS tool checklist](https://publichealth.nyu.edu/w/isee/tools/ass
 
 **PubMed ID**
 
-[35346390](http://www.ncbi.nlm.nih.gov/pubmed/35346390)
+[35346390](https://pubmed.ncbi.nlm.nih.gov/35346390/)
 
 **Downloads**
 

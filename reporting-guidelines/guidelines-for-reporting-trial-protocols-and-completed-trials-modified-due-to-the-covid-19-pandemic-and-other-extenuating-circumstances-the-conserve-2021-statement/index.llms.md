@@ -17,7 +17,7 @@ The authors have developed an implementation tool and two reporting checklists f
 
 **PubMed ID**
 
-[34152382](http://www.ncbi.nlm.nih.gov/pubmed/34152382)
+[34152382](https://pubmed.ncbi.nlm.nih.gov/34152382/)
 
 **Downloads**
 

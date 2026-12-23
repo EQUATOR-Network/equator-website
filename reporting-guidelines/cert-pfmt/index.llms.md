@@ -14,7 +14,7 @@ Reporting of pelvic floor muscle training (PFMT) interventions for urinary incon
 
 **PubMed ID**
 
-[34062452](http://www.ncbi.nlm.nih.gov/pubmed/34062452)
+[34062452](https://pubmed.ncbi.nlm.nih.gov/34062452/)
 
 **Downloads**
 

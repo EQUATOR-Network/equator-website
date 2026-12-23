@@ -18,7 +18,7 @@ Complete an interactive [PRISMA-ScR](../../reporting-guidelines/prisma-scr/prism
 
 **PubMed ID**
 
-[30178033](http://www.ncbi.nlm.nih.gov/pubmed/30178033)
+[30178033](https://pubmed.ncbi.nlm.nih.gov/30178033/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ PRISMA-ScR Checklist [PDF](PRISMA-ScR-checklist.pdf) / [Word](PRISMA-ScR-checkli
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Tricco AC, Lillie E, Zarin W, O’Brien KK, Colquhoun H, Levac D, Moher D, Peters MDJ, Horsley T, Weeks L, Hempel S, Akl EA, Chang C, McGowan J, Stewart L, Hartling L, Aldcroft A, Wilson MG, Garritty C, Lewin S, Godfrey CM, Macdonald MT, Langlois EV, Soares-Weiser K, Moriarty J, Clifford T, Tunçalp Ö, Straus SE. PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Ann Intern Med. 2018; 169: 467-473. PMID: [30178033](https://www.ncbi.nlm.nih.gov/pubmed/30178033) [full text](https://doi.org/10.7326/M18-0850)
+Tricco AC, Lillie E, Zarin W, O’Brien KK, Colquhoun H, Levac D, Moher D, Peters MDJ, Horsley T, Weeks L, Hempel S, Akl EA, Chang C, McGowan J, Stewart L, Hartling L, Aldcroft A, Wilson MG, Garritty C, Lewin S, Godfrey CM, Macdonald MT, Langlois EV, Soares-Weiser K, Moriarty J, Clifford T, Tunçalp Ö, Straus SE. PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Ann Intern Med. 2018; 169: 467-473. PMID: [30178033](https://pubmed.ncbi.nlm.nih.gov/30178033/) [full text](https://doi.org/10.7326/M18-0850)
 
 ## Additional information
 
@@ -94,26 +94,26 @@ J Clin Epidemiol. 2021: 134: 178-189. PMID: [33789819](https://pubmed.ncbi.nlm.n
 Syst Rev. 2021;10: 89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/33781348/)\
 \
 **Specialised**\
-[**PRISMA-Equity**](../../reporting-guidelines/prisma-equity/): Welch V, Petticrew M, Tugwell P, Moher D, O’Neill J, Waters E, White H; PRISMA-Equity Bellagio group. PRISMA-Equity 2012 Extension: Reporting Guidelines for Systematic Reviews with a Focus on Health Equity. PLoS Med. 2012; 9: e1001333. PMID: [23222917](http://www.ncbi.nlm.nih.gov/pubmed/23222917)\
+[**PRISMA-Equity**](../../reporting-guidelines/prisma-equity/): Welch V, Petticrew M, Tugwell P, Moher D, O’Neill J, Waters E, White H; PRISMA-Equity Bellagio group. PRISMA-Equity 2012 Extension: Reporting Guidelines for Systematic Reviews with a Focus on Health Equity. PLoS Med. 2012; 9: e1001333. PMID: [23222917](https://pubmed.ncbi.nlm.nih.gov/23222917/)\
 \
 Welch V, Petticrew M, Petkovic J, Moher D, Waters E, White H, Tugwell P; PRISMA-Equity Bellagio group. Extending the PRISMA statement to equity-focused systematic reviews (PRISMA-E 2012): explanation and elaboration.\
 \
-Int J Equity Health. 2015;14(1):92. PMID: [26450828](http://www.ncbi.nlm.nih.gov/pubmed/26450828)\
-J Clin Epidemiol. 2015. PMID: [26348799](http://www.ncbi.nlm.nih.gov/pubmed/26348799)\
+Int J Equity Health. 2015;14(1):92. PMID: [26450828](https://pubmed.ncbi.nlm.nih.gov/26450828/)\
+J Clin Epidemiol. 2015. PMID: [26348799](https://pubmed.ncbi.nlm.nih.gov/26348799/)\
 \
 [**PRISMA-Abstracts 2020:**](../../reporting-guidelines/prisma-abstracts/) The PRISMA 2020 for Abstracts reporting guideline is contained within the main [PRISMA 2020 Statement paper](../../reporting-guidelines/prisma/).\
 \
-[**PRISMA-IPD**](../../reporting-guidelines/prisma-ipd/): Stewart LA, Clarke M, Rovers M, Riley RD, Simmonds M, Stewart G, Tierney JF; PRISMA-IPD Development Group. Preferred Reporting Items for Systematic Review and Meta-Analyses of individual participant data: the PRISMA-IPD Statement. JAMA. 2015; 313: 1657-1665. PMID: [25919529](http://www.ncbi.nlm.nih.gov/pubmed/25919529)\
+[**PRISMA-IPD**](../../reporting-guidelines/prisma-ipd/): Stewart LA, Clarke M, Rovers M, Riley RD, Simmonds M, Stewart G, Tierney JF; PRISMA-IPD Development Group. Preferred Reporting Items for Systematic Review and Meta-Analyses of individual participant data: the PRISMA-IPD Statement. JAMA. 2015; 313: 1657-1665. PMID: [25919529](https://pubmed.ncbi.nlm.nih.gov/25919529/)\
 \
-[**PRISMA extension for network meta-analyses**](../../reporting-guidelines/prisma-extension-network-meta-analyses/): Hutton B, Salanti G, Caldwell DM, Chaimani A, Schmid CH, Cameron C, Ioannidis JP, Straus S, Thorlund K, Jansen JP, Mulrow C, Catalá-López F, Gøtzsche PC, Dickersin K, Boutron I, Altman DG, Moher D. The PRISMA Extension Statement for Reporting of Systematic Reviews Incorporating Network Meta-analyses of Health Care Interventions: Checklist and Explanations. Ann Intern Med. 2015; 162: 777-784. PMID: [26030634](http://www.ncbi.nlm.nih.gov/pubmed/26030634)\
+[**PRISMA extension for network meta-analyses**](../../reporting-guidelines/prisma-extension-network-meta-analyses/): Hutton B, Salanti G, Caldwell DM, Chaimani A, Schmid CH, Cameron C, Ioannidis JP, Straus S, Thorlund K, Jansen JP, Mulrow C, Catalá-López F, Gøtzsche PC, Dickersin K, Boutron I, Altman DG, Moher D. The PRISMA Extension Statement for Reporting of Systematic Reviews Incorporating Network Meta-analyses of Health Care Interventions: Checklist and Explanations. Ann Intern Med. 2015; 162: 777-784. PMID: [26030634](https://pubmed.ncbi.nlm.nih.gov/26030634/)\
 \
-[**PRISMA-harms**](../../reporting-guidelines/prisma-harms/): Zorzela L, Loke YK, Ioannidis JP, Golder S, Santaguida P, Altman DG, Moher D, Vohra S; PRISMA harms group. PRISMA harms checklist: improving harms reporting in systematic reviews. BMJ. 2016;352:i157. PMID: [26830668](http://www.ncbi.nlm.nih.gov/pubmed/26830668)\
+[**PRISMA-harms**](../../reporting-guidelines/prisma-harms/): Zorzela L, Loke YK, Ioannidis JP, Golder S, Santaguida P, Altman DG, Moher D, Vohra S; PRISMA harms group. PRISMA harms checklist: improving harms reporting in systematic reviews. BMJ. 2016;352:i157. PMID: [26830668](https://pubmed.ncbi.nlm.nih.gov/26830668/)\
 \
-[**PRISMA-CI**](../../reporting-guidelines/prisma-ci-extension-statement-checklist/): Guise JM, Butler ME, Chang C, Viswanathan M, Pigott T, Tugwell P; Complex Interventions Workgroup. AHRQ Series on Complex Intervention Systematic Reviews - Paper 6: PRISMA-CI Extension Statement & Checklist. J Clin Epidemiol. 2017; 90: 43-50. PMID: [28720516](https://www.ncbi.nlm.nih.gov/pubmed/28720516)\
+[**PRISMA-CI**](../../reporting-guidelines/prisma-ci-extension-statement-checklist/): Guise JM, Butler ME, Chang C, Viswanathan M, Pigott T, Tugwell P; Complex Interventions Workgroup. AHRQ Series on Complex Intervention Systematic Reviews - Paper 6: PRISMA-CI Extension Statement & Checklist. J Clin Epidemiol. 2017; 90: 43-50. PMID: [28720516](https://pubmed.ncbi.nlm.nih.gov/28720516/)\
 \
-[**PRISMA-DTA**](../../reporting-guidelines/prisma-dta/): McInnes MDF, Moher D, Thombs BD, McGrath TA, Bossuyt PM; and the PRISMA-DTA Group. Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement. JAMA. 2018; 319: 388-396. PMID: [29362800](https://www.ncbi.nlm.nih.gov/pubmed/29362800)\
+[**PRISMA-DTA**](../../reporting-guidelines/prisma-dta/): McInnes MDF, Moher D, Thombs BD, McGrath TA, Bossuyt PM; and the PRISMA-DTA Group. Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement. JAMA. 2018; 319: 388-396. PMID: [29362800](https://pubmed.ncbi.nlm.nih.gov/29362800/)\
 \
-[**PRISMA-A**](../../reporting-guidelines/prisma-acupuncture/): Wang X, Chen Y, Liu Y, Yao L, Estill J, Bian Z, Wu T, Shang H, Lee MS, Wei D, Tian J, Ma B, Wang Y, Tian G, Yang K. Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist. BMC Complement Altern Med. 2019; 19: 208. PMID: [31405367](https://www.ncbi.nlm.nih.gov/pubmed/31405367)\
+[**PRISMA-A**](../../reporting-guidelines/prisma-acupuncture/): Wang X, Chen Y, Liu Y, Yao L, Estill J, Bian Z, Wu T, Shang H, Lee MS, Wei D, Tian J, Ma B, Wang Y, Tian G, Yang K. Reporting items for systematic reviews and meta-analyses of acupuncture: the PRISMA for acupuncture checklist. BMC Complement Altern Med. 2019; 19: 208. PMID: [31405367](https://pubmed.ncbi.nlm.nih.gov/31405367/)\
 \
 [**PRISMA-DTA for Abstracts**](../../reporting-guidelines/prisma-dta-for-abstracts/): Cohen JF, Deeks JJ, Hooft L, Salameh JP, Korevaar DA, Gatsonis C, Hopewell S, Hunt HA, Hyde CJ, Leeflang MM, Macaskill P, McGrath TA, Moher D, Reitsma JB, Rutjes AWS, Takwoingi Y, Tonelli M, Whiting P, Willis BH, Thombs B, Bossuyt PM, McInnes MDF. Preferred reporting items for journal and conference abstracts of systematic reviews and meta-analyses of diagnostic test accuracy studies (PRISMA-DTA for Abstracts): checklist, explanation, and elaboration. BMJ. 2021; 372: n265. PMID: [33722791](https://pubmed.ncbi.nlm.nih.gov/33722791/)\
 \

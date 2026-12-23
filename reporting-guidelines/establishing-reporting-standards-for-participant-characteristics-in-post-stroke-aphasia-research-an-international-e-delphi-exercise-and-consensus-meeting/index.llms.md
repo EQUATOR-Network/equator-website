@@ -16,7 +16,7 @@ The checklist can be downloaded from the [DESCRIBE web page](https://www.aphasia
 
 **PubMed ID**
 
-[36250530](http://www.ncbi.nlm.nih.gov/pubmed/36250530)
+[36250530](https://pubmed.ncbi.nlm.nih.gov/36250530/)
 
 **Downloads**
 

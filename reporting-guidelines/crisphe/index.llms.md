@@ -14,7 +14,7 @@ Reporting research using a simulated patient methodology.
 
 **PubMed ID**
 
-[38752525](http://www.ncbi.nlm.nih.gov/pubmed/38752525)
+[38752525](https://pubmed.ncbi.nlm.nih.gov/38752525/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Participation in case-control studies
 
 **PubMed ID**
 
-[11880750](http://www.ncbi.nlm.nih.gov/pubmed/11880750)
+[11880750](https://pubmed.ncbi.nlm.nih.gov/11880750/)
 
 **Downloads**
 

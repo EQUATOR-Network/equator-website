@@ -14,7 +14,7 @@ Menopause and aging studies
 
 **PubMed ID**
 
-[21840143](http://www.ncbi.nlm.nih.gov/pubmed/21840143)
+[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)
 
 **Downloads**
 

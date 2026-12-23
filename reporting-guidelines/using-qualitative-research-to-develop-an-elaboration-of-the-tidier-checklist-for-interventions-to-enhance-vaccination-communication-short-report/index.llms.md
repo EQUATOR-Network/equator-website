@@ -12,7 +12,7 @@ Reporting of vaccination communication interventions in trials.
 
 **PubMed ID**
 
-[35305651](http://www.ncbi.nlm.nih.gov/pubmed/35305651)
+[35305651](https://pubmed.ncbi.nlm.nih.gov/35305651/)
 
 **Downloads**
 

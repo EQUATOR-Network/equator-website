@@ -14,7 +14,7 @@ Reporting of surgical case reports.
 
 **PubMed ID**
 
-[37013953](http://www.ncbi.nlm.nih.gov/pubmed/37013953)
+[37013953](https://pubmed.ncbi.nlm.nih.gov/37013953/)
 
 **Downloads**
 
@@ -66,11 +66,11 @@ English
 
 The SCARE Statement was originally published in 2016 and updated in 2018, 202, and more recently in 2023:\
 2016\
-Agha RA, Fowler AJ, Saeta A, Barai I, Rajmohan S, Orgill DP; SCARE Group. The SCARE Statement: Consensus-based surgical case report guidelines. Int J Surg. 2016;34:180-186. PMID: [27613565](http://www.ncbi.nlm.nih.gov/pubmed/27613565)\
+Agha RA, Fowler AJ, Saeta A, Barai I, Rajmohan S, Orgill DP; SCARE Group. The SCARE Statement: Consensus-based surgical case report guidelines. Int J Surg. 2016;34:180-186. PMID: [27613565](https://pubmed.ncbi.nlm.nih.gov/27613565/)\
 2018 update\
-Agha RA, Borrelli MR, Farwana R, Koshy K, Fowler A, Orgill DP; SCARE Group. The SCARE 2018 Statement: Updating Consensus Surgical CAse REport (SCARE) Guidelines. Int J Surg. 2018;60:132-136. PMID: [30342279](http://www.ncbi.nlm.nih.gov/pubmed/30342279)\
+Agha RA, Borrelli MR, Farwana R, Koshy K, Fowler A, Orgill DP; SCARE Group. The SCARE 2018 Statement: Updating Consensus Surgical CAse REport (SCARE) Guidelines. Int J Surg. 2018;60:132-136. PMID: [30342279](https://pubmed.ncbi.nlm.nih.gov/30342279/)\
 2020 update\
-Agha RA, Franchi T, Sohrabi C, Mathew G, Kerwan A; SCARE Group. The SCARE 2020 Guideline: Updating Consensus Surgical CAse REport (SCARE) Guidelines. Int J Surg. 2020:S1743-9191(20)30771-8. PMID: [33181358](http://www.ncbi.nlm.nih.gov/pubmed/33181358)
+Agha RA, Franchi T, Sohrabi C, Mathew G, Kerwan A; SCARE Group. The SCARE 2020 Guideline: Updating Consensus Surgical CAse REport (SCARE) Guidelines. Int J Surg. 2020:S1743-9191(20)30771-8. PMID: [33181358](https://pubmed.ncbi.nlm.nih.gov/33181358/)
 
 **Other**
 

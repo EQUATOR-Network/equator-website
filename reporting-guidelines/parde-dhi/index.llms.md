@@ -16,7 +16,7 @@ ParDE-DHI
 
 **PubMed ID**
 
-[41559194](http://www.ncbi.nlm.nih.gov/pubmed/41559194)
+[41559194](https://pubmed.ncbi.nlm.nih.gov/41559194/)
 
 **Downloads**
 

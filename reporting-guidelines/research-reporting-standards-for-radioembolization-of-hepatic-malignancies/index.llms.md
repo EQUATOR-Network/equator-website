@@ -12,7 +12,7 @@ Reporting clinical studies of radioembolization of hepatic malignancies
 
 **PubMed ID**
 
-[21353979](http://www.ncbi.nlm.nih.gov/pubmed/21353979)
+[21353979](https://pubmed.ncbi.nlm.nih.gov/21353979/)
 
 **Downloads**
 

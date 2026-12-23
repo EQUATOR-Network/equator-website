@@ -16,7 +16,7 @@ Reporting of digital health implementations.
 
 **PubMed ID**
 
-[37163336](http://www.ncbi.nlm.nih.gov/pubmed/37163336)
+[37163336](https://pubmed.ncbi.nlm.nih.gov/37163336/)
 
 **Downloads**
 

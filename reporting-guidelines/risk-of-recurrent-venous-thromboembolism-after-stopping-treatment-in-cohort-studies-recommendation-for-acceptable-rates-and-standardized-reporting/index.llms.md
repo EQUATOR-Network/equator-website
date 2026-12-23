@@ -12,7 +12,7 @@ Reporting risk of recurrent venous thromboembolism (VTE) after stopping anticoag
 
 **PubMed ID**
 
-[20738761](http://www.ncbi.nlm.nih.gov/pubmed/20738761)
+[20738761](https://pubmed.ncbi.nlm.nih.gov/20738761/)
 
 **Downloads**
 

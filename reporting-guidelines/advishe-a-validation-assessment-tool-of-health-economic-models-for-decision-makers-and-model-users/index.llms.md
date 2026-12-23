@@ -14,7 +14,7 @@ Reporting the validation status of health-economic decision models.
 
 **PubMed ID**
 
-[26660529](http://www.ncbi.nlm.nih.gov/pubmed/26660529)
+[26660529](https://pubmed.ncbi.nlm.nih.gov/26660529/)
 
 **Downloads**
 

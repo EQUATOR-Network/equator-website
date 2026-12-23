@@ -12,7 +12,7 @@ Longitudinal observational studies in rheumatology
 
 **PubMed ID**
 
-[9972992](http://www.ncbi.nlm.nih.gov/pubmed/9972992)
+[9972992](https://pubmed.ncbi.nlm.nih.gov/9972992/)
 
 **Downloads**
 

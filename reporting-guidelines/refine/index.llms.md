@@ -18,7 +18,7 @@ Complete an interactive [REFINE checklist](https://refinechecklist.github.io/ref
 
 **PubMed ID**
 
-[41742713](http://www.ncbi.nlm.nih.gov/pubmed/41742713)
+[41742713](https://pubmed.ncbi.nlm.nih.gov/41742713/)
 
 **Downloads**
 

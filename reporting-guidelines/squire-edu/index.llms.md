@@ -16,7 +16,7 @@ The [full-text of the SQUIRE-EDU](https://journals.lww.com/academicmedicine/Full
 
 **PubMed ID**
 
-[30998575](http://www.ncbi.nlm.nih.gov/pubmed/30998575)
+[30998575](https://pubmed.ncbi.nlm.nih.gov/30998575/)
 
 **Downloads**
 
@@ -77,13 +77,13 @@ English
 **Generic**\
 [**SQUIRE 2.0**](../../reporting-guidelines/squire/): Ogrinc G, Davies L, Goodman D, Batalden P, Davidoff F, Stevens D. SQUIRE 2.0 (Standards for QUality Improvement Reporting Excellence): revised publication guidelines from a detailed consensus process.\
 \
-BMJ Qual Saf. 2015. PMID: [26369893](http://www.ncbi.nlm.nih.gov/pubmed/26369893)\
-J Nurs Care Qual. 2015. PMID: [26429125](http://www.ncbi.nlm.nih.gov/pubmed/26429125)\
-Am J Crit Care. 2015. PMID: [26523003](http://www.ncbi.nlm.nih.gov/pubmed/26523003)\
-Perm J. 2015. PMID: [26517437](http://www.ncbi.nlm.nih.gov/pubmed/26517437)\
-J Surg Res. 2015. PMID: [26515734](http://www.ncbi.nlm.nih.gov/pubmed/26515734)\
-J Contin Educ Nurs. 2015. PMID: [26509402](http://www.ncbi.nlm.nih.gov/pubmed/26509402)\
-J Am Coll Surg. 2016;222(3):317-323. PMID: [26385723](http://www.ncbi.nlm.nih.gov/pubmed/26385723)\
+BMJ Qual Saf. 2015. PMID: [26369893](https://pubmed.ncbi.nlm.nih.gov/26369893/)\
+J Nurs Care Qual. 2015. PMID: [26429125](https://pubmed.ncbi.nlm.nih.gov/26429125/)\
+Am J Crit Care. 2015. PMID: [26523003](https://pubmed.ncbi.nlm.nih.gov/26523003/)\
+Perm J. 2015. PMID: [26517437](https://pubmed.ncbi.nlm.nih.gov/26517437/)\
+J Surg Res. 2015. PMID: [26515734](https://pubmed.ncbi.nlm.nih.gov/26515734/)\
+J Contin Educ Nurs. 2015. PMID: [26509402](https://pubmed.ncbi.nlm.nih.gov/26509402/)\
+J Am Coll Surg. 2016;222(3):317-323. PMID: [26385723](https://pubmed.ncbi.nlm.nih.gov/26385723/)\
 \
 **Specialised**\
 [**SQUIRE-SIM**](../../reporting-guidelines/squire-sim-standards-for-quality-improvement-reporting-excellence-for-simulation-publication-guidelines-for-simulation-based-quality-improvement-projects/): Stone KP, Rutman L, Calhoun AW, Reid J, Maa T, Bajaj K, Auerbach MA, Cheng A, Davies L, Deutsch E, Harwayne-Gidansky I, Kessler DO, Ogrinc G, Patterson M, Thomas A, Doughty C; And for the International Network in Simulation-Based Innovation, Research and Education (INSPIRE) SQUIRE-SIM Reporting Guidelines Investigators. SQUIRE-SIM (Standards for Quality Improvement Reporting Excellence for SIMulation): Publication Guidelines for Simulation-Based Quality Improvement Projects. Simul Healthc. 2024. PMID: [39162794](https://pubmed.ncbi.nlm.nih.gov/39162794/)

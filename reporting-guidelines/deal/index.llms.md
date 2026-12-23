@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1056/aip2401106) of DEAL.
 
 **PubMed ID**
 
-[42932552](http://www.ncbi.nlm.nih.gov/pubmed/42932552)
+[42932552](https://pubmed.ncbi.nlm.nih.gov/42932552/)
 
 **Downloads**
 

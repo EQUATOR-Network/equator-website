@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s13012-020-01066-z) of RIGHT-PVG.
 
 **PubMed ID**
 
-[33430911](http://www.ncbi.nlm.nih.gov/pubmed/33430911)
+[33430911](https://pubmed.ncbi.nlm.nih.gov/33430911/)
 
 **Downloads**
 
@@ -77,7 +77,7 @@ English
 ## Related reporting guidelines
 
 **Generic**\
-[**RIGHT**](../../reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://www.ncbi.nlm.nih.gov/pubmed/27893062)\
+[**RIGHT**](../../reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)\
 **Specialised**\
 [**RIGHT-TCM**](../../reporting-guidelines/the-right-extension-statement-for-traditional-chinese-medicine-development-recommendations-and-explanation/): Xie R, Xia Y, Chen Y, Li H, Shang H, Kuang X, Xia L, Guo Y. The RIGHT Extension Statement for Traditional Chinese Medicine: Development, Recommendations, and Explanation. Pharmacol Res. 2020;160:105178. PMID: [32889127](https://pubmed.ncbi.nlm.nih.gov/32889127)\
 [**RIGHT for Acupuncture**](../../reporting-guidelines/right-for-acupuncture/): Tang C, Duan Y, Zhang Y, Zhang Y, Chen Z, Tang X, Zeng J, Riley D, Lee MS, Kim YS, Zhao H, Marrone G, Zhu X, Ge S, Wen H, Zhao W, Zheng X, Solos I, Chen Y, Guyatt G, Lu L, Xu N; RIGHT (Reporting Items for Practice Guidelines in Healthcare) for Acupuncture Working Group. RIGHT for Acupuncture: An Extension of the RIGHT Statement for Clinical Practice Guidelines on Acupuncture. J Clin Epidemiol. 2021:S0895-4356(21)00173-6. PMID: [34091023](https://pubmed.ncbi.nlm.nih.gov/34091023/)\

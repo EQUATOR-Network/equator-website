@@ -12,7 +12,7 @@ The design and conduct of self-administered surveys of clinicians
 
 **PubMed ID**
 
-[18663204](http://www.ncbi.nlm.nih.gov/pubmed/18663204)
+[18663204](https://pubmed.ncbi.nlm.nih.gov/18663204/)
 
 **Downloads**
 

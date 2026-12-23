@@ -12,7 +12,7 @@ Common terminology criteria for paediatric reporting of adverse events in oncolo
 
 **PubMed ID**
 
-[27650708](http://www.ncbi.nlm.nih.gov/pubmed/27650708)
+[27650708](https://pubmed.ncbi.nlm.nih.gov/27650708/)
 
 **Downloads**
 

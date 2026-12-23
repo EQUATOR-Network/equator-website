@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1038/s41591-024-03033-3) of BePRECISE.
 
 **PubMed ID**
 
-[39030405](http://www.ncbi.nlm.nih.gov/pubmed/39030405)
+[39030405](https://pubmed.ncbi.nlm.nih.gov/39030405/)
 
 **Downloads**
 

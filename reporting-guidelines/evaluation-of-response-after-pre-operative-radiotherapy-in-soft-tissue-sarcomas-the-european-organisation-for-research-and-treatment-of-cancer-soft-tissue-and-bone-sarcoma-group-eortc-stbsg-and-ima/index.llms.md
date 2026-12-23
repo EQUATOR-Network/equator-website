@@ -12,7 +12,7 @@ Reporting MRI evaluation of response after neoadjuvant radiotherapy in soft tiss
 
 **PubMed ID**
 
-[26802529](http://www.ncbi.nlm.nih.gov/pubmed/26802529)
+[26802529](https://pubmed.ncbi.nlm.nih.gov/26802529/)
 
 **Downloads**
 

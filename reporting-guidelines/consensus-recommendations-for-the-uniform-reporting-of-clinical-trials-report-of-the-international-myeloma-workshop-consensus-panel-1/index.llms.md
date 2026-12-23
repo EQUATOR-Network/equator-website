@@ -12,7 +12,7 @@ Myeloma clinical trials
 
 **PubMed ID**
 
-[21292775](http://www.ncbi.nlm.nih.gov/pubmed/21292775)
+[21292775](https://pubmed.ncbi.nlm.nih.gov/21292775/)
 
 **Downloads**
 

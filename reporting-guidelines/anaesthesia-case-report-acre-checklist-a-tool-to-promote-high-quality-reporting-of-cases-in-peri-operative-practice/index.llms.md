@@ -16,7 +16,7 @@ The full-text of the ACRE reporting guideline is freely available at: <https://a
 
 **PubMed ID**
 
-[33440026](http://www.ncbi.nlm.nih.gov/pubmed/33440026)
+[33440026](https://pubmed.ncbi.nlm.nih.gov/33440026/)
 
 **Downloads**
 

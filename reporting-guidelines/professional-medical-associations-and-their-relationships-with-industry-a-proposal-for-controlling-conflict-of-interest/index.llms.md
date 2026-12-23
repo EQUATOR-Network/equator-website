@@ -12,7 +12,7 @@ Reducing or eliminating conflicts of interest
 
 **PubMed ID**
 
-[19336712](http://www.ncbi.nlm.nih.gov/pubmed/19336712)
+[19336712](https://pubmed.ncbi.nlm.nih.gov/19336712/)
 
 **Downloads**
 

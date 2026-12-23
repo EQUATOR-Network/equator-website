@@ -67,7 +67,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-Cook JA, Hislop J, Altman DG, Fayers P, Briggs AH, Ramsay CR, Norrie JD, Harvey IM, Buckley B, Fergusson D, Ford I, Vale LD; DELTA group. Specifying the target difference in the primary outcome for a randomised controlled trial: guidance for researchers. Trials. 2015;16:12. PMID: [25928502](http://www.ncbi.nlm.nih.gov/pubmed/25928502)
+Cook JA, Hislop J, Altman DG, Fayers P, Briggs AH, Ramsay CR, Norrie JD, Harvey IM, Buckley B, Fergusson D, Ford I, Vale LD; DELTA group. Specifying the target difference in the primary outcome for a randomised controlled trial: guidance for researchers. Trials. 2015;16:12. PMID: [25928502](https://pubmed.ncbi.nlm.nih.gov/25928502/)
 
 **Other**
 

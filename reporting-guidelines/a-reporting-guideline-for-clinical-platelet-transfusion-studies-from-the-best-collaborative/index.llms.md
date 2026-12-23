@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1111/j.1537-2995.2012.03906.x)
 
 **PubMed ID**
 
-[23003345](http://www.ncbi.nlm.nih.gov/pubmed/23003345)
+[23003345](https://pubmed.ncbi.nlm.nih.gov/23003345/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1111/j.1537-2995.2012.03906.x)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Meyer E, Delaney M, Lin Y, Morris A, Pavenski K, Tinmouth A, Murphy M, Slichter SJ, Heddle N, Dumont LJ. A reporting guideline for clinical platelet transfusion studies from the BEST Collaborative. Transfusion. 2013;53(6):1328-1334. PMID: [23003345](http://www.ncbi.nlm.nih.gov/pubmed/23003345) [full text](https://doi.org/10.1111/j.1537-2995.2012.03906.x)
+Meyer E, Delaney M, Lin Y, Morris A, Pavenski K, Tinmouth A, Murphy M, Slichter SJ, Heddle N, Dumont LJ. A reporting guideline for clinical platelet transfusion studies from the BEST Collaborative. Transfusion. 2013;53(6):1328-1334. PMID: [23003345](https://pubmed.ncbi.nlm.nih.gov/23003345/) [full text](https://doi.org/10.1111/j.1537-2995.2012.03906.x)
 
 ## Additional information
 

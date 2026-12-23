@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.comppsych.2025.152603) of LEADING
 
 **PubMed ID**
 
-[40479924](http://www.ncbi.nlm.nih.gov/pubmed/40479924)
+[40479924](https://pubmed.ncbi.nlm.nih.gov/40479924/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of switching-adjusted analyses in oncology trials.
 
 **PubMed ID**
 
-[32197735](http://www.ncbi.nlm.nih.gov/pubmed/32197735)
+[32197735](https://pubmed.ncbi.nlm.nih.gov/32197735/)
 
 **Downloads**
 

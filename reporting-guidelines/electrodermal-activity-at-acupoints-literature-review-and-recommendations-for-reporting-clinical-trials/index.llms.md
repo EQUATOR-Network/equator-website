@@ -12,7 +12,7 @@ Reporting of clinical trials that record electrodermal activity (EDA) at acupunc
 
 **PubMed ID**
 
-[21440875](http://www.ncbi.nlm.nih.gov/pubmed/21440875)
+[21440875](https://pubmed.ncbi.nlm.nih.gov/21440875/)
 
 **Downloads**
 

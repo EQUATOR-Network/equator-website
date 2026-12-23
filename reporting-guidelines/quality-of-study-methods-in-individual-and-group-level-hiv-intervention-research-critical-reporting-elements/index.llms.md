@@ -12,7 +12,7 @@ Quality of study methods (QSM) specifically for individual- and group-level HIV 
 
 **PubMed ID**
 
-[15342336](http://www.ncbi.nlm.nih.gov/pubmed/15342336)
+[15342336](https://pubmed.ncbi.nlm.nih.gov/15342336/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Economic evaluations of haemophilia prophylaxis
 
 **PubMed ID**
 
-[18005148](http://www.ncbi.nlm.nih.gov/pubmed/18005148)
+[18005148](https://pubmed.ncbi.nlm.nih.gov/18005148/)
 
 **Downloads**
 

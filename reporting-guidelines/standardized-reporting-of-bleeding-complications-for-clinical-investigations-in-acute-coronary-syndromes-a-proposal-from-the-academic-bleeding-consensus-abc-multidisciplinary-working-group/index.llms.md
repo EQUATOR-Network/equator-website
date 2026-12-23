@@ -12,7 +12,7 @@ Reporting of bleeding complications for clinical investigations in acute coronar
 
 **PubMed ID**
 
-[19958852](http://www.ncbi.nlm.nih.gov/pubmed/19958852)
+[19958852](https://pubmed.ncbi.nlm.nih.gov/19958852/)
 
 **Downloads**
 

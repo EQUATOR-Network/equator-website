@@ -14,7 +14,7 @@ Reporting in letters to the editor.
 
 **PubMed ID**
 
-[39355953](http://www.ncbi.nlm.nih.gov/pubmed/39355953)
+[39355953](https://pubmed.ncbi.nlm.nih.gov/39355953/)
 
 **Downloads**
 

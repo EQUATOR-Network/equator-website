@@ -22,7 +22,7 @@ Complete an interactive [AGReMA checklist](../../reporting-guidelines/agrema/agr
 
 **PubMed ID**
 
-[34546296](http://www.ncbi.nlm.nih.gov/pubmed/34546296)
+[34546296](https://pubmed.ncbi.nlm.nih.gov/34546296/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Standardization of uveitis nomenclature for reporting clinical data
 
 **PubMed ID**
 
-[16196117](http://www.ncbi.nlm.nih.gov/pubmed/16196117)
+[16196117](https://pubmed.ncbi.nlm.nih.gov/16196117/)
 
 **Downloads**
 

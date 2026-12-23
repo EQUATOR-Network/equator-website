@@ -16,7 +16,7 @@ Read the [full-text](https://doi.org/10.1016/j.ebiom.2026.106439) of VALUE
 
 **PubMed ID**
 
-[42623954](http://www.ncbi.nlm.nih.gov/pubmed/42623954)
+[42623954](https://pubmed.ncbi.nlm.nih.gov/42623954/)
 
 **Downloads**
 

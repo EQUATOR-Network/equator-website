@@ -18,7 +18,7 @@ Complete an interactive [GRIPS checklist](../../reporting-guidelines/grips/grips
 
 **PubMed ID**
 
-[21411493](http://www.ncbi.nlm.nih.gov/pubmed/21411493)
+[21411493](https://pubmed.ncbi.nlm.nih.gov/21411493/)
 
 **Downloads**
 
@@ -48,16 +48,16 @@ Janssens AC, Ioannidis JP, van Duijn CM, Little J, Khoury MJ; GRIPS Group. Stren
 \
 This guideline was published simultaneously in 10 journals. You can read the guideline in any of these journals using the links below.\
 \
-PLoS Med. 2011 8(3):e1000420. PMID: [21423587](http://www.ncbi.nlm.nih.gov/pubmed/21423587) [full text](https://doi.org/10.1371/journal.pmed.1000420)\
-Genet Med. 2011;13(5):453-456. PMID: [21502867](http://www.ncbi.nlm.nih.gov/pubmed/21502867) [full text](https://doi.org/10.1097/gim.0b013e318212fa82)\
-Eur J Clin Inves. 2011;41(9):1004-1009. PMID: [21434891](http://www.ncbi.nlm.nih.gov/pubmed/21434891) [full text](http://www.ncbi.nlm.nih.gov/pubmed/21434891)\
-Eur J Epidemiol. 2011;26(4):255-259. PMID: [21431409](http://www.ncbi.nlm.nih.gov/pubmed/21431409) [full text](https://doi.org/10.1007/s10654-011-9552-y)\
-J Clin Epidemiol. 2011;64(8):843-847. PMID: [21414754](http://www.ncbi.nlm.nih.gov/pubmed/21414754) [full text](https://doi.org/10.1016/j.jclinepi.2011.02.004)\
-BMJ. 2011;16:342:d631. PMID: [21411493](http://www.ncbi.nlm.nih.gov/pubmed/21411493) [full text](https://doi.org/10.1136/bmj.d631)\
-Genome Med. 2011;3(3):16. PMID: [21410995](http://www.ncbi.nlm.nih.gov/pubmed/21410995) [full text](https://doi.org/10.1186/gm230)\
-Eur J Hum Genet. 2011;19(8):833-836. PMID: [21407265](http://www.ncbi.nlm.nih.gov/pubmed/21407265) [full text](https://doi.org/10.1038/ejhg.2011.25)\
-Circ Cardiovasc Genet. 2011;4(2):206-209. PMID: [21406688](http://www.ncbi.nlm.nih.gov/pubmed/21406688) [full text](https://doi.org/10.1161/circgenetics.111.959668)\
-Ann Intern Med. 2011;154(6):421-425. PMID: [21403077](http://www.ncbi.nlm.nih.gov/pubmed/21403077) [full text](https://doi.org/10.7326/0003-4819-154-6-201103150-00008)
+PLoS Med. 2011 8(3):e1000420. PMID: [21423587](https://pubmed.ncbi.nlm.nih.gov/21423587/) [full text](https://doi.org/10.1371/journal.pmed.1000420)\
+Genet Med. 2011;13(5):453-456. PMID: [21502867](https://pubmed.ncbi.nlm.nih.gov/21502867/) [full text](https://doi.org/10.1097/gim.0b013e318212fa82)\
+Eur J Clin Inves. 2011;41(9):1004-1009. PMID: [21434891](https://pubmed.ncbi.nlm.nih.gov/21434891/) [full text](https://pubmed.ncbi.nlm.nih.gov/21434891/)\
+Eur J Epidemiol. 2011;26(4):255-259. PMID: [21431409](https://pubmed.ncbi.nlm.nih.gov/21431409/) [full text](https://doi.org/10.1007/s10654-011-9552-y)\
+J Clin Epidemiol. 2011;64(8):843-847. PMID: [21414754](https://pubmed.ncbi.nlm.nih.gov/21414754/) [full text](https://doi.org/10.1016/j.jclinepi.2011.02.004)\
+BMJ. 2011;16:342:d631. PMID: [21411493](https://pubmed.ncbi.nlm.nih.gov/21411493/) [full text](https://doi.org/10.1136/bmj.d631)\
+Genome Med. 2011;3(3):16. PMID: [21410995](https://pubmed.ncbi.nlm.nih.gov/21410995/) [full text](https://doi.org/10.1186/gm230)\
+Eur J Hum Genet. 2011;19(8):833-836. PMID: [21407265](https://pubmed.ncbi.nlm.nih.gov/21407265/) [full text](https://doi.org/10.1038/ejhg.2011.25)\
+Circ Cardiovasc Genet. 2011;4(2):206-209. PMID: [21406688](https://pubmed.ncbi.nlm.nih.gov/21406688/) [full text](https://doi.org/10.1161/circgenetics.111.959668)\
+Ann Intern Med. 2011;154(6):421-425. PMID: [21403077](https://pubmed.ncbi.nlm.nih.gov/21403077/) [full text](https://doi.org/10.7326/0003-4819-154-6-201103150-00008)
 
 ## Additional information
 

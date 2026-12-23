@@ -38,9 +38,9 @@ Reporting of meta-ethnography studies.
 
 France EF,  Cunningham M,  Ring N, Uny I,  Duncan EAS, Jepson RG, Maxwell M, Roberts RJ, Turley RL, Booth A, Britten N, Flemming K, Gallagher I, Garside R, Hannes K, Lewin S, Noblit GW, Pope C, Thomas J, Vanstone M, Higginbottom GMA, Noyes J. Improving reporting of Meta-Ethnography: The eMERGe Reporting Guidance.\
 This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.\
-BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://www.ncbi.nlm.nih.gov/pubmed/30709371)\
-J Adv Nurs. 2019. PMID: [30644123](https://www.ncbi.nlm.nih.gov/pubmed/30644123)\
-Psychooncology. 2019. PMID: [30644150](https://www.ncbi.nlm.nih.gov/pubmed/30644150)\
+BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/)\
+J Adv Nurs. 2019. PMID: [30644123](https://pubmed.ncbi.nlm.nih.gov/30644123/)\
+Psychooncology. 2019. PMID: [30644150](https://pubmed.ncbi.nlm.nih.gov/30644150/)\
 Review of Education, 2019.[doi.org/10.1002/rev3.3147](https://onlinelibrary.wiley.com/doi/10.1002/rev3.3147)
 
 ## Additional information

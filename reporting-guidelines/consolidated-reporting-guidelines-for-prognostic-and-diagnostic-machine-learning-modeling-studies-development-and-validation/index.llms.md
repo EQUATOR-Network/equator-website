@@ -14,7 +14,7 @@ The reporting checklist can accessed from the journal website in [Multimedia App
 
 **PubMed ID**
 
-[37651179](http://www.ncbi.nlm.nih.gov/pubmed/37651179)
+[37651179](https://pubmed.ncbi.nlm.nih.gov/37651179/)
 
 **Downloads**
 

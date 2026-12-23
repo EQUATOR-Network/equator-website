@@ -16,7 +16,7 @@ Reporting of yoga interventions.
 
 **PubMed ID**
 
-[35105638](http://www.ncbi.nlm.nih.gov/pubmed/35105638)
+[35105638](https://pubmed.ncbi.nlm.nih.gov/35105638/)
 
 **Downloads**
 

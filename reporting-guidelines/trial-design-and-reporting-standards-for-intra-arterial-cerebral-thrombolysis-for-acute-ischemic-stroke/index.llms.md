@@ -12,7 +12,7 @@ Stroke trials involving intra-arterial thrombolytic agents, either alone or in c
 
 **PubMed ID**
 
-[12869717](http://www.ncbi.nlm.nih.gov/pubmed/12869717)
+[12869717](https://pubmed.ncbi.nlm.nih.gov/12869717/)
 
 **Downloads**
 

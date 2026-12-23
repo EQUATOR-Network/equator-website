@@ -14,7 +14,7 @@ Reporting of burden of disease (BOD) studies.
 
 **PubMed ID**
 
-[39375690](http://www.ncbi.nlm.nih.gov/pubmed/39375690)
+[39375690](https://pubmed.ncbi.nlm.nih.gov/39375690/)
 
 **Downloads**
 

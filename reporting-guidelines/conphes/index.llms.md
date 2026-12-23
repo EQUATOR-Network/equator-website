@@ -16,7 +16,7 @@ Read the full text of the [CONPHES recommendations](https://bmjopen.bmj.com/cont
 
 **PubMed ID**
 
-[41419289](http://www.ncbi.nlm.nih.gov/pubmed/41419289)
+[41419289](https://pubmed.ncbi.nlm.nih.gov/41419289/)
 
 **Downloads**
 

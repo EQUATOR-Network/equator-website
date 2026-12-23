@@ -12,7 +12,7 @@ Quality improvement reports
 
 **PubMed ID**
 
-[10557680](http://www.ncbi.nlm.nih.gov/pubmed/10557680)
+[10557680](https://pubmed.ncbi.nlm.nih.gov/10557680/)
 
 **Downloads**
 

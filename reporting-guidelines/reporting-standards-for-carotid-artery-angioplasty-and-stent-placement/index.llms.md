@@ -12,7 +12,7 @@ Trials involving carotid artery angioplasty and stent placement
 
 **PubMed ID**
 
-[15105523](http://www.ncbi.nlm.nih.gov/pubmed/15105523)
+[15105523](https://pubmed.ncbi.nlm.nih.gov/15105523/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting comparative effectiveness research using observational data in rheumat
 
 **PubMed ID**
 
-[35058229](http://www.ncbi.nlm.nih.gov/pubmed/35058229)
+[35058229](https://pubmed.ncbi.nlm.nih.gov/35058229/)
 
 **Downloads**
 

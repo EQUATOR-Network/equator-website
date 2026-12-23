@@ -12,7 +12,7 @@ Reporting results of refractive surgery
 
 **PubMed ID**
 
-[11472009](http://www.ncbi.nlm.nih.gov/pubmed/11472009)
+[11472009](https://pubmed.ncbi.nlm.nih.gov/11472009/)
 
 **Downloads**
 

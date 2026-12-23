@@ -15,7 +15,7 @@ The Endo-STAR checklists can be found on the [project website](https://endo-star
 
 **PubMed ID**
 
-[40241414](http://www.ncbi.nlm.nih.gov/pubmed/40241414)
+[40241414](https://pubmed.ncbi.nlm.nih.gov/40241414/)
 
 **Downloads**
 

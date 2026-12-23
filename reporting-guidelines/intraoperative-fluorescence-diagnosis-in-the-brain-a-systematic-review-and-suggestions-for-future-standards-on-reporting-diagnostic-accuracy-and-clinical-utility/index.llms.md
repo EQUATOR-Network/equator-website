@@ -12,7 +12,7 @@ Reporting intraoperative optical diagnosis studies.
 
 **PubMed ID**
 
-[31363920](http://www.ncbi.nlm.nih.gov/pubmed/31363920)
+[31363920](https://pubmed.ncbi.nlm.nih.gov/31363920/)
 
 **Downloads**
 

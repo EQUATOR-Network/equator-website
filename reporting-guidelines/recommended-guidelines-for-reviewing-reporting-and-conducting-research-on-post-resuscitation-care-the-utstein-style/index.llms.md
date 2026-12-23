@@ -12,7 +12,7 @@ Reporting research during the post-resuscitation period in hospital
 
 **PubMed ID**
 
-[16129543](http://www.ncbi.nlm.nih.gov/pubmed/16129543)
+[16129543](https://pubmed.ncbi.nlm.nih.gov/16129543/)
 
 **Downloads**
 

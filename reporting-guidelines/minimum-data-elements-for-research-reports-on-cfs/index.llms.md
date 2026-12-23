@@ -12,7 +12,7 @@ Minimum data elements that should be reported in chronic fatigue syndrome (CFS) 
 
 **PubMed ID**
 
-[22306456](http://www.ncbi.nlm.nih.gov/pubmed/22306456)
+[22306456](https://pubmed.ncbi.nlm.nih.gov/22306456/)
 
 **Downloads**
 

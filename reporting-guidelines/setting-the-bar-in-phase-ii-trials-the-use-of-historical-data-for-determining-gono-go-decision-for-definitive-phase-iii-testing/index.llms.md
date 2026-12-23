@@ -12,7 +12,7 @@ Use of historical data for determining “go/no go” decision for definitive ph
 
 **PubMed ID**
 
-[17277252](http://www.ncbi.nlm.nih.gov/pubmed/17277252)
+[17277252](https://pubmed.ncbi.nlm.nih.gov/17277252/)
 
 **Downloads**
 

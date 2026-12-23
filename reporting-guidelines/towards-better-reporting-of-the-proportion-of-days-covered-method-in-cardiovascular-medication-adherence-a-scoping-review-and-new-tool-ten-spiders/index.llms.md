@@ -16,7 +16,7 @@ Reporting of the proportion of days covered (PDC) for cardiovascular medicine ad
 
 **PubMed ID**
 
-[35524398](http://www.ncbi.nlm.nih.gov/pubmed/35524398)
+[35524398](https://pubmed.ncbi.nlm.nih.gov/35524398/)
 
 **Downloads**
 

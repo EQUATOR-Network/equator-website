@@ -13,7 +13,7 @@ Reporting guidelines are tools for health researchers to use while writing manus
 - Used by a doctor to make a clinical decision, and
 - Included in a systematic review.
 
-Reporting guidelines are also helpful for reviewers. If the information required by a reporting guideline is not included in a manuscript, then you cannot properly judge the quality of that study. In 2012, [we found](https://www.ncbi.nlm.nih.gov/pubmed/22558178) that around 35% of journals offered freely accessible online instructions about their peer review process and, of those, about half mentioned reporting guidelines.
+Reporting guidelines are also helpful for reviewers. If the information required by a reporting guideline is not included in a manuscript, then you cannot properly judge the quality of that study. In 2012, [we found](https://pubmed.ncbi.nlm.nih.gov/22558178/) that around 35% of journals offered freely accessible online instructions about their peer review process and, of those, about half mentioned reporting guidelines.
 
 ## Identifying the right reporting guideline
 

@@ -12,7 +12,7 @@ Reporting of reaction time data pre-processing.
 
 **PubMed ID**
 
-[38154375](http://www.ncbi.nlm.nih.gov/pubmed/38154375)
+[38154375](https://pubmed.ncbi.nlm.nih.gov/38154375/)
 
 **Downloads**
 

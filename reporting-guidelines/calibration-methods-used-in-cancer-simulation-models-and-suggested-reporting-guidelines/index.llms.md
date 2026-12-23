@@ -12,7 +12,7 @@ Calibration methods used in cancer simulation models
 
 **PubMed ID**
 
-[19663525](http://www.ncbi.nlm.nih.gov/pubmed/19663525)
+[19663525](https://pubmed.ncbi.nlm.nih.gov/19663525/)
 
 **Downloads**
 

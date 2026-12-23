@@ -14,7 +14,7 @@ Reporting of transcutaneous vagus nerve stimulation (tVNS) research.
 
 **PubMed ID**
 
-[33854421](http://www.ncbi.nlm.nih.gov/pubmed/33854421)
+[33854421](https://pubmed.ncbi.nlm.nih.gov/33854421/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting data in tables and graphs.
 
 **PubMed ID**
 
-[29030423](http://www.ncbi.nlm.nih.gov/pubmed/29030423)
+[29030423](https://pubmed.ncbi.nlm.nih.gov/29030423/)
 
 **Downloads**
 

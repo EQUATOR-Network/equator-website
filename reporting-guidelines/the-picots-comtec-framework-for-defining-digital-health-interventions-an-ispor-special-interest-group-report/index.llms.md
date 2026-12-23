@@ -14,7 +14,7 @@ Reporting of patient-facing digital health interventions.
 
 **PubMed ID**
 
-[38569772](http://www.ncbi.nlm.nih.gov/pubmed/38569772)
+[38569772](https://pubmed.ncbi.nlm.nih.gov/38569772/)
 
 **Downloads**
 

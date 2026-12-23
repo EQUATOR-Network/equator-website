@@ -14,7 +14,7 @@ Reporting statistical analysis and methods in biomedical research.
 
 **PubMed ID**
 
-[32794640](http://www.ncbi.nlm.nih.gov/pubmed/32794640)
+[32794640](https://pubmed.ncbi.nlm.nih.gov/32794640/)
 
 **Downloads**
 

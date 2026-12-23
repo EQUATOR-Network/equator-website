@@ -16,7 +16,7 @@ Read the full-text of the [PERSiST guidance](https://bjsm.bmj.com/content/early/
 
 **PubMed ID**
 
-[34625401](http://www.ncbi.nlm.nih.gov/pubmed/34625401)
+[34625401](https://pubmed.ncbi.nlm.nih.gov/34625401/)
 
 **Downloads**
 

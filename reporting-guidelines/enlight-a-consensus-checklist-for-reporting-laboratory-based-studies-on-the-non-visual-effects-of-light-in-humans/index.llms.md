@@ -16,7 +16,7 @@ The ENLIGHT Checklist is available in [Table 2](https://www.sciencedirect.com/sc
 
 **PubMed ID**
 
-[38043137](http://www.ncbi.nlm.nih.gov/pubmed/38043137)
+[38043137](https://pubmed.ncbi.nlm.nih.gov/38043137/)
 
 **Downloads**
 

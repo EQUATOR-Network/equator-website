@@ -14,7 +14,7 @@ Reporting medical artificial intelligence (AI) research.
 
 **PubMed ID**
 
-[32594179](http://www.ncbi.nlm.nih.gov/pubmed/32594179)
+[32594179](https://pubmed.ncbi.nlm.nih.gov/32594179/)
 
 **Downloads**
 

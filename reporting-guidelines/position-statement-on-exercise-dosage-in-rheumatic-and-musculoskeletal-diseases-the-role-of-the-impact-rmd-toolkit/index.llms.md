@@ -16,7 +16,7 @@ Reporting of rheumatic and musculoskeletal disease (RMD) exercise trials.
 
 **PubMed ID**
 
-[35128335](http://www.ncbi.nlm.nih.gov/pubmed/35128335)
+[35128335](https://pubmed.ncbi.nlm.nih.gov/35128335/)
 
 **Downloads**
 

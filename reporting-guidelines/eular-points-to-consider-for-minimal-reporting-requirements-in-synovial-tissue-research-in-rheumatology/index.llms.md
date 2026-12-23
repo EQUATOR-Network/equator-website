@@ -14,7 +14,7 @@ Reporting synovial tissue (ST) research in rheumatology.
 
 **PubMed ID**
 
-[35210263](http://www.ncbi.nlm.nih.gov/pubmed/35210263)
+[35210263](https://pubmed.ncbi.nlm.nih.gov/35210263/)
 
 **Downloads**
 

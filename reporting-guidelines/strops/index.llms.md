@@ -16,7 +16,7 @@ The full-text of the STROPS guideline is available at: <https://journals.plos.or
 
 **PubMed ID**
 
-[32956352](http://www.ncbi.nlm.nih.gov/pubmed/32956352)
+[32956352](https://pubmed.ncbi.nlm.nih.gov/32956352/)
 
 **Downloads**
 

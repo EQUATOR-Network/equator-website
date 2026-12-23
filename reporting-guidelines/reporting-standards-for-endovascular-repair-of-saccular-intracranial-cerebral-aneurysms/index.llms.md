@@ -12,7 +12,7 @@ Reporting on the radiological evaluation and endovascular treatment of intracran
 
 **PubMed ID**
 
-[19246711](http://www.ncbi.nlm.nih.gov/pubmed/19246711)
+[19246711](https://pubmed.ncbi.nlm.nih.gov/19246711/)
 
 **Downloads**
 

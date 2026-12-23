@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.31557/apjcp.2023.24.9.3297) of REPCAN.
 
 **PubMed ID**
 
-[37777857](http://www.ncbi.nlm.nih.gov/pubmed/37777857)
+[37777857](https://pubmed.ncbi.nlm.nih.gov/37777857/)
 
 **Downloads**
 

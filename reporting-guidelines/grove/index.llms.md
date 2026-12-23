@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.pec.2025.108750) of GROVE
 
 **PubMed ID**
 
-[40107182](http://www.ncbi.nlm.nih.gov/pubmed/40107182)
+[40107182](https://pubmed.ncbi.nlm.nih.gov/40107182/)
 
 **Downloads**
 

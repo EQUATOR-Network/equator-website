@@ -16,7 +16,7 @@ Read the COMPARE statement [here](https://doi.org/10.1097/ALN.0000000000005559).
 
 **PubMed ID**
 
-[40793805](http://www.ncbi.nlm.nih.gov/pubmed/40793805)
+[40793805](https://pubmed.ncbi.nlm.nih.gov/40793805/)
 
 **Downloads**
 

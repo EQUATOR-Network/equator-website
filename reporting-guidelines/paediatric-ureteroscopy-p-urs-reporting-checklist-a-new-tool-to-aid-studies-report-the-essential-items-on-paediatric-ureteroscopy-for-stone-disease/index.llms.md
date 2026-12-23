@@ -14,7 +14,7 @@ Reporting of paediatric ureteroscopy studies.
 
 **PubMed ID**
 
-[36695936](http://www.ncbi.nlm.nih.gov/pubmed/36695936)
+[36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/)
 
 **Downloads**
 

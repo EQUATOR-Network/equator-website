@@ -12,7 +12,7 @@ Reporting NSAID intake in clinical trials/epidemiological studies in axial spond
 
 **PubMed ID**
 
-[20829199](http://www.ncbi.nlm.nih.gov/pubmed/20829199)
+[20829199](https://pubmed.ncbi.nlm.nih.gov/20829199/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Behavioural medicine research
 
 **PubMed ID**
 
-[14644692](http://www.ncbi.nlm.nih.gov/pubmed/14644692)
+[14644692](https://pubmed.ncbi.nlm.nih.gov/14644692/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Clinical trials for patients in the state of a rising prostate-specific antigen
 
 **PubMed ID**
 
-[14752077](http://www.ncbi.nlm.nih.gov/pubmed/14752077)
+[14752077](https://pubmed.ncbi.nlm.nih.gov/14752077/)
 
 **Downloads**
 

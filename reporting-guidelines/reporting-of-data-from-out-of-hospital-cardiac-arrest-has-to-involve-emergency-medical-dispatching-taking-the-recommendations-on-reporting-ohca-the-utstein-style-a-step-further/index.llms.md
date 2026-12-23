@@ -12,7 +12,7 @@ Reporting of the medical emergency dispatch process for out-of-hospital cardiac 
 
 **PubMed ID**
 
-[21907688](http://www.ncbi.nlm.nih.gov/pubmed/21907688)
+[21907688](https://pubmed.ncbi.nlm.nih.gov/21907688/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Case reporting in aesthetic medicine.
 
 **PubMed ID**
 
-[37694226](http://www.ncbi.nlm.nih.gov/pubmed/37694226)
+[37694226](https://pubmed.ncbi.nlm.nih.gov/37694226/)
 
 **Downloads**
 

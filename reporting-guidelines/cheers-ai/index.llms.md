@@ -14,7 +14,7 @@ Reporting an economic evaluation of an intervention that uses artificial intelli
 
 **PubMed ID**
 
-[38795956](http://www.ncbi.nlm.nih.gov/pubmed/38795956)
+[38795956](https://pubmed.ncbi.nlm.nih.gov/38795956/)
 
 **Downloads**
 

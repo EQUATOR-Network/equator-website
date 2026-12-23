@@ -14,7 +14,7 @@ Phase 1 and phase 2 clinical trials in neuro-oncology
 
 **PubMed ID**
 
-[16212807](http://www.ncbi.nlm.nih.gov/pubmed/16212807)
+[16212807](https://pubmed.ncbi.nlm.nih.gov/16212807/)
 
 **Downloads**
 

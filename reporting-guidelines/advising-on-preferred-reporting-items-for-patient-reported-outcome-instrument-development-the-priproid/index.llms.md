@@ -14,7 +14,7 @@ Reporting of patient-reported outcomes (PRO) Instrument Development.
 
 **PubMed ID**
 
-[22903443](http://www.ncbi.nlm.nih.gov/pubmed/22903443)
+[22903443](https://pubmed.ncbi.nlm.nih.gov/22903443/)
 
 **Downloads**
 

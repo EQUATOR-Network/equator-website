@@ -12,7 +12,7 @@ Reporting of meta-analytical results of neuroimaging data.
 
 **PubMed ID**
 
-[29180258](http://www.ncbi.nlm.nih.gov/pubmed/29180258)
+[29180258](https://pubmed.ncbi.nlm.nih.gov/29180258/)
 
 **Downloads**
 

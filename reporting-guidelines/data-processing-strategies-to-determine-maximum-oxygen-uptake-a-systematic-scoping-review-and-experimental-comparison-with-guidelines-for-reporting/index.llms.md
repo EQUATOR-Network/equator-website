@@ -12,7 +12,7 @@ Reporting maximum oxygen uptake data processing strategies in sports and exercis
 
 **PubMed ID**
 
-[37603201](http://www.ncbi.nlm.nih.gov/pubmed/37603201)
+[37603201](https://pubmed.ncbi.nlm.nih.gov/37603201/)
 
 **Downloads**
 

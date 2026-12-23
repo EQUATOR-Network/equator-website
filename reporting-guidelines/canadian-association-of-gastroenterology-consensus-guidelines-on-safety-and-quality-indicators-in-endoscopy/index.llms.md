@@ -12,7 +12,7 @@ Safety and quality indicators in endoscopy.
 
 **PubMed ID**
 
-[22308578](http://www.ncbi.nlm.nih.gov/pubmed/22308578)
+[22308578](https://pubmed.ncbi.nlm.nih.gov/22308578/)
 
 **Downloads**
 

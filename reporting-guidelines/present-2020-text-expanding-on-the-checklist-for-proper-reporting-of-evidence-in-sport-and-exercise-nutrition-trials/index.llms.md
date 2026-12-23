@@ -16,7 +16,7 @@ Reporting sport and exercise nutrition trials
 
 **PubMed ID**
 
-[31945740](http://www.ncbi.nlm.nih.gov/pubmed/31945740)
+[31945740](https://pubmed.ncbi.nlm.nih.gov/31945740/)
 
 **Downloads**
 

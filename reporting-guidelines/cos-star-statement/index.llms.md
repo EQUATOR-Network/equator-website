@@ -14,7 +14,7 @@ Reporting core outcome set studies
 
 **PubMed ID**
 
-[27755541](http://www.ncbi.nlm.nih.gov/pubmed/27755541)
+[27755541](https://pubmed.ncbi.nlm.nih.gov/27755541/)
 
 **Downloads**
 

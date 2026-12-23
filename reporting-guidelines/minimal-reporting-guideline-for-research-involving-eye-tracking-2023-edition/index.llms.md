@@ -12,7 +12,7 @@ Reporting of research studies involving an eye tracker and human or non-human pr
 
 **PubMed ID**
 
-[37507649](http://www.ncbi.nlm.nih.gov/pubmed/37507649)
+[37507649](https://pubmed.ncbi.nlm.nih.gov/37507649/)
 
 **Downloads**
 

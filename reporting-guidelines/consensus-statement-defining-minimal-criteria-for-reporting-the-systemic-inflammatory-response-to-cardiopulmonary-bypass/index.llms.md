@@ -12,7 +12,7 @@ Reporting the systemic inflammatory response to cardiopulmonary bypass
 
 **PubMed ID**
 
-[19131308](http://www.ncbi.nlm.nih.gov/pubmed/19131308)
+[19131308](https://pubmed.ncbi.nlm.nih.gov/19131308/)
 
 **Downloads**
 

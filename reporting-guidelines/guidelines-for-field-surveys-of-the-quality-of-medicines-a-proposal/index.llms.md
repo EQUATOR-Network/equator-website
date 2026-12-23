@@ -14,7 +14,7 @@ Field surveys of the quality of medicines
 
 **PubMed ID**
 
-[19320538](http://www.ncbi.nlm.nih.gov/pubmed/19320538)
+[19320538](https://pubmed.ncbi.nlm.nih.gov/19320538/)
 
 **Downloads**
 

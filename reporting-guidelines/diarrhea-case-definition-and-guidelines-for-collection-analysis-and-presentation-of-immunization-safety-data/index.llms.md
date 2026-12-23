@@ -12,7 +12,7 @@ Definition of diarrhea as an adverse event following immunization
 
 **PubMed ID**
 
-[21130754](http://www.ncbi.nlm.nih.gov/pubmed/21130754)
+[21130754](https://pubmed.ncbi.nlm.nih.gov/21130754/)
 
 **Downloads**
 

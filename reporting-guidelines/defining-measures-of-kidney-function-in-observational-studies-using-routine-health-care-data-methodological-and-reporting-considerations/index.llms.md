@@ -14,7 +14,7 @@ The checklist is available in Supplemental Table S2.
 
 **PubMed ID**
 
-[36280224](http://www.ncbi.nlm.nih.gov/pubmed/36280224)
+[36280224](https://pubmed.ncbi.nlm.nih.gov/36280224/)
 
 **Downloads**
 

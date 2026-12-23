@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1037/lhb0000090) of RAGEE.
 
 **PubMed ID**
 
-[25133921](http://www.ncbi.nlm.nih.gov/pubmed/25133921)
+[25133921](https://pubmed.ncbi.nlm.nih.gov/25133921/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1037/lhb0000090) of RAGEE.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Singh JP, Yang S, Mulvey EP; The RAGEE Group. Reporting Guidance for Violence Risk Assessment Predictive Validity Studies: The RAGEE Statement. Law Hum Behav. 2015; 39: 15-22. PMID: [25133921](http://www.ncbi.nlm.nih.gov/pubmed/25133921) [full text](https://doi.org/10.1037/lhb0000090)
+Singh JP, Yang S, Mulvey EP; The RAGEE Group. Reporting Guidance for Violence Risk Assessment Predictive Validity Studies: The RAGEE Statement. Law Hum Behav. 2015; 39: 15-22. PMID: [25133921](https://pubmed.ncbi.nlm.nih.gov/25133921/) [full text](https://doi.org/10.1037/lhb0000090)
 
 ## Additional information
 

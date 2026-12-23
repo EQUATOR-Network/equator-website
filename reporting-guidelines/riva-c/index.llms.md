@@ -17,7 +17,7 @@ The RIVA-C explanation and examples can be accessed from the journal website in 
 
 **PubMed ID**
 
-[38242568](http://www.ncbi.nlm.nih.gov/pubmed/38242568)
+[38242568](https://pubmed.ncbi.nlm.nih.gov/38242568/)
 
 **Downloads**
 

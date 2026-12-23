@@ -12,7 +12,7 @@ Reporting low-level laser therapy (LLLT)/photomedicine dose and beam parameters 
 
 **PubMed ID**
 
-[22107486](http://www.ncbi.nlm.nih.gov/pubmed/22107486)
+[22107486](https://pubmed.ncbi.nlm.nih.gov/22107486/)
 
 **Downloads**
 

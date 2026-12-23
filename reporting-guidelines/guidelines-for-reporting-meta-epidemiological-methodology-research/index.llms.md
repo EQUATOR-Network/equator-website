@@ -12,7 +12,7 @@ Reporting meta-epidemiological methodology research studies.
 
 **PubMed ID**
 
-[28701372](http://www.ncbi.nlm.nih.gov/pubmed/28701372)
+[28701372](https://pubmed.ncbi.nlm.nih.gov/28701372/)
 
 **Downloads**
 

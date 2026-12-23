@@ -12,7 +12,7 @@ Human intervention studies to evaluate the health benefits of foods
 
 **PubMed ID**
 
-[22129662](http://www.ncbi.nlm.nih.gov/pubmed/22129662)
+[22129662](https://pubmed.ncbi.nlm.nih.gov/22129662/)
 
 **Downloads**
 

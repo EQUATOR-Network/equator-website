@@ -14,7 +14,7 @@ Read the [full text](http://www.doi.org/10.1097/NCQ.0000000000000925) of the gui
 
 **PubMed ID**
 
-[41264777](http://www.ncbi.nlm.nih.gov/pubmed/41264777)
+[41264777](https://pubmed.ncbi.nlm.nih.gov/41264777/)
 
 **Downloads**
 

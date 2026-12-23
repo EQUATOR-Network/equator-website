@@ -14,7 +14,7 @@ Reporting of Delphi studies in the context of studies using the Delphi technique
 
 **PubMed ID**
 
-[28190381](http://www.ncbi.nlm.nih.gov/pubmed/28190381)
+[28190381](https://pubmed.ncbi.nlm.nih.gov/28190381/)
 
 **Downloads**
 

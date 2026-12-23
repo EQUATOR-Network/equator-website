@@ -12,7 +12,7 @@ Reporting thoracic endovascular aortic repair (TEVAR)
 
 **PubMed ID**
 
-[20888533](http://www.ncbi.nlm.nih.gov/pubmed/20888533)
+[20888533](https://pubmed.ncbi.nlm.nih.gov/20888533/)
 
 **Downloads**
 

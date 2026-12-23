@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.ijsu.2022.106619) of CACTUS
 
 **PubMed ID**
 
-[35429658](http://www.ncbi.nlm.nih.gov/pubmed/35429658)
+[35429658](https://pubmed.ncbi.nlm.nih.gov/35429658/)
 
 **Downloads**
 

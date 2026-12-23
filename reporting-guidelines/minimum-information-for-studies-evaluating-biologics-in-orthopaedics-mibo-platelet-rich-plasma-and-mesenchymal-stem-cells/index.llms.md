@@ -14,7 +14,7 @@ Reporting of clinical studies evaluating platelet-rich plasma (PRP) and mesenchy
 
 **PubMed ID**
 
-[28509821](http://www.ncbi.nlm.nih.gov/pubmed/28509821)
+[28509821](https://pubmed.ncbi.nlm.nih.gov/28509821/)
 
 **Downloads**
 
@@ -81,6 +81,6 @@ English
 
 **Additional Information**
 
-Murray IR, Murray AD, Geeslin AG, Goudie EB, White TO, Petrigliano FA, LaPrade RF. Infographic: we need minimum reporting standards for biologics. Br J Sports Med. 2017. PMID: [28831016](https://www.ncbi.nlm.nih.gov/pubmed/28831016)
+Murray IR, Murray AD, Geeslin AG, Goudie EB, White TO, Petrigliano FA, LaPrade RF. Infographic: we need minimum reporting standards for biologics. Br J Sports Med. 2017. PMID: [28831016](https://pubmed.ncbi.nlm.nih.gov/28831016/)
 
 ## Related reporting guidelines

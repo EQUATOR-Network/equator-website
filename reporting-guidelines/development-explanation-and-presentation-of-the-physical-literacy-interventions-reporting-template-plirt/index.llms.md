@@ -14,7 +14,7 @@ Reporting physical literacy (PL) intervention research.
 
 **PubMed ID**
 
-[36805731](http://www.ncbi.nlm.nih.gov/pubmed/36805731)
+[36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/)
 
 **Downloads**
 

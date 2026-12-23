@@ -12,7 +12,7 @@ Pharmaceutical industry-sponsored clinical trials
 
 **PubMed ID**
 
-[20187020](http://www.ncbi.nlm.nih.gov/pubmed/20187020)
+[20187020](https://pubmed.ncbi.nlm.nih.gov/20187020/)
 
 **Downloads**
 

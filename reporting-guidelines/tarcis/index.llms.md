@@ -16,7 +16,7 @@ Read the [full text](http://dx.doi.org/10.1136/bmj-2023-078384) of TARCiS
 
 **PubMed ID**
 
-[38724089](http://www.ncbi.nlm.nih.gov/pubmed/38724089)
+[38724089](https://pubmed.ncbi.nlm.nih.gov/38724089/)
 
 **Downloads**
 

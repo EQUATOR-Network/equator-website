@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.2196/56790) of RATE-XR.
 
 **PubMed ID**
 
-[39612482](http://www.ncbi.nlm.nih.gov/pubmed/39612482)
+[39612482](https://pubmed.ncbi.nlm.nih.gov/39612482/)
 
 **Downloads**
 

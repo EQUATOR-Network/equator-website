@@ -12,7 +12,7 @@ Reporting of population genetic data for forensic purposes
 
 **PubMed ID**
 
-[20215025](http://www.ncbi.nlm.nih.gov/pubmed/20215025)
+[20215025](https://pubmed.ncbi.nlm.nih.gov/20215025/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Whole-body vibration intervention studies
 
 **PubMed ID**
 
-[20811143](http://www.ncbi.nlm.nih.gov/pubmed/20811143)
+[20811143](https://pubmed.ncbi.nlm.nih.gov/20811143/)
 
 **Downloads**
 

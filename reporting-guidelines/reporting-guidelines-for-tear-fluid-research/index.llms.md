@@ -15,7 +15,7 @@ The checklists can be downloaded [TEAR-Reporting Guidelines](TEAR-Reporting-Guid
 
 **PubMed ID**
 
-[40484775](http://www.ncbi.nlm.nih.gov/pubmed/40484775)
+[40484775](https://pubmed.ncbi.nlm.nih.gov/40484775/)
 
 **Downloads**
 

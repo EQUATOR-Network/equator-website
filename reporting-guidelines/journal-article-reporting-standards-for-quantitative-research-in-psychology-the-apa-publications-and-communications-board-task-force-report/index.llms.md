@@ -16,7 +16,7 @@ The [full-text of the JARS-Quant reporting guideline is freely available](https:
 
 **PubMed ID**
 
-[29345484](http://www.ncbi.nlm.nih.gov/pubmed/29345484)
+[29345484](https://pubmed.ncbi.nlm.nih.gov/29345484/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting field interventions in disasters and emergencies
 
 **PubMed ID**
 
-[21143395](http://www.ncbi.nlm.nih.gov/pubmed/21143395)
+[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)
 
 **Downloads**
 

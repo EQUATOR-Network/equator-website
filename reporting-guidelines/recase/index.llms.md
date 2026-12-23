@@ -16,7 +16,7 @@ Reporting guidelines for acupuncture-related adverse event case reports
 
 **PubMed ID**
 
-[41450187](http://www.ncbi.nlm.nih.gov/pubmed/41450187)
+[41450187](https://pubmed.ncbi.nlm.nih.gov/41450187/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Reporting guidelines for acupuncture-related adverse event case reports
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-‘Lee YS, Kim TH, Kang JW, Ang L, Ng JY, Birch S, Alræk T, Yu L, Duan Y, Xu Z, Lee MS. REporting Guidelines for aCupuncture-Related AdverSe Event Case Reports (RECASE): Elaboration and Explanation. J Evid Based Med 2026; 18: e70099. PMID: [41450187](http://www.ncbi.nlm.nih.gov/pubmed/41450187)’
+‘Lee YS, Kim TH, Kang JW, Ang L, Ng JY, Birch S, Alræk T, Yu L, Duan Y, Xu Z, Lee MS. REporting Guidelines for aCupuncture-Related AdverSe Event Case Reports (RECASE): Elaboration and Explanation. J Evid Based Med 2026; 18: e70099. PMID: [41450187](https://pubmed.ncbi.nlm.nih.gov/41450187/)’
 
 ## Additional information
 

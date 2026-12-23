@@ -16,7 +16,7 @@ Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of the guidance
 
 **PubMed ID**
 
-[29260229](http://www.ncbi.nlm.nih.gov/pubmed/29260229)
+[29260229](https://pubmed.ncbi.nlm.nih.gov/29260229/)
 
 **Downloads**
 

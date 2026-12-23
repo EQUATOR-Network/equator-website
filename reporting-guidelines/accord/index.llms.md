@@ -18,7 +18,7 @@ Complete an interactive [ACCORD checklist](../../reporting-guidelines/accord/acc
 
 **PubMed ID**
 
-[38261576](http://www.ncbi.nlm.nih.gov/pubmed/38261576)
+[38261576](https://pubmed.ncbi.nlm.nih.gov/38261576/)
 
 **Downloads**
 

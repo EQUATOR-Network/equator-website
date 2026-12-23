@@ -12,7 +12,7 @@ Definitions for viscerotropic disease as an adverse event following immunization
 
 **PubMed ID**
 
-[22561144](http://www.ncbi.nlm.nih.gov/pubmed/22561144)
+[22561144](https://pubmed.ncbi.nlm.nih.gov/22561144/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting results from studies in emergency medicine and prehospital care
 
 **PubMed ID**
 
-[18805620](http://www.ncbi.nlm.nih.gov/pubmed/18805620)
+[18805620](https://pubmed.ncbi.nlm.nih.gov/18805620/)
 
 **Downloads**
 

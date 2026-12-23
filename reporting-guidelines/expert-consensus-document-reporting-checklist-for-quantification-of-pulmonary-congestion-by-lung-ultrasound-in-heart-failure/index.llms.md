@@ -12,7 +12,7 @@ Reporting of lung ultrasound (LUS) in heart failure research.
 
 **PubMed ID**
 
-[31218825](http://www.ncbi.nlm.nih.gov/pubmed/31218825)
+[31218825](https://pubmed.ncbi.nlm.nih.gov/31218825/)
 
 **Downloads**
 

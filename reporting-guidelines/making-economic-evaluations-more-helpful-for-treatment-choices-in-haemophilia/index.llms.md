@@ -12,7 +12,7 @@ Reporting and conduct of economic evaluations within haemophilia.
 
 **PubMed ID**
 
-[28111847](http://www.ncbi.nlm.nih.gov/pubmed/28111847)
+[28111847](https://pubmed.ncbi.nlm.nih.gov/28111847/)
 
 **Downloads**
 

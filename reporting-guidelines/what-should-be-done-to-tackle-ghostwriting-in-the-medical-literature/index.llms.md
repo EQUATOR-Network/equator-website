@@ -12,7 +12,7 @@ Acknowledging professional medical writers and their funding source in the medic
 
 **PubMed ID**
 
-[19192943](http://www.ncbi.nlm.nih.gov/pubmed/19192943)
+[19192943](https://pubmed.ncbi.nlm.nih.gov/19192943/)
 
 **Downloads**
 

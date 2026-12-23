@@ -12,7 +12,7 @@ Reporting of ultrasound studies in rheumatic and musculoskeletal diseases (RMDs)
 
 **PubMed ID**
 
-[33483318](http://www.ncbi.nlm.nih.gov/pubmed/33483318)
+[33483318](https://pubmed.ncbi.nlm.nih.gov/33483318/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of cost-effectiveness analyses.
 
 **PubMed ID**
 
-[27623463](http://www.ncbi.nlm.nih.gov/pubmed/27623463)
+[27623463](https://pubmed.ncbi.nlm.nih.gov/27623463/)
 
 **Downloads**
 
@@ -62,7 +62,7 @@ English
 
 **Previous versions of this guideline / Guideline history**
 
-Siegel JE, Weinstein MC, Russell LB, Gold MR. Recommendations for reporting cost-effectiveness analyses. Panel on Cost-Effectiveness in Health and Medicine. JAMA. 1996;276(16):1339-1341. PMID: [8861994](http://www.ncbi.nlm.nih.gov/pubmed/8861994)
+Siegel JE, Weinstein MC, Russell LB, Gold MR. Recommendations for reporting cost-effectiveness analyses. Panel on Cost-Effectiveness in Health and Medicine. JAMA. 1996;276(16):1339-1341. PMID: [8861994](https://pubmed.ncbi.nlm.nih.gov/8861994/)
 
 **Other**
 

@@ -14,7 +14,7 @@ Reporting surgical treatment in women with deep endometriosis.
 
 **PubMed ID**
 
-[27094477](http://www.ncbi.nlm.nih.gov/pubmed/27094477)
+[27094477](https://pubmed.ncbi.nlm.nih.gov/27094477/)
 
 **Downloads**
 

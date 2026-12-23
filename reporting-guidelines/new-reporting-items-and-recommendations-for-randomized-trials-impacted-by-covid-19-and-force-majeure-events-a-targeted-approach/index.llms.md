@@ -12,7 +12,7 @@ Reporting of randomised clinical trials impacted by COVID-19 and force majeure e
 
 **PubMed ID**
 
-[36760246](http://www.ncbi.nlm.nih.gov/pubmed/36760246)
+[36760246](https://pubmed.ncbi.nlm.nih.gov/36760246/)
 
 **Downloads**
 

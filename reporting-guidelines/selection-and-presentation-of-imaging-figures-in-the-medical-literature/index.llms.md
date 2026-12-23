@@ -12,7 +12,7 @@ Selection and presentation of imaging figures
 
 **PubMed ID**
 
-[20526360](http://www.ncbi.nlm.nih.gov/pubmed/20526360)
+[20526360](https://pubmed.ncbi.nlm.nih.gov/20526360/)
 
 **Downloads**
 

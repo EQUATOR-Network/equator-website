@@ -38,8 +38,8 @@ Outbreak reports and intervention studies of nosocomial infection.
 
 Stone SP, Cooper BS, Kibbler CC, Cookson BD, Roberts JA, Medley GF, Duckworth G, Lai R, Ebrahim S, Brown EM, Wiffen PJ, Davey PG. The ORION statement: guidelines for transparent reporting of Outbreak Reports and Intervention studies Of Nosocomial infection.\
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-J Antimicrob Chemother. 2007;59(5):833-840. PMID: [17387116](http://www.ncbi.nlm.nih.gov/pubmed/17387116)\
-Lancet Infect Dis. 2007;7(4):282–288. PMID: [17376385](http://www.ncbi.nlm.nih.gov/pubmed/17376385)
+J Antimicrob Chemother. 2007;59(5):833-840. PMID: [17387116](https://pubmed.ncbi.nlm.nih.gov/17387116/)\
+Lancet Infect Dis. 2007;7(4):282–288. PMID: [17376385](https://pubmed.ncbi.nlm.nih.gov/17376385/)
 
 ## Additional information
 

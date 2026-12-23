@@ -12,7 +12,7 @@ Perinatal pharmacoepidemiology
 
 **PubMed ID**
 
-[34498338](http://www.ncbi.nlm.nih.gov/pubmed/34498338)
+[34498338](https://pubmed.ncbi.nlm.nih.gov/34498338/)
 
 **Downloads**
 

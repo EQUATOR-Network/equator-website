@@ -12,7 +12,7 @@ Reporting clinical results derived from patients undergoing surgical procedures 
 
 **PubMed ID**
 
-[17307507](http://www.ncbi.nlm.nih.gov/pubmed/17307507)
+[17307507](https://pubmed.ncbi.nlm.nih.gov/17307507/)
 
 **Downloads**
 

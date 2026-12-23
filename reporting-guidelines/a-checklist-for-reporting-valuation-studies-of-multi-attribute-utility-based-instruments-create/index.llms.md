@@ -14,7 +14,7 @@ Reporting valuation studies of multi-attribute utility instruments (MAUIs).
 
 **PubMed ID**
 
-[26026667](http://www.ncbi.nlm.nih.gov/pubmed/26026667)
+[26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/)
 
 **Downloads**
 

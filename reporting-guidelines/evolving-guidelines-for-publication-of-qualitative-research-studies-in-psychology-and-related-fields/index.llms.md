@@ -12,7 +12,7 @@ Qualitative research in psychology
 
 **PubMed ID**
 
-[10532145](http://www.ncbi.nlm.nih.gov/pubmed/10532145)
+[10532145](https://pubmed.ncbi.nlm.nih.gov/10532145/)
 
 **Downloads**
 

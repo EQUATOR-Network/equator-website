@@ -12,7 +12,7 @@ Reporting therapeutic massage and bodywork case reports.
 
 **PubMed ID**
 
-[25184013](http://www.ncbi.nlm.nih.gov/pubmed/25184013)
+[25184013](https://pubmed.ncbi.nlm.nih.gov/25184013/)
 
 **Downloads**
 
@@ -36,7 +36,7 @@ Reporting therapeutic massage and bodywork case reports.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Munk N, Boulanger K. Adaptation of the CARE Guidelines for Therapeutic Massage and Bodywork Publications: Efforts To Improve the Impact of Case Reports. Int J Ther Massage Bodywork. 2014;7(3):32-40. PMID: [25184013](https://www.ncbi.nlm.nih.gov/pubmed/25184013) [full text](https://doi.org/10.3822/ijtmb.v7i3.251)
+Munk N, Boulanger K. Adaptation of the CARE Guidelines for Therapeutic Massage and Bodywork Publications: Efforts To Improve the Impact of Case Reports. Int J Ther Massage Bodywork. 2014;7(3):32-40. PMID: [25184013](https://pubmed.ncbi.nlm.nih.gov/25184013/) [full text](https://doi.org/10.3822/ijtmb.v7i3.251)
 
 ## Additional information
 
@@ -71,13 +71,13 @@ English
 **Generic**\
 [**CARE**](../../reporting-guidelines/care/): Gagnier JJ, Kienle G, Altman DG, Moher D, Sox H, Riley D; the CARE Group. The CARE Guidelines: Consensus-based Clinical Case Reporting Guideline Development.\
 \
-BMJ Case Rep. 2013; doi: 10.1136/bcr-2013-201554 PMID: [24155002](http://www.ncbi.nlm.nih.gov/pubmed/24155002)\
+BMJ Case Rep. 2013; doi: 10.1136/bcr-2013-201554 PMID: [24155002](https://pubmed.ncbi.nlm.nih.gov/24155002/)\
 Global Adv Health Med. 2013;[10.7453/gahmj.2013.008](http://www.gahmj.com/doi/abs/10.7453/gahmj.2013.008)\
-Dtsch Arztebl Int. 2013;110(37):603-608. PMID: [24078847](http://www.ncbi.nlm.nih.gov/pubmed/24078847) [Full-text in English](http://www.aerzteblatt.de/int/archive/article/145667/The-CARE-Guidelines-Consensus-Based-Clinical-Case-Reporting-Guideline-Development) / [Full-text in German](http://www.aerzteblatt.de/archiv/145657/Die-Case-Reporting-%28CARE%29-Guideline-Entwicklung-einer-konsensbasierten-Leitlinie-fuer-die-Erstellung-klinischer-Fallberichte)\
-J Clin Epidemiol. 2014;67(1):46-51. PMID: [24035173](http://www.ncbi.nlm.nih.gov/pubmed/24035173)\
-J Med Case Rep. 2013;7(1):223. PMID: [24228906](http://www.ncbi.nlm.nih.gov/pubmed/24228906) [Full-text](http://www.jmedicalcasereports.com/content/7/1/223).\
-J Diet Suppl. 2013;10(4):381-390. PMID: [24237192](http://www.ncbi.nlm.nih.gov/pubmed/24237192)\
-Headache. 2013;53(10):1541-1547. PMID: [24266334](http://www.ncbi.nlm.nih.gov/pubmed/24266334)\
+Dtsch Arztebl Int. 2013;110(37):603-608. PMID: [24078847](https://pubmed.ncbi.nlm.nih.gov/24078847/) [Full-text in English](http://www.aerzteblatt.de/int/archive/article/145667/The-CARE-Guidelines-Consensus-Based-Clinical-Case-Reporting-Guideline-Development) / [Full-text in German](http://www.aerzteblatt.de/archiv/145657/Die-Case-Reporting-%28CARE%29-Guideline-Entwicklung-einer-konsensbasierten-Leitlinie-fuer-die-Erstellung-klinischer-Fallberichte)\
+J Clin Epidemiol. 2014;67(1):46-51. PMID: [24035173](https://pubmed.ncbi.nlm.nih.gov/24035173/)\
+J Med Case Rep. 2013;7(1):223. PMID: [24228906](https://pubmed.ncbi.nlm.nih.gov/24228906/) [Full-text](http://www.jmedicalcasereports.com/content/7/1/223).\
+J Diet Suppl. 2013;10(4):381-390. PMID: [24237192](https://pubmed.ncbi.nlm.nih.gov/24237192/)\
+Headache. 2013;53(10):1541-1547. PMID: [24266334](https://pubmed.ncbi.nlm.nih.gov/24266334/)\
 \
 **Specialised**\
 [**PhyCARE**](../../reporting-guidelines/phycare-reporting-guidelines-for-physiotherapy-case-reports-a-consensus-based-development/): Naqvi WM, Mishra GV, Shaikh SZ, Pashine AA, Sánchez Romero EA, Swaminathan N, Jiandani MP, Herrero P, Zazulak B, Macpherson CE, Goyal C, Zadro JR, Sahni P, Innocenti T, Quazi Syed Z, Hoogeboom T, Kiekens C. PhyCARE reporting guidelines for physiotherapy case reports: a consensus-based development. BMJ Open. 2026 Jan 27;16(1):e110765. PMID: [41592824](https://pubmed.ncbi.nlm.nih.gov/41592824/)\

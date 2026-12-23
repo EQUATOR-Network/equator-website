@@ -14,7 +14,7 @@ Reporting spinal manipulative therapy (SMT).
 
 **PubMed ID**
 
-[28017603](http://www.ncbi.nlm.nih.gov/pubmed/28017603)
+[28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting of genomics education interventions and their evaluation.
 
 **PubMed ID**
 
-[33824503](http://www.ncbi.nlm.nih.gov/pubmed/33824503)
+[33824503](https://pubmed.ncbi.nlm.nih.gov/33824503/)
 
 **Downloads**
 

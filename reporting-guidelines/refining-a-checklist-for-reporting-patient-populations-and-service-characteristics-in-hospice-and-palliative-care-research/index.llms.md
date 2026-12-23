@@ -12,7 +12,7 @@ Patient populations and service characteristics in hospice and palliative care r
 
 **PubMed ID**
 
-[22445274](http://www.ncbi.nlm.nih.gov/pubmed/22445274)
+[22445274](https://pubmed.ncbi.nlm.nih.gov/22445274/)
 
 **Downloads**
 

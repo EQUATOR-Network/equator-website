@@ -12,7 +12,7 @@ Reporting of prosthesis migration studies.
 
 **PubMed ID**
 
-[38819193](http://www.ncbi.nlm.nih.gov/pubmed/38819193)
+[38819193](https://pubmed.ncbi.nlm.nih.gov/38819193/)
 
 **Downloads**
 

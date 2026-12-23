@@ -14,7 +14,7 @@ Reporting high-intensity interval training (HIIT) protocols.
 
 **PubMed ID**
 
-[37738464](http://www.ncbi.nlm.nih.gov/pubmed/37738464)
+[37738464](https://pubmed.ncbi.nlm.nih.gov/37738464/)
 
 **Downloads**
 

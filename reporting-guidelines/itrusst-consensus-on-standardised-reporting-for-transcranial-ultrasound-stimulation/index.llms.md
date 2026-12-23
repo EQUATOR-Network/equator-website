@@ -14,7 +14,7 @@ Reporting of low intensity transcranial ultrasound stimulation (TUS) studies.
 
 **PubMed ID**
 
-[38670224](http://www.ncbi.nlm.nih.gov/pubmed/38670224)
+[38670224](https://pubmed.ncbi.nlm.nih.gov/38670224/)
 
 **Downloads**
 

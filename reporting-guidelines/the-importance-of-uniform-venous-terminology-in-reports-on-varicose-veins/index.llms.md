@@ -12,7 +12,7 @@ Venous terminology in reports on varicose veins
 
 **PubMed ID**
 
-[20685560](http://www.ncbi.nlm.nih.gov/pubmed/20685560)
+[20685560](https://pubmed.ncbi.nlm.nih.gov/20685560/)
 
 **Downloads**
 

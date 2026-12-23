@@ -12,7 +12,7 @@ Reporting the findings from studies where multilevel modeling (MLM) and latent g
 
 **PubMed ID**
 
-[20804271](http://www.ncbi.nlm.nih.gov/pubmed/20804271)
+[20804271](https://pubmed.ncbi.nlm.nih.gov/20804271/)
 
 **Downloads**
 

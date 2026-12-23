@@ -12,7 +12,7 @@ Reporting and gathering data on dose-volume dependencies of treatment outcome
 
 **PubMed ID**
 
-[20171512](http://www.ncbi.nlm.nih.gov/pubmed/20171512)
+[20171512](https://pubmed.ncbi.nlm.nih.gov/20171512/)
 
 **Downloads**
 

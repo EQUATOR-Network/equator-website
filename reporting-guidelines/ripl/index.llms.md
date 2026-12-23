@@ -14,7 +14,7 @@ Reporting of patent landscapes.
 
 **PubMed ID**
 
-[30412195](http://www.ncbi.nlm.nih.gov/pubmed/30412195)
+[30412195](https://pubmed.ncbi.nlm.nih.gov/30412195/)
 
 **Downloads**
 
@@ -69,6 +69,6 @@ English
 **Additional Information**
 
 Read the background paper by the reporting guideline authors assessing the quality of reporting in patent landscapes in the life sciences:\
-Smith JA, Arshad Z, Thomas H, Carr AJ, Brindley DA. Evidence of insufficient quality of reporting in patent landscapes in the life sciences. Nat Biotechnol. 2017;35(3): 210-214. PMID: [28267720](https://www.ncbi.nlm.nih.gov/pubmed/28267720)
+Smith JA, Arshad Z, Thomas H, Carr AJ, Brindley DA. Evidence of insufficient quality of reporting in patent landscapes in the life sciences. Nat Biotechnol. 2017;35(3): 210-214. PMID: [28267720](https://pubmed.ncbi.nlm.nih.gov/28267720/)
 
 ## Related reporting guidelines

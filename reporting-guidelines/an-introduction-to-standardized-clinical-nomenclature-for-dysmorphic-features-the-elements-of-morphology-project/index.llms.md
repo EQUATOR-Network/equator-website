@@ -12,7 +12,7 @@ Standardised terminology to describe human structural malformations.
 
 **PubMed ID**
 
-[20920337](http://www.ncbi.nlm.nih.gov/pubmed/20920337)
+[20920337](https://pubmed.ncbi.nlm.nih.gov/20920337/)
 
 **Downloads**
 

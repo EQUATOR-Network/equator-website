@@ -12,7 +12,7 @@ Reporting of interaction effects
 
 **PubMed ID**
 
-[21757954](http://www.ncbi.nlm.nih.gov/pubmed/21757954)
+[21757954](https://pubmed.ncbi.nlm.nih.gov/21757954/)
 
 **Downloads**
 

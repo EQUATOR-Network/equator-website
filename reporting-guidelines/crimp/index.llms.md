@@ -16,7 +16,7 @@ Read the full-text of the [CRIMP recommendations](http://www.doi.org/10.4103/ind
 
 **PubMed ID**
 
-[41377742](http://www.ncbi.nlm.nih.gov/pubmed/41377742)
+[41377742](https://pubmed.ncbi.nlm.nih.gov/41377742/)
 
 **Downloads**
 

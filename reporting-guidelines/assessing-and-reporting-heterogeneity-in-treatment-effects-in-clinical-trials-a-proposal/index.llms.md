@@ -12,7 +12,7 @@ Multivariate risk-based heterogeneity in treatment effects (HTE) in clinical tri
 
 **PubMed ID**
 
-[20704705](http://www.ncbi.nlm.nih.gov/pubmed/20704705)
+[20704705](https://pubmed.ncbi.nlm.nih.gov/20704705/)
 
 **Downloads**
 

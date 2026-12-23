@@ -14,7 +14,7 @@ Reporting of studies of ventriculoatrial shunt (VAS) treatment for normal pressu
 
 **PubMed ID**
 
-[39024937](http://www.ncbi.nlm.nih.gov/pubmed/39024937)
+[39024937](https://pubmed.ncbi.nlm.nih.gov/39024937/)
 
 **Downloads**
 

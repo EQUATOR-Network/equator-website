@@ -17,7 +17,7 @@ Download the CHILD-Shoe checklist here.
 
 **PubMed ID**
 
-[40635302](http://www.ncbi.nlm.nih.gov/pubmed/40635302)
+[40635302](https://pubmed.ncbi.nlm.nih.gov/40635302/)
 
 **Downloads**
 

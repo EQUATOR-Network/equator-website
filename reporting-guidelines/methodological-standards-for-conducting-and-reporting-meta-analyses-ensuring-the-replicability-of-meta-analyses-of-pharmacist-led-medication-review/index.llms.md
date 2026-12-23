@@ -12,7 +12,7 @@ Reporting of meta-analytical calculations in systematic reviews.
 
 **PubMed ID**
 
-[34144899](http://www.ncbi.nlm.nih.gov/pubmed/34144899)
+[34144899](https://pubmed.ncbi.nlm.nih.gov/34144899/)
 
 **Downloads**
 

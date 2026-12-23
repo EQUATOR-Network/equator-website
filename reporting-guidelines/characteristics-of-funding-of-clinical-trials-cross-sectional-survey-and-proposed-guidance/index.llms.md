@@ -12,7 +12,7 @@ Reporting of randomised controlled trial funding information.
 
 **PubMed ID**
 
-[28982811](http://www.ncbi.nlm.nih.gov/pubmed/28982811)
+[28982811](https://pubmed.ncbi.nlm.nih.gov/28982811/)
 
 **Downloads**
 

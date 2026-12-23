@@ -14,7 +14,7 @@ Reporting qualitative Methods in Mental Health Research
 
 **PubMed ID**
 
-[40799658](http://www.ncbi.nlm.nih.gov/pubmed/40799658)
+[40799658](https://pubmed.ncbi.nlm.nih.gov/40799658/)
 
 **Downloads**
 

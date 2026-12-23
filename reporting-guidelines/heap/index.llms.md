@@ -14,7 +14,7 @@ Read the full-text of the [HEAPs recommendations](https://doi.org/10.1016/j.jval
 
 **PubMed ID**
 
-[33840432](http://www.ncbi.nlm.nih.gov/pubmed/33840432)
+[33840432](https://pubmed.ncbi.nlm.nih.gov/33840432/)
 
 **Downloads**
 

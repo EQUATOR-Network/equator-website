@@ -50,7 +50,7 @@ J Cereb Blood Flow Metab. 2020. PMID: [32663096](https://pubmed.ncbi.nlm.nih.gov
 J Physiol. 2020. PMID: [32666574](https://pubmed.ncbi.nlm.nih.gov/32666574/)\
 \
 **Explanation and Elaboration**\
-Percie du Sert N, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cuthill IC, Dirnagl U, Emerson M, Garner P, Holgate ST, Howells DW, Hurst V, Karp NA, Lazic SE, Lidster K, MacCallum CJ, Macleod M, Pearl EJ, Petersen O, Rawle F, Peynolds P, Rooney K, Sena ES, Silberberg SD, Steckler T and Wurbel H. Reporting animal research: Explanation and Elaboration for the ARRIVE guidelines 2.0. PLoS Biol. 2020;18(7):e3000411. PMID: [32663221](http://www.ncbi.nlm.nih.gov/pubmed/32663221)
+Percie du Sert N, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cuthill IC, Dirnagl U, Emerson M, Garner P, Holgate ST, Howells DW, Hurst V, Karp NA, Lazic SE, Lidster K, MacCallum CJ, Macleod M, Pearl EJ, Petersen O, Rawle F, Peynolds P, Rooney K, Sena ES, Silberberg SD, Steckler T and Wurbel H. Reporting animal research: Explanation and Elaboration for the ARRIVE guidelines 2.0. PLoS Biol. 2020;18(7):e3000411. PMID: [32663221](https://pubmed.ncbi.nlm.nih.gov/32663221/)
 
 ## Additional information
 
@@ -87,10 +87,10 @@ The ARRIVE reporting guideline was originally published in 2010.\
 The guideline was published simultaneously in 4 journals. You can read the 2010 guideline in any of these journals using the links below.\
 \
 Kilkenny C, Browne WJ, Cuthill IC, Emerson M, Altman DG. Improving bioscience research reporting: the ARRIVE guidelines for reporting animal research.\
-PLoS Biol. 2010;8(6):e1000412. PMID: [20613859](http://www.ncbi.nlm.nih.gov/pubmed/20613859)\
-Osteoarthritis Cartilage. 2012;20(4):256-260. PMID: [22424462](http://www.ncbi.nlm.nih.gov/pubmed/22424462)\
-Vet Clin Pathol. 2012;41(1):27-31. PMID: [22390425](http://www.ncbi.nlm.nih.gov/pubmed/22390425)\
-J Pharmacol Pharmacother. 2010;1(2):94-99. PMID: [21350617](http://www.ncbi.nlm.nih.gov/pubmed/21350617)
+PLoS Biol. 2010;8(6):e1000412. PMID: [20613859](https://pubmed.ncbi.nlm.nih.gov/20613859/)\
+Osteoarthritis Cartilage. 2012;20(4):256-260. PMID: [22424462](https://pubmed.ncbi.nlm.nih.gov/22424462/)\
+Vet Clin Pathol. 2012;41(1):27-31. PMID: [22390425](https://pubmed.ncbi.nlm.nih.gov/22390425/)\
+J Pharmacol Pharmacother. 2010;1(2):94-99. PMID: [21350617](https://pubmed.ncbi.nlm.nih.gov/21350617/)
 
 **Other**
 

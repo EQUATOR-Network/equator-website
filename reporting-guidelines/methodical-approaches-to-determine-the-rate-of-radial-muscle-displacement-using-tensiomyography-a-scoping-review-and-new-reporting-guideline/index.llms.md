@@ -12,7 +12,7 @@ Reporting of measurement protocols for determining radial muscle displacement us
 
 **PubMed ID**
 
-[36183503](http://www.ncbi.nlm.nih.gov/pubmed/36183503)
+[36183503](https://pubmed.ncbi.nlm.nih.gov/36183503/)
 
 **Downloads**
 

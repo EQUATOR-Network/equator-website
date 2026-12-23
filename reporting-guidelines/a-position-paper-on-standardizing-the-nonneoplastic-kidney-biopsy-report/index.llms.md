@@ -12,7 +12,7 @@ Reporting essential elements and pathologic parameters for nonneoplastic kidney 
 
 **PubMed ID**
 
-[22798541](http://www.ncbi.nlm.nih.gov/pubmed/22798541)
+[22798541](https://pubmed.ncbi.nlm.nih.gov/22798541/)
 
 **Downloads**
 

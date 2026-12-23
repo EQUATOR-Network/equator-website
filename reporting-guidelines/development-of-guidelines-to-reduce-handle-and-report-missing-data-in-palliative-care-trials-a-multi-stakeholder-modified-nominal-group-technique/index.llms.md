@@ -14,7 +14,7 @@ Further details about and explanations of the 12 reporting items can be found in
 
 **PubMed ID**
 
-[35034529](http://www.ncbi.nlm.nih.gov/pubmed/35034529)
+[35034529](https://pubmed.ncbi.nlm.nih.gov/35034529/)
 
 **Downloads**
 

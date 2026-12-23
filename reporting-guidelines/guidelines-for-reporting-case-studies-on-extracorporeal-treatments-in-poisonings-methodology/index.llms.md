@@ -12,7 +12,7 @@ Reporting case studies of poisoned patients undergoing extracorporeal treatments
 
 **PubMed ID**
 
-[24890576](http://www.ncbi.nlm.nih.gov/pubmed/24890576)
+[24890576](https://pubmed.ncbi.nlm.nih.gov/24890576/)
 
 **Downloads**
 

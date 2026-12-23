@@ -14,7 +14,7 @@ To promote standardisation and diminish variations in the acquisition, interpret
 
 **PubMed ID**
 
-[27317091](http://www.ncbi.nlm.nih.gov/pubmed/27317091)
+[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)
 
 **Downloads**
 

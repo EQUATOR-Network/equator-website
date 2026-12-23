@@ -12,7 +12,7 @@ Qualitative inquiry in medical research
 
 **PubMed ID**
 
-[11513933](http://www.ncbi.nlm.nih.gov/pubmed/11513933)
+[11513933](https://pubmed.ncbi.nlm.nih.gov/11513933/)
 
 **Downloads**
 

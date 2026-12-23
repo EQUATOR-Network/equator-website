@@ -14,7 +14,7 @@ Evaluation reports of Web-based and mobile health interventions
 
 **PubMed ID**
 
-[22209829](http://www.ncbi.nlm.nih.gov/pubmed/22209829)
+[22209829](https://pubmed.ncbi.nlm.nih.gov/22209829/)
 
 **Downloads**
 

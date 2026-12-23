@@ -14,7 +14,7 @@ Reporting cross-sectional diagnostic accuracy studies of non-invasive liver fibr
 
 **PubMed ID**
 
-[25450206](http://www.ncbi.nlm.nih.gov/pubmed/25450206)
+[25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/)
 
 **Downloads**
 

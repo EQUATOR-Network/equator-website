@@ -14,7 +14,7 @@ Reporting primary care research.
 
 **PubMed ID**
 
-[37788942](http://www.ncbi.nlm.nih.gov/pubmed/37788942)
+[37788942](https://pubmed.ncbi.nlm.nih.gov/37788942/)
 
 **Downloads**
 

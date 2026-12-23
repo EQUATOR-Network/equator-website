@@ -12,7 +12,7 @@ Reporting definitions, methodological and statistical issues for phase 3 clinica
 
 **PubMed ID**
 
-[22508936](http://www.ncbi.nlm.nih.gov/pubmed/22508936)
+[22508936](https://pubmed.ncbi.nlm.nih.gov/22508936/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting telemedicine programs in developing countries.
 
 **PubMed ID**
 
-[26103465](http://www.ncbi.nlm.nih.gov/pubmed/26103465)
+[26103465](https://pubmed.ncbi.nlm.nih.gov/26103465/)
 
 **Downloads**
 

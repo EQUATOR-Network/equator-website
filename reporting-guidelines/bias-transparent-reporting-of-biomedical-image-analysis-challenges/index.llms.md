@@ -17,7 +17,7 @@ Access the [BIAS checklist (PDF)](https://ars.els-cdn.com/content/image/1-s2.0-S
 
 **PubMed ID**
 
-[32911207](http://www.ncbi.nlm.nih.gov/pubmed/32911207)
+[32911207](https://pubmed.ncbi.nlm.nih.gov/32911207/)
 
 **Downloads**
 

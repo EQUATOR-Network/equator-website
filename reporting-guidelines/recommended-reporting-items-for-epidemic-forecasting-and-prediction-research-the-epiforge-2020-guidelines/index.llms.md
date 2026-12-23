@@ -16,7 +16,7 @@ Reporting of epidemic forecasting research.
 
 **PubMed ID**
 
-[34665805](http://www.ncbi.nlm.nih.gov/pubmed/34665805)
+[34665805](https://pubmed.ncbi.nlm.nih.gov/34665805/)
 
 **Downloads**
 

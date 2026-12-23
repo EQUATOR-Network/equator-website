@@ -12,7 +12,7 @@ Reporting data from laboratory studies of CPR
 
 **PubMed ID**
 
-[8901707](http://www.ncbi.nlm.nih.gov/pubmed/8901707)
+[8901707](https://pubmed.ncbi.nlm.nih.gov/8901707/)
 
 **Downloads**
 

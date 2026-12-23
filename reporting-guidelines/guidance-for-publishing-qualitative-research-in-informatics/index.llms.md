@@ -14,7 +14,7 @@ Reporting qualitative research in informatics.
 
 **PubMed ID**
 
-[34537840](http://www.ncbi.nlm.nih.gov/pubmed/34537840)
+[34537840](https://pubmed.ncbi.nlm.nih.gov/34537840/)
 
 **Downloads**
 

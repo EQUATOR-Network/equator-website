@@ -14,7 +14,7 @@ Reporting of case-based reviews.
 
 **PubMed ID**
 
-[39106889](http://www.ncbi.nlm.nih.gov/pubmed/39106889)
+[39106889](https://pubmed.ncbi.nlm.nih.gov/39106889/)
 
 **Downloads**
 

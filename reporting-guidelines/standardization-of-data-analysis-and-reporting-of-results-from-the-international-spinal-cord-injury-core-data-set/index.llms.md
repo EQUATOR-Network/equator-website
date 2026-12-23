@@ -12,7 +12,7 @@ Reporting of results using the International Spinal Cord Injury (SCI) Core Data 
 
 **PubMed ID**
 
-[36307730](http://www.ncbi.nlm.nih.gov/pubmed/36307730)
+[36307730](https://pubmed.ncbi.nlm.nih.gov/36307730/)
 
 **Downloads**
 
@@ -67,7 +67,7 @@ English
 2017\
 Biering-Sørensen F, DeVivo MJ, Charlifue S, Chen Y, New PW, Noonan V, Post MWM, Vogel L. International Spinal Cord Injury Core Data Set (version 2.0) - including standardization of reporting. Spinal Cord. 2017;55(8):759-764. PMID: [28555665](https://pubmed.ncbi.nlm.nih.gov/28555665/)\
 2011\
-DeVivo MJ, Biering-Sørensen F, New P, Chen Y; International Spinal Cord Injury Data Set. Standardization of data analysis and reporting of results from the International Spinal Cord Injury Core Data Set. Spinal Cord. 2011;49(5):596-599. PMID: [21135863](http://www.ncbi.nlm.nih.gov/pubmed/21135863)
+DeVivo MJ, Biering-Sørensen F, New P, Chen Y; International Spinal Cord Injury Data Set. Standardization of data analysis and reporting of results from the International Spinal Cord Injury Core Data Set. Spinal Cord. 2011;49(5):596-599. PMID: [21135863](https://pubmed.ncbi.nlm.nih.gov/21135863/)
 
 **Other**
 

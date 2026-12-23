@@ -12,7 +12,7 @@ Reporting body fluid biomarker research studies in neurologic disorders.
 
 **PubMed ID**
 
-[25150289](http://www.ncbi.nlm.nih.gov/pubmed/25150289)
+[25150289](https://pubmed.ncbi.nlm.nih.gov/25150289/)
 
 **Downloads**
 

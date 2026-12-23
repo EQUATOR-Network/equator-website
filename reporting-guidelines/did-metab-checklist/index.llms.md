@@ -17,7 +17,7 @@ Read the full text of the Explanation and Elaboration paper.
 
 **PubMed ID**
 
-[40189732](http://www.ncbi.nlm.nih.gov/pubmed/40189732)
+[40189732](https://pubmed.ncbi.nlm.nih.gov/40189732/)
 
 **Downloads**
 

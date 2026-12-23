@@ -16,7 +16,7 @@ The PHELIX checklists are available in Tables 9 and 10 in the [supplementary mat
 
 **PubMed ID**
 
-[38582909](http://www.ncbi.nlm.nih.gov/pubmed/38582909)
+[38582909](https://pubmed.ncbi.nlm.nih.gov/38582909/)
 
 **Downloads**
 

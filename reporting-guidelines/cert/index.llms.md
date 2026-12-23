@@ -14,7 +14,7 @@ Reporting exercise programs in clinical trials
 
 **PubMed ID**
 
-[27149962](http://www.ncbi.nlm.nih.gov/pubmed/27149962)
+[27149962](https://pubmed.ncbi.nlm.nih.gov/27149962/)
 
 **Downloads**
 
@@ -77,4 +77,4 @@ Slade SC, Morris ME, Frawley H, Hay-Smith J. Comprehensive reporting of pelvic f
 ## Related reporting guidelines
 
 **Specialised**\
-[**Therapeutic exercise interventions**](../../reporting-guidelines/improving-the-reporting-of-therapeutic-exercise-interventions-in-rehabilitation-research/): Page P, Hoogenboom B, Voight M.Improving the reporting of therapeutic exercise interventions in rehabilitation research. Int J Sports Phys Ther. 2017;12(2):297-304. PMID: [28515984](https://www.ncbi.nlm.nih.gov/pubmed/28515984)
+[**Therapeutic exercise interventions**](../../reporting-guidelines/improving-the-reporting-of-therapeutic-exercise-interventions-in-rehabilitation-research/): Page P, Hoogenboom B, Voight M.Improving the reporting of therapeutic exercise interventions in rehabilitation research. Int J Sports Phys Ther. 2017;12(2):297-304. PMID: [28515984](https://pubmed.ncbi.nlm.nih.gov/28515984/)

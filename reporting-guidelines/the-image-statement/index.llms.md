@@ -16,7 +16,7 @@ The reporting of clinical images across healthcare disciplines
 
 **PubMed ID**
 
-[42646516](http://www.ncbi.nlm.nih.gov/pubmed/42646516)
+[42646516](https://pubmed.ncbi.nlm.nih.gov/42646516/)
 
 **Downloads**
 

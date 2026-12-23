@@ -12,7 +12,7 @@ Reporting research on antimicrobial resistance.
 
 **PubMed ID**
 
-[25717374](http://www.ncbi.nlm.nih.gov/pubmed/25717374)
+[25717374](https://pubmed.ncbi.nlm.nih.gov/25717374/)
 
 **Downloads**
 

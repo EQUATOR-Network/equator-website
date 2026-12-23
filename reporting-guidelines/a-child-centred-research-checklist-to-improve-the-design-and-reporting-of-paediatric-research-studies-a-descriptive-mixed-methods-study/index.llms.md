@@ -12,7 +12,7 @@ Reporting of paediatric research studies.
 
 **PubMed ID**
 
-[39615432](http://www.ncbi.nlm.nih.gov/pubmed/39615432)
+[39615432](https://pubmed.ncbi.nlm.nih.gov/39615432/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.anai.2023.02.005) of CHAIRS
 
 **PubMed ID**
 
-[36804464](http://www.ncbi.nlm.nih.gov/pubmed/36804464)
+[36804464](https://pubmed.ncbi.nlm.nih.gov/36804464/)
 
 **Downloads**
 

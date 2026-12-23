@@ -12,7 +12,7 @@ Use of figures in reports of randomised clinical trials
 
 **PubMed ID**
 
-[18021449](http://www.ncbi.nlm.nih.gov/pubmed/18021449)
+[18021449](https://pubmed.ncbi.nlm.nih.gov/18021449/)
 
 **Downloads**
 

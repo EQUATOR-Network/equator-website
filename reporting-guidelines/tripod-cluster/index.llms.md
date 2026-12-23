@@ -18,7 +18,7 @@ Complete an interactive [TRIPOD-Cluster checklist](../../reporting-guidelines/tr
 
 **PubMed ID**
 
-[36750242](http://www.ncbi.nlm.nih.gov/pubmed/36750242)
+[36750242](https://pubmed.ncbi.nlm.nih.gov/36750242/)
 
 **Downloads**
 

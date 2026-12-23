@@ -14,7 +14,7 @@ Reporting of reliability generalisation meta-analyses
 
 **PubMed ID**
 
-[33742752](http://www.ncbi.nlm.nih.gov/pubmed/33742752)
+[33742752](https://pubmed.ncbi.nlm.nih.gov/33742752/)
 
 **Downloads**
 

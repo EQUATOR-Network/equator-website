@@ -14,7 +14,7 @@ Reporting of observational and qualitative study protocols.
 
 **PubMed ID**
 
-[39029287](http://www.ncbi.nlm.nih.gov/pubmed/39029287)
+[39029287](https://pubmed.ncbi.nlm.nih.gov/39029287/)
 
 **Downloads**
 

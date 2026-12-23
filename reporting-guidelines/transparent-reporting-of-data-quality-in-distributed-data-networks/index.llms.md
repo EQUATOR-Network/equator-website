@@ -12,7 +12,7 @@ Reporting of data quality measures for studies that use observational clinical a
 
 **PubMed ID**
 
-[25992385](http://www.ncbi.nlm.nih.gov/pubmed/25992385)
+[25992385](https://pubmed.ncbi.nlm.nih.gov/25992385/)
 
 **Downloads**
 

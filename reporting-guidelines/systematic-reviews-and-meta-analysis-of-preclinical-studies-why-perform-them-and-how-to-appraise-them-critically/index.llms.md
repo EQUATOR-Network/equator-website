@@ -12,7 +12,7 @@ Reporting systematic reviews and meta-analyses of animal studies.
 
 **PubMed ID**
 
-[24549183](http://www.ncbi.nlm.nih.gov/pubmed/24549183)
+[24549183](https://pubmed.ncbi.nlm.nih.gov/24549183/)
 
 **Downloads**
 

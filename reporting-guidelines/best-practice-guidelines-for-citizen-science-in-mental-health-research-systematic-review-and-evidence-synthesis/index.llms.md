@@ -12,7 +12,7 @@ Reporting mental health citizen science research.
 
 **PubMed ID**
 
-[37743990](http://www.ncbi.nlm.nih.gov/pubmed/37743990)
+[37743990](https://pubmed.ncbi.nlm.nih.gov/37743990/)
 
 **Downloads**
 

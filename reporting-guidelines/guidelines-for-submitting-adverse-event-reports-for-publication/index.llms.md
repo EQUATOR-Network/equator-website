@@ -35,8 +35,8 @@ Adverse event reports
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Kelly WN, Arellano FM, Barnes J, Bergman U, Edwards RI, Fernandez AM, Freedman SB, Goldsmith DI, Huang K, Jones JK, McLeay R, Moore N, Stather RH, Trenque T, Troutman WG, van Puijenbroek E, Williams F, Wise RP; International Society of Pharmacoepidemiology; International Society of Pharmacovigilance. Guidelines for submitting adverse event reports for publication.\
-Drug Saf. 2007;30(5):367-373. PMID: [17472416](http://www.ncbi.nlm.nih.gov/pubmed/17472416)\
-Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](http://www.ncbi.nlm.nih.gov/pubmed/17471601)
+Drug Saf. 2007;30(5):367-373. PMID: [17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/)\
+Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.ncbi.nlm.nih.gov/17471601/)
 
 ## Additional information
 

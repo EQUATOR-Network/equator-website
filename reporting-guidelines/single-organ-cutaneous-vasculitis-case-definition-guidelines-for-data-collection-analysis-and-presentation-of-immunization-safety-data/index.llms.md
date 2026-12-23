@@ -12,7 +12,7 @@ Case definitions and guidelines for data collection, analysis, and presentation 
 
 **PubMed ID**
 
-[28029543](http://www.ncbi.nlm.nih.gov/pubmed/28029543)
+[28029543](https://pubmed.ncbi.nlm.nih.gov/28029543/)
 
 **Downloads**
 

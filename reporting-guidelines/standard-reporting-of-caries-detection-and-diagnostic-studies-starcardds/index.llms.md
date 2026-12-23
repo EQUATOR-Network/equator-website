@@ -16,7 +16,7 @@ Read the full-text of the [STARCARDDS guideline](https://link.springer.com/artic
 
 **PubMed ID**
 
-[34623505](http://www.ncbi.nlm.nih.gov/pubmed/34623505)
+[34623505](https://pubmed.ncbi.nlm.nih.gov/34623505/)
 
 **Downloads**
 

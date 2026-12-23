@@ -12,7 +12,7 @@ Paediatric advanced life support
 
 **PubMed ID**
 
-[7574133](http://www.ncbi.nlm.nih.gov/pubmed/7574133)
+[7574133](https://pubmed.ncbi.nlm.nih.gov/7574133/)
 
 **Downloads**
 

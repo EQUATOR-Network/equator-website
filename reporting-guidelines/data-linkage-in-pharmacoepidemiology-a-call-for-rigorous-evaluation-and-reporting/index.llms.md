@@ -12,7 +12,7 @@ Reporting data linkage for pharmacoepidemiologic studies.
 
 **PubMed ID**
 
-[31736248](http://www.ncbi.nlm.nih.gov/pubmed/31736248)
+[31736248](https://pubmed.ncbi.nlm.nih.gov/31736248/)
 
 **Downloads**
 

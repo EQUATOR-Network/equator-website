@@ -14,7 +14,7 @@ Reporting of social network studies in the health sciences.
 
 **PubMed ID**
 
-[38096166](http://www.ncbi.nlm.nih.gov/pubmed/38096166)
+[38096166](https://pubmed.ncbi.nlm.nih.gov/38096166/)
 
 **Downloads**
 

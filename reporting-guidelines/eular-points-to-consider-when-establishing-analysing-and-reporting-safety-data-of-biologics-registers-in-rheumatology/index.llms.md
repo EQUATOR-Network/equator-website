@@ -12,7 +12,7 @@ The establishment, analysis and presentation of data from biologics registers in
 
 **PubMed ID**
 
-[20525843](http://www.ncbi.nlm.nih.gov/pubmed/20525843)
+[20525843](https://pubmed.ncbi.nlm.nih.gov/20525843/)
 
 **Downloads**
 

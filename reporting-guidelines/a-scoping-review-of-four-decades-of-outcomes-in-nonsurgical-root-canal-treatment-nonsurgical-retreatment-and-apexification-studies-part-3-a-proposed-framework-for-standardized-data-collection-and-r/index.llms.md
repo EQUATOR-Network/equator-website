@@ -12,7 +12,7 @@ Reporting of endodontic outcome studies.
 
 **PubMed ID**
 
-[34688792](http://www.ncbi.nlm.nih.gov/pubmed/34688792)
+[34688792](https://pubmed.ncbi.nlm.nih.gov/34688792/)
 
 **Downloads**
 

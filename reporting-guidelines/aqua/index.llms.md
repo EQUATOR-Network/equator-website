@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1002/ca.22800) of AQUA
 
 **PubMed ID**
 
-[27801507](http://www.ncbi.nlm.nih.gov/pubmed/27801507)
+[27801507](https://pubmed.ncbi.nlm.nih.gov/27801507/)
 
 **Downloads**
 
@@ -42,7 +42,7 @@ Downlad the [AQUA checklist](AQUA-checklist.pdf)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Tomaszewski KA, Henry BM, Ramakrishnan PK, Roy J, Vikse J, Loukas M, Tubbs RS, Walocha JA. Development of the Anatomical Quality Assurance (AQUA) Checklist: guidelines for reporting original anatomical studies. Clin Anat. 2017; 30: 14-20. PMID: [27801507](https://www.ncbi.nlm.nih.gov/pubmed/27801507) [full text](https://doi.org/10.1002/ca.22800)
+Tomaszewski KA, Henry BM, Ramakrishnan PK, Roy J, Vikse J, Loukas M, Tubbs RS, Walocha JA. Development of the Anatomical Quality Assurance (AQUA) Checklist: guidelines for reporting original anatomical studies. Clin Anat. 2017; 30: 14-20. PMID: [27801507](https://pubmed.ncbi.nlm.nih.gov/27801507/) [full text](https://doi.org/10.1002/ca.22800)
 
 ## Additional information
 
@@ -78,6 +78,6 @@ AQUA has been translated into [Spanish](https://eurjanat.com/v1/data/pdf/eja.170
 
 The AQUA reporting guideline development team have also produced consensus guidelines specifically for reporting study ethics in anatomical research within the framework of the AQUA checklist (relating to checklist items 6, 16 and 17):\
 \
-Henry BM, Vikse J, Pekala P, Loukas M, Tubbs RS, Walocha JA, Jones DG, Tomaszewski KA. Consensus guidelines for the uniform reporting of study ethics in anatomical research within the framework of the anatomical quality assurance (AQUA) checklist. Clin Anat. 2018;31(4):521-524. PMID: [29532521](https://www.ncbi.nlm.nih.gov/pubmed/29532521)
+Henry BM, Vikse J, Pekala P, Loukas M, Tubbs RS, Walocha JA, Jones DG, Tomaszewski KA. Consensus guidelines for the uniform reporting of study ethics in anatomical research within the framework of the anatomical quality assurance (AQUA) checklist. Clin Anat. 2018;31(4):521-524. PMID: [29532521](https://pubmed.ncbi.nlm.nih.gov/29532521/)
 
 ## Related reporting guidelines

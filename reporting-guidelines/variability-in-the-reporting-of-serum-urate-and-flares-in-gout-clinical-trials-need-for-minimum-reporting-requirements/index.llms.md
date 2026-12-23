@@ -12,7 +12,7 @@ Reporting of serum urate and gout flares in gout clinical trials.
 
 **PubMed ID**
 
-[29247147](http://www.ncbi.nlm.nih.gov/pubmed/29247147)
+[29247147](https://pubmed.ncbi.nlm.nih.gov/29247147/)
 
 **Downloads**
 

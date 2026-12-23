@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1111/jebm.12560) of SHARE.
 
 **PubMed ID**
 
-[37906211](http://www.ncbi.nlm.nih.gov/pubmed/37906211)
+[37906211](https://pubmed.ncbi.nlm.nih.gov/37906211/)
 
 **Downloads**
 

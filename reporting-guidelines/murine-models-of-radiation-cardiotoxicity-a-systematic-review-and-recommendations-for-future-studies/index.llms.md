@@ -14,7 +14,7 @@ Reporting of small animal experiments of radiation induced cardiac toxicity.
 
 **PubMed ID**
 
-[35533784](http://www.ncbi.nlm.nih.gov/pubmed/35533784)
+[35533784](https://pubmed.ncbi.nlm.nih.gov/35533784/)
 
 **Downloads**
 

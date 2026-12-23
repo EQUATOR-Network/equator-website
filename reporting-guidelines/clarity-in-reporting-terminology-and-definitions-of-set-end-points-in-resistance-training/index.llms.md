@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1002/mus.25557)
 
 **PubMed ID**
 
-[28044366](http://www.ncbi.nlm.nih.gov/pubmed/28044366)
+[28044366](https://pubmed.ncbi.nlm.nih.gov/28044366/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1002/mus.25557)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Steele J, Fisher J, Giessing J, Gentil P. Clarity in Reporting Terminology and Definitions of Set End Points in Resistance Training. Muscle Nerve. 2017; 56: 368-374. PMID: [28044366](https://www.ncbi.nlm.nih.gov/pubmed/28044366) [full text](https://doi.org/10.1002/mus.25557)
+Steele J, Fisher J, Giessing J, Gentil P. Clarity in Reporting Terminology and Definitions of Set End Points in Resistance Training. Muscle Nerve. 2017; 56: 368-374. PMID: [28044366](https://pubmed.ncbi.nlm.nih.gov/28044366/) [full text](https://doi.org/10.1002/mus.25557)
 
 ## Additional information
 

@@ -12,7 +12,7 @@ Reporting preclinical antivenom efficacy.
 
 **PubMed ID**
 
-[32817682](http://www.ncbi.nlm.nih.gov/pubmed/32817682)
+[32817682](https://pubmed.ncbi.nlm.nih.gov/32817682/)
 
 **Downloads**
 

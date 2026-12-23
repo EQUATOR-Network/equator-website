@@ -18,7 +18,7 @@ The authors have developed two checklists a full version (CLEAR) and a shortened
 
 **PubMed ID**
 
-[37142815](http://www.ncbi.nlm.nih.gov/pubmed/37142815)
+[37142815](https://pubmed.ncbi.nlm.nih.gov/37142815/)
 
 **Downloads**
 

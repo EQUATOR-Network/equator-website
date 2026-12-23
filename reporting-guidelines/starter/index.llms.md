@@ -16,7 +16,7 @@ Read the \[full text\]([full text](https://doi.org/10.4269/ajtmh.22-0224) of STA
 
 **PubMed ID**
 
-[35880678](http://www.ncbi.nlm.nih.gov/pubmed/35880678)
+[35880678](https://pubmed.ncbi.nlm.nih.gov/35880678/)
 
 **Downloads**
 

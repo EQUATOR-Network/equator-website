@@ -18,7 +18,7 @@ Detailed descriptions of each reporting item and examples are available in the s
 
 **PubMed ID**
 
-[24979285](http://www.ncbi.nlm.nih.gov/pubmed/24979285)
+[24979285](https://pubmed.ncbi.nlm.nih.gov/24979285/)
 
 **Downloads**
 
@@ -44,7 +44,7 @@ Download the [SRQR checklist](https://doi.org/10.6084/m9.figshare.19738438) from
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-O’Brien BC, Harris IB, Beckman TJ, Reed DA, Cook DA. Standards for reporting qualitative research: a synthesis of recommendations. Acad Med. 2014;89(9):1245-1251. PMID: [24979285](http://www.ncbi.nlm.nih.gov/pubmed/24979285) [full text](https://doi.org/10.1097/ACM.0000000000000388)
+O’Brien BC, Harris IB, Beckman TJ, Reed DA, Cook DA. Standards for reporting qualitative research: a synthesis of recommendations. Acad Med. 2014;89(9):1245-1251. PMID: [24979285](https://pubmed.ncbi.nlm.nih.gov/24979285/) [full text](https://doi.org/10.1097/ACM.0000000000000388)
 
 ## Additional information
 

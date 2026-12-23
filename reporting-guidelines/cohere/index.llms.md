@@ -14,7 +14,7 @@ Reporting of observational and interventional One Health studies that employ epi
 
 **PubMed ID**
 
-[28825424](http://www.ncbi.nlm.nih.gov/pubmed/28825424)
+[28825424](https://pubmed.ncbi.nlm.nih.gov/28825424/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1186/s12903-021-01698-7) of RAPID.
 
 **PubMed ID**
 
-[34301229](http://www.ncbi.nlm.nih.gov/pubmed/34301229)
+[34301229](https://pubmed.ncbi.nlm.nih.gov/34301229/)
 
 **Downloads**
 

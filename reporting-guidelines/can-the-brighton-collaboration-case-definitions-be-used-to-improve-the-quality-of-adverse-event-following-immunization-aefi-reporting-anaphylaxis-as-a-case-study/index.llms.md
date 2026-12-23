@@ -12,7 +12,7 @@ Definitions for reporting adverse events following immunizations
 
 **PubMed ID**
 
-[20434547](http://www.ncbi.nlm.nih.gov/pubmed/20434547)
+[20434547](https://pubmed.ncbi.nlm.nih.gov/20434547/)
 
 **Downloads**
 

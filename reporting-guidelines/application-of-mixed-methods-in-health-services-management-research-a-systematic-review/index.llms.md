@@ -12,7 +12,7 @@ Reporting mixed methods research (MMR) studies.
 
 **PubMed ID**
 
-[34253078](http://www.ncbi.nlm.nih.gov/pubmed/34253078)
+[34253078](https://pubmed.ncbi.nlm.nih.gov/34253078/)
 
 **Downloads**
 

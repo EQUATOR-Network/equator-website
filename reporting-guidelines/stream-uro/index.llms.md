@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.euf.2021.07.004) of STEAM-URO
 
 **PubMed ID**
 
-[34362709](http://www.ncbi.nlm.nih.gov/pubmed/34362709)
+[34362709](https://pubmed.ncbi.nlm.nih.gov/34362709/)
 
 **Downloads**
 

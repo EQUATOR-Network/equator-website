@@ -14,7 +14,7 @@ Reporting of case series in homeopathy.
 
 **PubMed ID**
 
-[39396436](http://www.ncbi.nlm.nih.gov/pubmed/39396436)
+[39396436](https://pubmed.ncbi.nlm.nih.gov/39396436/)
 
 **Downloads**
 

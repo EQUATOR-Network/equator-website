@@ -12,7 +12,7 @@ Reporting system for correlation of cytogenetic and molecular genetic data with 
 
 **PubMed ID**
 
-[19880497](http://www.ncbi.nlm.nih.gov/pubmed/19880497)
+[19880497](https://pubmed.ncbi.nlm.nih.gov/19880497/)
 
 **Downloads**
 

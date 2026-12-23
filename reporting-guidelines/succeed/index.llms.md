@@ -14,7 +14,7 @@ Read the full text of the [SUCCEED recommendations](https://www.bmj.com/content/
 
 **PubMed ID**
 
-[42468985](http://www.ncbi.nlm.nih.gov/pubmed/42468985)
+[42468985](https://pubmed.ncbi.nlm.nih.gov/42468985/)
 
 **Downloads**
 

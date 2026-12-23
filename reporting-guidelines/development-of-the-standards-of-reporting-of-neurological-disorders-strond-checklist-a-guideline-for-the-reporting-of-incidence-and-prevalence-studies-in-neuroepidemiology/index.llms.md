@@ -38,8 +38,8 @@ Reporting of incidence and prevalence studies in neuroepidemiology.
 
 Bennett DA, Brayne C, Feigin VL, Barker-Collo S, Brainin M, Davis D, Gallo V, Jetté N, Karch A, Kurtzke JF, Lavados PM, Logroscino G, Nagel G, Preux PM, Rothwell PM, Svenson LW. Development of the Standards of Reporting of Neurological Disorders (STROND) checklist: A guideline for the reporting of incidence and prevalence studies in neuroepidemiology.\
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-Neurology. 2015;85(9):821-828. PMID: [26163431](http://www.ncbi.nlm.nih.gov/pubmed/26163431)\
-Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](http://www.ncbi.nlm.nih.gov/pubmed/26088602)
+Neurology. 2015;85(9):821-828. PMID: [26163431](https://pubmed.ncbi.nlm.nih.gov/26163431/)\
+Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](https://pubmed.ncbi.nlm.nih.gov/26088602/)
 
 ## Additional information
 

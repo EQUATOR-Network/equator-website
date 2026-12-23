@@ -12,7 +12,7 @@ Endovascular treatment of pulmonary embolism
 
 **PubMed ID**
 
-[20123190](http://www.ncbi.nlm.nih.gov/pubmed/20123190)
+[20123190](https://pubmed.ncbi.nlm.nih.gov/20123190/)
 
 **Downloads**
 

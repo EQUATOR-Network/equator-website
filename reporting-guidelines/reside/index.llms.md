@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.jdent.2022.104359) of RESIDE.
 
 **PubMed ID**
 
-[36403692](http://www.ncbi.nlm.nih.gov/pubmed/36403692)
+[36403692](https://pubmed.ncbi.nlm.nih.gov/36403692/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Reporting of the prevalence and severity of periodontal diseases in epidemiologi
 
 **PubMed ID**
 
-[25808877](http://www.ncbi.nlm.nih.gov/pubmed/25808877)
+[25808877](https://pubmed.ncbi.nlm.nih.gov/25808877/)
 
 **Downloads**
 

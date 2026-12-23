@@ -16,7 +16,7 @@ Reporting of studies that deal with game-based interventions.
 
 **PubMed ID**
 
-[34505840](http://www.ncbi.nlm.nih.gov/pubmed/34505840)
+[34505840](https://pubmed.ncbi.nlm.nih.gov/34505840/)
 
 **Downloads**
 

@@ -12,7 +12,7 @@ Economic evaluations using decision analytical modelling
 
 **PubMed ID**
 
-[21482590](http://www.ncbi.nlm.nih.gov/pubmed/21482590)
+[21482590](https://pubmed.ncbi.nlm.nih.gov/21482590/)
 
 **Downloads**
 

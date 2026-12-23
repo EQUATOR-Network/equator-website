@@ -12,7 +12,7 @@ Reporting accident prediction studies.
 
 **PubMed ID**
 
-[20846555](http://www.ncbi.nlm.nih.gov/pubmed/20846555)
+[20846555](https://pubmed.ncbi.nlm.nih.gov/20846555/)
 
 **Downloads**
 

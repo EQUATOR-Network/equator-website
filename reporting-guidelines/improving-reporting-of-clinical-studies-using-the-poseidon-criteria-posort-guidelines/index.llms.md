@@ -16,7 +16,7 @@ Reporting of clinical infertility studies using the POSEIDON criteria.
 
 **PubMed ID**
 
-[33815269](http://www.ncbi.nlm.nih.gov/pubmed/33815269)
+[33815269](https://pubmed.ncbi.nlm.nih.gov/33815269/)
 
 **Downloads**
 

@@ -16,7 +16,7 @@ The full-text of the [GREOM reporting guideline (PDF)](http://www.psicothema.com
 
 **PubMed ID**
 
-[26260937](http://www.ncbi.nlm.nih.gov/pubmed/26260937)
+[26260937](https://pubmed.ncbi.nlm.nih.gov/26260937/)
 
 **Downloads**
 

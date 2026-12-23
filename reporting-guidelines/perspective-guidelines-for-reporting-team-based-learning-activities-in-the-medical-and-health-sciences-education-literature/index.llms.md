@@ -12,7 +12,7 @@ Team-based learning activities in the medical and health sciences education lite
 
 **PubMed ID**
 
-[22373620](http://www.ncbi.nlm.nih.gov/pubmed/22373620)
+[22373620](https://pubmed.ncbi.nlm.nih.gov/22373620/)
 
 **Downloads**
 

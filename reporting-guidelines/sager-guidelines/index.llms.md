@@ -20,7 +20,7 @@ Van Epps H, Astudillo O, Del Pozo Martin Y, Marsh J (2022) The Sex and Gender Eq
 
 **PubMed ID**
 
-[39707570](http://www.ncbi.nlm.nih.gov/pubmed/39707570)
+[39707570](https://pubmed.ncbi.nlm.nih.gov/39707570/)
 
 **Downloads**
 

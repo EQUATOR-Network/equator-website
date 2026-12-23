@@ -12,7 +12,7 @@ Reporting outcomes of surgical treatment of trigeminal neuralgia
 
 **PubMed ID**
 
-[12823880](http://www.ncbi.nlm.nih.gov/pubmed/12823880)
+[12823880](https://pubmed.ncbi.nlm.nih.gov/12823880/)
 
 **Downloads**
 

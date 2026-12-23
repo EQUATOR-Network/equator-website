@@ -36,8 +36,8 @@ Reporting population pharmacokinetic analyses.
 
 Dykstra K, Mehrotra N, Tornøe CW, Kastrissios H, Patel B, Al-Huniti N, Jadhav P, Wang Y, Byon W. Reporting guidelines for population pharmacokinetic analyses.\
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-J Clin Pharmacol. 2015;55(8):875-887. PMID: [26148467](http://www.ncbi.nlm.nih.gov/pubmed/26148467)\
-J Pharmacokinet Pharmacodyn. 2015;42(3):301-314. PMID: [25925797](http://www.ncbi.nlm.nih.gov/pubmed/25925797)
+J Clin Pharmacol. 2015;55(8):875-887. PMID: [26148467](https://pubmed.ncbi.nlm.nih.gov/26148467/)\
+J Pharmacokinet Pharmacodyn. 2015;42(3):301-314. PMID: [25925797](https://pubmed.ncbi.nlm.nih.gov/25925797/)
 
 ## Additional information
 

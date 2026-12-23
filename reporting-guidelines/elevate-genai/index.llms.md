@@ -14,7 +14,7 @@ Structured guidance for reporting research using large language models (LLMs) in
 
 **PubMed ID**
 
-[40653157](http://www.ncbi.nlm.nih.gov/pubmed/40653157)
+[40653157](https://pubmed.ncbi.nlm.nih.gov/40653157/)
 
 **Downloads**
 

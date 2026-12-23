@@ -12,7 +12,7 @@ Reporting clinical trial results on electrochemotherapy
 
 **PubMed ID**
 
-[27069444](http://www.ncbi.nlm.nih.gov/pubmed/27069444)
+[27069444](https://pubmed.ncbi.nlm.nih.gov/27069444/)
 
 **Downloads**
 

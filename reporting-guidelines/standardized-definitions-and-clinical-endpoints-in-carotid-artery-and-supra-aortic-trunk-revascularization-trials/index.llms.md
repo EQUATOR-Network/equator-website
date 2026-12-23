@@ -10,7 +10,7 @@
 
 **PubMed ID**
 
-[20506555](http://www.ncbi.nlm.nih.gov/pubmed/20506555)
+[20506555](https://pubmed.ncbi.nlm.nih.gov/20506555/)
 
 **Downloads**
 

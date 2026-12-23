@@ -55,18 +55,18 @@ Once you have the right reporting guideline and know what items to report, it’
 
 Find examples of good reporting in:
 
-- [Randomised trials](https://pubmed.ncbi.nlm.nih.gov/40228832/), including [trials of non-pharmacological interventions](https://www.ncbi.nlm.nih.gov/pubmed/18283207)
+- [Randomised trials](https://pubmed.ncbi.nlm.nih.gov/40228832/), including [trials of non-pharmacological interventions](https://pubmed.ncbi.nlm.nih.gov/18283207/)
 - [Observational studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2020496/)
 - [Trial abstracts](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211558/) of using CONSORT for abstracts)
 - [Systematic reviews](https://pubmed.ncbi.nlm.nih.gov/33781993/) and [protocols for systematic reviews](https://pubmed.ncbi.nlm.nih.gov/25555855/)
 - [Diagnostic accuracy studies](https://pubmed.ncbi.nlm.nih.gov/28137831/)
-- [Prediction modelling studies](https://www.ncbi.nlm.nih.gov/pubmed/25560730)
+- [Prediction modelling studies](https://pubmed.ncbi.nlm.nih.gov/25560730/)
 - [Quality improvement studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2602740/)
 - [Trial protocols](https://pubmed.ncbi.nlm.nih.gov/40294956/)
 
 ## Reporting medical research
 
-An essential “How to…” [article](https://www.ncbi.nlm.nih.gov/pubmed/23656235) published in *The International Journal of Clinical Practice* by former EQUATOR members Iveta Simera and Doug Altman on scientific writing and the key principles of responsible research reporting.
+An essential “How to…” [article](https://pubmed.ncbi.nlm.nih.gov/23656235/) published in *The International Journal of Clinical Practice* by former EQUATOR members Iveta Simera and Doug Altman on scientific writing and the key principles of responsible research reporting.
 
 A [guide (PDF)](https://arc-sl.nihr.ac.uk/sites/default/files/uploads/files/Imp%20Sci%20Reporting%20Guidelines%202023_0.pdf) to reporting guidelines relevant to implementation studies has been developed by researchers in the Centre for Implementation Science at King’s College London and King’s Improvement Science.
 

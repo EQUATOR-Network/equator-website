@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.outlook.2026.102952) of EQUITY-R.
 
 **PubMed ID**
 
-[43063545](http://www.ncbi.nlm.nih.gov/pubmed/43063545)
+[43063545](https://pubmed.ncbi.nlm.nih.gov/43063545/)
 
 **Downloads**
 

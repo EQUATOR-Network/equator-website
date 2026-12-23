@@ -12,7 +12,7 @@ Reporting HIF-1α-TG interactions
 
 **PubMed ID**
 
-[27644243](http://www.ncbi.nlm.nih.gov/pubmed/27644243)
+[27644243](https://pubmed.ncbi.nlm.nih.gov/27644243/)
 
 **Downloads**
 

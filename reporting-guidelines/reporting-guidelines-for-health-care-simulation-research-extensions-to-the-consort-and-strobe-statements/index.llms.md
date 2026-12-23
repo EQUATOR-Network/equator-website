@@ -14,7 +14,7 @@ The full-text of this reporting guideline is available at: <http://advancesinsim
 
 **PubMed ID**
 
-[27465839](http://www.ncbi.nlm.nih.gov/pubmed/27465839)
+[27465839](https://pubmed.ncbi.nlm.nih.gov/27465839/)
 
 **Downloads**
 

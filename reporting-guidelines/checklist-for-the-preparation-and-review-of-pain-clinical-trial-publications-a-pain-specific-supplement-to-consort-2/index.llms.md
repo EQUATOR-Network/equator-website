@@ -14,7 +14,7 @@ Read the [full text](https://doi.org/10.1097/pr9.0000000000000621)
 
 **PubMed ID**
 
-[28989992](http://www.ncbi.nlm.nih.gov/pubmed/28989992)
+[28989992](https://pubmed.ncbi.nlm.nih.gov/28989992/)
 
 **Downloads**
 
@@ -38,7 +38,7 @@ Read the [full text](https://doi.org/10.1097/pr9.0000000000000621)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Gewandter JS, Eisenach JC, Gross RA, Jensen MP, Keefe FJ, Lee DA, Turk DC. Checklist for the preparation and review of pain clinical trial publications: a pain-specific supplement to CONSORT. Pain Rep. 2019;4(3):e621. PMID: [28989992](https://www.ncbi.nlm.nih.gov/pubmed/28989992) [full text](https://doi.org/10.1097/pr9.0000000000000621)
+Gewandter JS, Eisenach JC, Gross RA, Jensen MP, Keefe FJ, Lee DA, Turk DC. Checklist for the preparation and review of pain clinical trial publications: a pain-specific supplement to CONSORT. Pain Rep. 2019;4(3):e621. PMID: [28989992](https://pubmed.ncbi.nlm.nih.gov/28989992/) [full text](https://doi.org/10.1097/pr9.0000000000000621)
 
 ## Additional information
 

@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1159/000097073) of RedHot.
 
 **PubMed ID**
 
-[17200612](http://www.ncbi.nlm.nih.gov/pubmed/17200612)
+[17200612](https://pubmed.ncbi.nlm.nih.gov/17200612/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Read the [full text](https://doi.org/10.1159/000097073) of RedHot.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Dean ME, Coulter MK, Fisher P, Jobst K, Walach H. Reporting data on homeopathic treatments (RedHot): A supplement to CONSORT. Forsch Komplementmed. 2006;13(6):368-371. PMID: [17200612](http://www.ncbi.nlm.nih.gov/pubmed/17200612) [full text](https://doi.org/10.1159/000097073)
+Dean ME, Coulter MK, Fisher P, Jobst K, Walach H. Reporting data on homeopathic treatments (RedHot): A supplement to CONSORT. Forsch Komplementmed. 2006;13(6):368-371. PMID: [17200612](https://pubmed.ncbi.nlm.nih.gov/17200612/) [full text](https://doi.org/10.1159/000097073)
 
 ## Additional information
 

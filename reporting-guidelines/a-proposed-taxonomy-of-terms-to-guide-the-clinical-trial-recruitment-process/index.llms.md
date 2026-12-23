@@ -12,7 +12,7 @@ Definitions of terms that can be used to inform clinical trial feasibility in pa
 
 **PubMed ID**
 
-[20488653](http://www.ncbi.nlm.nih.gov/pubmed/20488653)
+[20488653](https://pubmed.ncbi.nlm.nih.gov/20488653/)
 
 **Downloads**
 

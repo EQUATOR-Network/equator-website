@@ -14,7 +14,7 @@ Reporting of individual MRI studies in men with prostate cancer on active survei
 
 **PubMed ID**
 
-[27349615](http://www.ncbi.nlm.nih.gov/pubmed/27349615)
+[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)
 
 **Downloads**
 

@@ -14,7 +14,7 @@ Reporting psychiatric pharmacist interventions in research studies.
 
 **PubMed ID**
 
-[39104438](http://www.ncbi.nlm.nih.gov/pubmed/39104438)
+[39104438](https://pubmed.ncbi.nlm.nih.gov/39104438/)
 
 **Downloads**
 

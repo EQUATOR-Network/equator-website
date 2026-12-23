@@ -14,7 +14,7 @@ Reporting of clustered data from patients undergoing bilateral procedures in pla
 
 **PubMed ID**
 
-[35687407](http://www.ncbi.nlm.nih.gov/pubmed/35687407)
+[35687407](https://pubmed.ncbi.nlm.nih.gov/35687407/)
 
 **Downloads**
 

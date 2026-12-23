@@ -16,7 +16,7 @@ The full-text of this guideline is freely available at: <http://bmcmededuc.biome
 
 **PubMed ID**
 
-[27599967](http://www.ncbi.nlm.nih.gov/pubmed/27599967)
+[27599967](https://pubmed.ncbi.nlm.nih.gov/27599967/)
 
 **Downloads**
 

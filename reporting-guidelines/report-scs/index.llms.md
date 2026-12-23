@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1088/1741-2552/ad2290) of REPORT-SCS.
 
 **PubMed ID**
 
-[38271712](http://www.ncbi.nlm.nih.gov/pubmed/38271712)
+[38271712](https://pubmed.ncbi.nlm.nih.gov/38271712/)
 
 **Downloads**
 

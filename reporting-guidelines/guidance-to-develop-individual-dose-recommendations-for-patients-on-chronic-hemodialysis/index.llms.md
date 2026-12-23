@@ -12,7 +12,7 @@ Reporting of pharmacokinetics in case reports of haemodialysis patients.
 
 **PubMed ID**
 
-[28447486](http://www.ncbi.nlm.nih.gov/pubmed/28447486)
+[28447486](https://pubmed.ncbi.nlm.nih.gov/28447486/)
 
 **Downloads**
 

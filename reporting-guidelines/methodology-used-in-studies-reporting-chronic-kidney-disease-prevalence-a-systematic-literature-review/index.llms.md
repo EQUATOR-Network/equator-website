@@ -12,7 +12,7 @@ Reporting of chronic kidney disease prevalence studies.
 
 **PubMed ID**
 
-[26209739](http://www.ncbi.nlm.nih.gov/pubmed/26209739)
+[26209739](https://pubmed.ncbi.nlm.nih.gov/26209739/)
 
 **Downloads**
 

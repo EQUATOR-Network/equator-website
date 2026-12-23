@@ -12,7 +12,7 @@ Reporting Multidrug Resistant Organism (MDRO) and Healthcare-Associated Infectio
 
 **PubMed ID**
 
-[32155235](http://www.ncbi.nlm.nih.gov/pubmed/32155235)
+[32155235](https://pubmed.ncbi.nlm.nih.gov/32155235/)
 
 **Downloads**
 

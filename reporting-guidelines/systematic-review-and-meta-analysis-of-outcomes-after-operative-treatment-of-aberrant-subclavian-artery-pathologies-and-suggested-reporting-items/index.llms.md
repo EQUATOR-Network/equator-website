@@ -14,7 +14,7 @@ Reporting surgical treatment of aberrant subclavian artery (aSA) pathologies.
 
 **PubMed ID**
 
-[35459610](http://www.ncbi.nlm.nih.gov/pubmed/35459610)
+[35459610](https://pubmed.ncbi.nlm.nih.gov/35459610/)
 
 **Downloads**
 

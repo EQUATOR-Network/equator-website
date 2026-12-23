@@ -14,7 +14,7 @@ Reporting studies that have included animal experimentation
 
 **PubMed ID**
 
-[20507187](http://www.ncbi.nlm.nih.gov/pubmed/20507187)
+[20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/)
 
 **Downloads**
 

@@ -15,7 +15,7 @@ Access the summary reporting guideline checklist at: <https://www.force11.org/gr
 
 **PubMed ID**
 
-[24032093](http://www.ncbi.nlm.nih.gov/pubmed/24032093)
+[24032093](https://pubmed.ncbi.nlm.nih.gov/24032093/)
 
 **Downloads**
 
@@ -70,7 +70,7 @@ English
 **Other**
 
 Read about this initiative:\
-Bandrowski A, Brush M, Grethe JS et al. The Resource Identification Initiative: A cultural shift in publishing \[version 2; referees: 2 approved\]. F1000Research 2015, 4:134. PMID: [26594330](https://www.ncbi.nlm.nih.gov/pubmed/26594330)
+Bandrowski A, Brush M, Grethe JS et al. The Resource Identification Initiative: A cultural shift in publishing \[version 2; referees: 2 approved\]. F1000Research 2015, 4:134. PMID: [26594330](https://pubmed.ncbi.nlm.nih.gov/26594330/)
 
 **Additional Information**
 

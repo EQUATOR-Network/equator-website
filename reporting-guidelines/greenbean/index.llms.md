@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1016/j.clinph.2025.2110777) of GREENBEAN
 
 **PubMed ID**
 
-[40554380](http://www.ncbi.nlm.nih.gov/pubmed/40554380)
+[40554380](https://pubmed.ncbi.nlm.nih.gov/40554380/)
 
 **Downloads**
 

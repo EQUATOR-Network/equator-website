@@ -12,7 +12,7 @@ Reporting of genomic copy number microarrays used in the postnatal constitutiona
 
 **PubMed ID**
 
-[21681106](http://www.ncbi.nlm.nih.gov/pubmed/21681106)
+[21681106](https://pubmed.ncbi.nlm.nih.gov/21681106/)
 
 **Downloads**
 
