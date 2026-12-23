@@ -7,11 +7,11 @@
 community-created recommendations that ensure\
 everyone can understand and use your work.
 
+[› About the EQUATOR Network](#about-equator)
+
 [› What are reporting guidelines?](#sec-what-are-rgs)
 
 [› View popular reporting guidelines](#general-reporting-guidelines)
-
-[› Reporting guideline translations](about/reporting-guidelines-translations.llms.md)
 
 [› Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline)
 
