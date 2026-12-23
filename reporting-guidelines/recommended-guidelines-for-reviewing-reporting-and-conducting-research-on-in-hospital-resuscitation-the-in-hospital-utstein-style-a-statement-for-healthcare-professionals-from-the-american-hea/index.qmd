@@ -5,8 +5,8 @@ title: 'Recommended guidelines for reviewing, reporting, and conducting research
 acronym: ''
 provided-for: Reporting research on in-hospital resuscitation
 rg-doi: ''
-pmid-id: '[9141159](http://www.ncbi.nlm.nih.gov/pubmed/9141159)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/9141159
+pmid-id: '[9141159](https://pubmed.ncbi.nlm.nih.gov/9141159/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/9141159/
 relevant-urls: ''
 full-bibliographic-reference: 'Cummins RO, Chamberlain D, Hazinski MF, Nadkarni V,
   Kloeck W, Kramer E, Becker L, Robertson C, Koster R, Zaritsky A, Bossaert L, Ornato

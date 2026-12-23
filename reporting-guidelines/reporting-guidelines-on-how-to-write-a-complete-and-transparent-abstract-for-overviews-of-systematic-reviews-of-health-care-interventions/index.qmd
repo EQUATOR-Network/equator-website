@@ -5,8 +5,8 @@ title: Reporting guidelines on how to write a complete and transparent abstract 
 acronym: PRIO for abstracts
 provided-for: Reporting in abstracts of overviews of intervention systematic reviews.
 rg-doi: ''
-pmid-id: '[30336211](https://www.ncbi.nlm.nih.gov/pubmed/30336211)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/30336211
+pmid-id: '[30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30336211/
 relevant-urls: ''
 full-bibliographic-reference: Bougioukas KI, Bouras E, Apostolidou-Kiouti F, Kokkali
   S, Arvanitidou M, Haidich AB. Reporting guidelines on how to write a complete and

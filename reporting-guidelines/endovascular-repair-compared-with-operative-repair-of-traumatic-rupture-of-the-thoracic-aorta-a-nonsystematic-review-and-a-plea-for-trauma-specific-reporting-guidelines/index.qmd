@@ -6,8 +6,8 @@ title: 'Endovascular repair compared with operative repair of traumatic rupture 
 acronym: ''
 provided-for: Reporting the outcomes of treatment for blunt aortic repair
 rg-doi: ''
-pmid-id: '[21986746](http://www.ncbi.nlm.nih.gov/pubmed/21986746)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21986746
+pmid-id: '[21986746](https://pubmed.ncbi.nlm.nih.gov/21986746/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21986746/
 relevant-urls: ''
 full-bibliographic-reference: 'Karmy-Jones R, Ferrigno L, Teso D, Long WB 3rd, Shackford
   S. Endovascular repair compared with operative repair of traumatic rupture of the

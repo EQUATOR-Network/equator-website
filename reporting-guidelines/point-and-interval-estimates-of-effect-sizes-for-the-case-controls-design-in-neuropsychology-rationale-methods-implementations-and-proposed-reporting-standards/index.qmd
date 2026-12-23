@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Point and interval estimates of effect sizes for case-controls design
   in neuropsychology
 rg-doi: ''
-pmid-id: '[20936548](http://www.ncbi.nlm.nih.gov/pubmed/20936548)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20936548
+pmid-id: '[20936548](https://pubmed.ncbi.nlm.nih.gov/20936548/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20936548/
 relevant-urls: ''
 full-bibliographic-reference: 'Crawford JR, Garthwaite PH, Porter S. Point and interval
   estimates of effect sizes for the case-controls design in neuropsychology: rationale,

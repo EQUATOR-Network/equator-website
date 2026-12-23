@@ -5,8 +5,8 @@ title: 'Instructions to authors for case reporting are limited: a review of a co
 acronym: ''
 provided-for: ''
 rg-doi: ''
-pmid-id: '[15043755](http://www.ncbi.nlm.nih.gov/pubmed/15043755)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15043755
+pmid-id: '[15043755](https://pubmed.ncbi.nlm.nih.gov/15043755/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15043755/
 relevant-urls: ''
 full-bibliographic-reference: 'Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions
   to authors for case reporting are limited: a review of a core journal list. BMC

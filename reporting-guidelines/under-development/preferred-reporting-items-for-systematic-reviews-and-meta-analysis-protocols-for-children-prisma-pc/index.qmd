@@ -17,7 +17,7 @@ November 2024 Update
 After having identified the paediatric specific items for SPIRIT and CONSORT (trials) through a lengthy, international process, we are currently updating the PRISMA | Protocol-Children & Adolescents and PRISMA-Children and Adolescents checklists and will have updates in Q2 of 2025.
 
 Read the [project summary (PDF)](Project-Summary-PRISMA-PC-and-PRISMA-C.pdf) 
-Details on this project can be found here: [PRISMA-Children (C) and PRISMA-Protocol for Children (P-C) Extensions: a study protocol for the development of guidelines for the conduct and reporting of systematic reviews and meta-analyses of newborn and child health research](https://www.ncbi.nlm.nih.gov/pubmed/27091820). 
+Details on this project can be found here: [PRISMA-Children (C) and PRISMA-Protocol for Children (P-C) Extensions: a study protocol for the development of guidelines for the conduct and reporting of systematic reviews and meta-analyses of newborn and child health research](https://pubmed.ncbi.nlm.nih.gov/27091820/). 
 Visit the EnRICH [Website](https://lab.research.sickkids.ca/enrich/research-projects/prisma-c-prisma-pc/)
 
 {{< include ../_template.qmd >}}

@@ -4,8 +4,8 @@ title: Reporting standards for endovascular treatment of pulmonary embolism
 acronym: ''
 provided-for: Endovascular treatment of pulmonary embolism
 rg-doi: ''
-pmid-id: '[20123190](http://www.ncbi.nlm.nih.gov/pubmed/20123190)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20123190
+pmid-id: '[20123190](https://pubmed.ncbi.nlm.nih.gov/20123190/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20123190/
 relevant-urls: ''
 full-bibliographic-reference: Banovac F, Buckley DC, Kuo WT, Lough DM, Martin LG,
   Millward SF, Clark TW, Kundu S, Rajan DK, Sacks D, Cardella JF; Technology Assessment

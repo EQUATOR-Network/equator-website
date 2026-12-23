@@ -5,8 +5,8 @@ acronym: GIATE
 provided-for: Recording therapy experiment design and results (specifically addressing
   antibody therapies)
 rg-doi: ''
-pmid-id: '[21473938](http://www.ncbi.nlm.nih.gov/pubmed/21473938)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21473938
+pmid-id: '[21473938](https://pubmed.ncbi.nlm.nih.gov/21473938/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21473938/
 relevant-urls: 'Further information about GIATE is available from: <http://www.ucl.ac.uk/csm/projects/giate/resources>'
 full-bibliographic-reference: Yong MY, González-Beltrán A, Begent R. Establishing
   a knowledge trail from molecular experiments to clinical trials. N Biotechnol. 2011;28(5):464-480.

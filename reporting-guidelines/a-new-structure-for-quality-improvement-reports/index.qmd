@@ -4,8 +4,8 @@ title: A new structure for quality improvement reports
 acronym: ''
 provided-for: Quality improvement reports
 rg-doi: ''
-pmid-id: '[10557680](http://www.ncbi.nlm.nih.gov/pubmed/10557680)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10557680
+pmid-id: '[10557680](https://pubmed.ncbi.nlm.nih.gov/10557680/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10557680/
 relevant-urls: ''
 full-bibliographic-reference: Moss F, Thompson R. A new structure for quality improvement
   reports. Qual Health Care. 1999;8(2):76.

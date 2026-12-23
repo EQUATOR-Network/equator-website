@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Quality of study methods (QSM) specifically for individual- and group-level
   HIV intervention research
 rg-doi: ''
-pmid-id: '[15342336](http://www.ncbi.nlm.nih.gov/pubmed/15342336)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15342336
+pmid-id: '[15342336](https://pubmed.ncbi.nlm.nih.gov/15342336/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15342336/
 relevant-urls: ''
 full-bibliographic-reference: 'Flores SA, Crepaz N; HIV Prevention Research Synthesis
   Team. Quality of study methods in individual- and group-level HIV intervention research:

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Patient populations and service characteristics in hospice and palliative
   care research
 rg-doi: ''
-pmid-id: '[22445274](http://www.ncbi.nlm.nih.gov/pubmed/22445274)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22445274
+pmid-id: '[22445274](https://pubmed.ncbi.nlm.nih.gov/22445274/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22445274/
 relevant-urls: ''
 full-bibliographic-reference: Currow DC, Tieman JJ, Greene A, Zafar SY, Wheeler JL,
   Abernethy AP. Refining a checklist for reporting patient populations and service

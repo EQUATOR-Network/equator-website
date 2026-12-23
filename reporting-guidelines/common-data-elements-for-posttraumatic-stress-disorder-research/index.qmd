@@ -4,8 +4,8 @@ title: Common data elements for posttraumatic stress disorder research
 acronym: ''
 provided-for: Reporting data elements in posttraumatic stress disorder research
 rg-doi: ''
-pmid-id: '[21044712](http://www.ncbi.nlm.nih.gov/pubmed/21044712)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21044712
+pmid-id: '[21044712](https://pubmed.ncbi.nlm.nih.gov/21044712/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21044712/
 relevant-urls: ''
 full-bibliographic-reference: Kaloupek DG, Chard KM, Freed MC, Peterson AL, Riggs
   DS, Stein MB, Tuma F. Common data elements for posttraumatic stress disorder research.

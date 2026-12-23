@@ -5,8 +5,8 @@ title: Development and validation of the guideline for reporting evidence-based 
 acronym: GREET
 provided-for: Reporting of educational interventions for evidence-based practice (EBP).
 rg-doi: ''
-pmid-id: '[27599967](http://www.ncbi.nlm.nih.gov/pubmed/27599967)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27599967
+pmid-id: '[27599967](https://pubmed.ncbi.nlm.nih.gov/27599967/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27599967/
 relevant-urls: 'The full-text of this guideline is freely available at: <http://bmcmededuc.biomedcentral.com/articles/10.1186/s12909-016-0759-1>'
 full-bibliographic-reference: Phillips AC, Lewis LK, McEvoy MP, Galipeau J, Glasziou
   P, Moher D, Tilson JK, Williams MT. Development and validation of the guideline

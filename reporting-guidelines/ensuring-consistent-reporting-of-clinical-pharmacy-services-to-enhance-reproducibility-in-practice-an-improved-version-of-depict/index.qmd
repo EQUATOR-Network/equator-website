@@ -6,8 +6,8 @@ acronym: DEPICT 2
 provided-for: Reporting intervention description across studies assessing the impact
   of clinical pharmacy activities.
 rg-doi: ''
-pmid-id: '[25676042](http://www.ncbi.nlm.nih.gov/pubmed/25676042)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25676042
+pmid-id: '[25676042](https://pubmed.ncbi.nlm.nih.gov/25676042/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25676042/
 relevant-urls: ''
 full-bibliographic-reference: 'Rotta I, Salgado TM, Felix DC, Souza TT, Correr CJ,
   Fernandez-Llimos F. Ensuring consistent reporting of clinical pharmacy services
@@ -21,7 +21,7 @@ explanation-and-elaboration-papers: ''
 guideline-history: |-
   An earlier version of this reporting guideline was published in 2013:
 
-  Correr CJ, Melchiors AC, de Souza TT, Rotta I, Salgado TM, Fernandez-Llimos F. A tool to characterize the components of pharmacist interventions in clinical pharmacy services: the DEPICT project. Ann Pharmacother. 2013;47(7-8):946-952. PMID: [23757389](http://www.ncbi.nlm.nih.gov/pubmed/23757389)
+  Correr CJ, Melchiors AC, de Souza TT, Rotta I, Salgado TM, Fernandez-Llimos F. A tool to characterize the components of pharmacist interventions in clinical pharmacy services: the DEPICT project. Ann Pharmacother. 2013;47(7-8):946-952. PMID: [23757389](https://pubmed.ncbi.nlm.nih.gov/23757389/)
 relevant-more: ''
 website-url: ''
 additional-languages: ''

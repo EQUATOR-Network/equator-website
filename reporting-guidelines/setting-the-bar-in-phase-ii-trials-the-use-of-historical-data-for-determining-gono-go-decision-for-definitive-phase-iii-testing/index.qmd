@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Use of historical data for determining "go/no go" decision for definitive
   phase III testing
 rg-doi: ''
-pmid-id: '[17277252](http://www.ncbi.nlm.nih.gov/pubmed/17277252)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17277252
+pmid-id: '[17277252](https://pubmed.ncbi.nlm.nih.gov/17277252/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/17277252/
 relevant-urls: ''
 full-bibliographic-reference: 'Vickers AJ, Ballen V, Scher HI. Setting the bar in
   phase II trials: the use of historical data for determining “go/no go” decision

@@ -5,8 +5,8 @@ title: Guidelines for conducting and reporting economic evaluation of fall preve
 acronym: ''
 provided-for: Economic evaluations of fall prevention interventions
 rg-doi: ''
-pmid-id: '[21104231](http://www.ncbi.nlm.nih.gov/pubmed/21104231)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21104231
+pmid-id: '[21104231](https://pubmed.ncbi.nlm.nih.gov/21104231/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21104231/
 relevant-urls: ''
 full-bibliographic-reference: Davis JC, Robertson MC, Comans T, Scuffham PA. Guidelines
   for conducting and reporting economic evaluation of fall prevention strategies.

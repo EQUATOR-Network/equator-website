@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting criteria for error analysis/accuracy evaluation in computer-assisted
   neurosurgery
 rg-doi: ''
-pmid-id: '[19565464](http://www.ncbi.nlm.nih.gov/pubmed/19565464)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19565464
+pmid-id: '[19565464](https://pubmed.ncbi.nlm.nih.gov/19565464/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19565464/
 relevant-urls: ''
 full-bibliographic-reference: 'Widmann G, Stoffner R, Sieb M, Bale R. Target registration
   and target positioning errors in computer-assisted neurosurgery: proposal for a

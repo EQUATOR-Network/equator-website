@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting of theory of change (ToC) approaches in public health intervention
   studies.
 rg-doi: ''
-pmid-id: '[27153985](http://www.ncbi.nlm.nih.gov/pubmed/27153985)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/27153985
+pmid-id: '[27153985](https://pubmed.ncbi.nlm.nih.gov/27153985/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27153985/
 relevant-urls: 'The full-text of this reporting guideline is freely available at:
   <http://implementationscience.biomedcentral.com/articles/10.1186/s13012-016-0422-6>'
 full-bibliographic-reference: 'Breuer E, Lee L, De Silva M, Lund C. Using theory of

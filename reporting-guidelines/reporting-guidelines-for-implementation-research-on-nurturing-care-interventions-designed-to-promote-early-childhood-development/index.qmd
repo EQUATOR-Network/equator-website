@@ -4,8 +4,8 @@ title: Reporting guidelines for implementation research on nurturing care interv
 acronym: C.A.R.E.
 provided-for: Reporting in implementation research of nurturing care interventions designed to promote early childhood development (ECD).
 rg-doi: ''
-pmid-id: '[29791737](https://www.ncbi.nlm.nih.gov/pubmed/29791737)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29791737
+pmid-id: '[29791737](https://pubmed.ncbi.nlm.nih.gov/29791737/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29791737/
 relevant-urls: 'The full-text of this reporting guideline is freely available at:
   <https://nyaspubs.onlinelibrary.wiley.com/doi/full/10.1111/nyas.13648>'
 full-bibliographic-reference: Yousafzai AK, Aboud FE, Nores M, Kaur R. Reporting guidelines

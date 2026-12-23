@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting of genomic copy number microarrays used in the postnatal constitutional
   setting
 rg-doi: ''
-pmid-id: '[21681106](http://www.ncbi.nlm.nih.gov/pubmed/21681106)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21681106
+pmid-id: '[21681106](https://pubmed.ncbi.nlm.nih.gov/21681106/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21681106/
 relevant-urls: ''
 full-bibliographic-reference: Kearney HM, Thorland EC, Brown KK, Quintero-Rivera F,
   South ST; Working Group of the American College of Medical Genetics Laboratory Quality

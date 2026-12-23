@@ -5,8 +5,8 @@ title: Recommendations for reporting adverse drug reactions and adverse events o
 acronym: ''
 provided-for: Adverse drug reactions and adverse events from traditional Chinese medicine
 rg-doi: ''
-pmid-id: '[21349035](http://www.ncbi.nlm.nih.gov/pubmed/21349035)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21349035
+pmid-id: '[21349035](https://pubmed.ncbi.nlm.nih.gov/21349035/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21349035/
 relevant-urls: ''
 full-bibliographic-reference: Wu T, Shang H, Bian Z, Zhang J, Li T, Li Y, Zhang B.
   Recommendations for reporting adverse drug reactions and adverse events of traditional

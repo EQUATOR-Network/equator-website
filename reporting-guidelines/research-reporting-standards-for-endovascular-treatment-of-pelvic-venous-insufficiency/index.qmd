@@ -4,8 +4,8 @@ title: Research reporting standards for endovascular treatment of pelvic venous 
 acronym: ''
 provided-for: Reporting endovascular treatment of pelvic venous insufficiency
 rg-doi: ''
-pmid-id: '[20494288](http://www.ncbi.nlm.nih.gov/pubmed/20494288)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20494288
+pmid-id: '[20494288](https://pubmed.ncbi.nlm.nih.gov/20494288/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20494288/
 relevant-urls: ''
 full-bibliographic-reference: Black CM, Thorpe K, Venrbux A, Kim HS, Millward SF,
   Clark TW, Kundu S, Martin LG, Sacks D, York J, Cardella JF. Research reporting standards

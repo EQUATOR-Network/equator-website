@@ -6,8 +6,8 @@ provided-for: Reporting of implementation studies, employing a range of study de
   to develop and evaluate implementation strategies with the aim of enhancing adoption
   and sustainability of effective interventions.
 rg-doi: ''
-pmid-id: '[28264797](https://www.ncbi.nlm.nih.gov/pubmed/28264797)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28264797
+pmid-id: '[28264797](https://pubmed.ncbi.nlm.nih.gov/28264797/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28264797/
 relevant-urls: 'The StaRI Statement is freely available to access at: <http://www.bmj.com/content/356/bmj.i6795.full>'
 full-bibliographic-reference: Pinnock H, Barwick M, Carpenter CR, Eldridge S, Grandes
   G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh A, Taylor
@@ -20,7 +20,7 @@ rg-language: English
 explanation-and-elaboration-papers: 'Pinnock H, Barwick M, Carpenter CR, Eldrige S,
   Grandes G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh
   A, Taylor S, for the StaRI group. Standards for Reporting Implementation Studies
-  (StaRI): Explanation and Elaboration document. BMJ Open. 2017;7:e013318. PMID: [28373250](https://www.ncbi.nlm.nih.gov/pubmed/28373250)'
+  (StaRI): Explanation and Elaboration document. BMJ Open. 2017;7:e013318. PMID: [28373250](https://pubmed.ncbi.nlm.nih.gov/28373250/)'
 guideline-history: ''
 relevant-more: |-
   **Specialised**

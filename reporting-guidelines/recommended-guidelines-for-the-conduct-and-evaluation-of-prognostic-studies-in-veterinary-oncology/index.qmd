@@ -5,8 +5,8 @@ title: Recommended guidelines for the conduct and evaluation of prognostic studi
 acronym: ''
 provided-for: Reporting of prognostic studies in veterinary oncology
 rg-doi: ''
-pmid-id: '[20664014](http://www.ncbi.nlm.nih.gov/pubmed/20664014)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20664014
+pmid-id: '[20664014](https://pubmed.ncbi.nlm.nih.gov/20664014/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20664014/
 relevant-urls: ''
 full-bibliographic-reference: Webster JD, Dennis MM, Dervisis N, Heller J, Bacon NJ,
   Bergman PJ, Bienzle D, Cassali G, Castagnaro M, Cullen J, Esplin DG, Peña L, Goldschmidt

@@ -6,8 +6,8 @@ acronym: Liver-FibroSTARD
 provided-for: Reporting cross-sectional diagnostic accuracy studies of non-invasive
   liver fibrosis tests.
 rg-doi: ''
-pmid-id: '[25450206](http://www.ncbi.nlm.nih.gov/pubmed/25450206)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25450206
+pmid-id: '[25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25450206/
 relevant-urls: ''
 full-bibliographic-reference: 'Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat
   F, Leroy V, Wong GL, Friedrich-Rust M, Fraquelli M, Plebani M, Sebastiani G, Myers
@@ -29,7 +29,7 @@ relevant-editorials: 'Guéchot J, Boursier J, de Ledinghen V, Poynard T, Carrat 
   R, Angulo P, Bertrais S, Wendum D, Bricault I, Calès P; ARDENT group and/or AFEF.
   Liver-FibroSTARD checklist and glossary: tools for standardized design and reporting
   of diagnostic accuracy studies of liver fibrosis tests. Clin Chem Lab Med. 2015;53(8):1135-1137.
-  PMID: [25997161](http://www.ncbi.nlm.nih.gov/pubmed/25997161)'
+  PMID: [25997161](https://pubmed.ncbi.nlm.nih.gov/25997161/)'
 primary-guideline: ''
 other: ''
 other-relevant-research: ''

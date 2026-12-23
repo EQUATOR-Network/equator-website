@@ -5,8 +5,8 @@ title: 'Quality of pain intensity assessment reporting: ACTTION systematic revie
 acronym: ''
 provided-for: Reporting pain intensity assessments in human adults.
 rg-doi: ''
-pmid-id: '[25637296](http://www.ncbi.nlm.nih.gov/pubmed/25637296)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25637296
+pmid-id: '[25637296](https://pubmed.ncbi.nlm.nih.gov/25637296/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25637296/
 relevant-urls: ''
 full-bibliographic-reference: 'Smith SM, Hunsinger M, McKeown A, Parkhurst M, Allen
   R, Kopko S, Lu Y, Wilson HD, Burke LB, Desjardins P, McDermott MP, Rappaport BA,

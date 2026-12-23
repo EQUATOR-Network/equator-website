@@ -5,8 +5,8 @@ title: 'Standardized reporting of clinical practice guidelines: a proposal from 
 acronym: COGS
 provided-for: To support more comprehensive documentation of practice guidelines.
 rg-doi: ''
-pmid-id: '[13679327](http://www.ncbi.nlm.nih.gov/pubmed/13679327)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/13679327
+pmid-id: '[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/13679327/
 relevant-urls: ''
 full-bibliographic-reference: 'Shiffman RN, Shekelle P, Overhage JM, Slutsky J, Grimshaw
   J, Deshpande AM. Standardized reporting of clinical practice guidelines: a proposal

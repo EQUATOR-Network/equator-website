@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Minimum data elements that should be reported in chronic fatigue syndrome
   (CFS) research reports
 rg-doi: ''
-pmid-id: '[22306456](http://www.ncbi.nlm.nih.gov/pubmed/22306456)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22306456
+pmid-id: '[22306456](https://pubmed.ncbi.nlm.nih.gov/22306456/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22306456/
 relevant-urls: ''
 full-bibliographic-reference: Jason LA, Unger ER, Dimitrakoff JD, Fagin AP, Houghton
   M, Cook DB, Marshall GD Jr, Klimas N, Snell C. Minimum data elements for research

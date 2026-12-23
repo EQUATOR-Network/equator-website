@@ -5,8 +5,8 @@ title: 'Reporting disease activity in clinical trials of patients with rheumatoi
 acronym: ''
 provided-for: Reporting disease activity in clinical trials of rheumatoid arthritis
 rg-doi: ''
-pmid-id: '[18791055](http://www.ncbi.nlm.nih.gov/pubmed/18791055)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18791055
+pmid-id: '[18791055](https://pubmed.ncbi.nlm.nih.gov/18791055/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18791055/
 relevant-urls: ''
 full-bibliographic-reference: 'Aletaha D, Landewe R, Karonitsch T, Bathon J, Boers
   M, Bombardier C, Bombardieri S, Choi H, Combe B, Dougados M, Emery P, Gomez-Reino

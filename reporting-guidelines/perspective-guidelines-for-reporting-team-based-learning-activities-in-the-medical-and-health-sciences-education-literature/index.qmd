@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Team-based learning activities in the medical and health sciences education
   literature
 rg-doi: ''
-pmid-id: '[22373620](http://www.ncbi.nlm.nih.gov/pubmed/22373620)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22373620
+pmid-id: '[22373620](https://pubmed.ncbi.nlm.nih.gov/22373620/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22373620/
 relevant-urls: ''
 full-bibliographic-reference: 'Haidet P, Levine RE, Parmelee DX, Crow S, Kennedy F,
   Kelly PA, Perkowski L, Michaelsen L, Richards BF. Perspective: Guidelines for reporting

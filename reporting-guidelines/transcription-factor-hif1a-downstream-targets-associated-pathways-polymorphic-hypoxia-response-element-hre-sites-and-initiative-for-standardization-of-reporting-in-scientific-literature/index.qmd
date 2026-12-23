@@ -6,8 +6,8 @@ title: 'Transcription factor HIF 1A: downstream targets, associated pathways, po
 acronym: ''
 provided-for: Reporting HIF-1α-TG interactions
 rg-doi: ''
-pmid-id: '[27644243](https://www.ncbi.nlm.nih.gov/pubmed/27644243)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27644243
+pmid-id: '[27644243](https://pubmed.ncbi.nlm.nih.gov/27644243/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27644243/
 relevant-urls: ''
 full-bibliographic-reference: 'Slemc L, Kunej T. Transcription factor HIF1A: downstream
   targets, associated pathways, polymorphic hypoxia response element (HRE) sites,

@@ -4,8 +4,8 @@ title: The importance of uniform venous terminology in reports on varicose veins
 acronym: ''
 provided-for: Venous terminology in reports on varicose veins
 rg-doi: ''
-pmid-id: '[20685560](http://www.ncbi.nlm.nih.gov/pubmed/20685560)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20685560
+pmid-id: '[20685560](https://pubmed.ncbi.nlm.nih.gov/20685560/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20685560/
 relevant-urls: ''
 full-bibliographic-reference: Vasquez MA, Munschauer CE. The importance of uniform
   venous terminology in reports on varicose veins. Semin Vasc Surg. 2010;23(2):70-77.

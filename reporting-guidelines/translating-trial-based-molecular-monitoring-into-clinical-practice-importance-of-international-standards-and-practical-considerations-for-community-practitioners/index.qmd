@@ -5,8 +5,8 @@ title: 'Translating trial-based molecular monitoring into clinical practice: imp
 acronym: ''
 provided-for: Reporting of BCR-ABL molecular testing.
 rg-doi: ''
-pmid-id: '[21723805](http://www.ncbi.nlm.nih.gov/pubmed/21723805)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21723805
+pmid-id: '[21723805](https://pubmed.ncbi.nlm.nih.gov/21723805/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21723805/
 relevant-urls: ''
 full-bibliographic-reference: 'Akard LP, Wang YL. Translating trial-based molecular
   monitoring into clinical practice: importance of international standards and practical

@@ -6,8 +6,8 @@ title: Revised recommendations of the International Working Group for Diagnosis,
 acronym: ''
 provided-for: Therapeutic trials in acute myeloid leukaemia (AML)
 rg-doi: ''
-pmid-id: '[14673054](http://www.ncbi.nlm.nih.gov/pubmed/14673054)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14673054
+pmid-id: '[14673054](https://pubmed.ncbi.nlm.nih.gov/14673054/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14673054/
 relevant-urls: ''
 full-bibliographic-reference: Cheson BD, Bennett JM, Kopecky KJ, Buchner T, Willman
   CL, Estey EH, Schiffer CA, Doehner H, Tallman MS, Lister TA, Lo-Coco F, Willemze

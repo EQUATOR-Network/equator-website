@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Stroke trials involving intra-arterial thrombolytic agents, either alone
   or in combination with other therapies
 rg-doi: ''
-pmid-id: '[12869717](http://www.ncbi.nlm.nih.gov/pubmed/12869717)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/12869717
+pmid-id: '[12869717](https://pubmed.ncbi.nlm.nih.gov/12869717/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/12869717/
 relevant-urls: ''
 full-bibliographic-reference: Higashida RT, Furlan AJ, Roberts H, Tomsick T, Connors
   B, Barr J, Dillon W, Warach S, Broderick J, Tilley B, Sacks D. Technology Assessment

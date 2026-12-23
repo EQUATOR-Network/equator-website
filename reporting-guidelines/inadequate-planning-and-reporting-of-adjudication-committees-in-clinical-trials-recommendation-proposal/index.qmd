@@ -5,8 +5,8 @@ title: 'Inadequate planning and reporting of adjudication committees in clinical
 acronym: ''
 provided-for: Reporting of adjudication committees in clinical trials
 rg-doi: ''
-pmid-id: '[19135860](http://www.ncbi.nlm.nih.gov/pubmed/19135860)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19135860
+pmid-id: '[19135860](https://pubmed.ncbi.nlm.nih.gov/19135860/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19135860/
 relevant-urls: ''
 full-bibliographic-reference: 'Dechartres A, Boutron I, Roy C, Ravaud P. Inadequate
   planning and reporting of adjudication committees in clinical trials: recommendation

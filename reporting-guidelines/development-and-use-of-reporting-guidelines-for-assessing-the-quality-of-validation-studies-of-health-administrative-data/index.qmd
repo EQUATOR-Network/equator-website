@@ -5,8 +5,8 @@ title: Development and use of reporting guidelines for assessing the quality of 
 acronym: ''
 provided-for: Studies validating administrative data identification algorithms
 rg-doi: ''
-pmid-id: '[21194889](http://www.ncbi.nlm.nih.gov/pubmed/21194889)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21194889
+pmid-id: '[21194889](https://pubmed.ncbi.nlm.nih.gov/21194889/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21194889/
 relevant-urls: ''
 full-bibliographic-reference: Benchimol EI, Manuel DG, To T, Griffiths AM, Rabeneck
   L, Guttmann A. Development and use of reporting guidelines for assessing the quality

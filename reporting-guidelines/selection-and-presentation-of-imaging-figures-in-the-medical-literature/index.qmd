@@ -4,8 +4,8 @@ title: Selection and presentation of imaging figures in the medical literature
 acronym: ''
 provided-for: Selection and presentation of imaging figures
 rg-doi: ''
-pmid-id: '[20526360](http://www.ncbi.nlm.nih.gov/pubmed/20526360)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20526360
+pmid-id: '[20526360](https://pubmed.ncbi.nlm.nih.gov/20526360/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20526360/
 relevant-urls: ''
 full-bibliographic-reference: Siontis GC, Patsopoulos NA, Vlahos AP, Ioannidis JP.
   Selection and presentation of imaging figures in the medical literature. PLoS One.

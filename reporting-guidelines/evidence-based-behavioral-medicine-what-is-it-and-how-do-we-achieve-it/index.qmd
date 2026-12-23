@@ -4,8 +4,8 @@ title: 'Evidence-based behavioral medicine: what is it and how do we achieve it?
 acronym: ''
 provided-for: Behavioural medicine research
 rg-doi: ''
-pmid-id: '[14644692](http://www.ncbi.nlm.nih.gov/pubmed/14644692)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14644692
+pmid-id: '[14644692](https://pubmed.ncbi.nlm.nih.gov/14644692/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14644692/
 relevant-urls: ''
 full-bibliographic-reference: 'Davidson KW, Goldstein M, Kaplan RM, Kaufmann PG, Knatterud
   GL, Orleans CT, Spring B, Trudeau KJ, Whitlock EP. Evidence-based behavioral medicine:

@@ -4,8 +4,8 @@ title: 'Pa CIR : A tool to enhance pharmacist patient care intervention reportin
 acronym: PaCIR
 provided-for: Reporting of pharmacist patient care intervention studies.
 rg-doi: ''
-pmid-id: '[31400991](https://www.ncbi.nlm.nih.gov/pubmed/31400991)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/31400991
+pmid-id: '[31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/31400991/
 relevant-urls: ''
 full-bibliographic-reference: 'Clay PG, Burns AL, Isetts BJ, Hirsch JD, Kliethermes
   MA, Planas LG. PaCIR: A tool to enhance pharmacist patient care intervention reporting.

@@ -5,8 +5,8 @@ title: 'Economic evaluation alongside randomised controlled trials: design, cond
 acronym: ''
 provided-for: Economic evaluation alongside randomised controlled trials
 rg-doi: ''
-pmid-id: '[21474510](http://www.ncbi.nlm.nih.gov/pubmed/21474510)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21474510
+pmid-id: '[21474510](https://pubmed.ncbi.nlm.nih.gov/21474510/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21474510/
 relevant-urls: ''
 full-bibliographic-reference: 'Petrou S, Gray A. Economic evaluation alongside randomised
   controlled trials: design, conduct, analysis, and reporting. BMJ. 2011;342:d1548.'

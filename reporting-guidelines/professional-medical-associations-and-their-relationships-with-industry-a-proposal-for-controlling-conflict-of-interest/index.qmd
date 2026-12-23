@@ -5,8 +5,8 @@ title: 'Professional medical associations and their relationships with industry:
 acronym: ''
 provided-for: Reducing or eliminating conflicts of interest
 rg-doi: ''
-pmid-id: '[19336712](http://www.ncbi.nlm.nih.gov/pubmed/19336712)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19336712
+pmid-id: '[19336712](https://pubmed.ncbi.nlm.nih.gov/19336712/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19336712/
 relevant-urls: ''
 full-bibliographic-reference: 'Rothman DJ, McDonald WJ, Berkowitz CD, Chimonas SC,
   DeAngelis CD, Hale RW, Nissen SE, Osborn JE, Scully JH Jr, Thomson GE, Wofsy D.

@@ -5,8 +5,8 @@ title: Neuroimaging standards for research into small vessel disease and its con
 acronym: STRIVE
 provided-for: Reporting of changes related to small vessel disease (SVD) on neuroimaging
 rg-doi: ''
-pmid-id: '[23867200](http://www.ncbi.nlm.nih.gov/pubmed/23867200)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/23867200
+pmid-id: '[23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/23867200/
 relevant-urls: ''
 full-bibliographic-reference: Wardlaw JM, Smith EE, Biessels GJ, Cordonnier C, Fazekas
   F, Frayne R, Lindley RI, O'Brien JT, Barkhof F, Benavente OR, Black SE, Brayne C,

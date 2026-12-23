@@ -5,8 +5,8 @@ title: 'Guideline for Reporting Interventions on Spinal Manipulative Therapy: Co
 acronym: CIRCLe SMT
 provided-for: Reporting spinal manipulative therapy (SMT).
 rg-doi: ''
-pmid-id: '[28017603](https://www.ncbi.nlm.nih.gov/pubmed/28017603)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28017603
+pmid-id: '[28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28017603/
 relevant-urls: ''
 full-bibliographic-reference: 'Groeneweg R, Rubinstein SM, Oostendorp RA, Ostelo RW,
   van Tulder MW. Guideline for Reporting Interventions on Spinal Manipulative Therapy:

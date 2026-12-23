@@ -4,12 +4,12 @@ title: Reporting experiments in homeopathic basic research (REHBaR) – a detail
 acronym: REHBaR
 provided-for: Reporting experiments in homeopathic basic research
 rg-doi: '10.1016/j.homp.2009.09.006'
-pmid-id: '[19945681](http://www.ncbi.nlm.nih.gov/pubmed/19945681)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19945681
+pmid-id: '[19945681](https://pubmed.ncbi.nlm.nih.gov/19945681/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19945681/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.homp.2009.09.006) of REHBaR.
 full-bibliographic-reference: |-
-  Stock-Schroer B, Albrecht H, Betti L, Endler PC, Linde K, Ludtke R, Musial F, van Wijk R, Witt C, Baumgartner S. Reporting experimentsin homeopathic basic research (REHBaR) - a detailed guideline for authors. Homeopathy. 2009;98(4):287-298. PMID: [19945681](http://www.ncbi.nlm.nih.gov/pubmed/19945681) [full text](https://doi.org/10.1016/j.homp.2009.09.006)
+  Stock-Schroer B, Albrecht H, Betti L, Endler PC, Linde K, Ludtke R, Musial F, van Wijk R, Witt C, Baumgartner S. Reporting experimentsin homeopathic basic research (REHBaR) - a detailed guideline for authors. Homeopathy. 2009;98(4):287-298. PMID: [19945681](https://pubmed.ncbi.nlm.nih.gov/19945681/) [full text](https://doi.org/10.1016/j.homp.2009.09.006)
 
 
 # OPTIONAL FIELDS

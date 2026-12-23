@@ -5,8 +5,8 @@ title: Standardized definitions and clinical endpoints in carotid artery and sup
 acronym: ''
 provided-for: ''
 rg-doi: ''
-pmid-id: '[20506555](http://www.ncbi.nlm.nih.gov/pubmed/20506555)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20506555
+pmid-id: '[20506555](https://pubmed.ncbi.nlm.nih.gov/20506555/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20506555/
 relevant-urls: ''
 full-bibliographic-reference: Nedeltchev K, Pattynama PM, Biaminoo G, Diehm N, Jaff
   MR, Hopkins LN, Ramee S, van Sambeek M, Talen A, Vermassen F, Cremonesi A; DEFINE

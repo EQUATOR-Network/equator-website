@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting of radiotherapy treatments in studies in clinical veterinary
   radiation oncology
 rg-doi: ''
-pmid-id: '[22092592](http://www.ncbi.nlm.nih.gov/pubmed/22092592)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22092592
+pmid-id: '[22092592](https://pubmed.ncbi.nlm.nih.gov/22092592/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22092592/
 relevant-urls: ''
 full-bibliographic-reference: Keyerleber MA, McEntee MC, Farrelly J, Podgorsak M.
   Completeness of reporting of radiation therapy planning, dose, and delivery in veterinary

@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting of infectious complications in immunosuppression trials in
   recipients of organ transplantation
 rg-doi: ''
-pmid-id: '[16426310](http://www.ncbi.nlm.nih.gov/pubmed/16426310)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16426310
+pmid-id: '[16426310](https://pubmed.ncbi.nlm.nih.gov/16426310/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16426310/
 relevant-urls: ''
 full-bibliographic-reference: Humar A, Michaels M; AST ID Working Group on Infectious
   Disease Monitoring. American Society of Transplantation recommendations for screening,

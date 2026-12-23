@@ -4,8 +4,8 @@ title: 'Latent Class Analysis: An example for reporting results'
 acronym: ''
 provided-for: ''
 rg-doi: ''
-pmid-id: '[27955976](https://www.ncbi.nlm.nih.gov/pubmed/27955976)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27955976
+pmid-id: '[27955976](https://pubmed.ncbi.nlm.nih.gov/27955976/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27955976/
 relevant-urls: ''
 full-bibliographic-reference: 'Schreiber JB. Latent Class Analysis: An example for
   reporting results. Res Social Adm Pharm. 2016.'

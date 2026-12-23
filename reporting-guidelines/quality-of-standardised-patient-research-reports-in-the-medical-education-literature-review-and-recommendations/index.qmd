@@ -5,8 +5,8 @@ title: 'Quality of standardised patient research reports in the medical educatio
 acronym: ''
 provided-for: Reporting the use of standardised patients (SPs) in research
 rg-doi: ''
-pmid-id: '[18298448]( http://www.ncbi.nlm.nih.gov/pubmed/18298448)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18298448
+pmid-id: '[18298448]( https://pubmed.ncbi.nlm.nih.gov/18298448/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18298448/
 relevant-urls: ''
 full-bibliographic-reference: 'Howley L, Szauter K, Perkowski L, Clifton M, McNaughton
   N. Quality of standardised patient research reports in the medical education literature:

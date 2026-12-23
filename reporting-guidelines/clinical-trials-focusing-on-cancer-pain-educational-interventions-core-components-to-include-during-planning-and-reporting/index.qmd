@@ -5,8 +5,8 @@ title: 'Clinical trials focusing on cancer pain educational interventions: core 
 acronym: ''
 provided-for: Clinical trials in cancer pain educational interventions
 rg-doi: ''
-pmid-id: '[20541899](http://www.ncbi.nlm.nih.gov/pubmed/20541899)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20541899
+pmid-id: '[20541899](https://pubmed.ncbi.nlm.nih.gov/20541899/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20541899/
 relevant-urls: ''
 full-bibliographic-reference: 'Stiles CR, Biondo PD, Cummings G, Hagen NA. Clinical
   trials focusing on cancer pain educational interventions: core components to include

@@ -5,8 +5,8 @@ title: Developing a guideline to standardize the citation of bioresources in jou
 acronym: CoBRA
 provided-for: Citation of bioresources in journal articles
 rg-doi: ''
-pmid-id: '[25855867](http://www.ncbi.nlm.nih.gov/pubmed/25855867)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25855867
+pmid-id: '[25855867](https://pubmed.ncbi.nlm.nih.gov/25855867/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25855867/
 relevant-urls: ''
 full-bibliographic-reference: Bravo E, Calzolari A, De Castro P, Mabile L, Napolitani
   F, Rossi AM, Cambon-Thomsen A. Developing a guideline to standardize the citation

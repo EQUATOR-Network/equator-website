@@ -4,8 +4,8 @@ title: Quality of methods reporting in animal models of colitis
 acronym: ''
 provided-for: Reporting the results of animal models of colitis.
 rg-doi: ''
-pmid-id: '[25989337](http://www.ncbi.nlm.nih.gov/pubmed/25989337)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25989337
+pmid-id: '[25989337](https://pubmed.ncbi.nlm.nih.gov/25989337/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25989337/
 relevant-urls: ''
 full-bibliographic-reference: Bramhall M, Flórez-Vargas O, Stevens R, Brass A, Cruickshank
   S. Quality of methods reporting in animal models of colitis. Inflamm Bowel Dis.

@@ -6,8 +6,8 @@ aliases:
 acronym: CONSORT-EHEALTH
 provided-for: Evaluation reports of Web-based and mobile health interventions
 rg-doi: ''
-pmid-id: '[22209829](http://www.ncbi.nlm.nih.gov/pubmed/22209829)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22209829
+pmid-id: '[22209829](https://pubmed.ncbi.nlm.nih.gov/22209829/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22209829/
 relevant-urls: ''
 full-bibliographic-reference: 'Eysenbach G; CONSORT-EHEALTH Group. CONSORT-EHEALTH:
   improving and standardizing evaluation reports of Web-based and mobile health interventions.

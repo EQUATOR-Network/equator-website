@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Definitions of terms that can be used to inform clinical trial feasibility
   in palliative care
 rg-doi: ''
-pmid-id: '[20488653](http://www.ncbi.nlm.nih.gov/pubmed/20488653)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20488653
+pmid-id: '[20488653](https://pubmed.ncbi.nlm.nih.gov/20488653/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20488653/
 relevant-urls: ''
 full-bibliographic-reference: Hagen NA, Wu JS, Stiles CR. A proposed taxonomy of terms
   to guide the clinical trial recruitment process. J Pain Symptom Manage. 2010;40(1):102-110.

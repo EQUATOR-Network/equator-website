@@ -6,12 +6,12 @@ aliases:
 acronym: STARE-HI
 provided-for: Evaluation studies in health informatics
 rg-doi: '10.1016/j.ijmedinf.2008.09.002'
-pmid-id: '[18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18930696
+pmid-id: '[18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18930696/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002) of STARE-HI.
 full-bibliographic-reference: |-
-  Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform. 2009;78(1):1-9. PMID: [18930696](http://www.ncbi.nlm.nih.gov/pubmed/18930696) [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002)
+  Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - Statement on reporting of evaluation studies in Health Informatics. Int J Med Inform. 2009;78(1):1-9. PMID: [18930696](https://pubmed.ncbi.nlm.nih.gov/18930696/) [full text](https://doi.org/10.1016/j.ijmedinf.2008.09.002)
 
 
 # OPTIONAL FIELDS
@@ -19,12 +19,12 @@ rg-language: English
 explanation-and-elaboration-papers: 'Brender J, Talmon J, de Keizer N, Nykanen P,
   Rigby M, Ammenwerth E.  STARE-HI - Statement on Reporting of Evaluation Studies
   in Health Informatics: Explanation and Elaboration. Appl Clin Inform. 2013;4(3):331-358.
-  PMID: [24155788](https://www.ncbi.nlm.nih.gov/pubmed/24155788)'
+  PMID: [24155788](https://pubmed.ncbi.nlm.nih.gov/24155788/)'
 guideline-history: ''
 relevant-more: |-
   **Specialised**
 
-  **STARE-HI Conference papers**: de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby M, Nykanen P. Systematic prioritization of the STARE-HI reporting items. An application to short conference papers on health informatics evaluation. Methods Inf Med. 2012;51(2):104-111. PMID: [21373719](http://www.ncbi.nlm.nih.gov/pubmed/21373719)
+  **STARE-HI Conference papers**: de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby M, Nykanen P. Systematic prioritization of the STARE-HI reporting items. An application to short conference papers on health informatics evaluation. Methods Inf Med. 2012;51(2):104-111. PMID: [21373719](https://pubmed.ncbi.nlm.nih.gov/21373719/)
 website-url: ''
 additional-languages: ''
 additional-information: ''

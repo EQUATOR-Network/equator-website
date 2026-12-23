@@ -5,8 +5,8 @@ title: Guidelines for reporting results of quality of life assessments in clinic
 acronym: ''
 provided-for: Quality of life assessments in clinical trials
 rg-doi: ''
-pmid-id: '[8973129](http://www.ncbi.nlm.nih.gov/pubmed/8973129)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/8973129
+pmid-id: '[8973129](https://pubmed.ncbi.nlm.nih.gov/8973129/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/8973129/
 relevant-urls: ''
 full-bibliographic-reference: Staquet M, Berzon R, Osoba D, Machin D. Guidelines for
   reporting results of quality of life assessments in clinical trials. Qual Life Res.

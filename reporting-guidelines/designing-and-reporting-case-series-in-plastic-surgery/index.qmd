@@ -4,8 +4,8 @@ title: Designing and reporting case series in plastic surgery
 acronym: ''
 provided-for: Reporting of case series in plastic surgery
 rg-doi: ''
-pmid-id: '[21544010](http://www.ncbi.nlm.nih.gov/pubmed/21544010)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21544010
+pmid-id: '[21544010](https://pubmed.ncbi.nlm.nih.gov/21544010/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21544010/
 relevant-urls: ''
 full-bibliographic-reference: Coroneos CJ, Ignacy TA, Thoma A. Designing and reporting
   case series in plastic surgery. Plast Reconstr Surg. 2011;128(4):361e-368e.

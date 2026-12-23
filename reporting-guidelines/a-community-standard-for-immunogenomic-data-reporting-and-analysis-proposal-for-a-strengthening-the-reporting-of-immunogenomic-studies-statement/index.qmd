@@ -5,8 +5,8 @@ title: 'A community standard for immunogenomic data reporting and analysis: prop
 acronym: STREIS
 provided-for: Immunogenomic data reporting and analysis
 rg-doi: ''
-pmid-id: '[21988720](http://www.ncbi.nlm.nih.gov/pubmed/21988720)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21988720
+pmid-id: '[21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21988720/
 relevant-urls: ''
 full-bibliographic-reference: 'Hollenbach JA, Mack SJ, Gourraud PA, Single RM, Maiers
   M, Middleton D, Thomson G, Marsh SG, Varney MD; for the Immunogenomics Data Analysis

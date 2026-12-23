@@ -5,8 +5,8 @@ title: Guidelines for the reporting of renal artery revascularization in clinica
 acronym: ''
 provided-for: Reporting of renal artery revascularization RCTs
 rg-doi: ''
-pmid-id: '[14514863](http://www.ncbi.nlm.nih.gov/pubmed/14514863)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14514863
+pmid-id: '[14514863](https://pubmed.ncbi.nlm.nih.gov/14514863/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14514863/
 relevant-urls: ''
 full-bibliographic-reference: Rundback JH, Sacks D, Kent KC, Cooper C, Jones D, Murphy
   T, Rosenfield K, White C, Bettmann M, Cortell S, Puschett J, Clair DG, Cole P; Councils

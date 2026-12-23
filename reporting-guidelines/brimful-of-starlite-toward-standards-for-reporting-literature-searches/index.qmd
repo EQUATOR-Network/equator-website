@@ -4,8 +4,8 @@ title: '“Brimful of STARLITE ”: toward standards for reporting literature se
 acronym: STARLITE
 provided-for: Reporting literature searches.
 rg-doi: ''
-pmid-id: '[17082834](http://www.ncbi.nlm.nih.gov/pubmed/17082834)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17082834
+pmid-id: '[17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/17082834/
 relevant-urls: ''
 full-bibliographic-reference: 'Booth A. "Brimful of STARLITE": toward standards for
   reporting literature searches. J Med Libr Assoc. 2006;94(4):421-429, e205.'

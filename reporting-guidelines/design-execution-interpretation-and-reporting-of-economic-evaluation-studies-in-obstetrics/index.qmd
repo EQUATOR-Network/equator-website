@@ -5,8 +5,8 @@ title: Design, execution, interpretation, and reporting of economic evaluation s
 acronym: ''
 provided-for: Economic evaluation studies in obstetrics
 rg-doi: ''
-pmid-id: '[15507923](http://www.ncbi.nlm.nih.gov/pubmed/15507923)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15507923
+pmid-id: '[15507923](https://pubmed.ncbi.nlm.nih.gov/15507923/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15507923/
 relevant-urls: ''
 full-bibliographic-reference: Vintzileos AM, Beazoglou T. Design, execution, interpretation,
   and reporting of economic evaluation studies in obstetrics. Am J Obstet Gynecol.

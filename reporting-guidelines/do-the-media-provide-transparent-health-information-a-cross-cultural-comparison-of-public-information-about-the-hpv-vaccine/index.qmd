@@ -5,8 +5,8 @@ title: Do the media provide transparent health information? A cross-cultural com
 acronym: ''
 provided-for: Standards for balanced reporting on websites and in newspapers.
 rg-doi: ''
-pmid-id: '[22421558](http://www.ncbi.nlm.nih.gov/pubmed/22421558)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22421558
+pmid-id: '[22421558](https://pubmed.ncbi.nlm.nih.gov/22421558/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22421558/
 relevant-urls: ''
 full-bibliographic-reference: Bodemer N, Müller SM, Okan Y, Garcia-Retamero R, Neumeyer-Gromen
   A. Do the media provide transparent health information? A cross-cultural comparison

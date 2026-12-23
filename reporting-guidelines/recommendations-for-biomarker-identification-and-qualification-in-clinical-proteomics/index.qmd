@@ -5,8 +5,8 @@ title: Recommendations for biomarker identification and qualification in clinica
 acronym: ''
 provided-for: Scientific reporting of proteomic biomarker data
 rg-doi: ''
-pmid-id: '[20739680](http://www.ncbi.nlm.nih.gov/pubmed/20739680)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20739680
+pmid-id: '[20739680](https://pubmed.ncbi.nlm.nih.gov/20739680/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20739680/
 relevant-urls: ''
 full-bibliographic-reference: Mischak H, Allmaier G, Apweiler R, Attwood T, Baumann
   M, Benigni A, Bennett SE, Bischoff R, Bongcam-Rudloff E, Capasso G, Coon JJ, D'Haese

@@ -5,8 +5,8 @@ title: 'Reporting whole-body vibration intervention studies: recommendations of 
 acronym: ''
 provided-for: Whole-body vibration intervention studies
 rg-doi: ''
-pmid-id: '[20811143](http://www.ncbi.nlm.nih.gov/pubmed/20811143)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20811143
+pmid-id: '[20811143](https://pubmed.ncbi.nlm.nih.gov/20811143/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20811143/
 relevant-urls: ''
 full-bibliographic-reference: 'Rauch F, Sievanen H, Boonen S, Cardinale M, Degens
   H, Felsenberg D, Roth J, Schoenau E, Verschueren S, Rittweger J. Reporting whole-body

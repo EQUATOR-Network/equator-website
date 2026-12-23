@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting clinically relevant and more informative adverse event information
   in clinical trial publications.
 rg-doi: ''
-pmid-id: '[27697753](https://www.ncbi.nlm.nih.gov/pubmed/27697753)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27697753
+pmid-id: '[27697753](https://pubmed.ncbi.nlm.nih.gov/27697753/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27697753/
 relevant-urls: ''
 full-bibliographic-reference: |-
   Lineberry N, Berlin JA, Mansi B, Glasser S, Berkwits M, Klem C, Bhattacharya A, Citrome L, Enck R, Fletcher J, Haller D, Chen TT, Laine C. Recommendations to improve adverse event reporting in clinical trial publications: a joint pharmaceutical industry/journal editor perspective.

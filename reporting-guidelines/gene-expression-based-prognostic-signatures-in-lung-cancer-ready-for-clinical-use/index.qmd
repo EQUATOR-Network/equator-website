@@ -6,8 +6,8 @@ acronym: ''
 provided-for: The design and analysis of prognostic factor studies in non-small cell
   lung cancer (NSCLC)
 rg-doi: ''
-pmid-id: '[20233996](http://www.ncbi.nlm.nih.gov/pubmed/20233996)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20233996
+pmid-id: '[20233996](https://pubmed.ncbi.nlm.nih.gov/20233996/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20233996/
 relevant-urls: ''
 full-bibliographic-reference: 'Subramanian J, Simon R. Gene expression-based prognostic
   signatures in lung cancer: ready for clinical use? J Natl Cancer Inst. 2010;102(7):464-474.'

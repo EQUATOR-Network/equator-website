@@ -6,8 +6,8 @@ aliases:
 acronym: COS-STAP Statement
 provided-for: Reporting core outcome set (COS) development studies.
 rg-doi: ''
-pmid-id: '[30744706](https://www.ncbi.nlm.nih.gov/pubmed/30744706)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/30744706
+pmid-id: '[30744706](https://pubmed.ncbi.nlm.nih.gov/30744706/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30744706/
 relevant-urls: The full-text of this reporting guideline is freely available at:<https://trialsjournal.biomedcentral.com/articles/10.1186/s13063-019-3230-x>
 full-bibliographic-reference: 'Kirkham JJ, Gorst S, Altman DG, Blazeby JM, Clarke
   M, Tunis S, Williamson PR; COS-STAP Group. Core Outcome Set-STAndardised Protocol

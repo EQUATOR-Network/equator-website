@@ -25,7 +25,7 @@ additional-languages: ''
 additional-information: |-
   A commentary about this reporting guideline has been published in Nature Neuroscience:
 
-  Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline JB, Proal E, Thirion B, Van Essen DC, White T, Yeo BT. Best practices in data analysis and sharing in neuroimaging using MRI. Nat Neurosci. 2017;20(3):299-303. PMID: [28230846](https://www.ncbi.nlm.nih.gov/pubmed/28230846)
+  Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline JB, Proal E, Thirion B, Van Essen DC, White T, Yeo BT. Best practices in data analysis and sharing in neuroimaging using MRI. Nat Neurosci. 2017;20(3):299-303. PMID: [28230846](https://pubmed.ncbi.nlm.nih.gov/28230846/)
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

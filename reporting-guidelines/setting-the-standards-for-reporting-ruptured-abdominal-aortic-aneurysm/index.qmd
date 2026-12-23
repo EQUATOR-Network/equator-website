@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting the physiological state of patients at the induction for surgery,
   the CT scan findings and the severity of rupture at open surgery
 rg-doi: ''
-pmid-id: '[20547575](http://www.ncbi.nlm.nih.gov/pubmed/20547575)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20547575
+pmid-id: '[20547575](https://pubmed.ncbi.nlm.nih.gov/20547575/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20547575/
 relevant-urls: ''
 full-bibliographic-reference: Soong CV, Dasari BV, Loan W, Hannon R, Lee B, Lau L,
   Thompson M. Setting the standards for reporting ruptured abdominal aortic aneurysm.

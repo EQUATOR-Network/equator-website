@@ -5,8 +5,8 @@ title: 'Using qualitative methods for attribute development for discrete choice 
 acronym: ''
 provided-for: Reporting of attribute development for discrete choice experiments
 rg-doi: ''
-pmid-id: '[21557381](http://www.ncbi.nlm.nih.gov/pubmed/21557381)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21557381
+pmid-id: '[21557381](https://pubmed.ncbi.nlm.nih.gov/21557381/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21557381/
 relevant-urls: ''
 full-bibliographic-reference: 'Coast J, Al-Janabi H, Sutton EJ, Horrocks SA, Vosper
   AJ, Swancutt DR, Flynn TN. Using qualitative methods for attribute development for

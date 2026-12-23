@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Reporting of instrumental variable methods in comparative safety and
   effectiveness research
 rg-doi: ''
-pmid-id: '[20354968](http://www.ncbi.nlm.nih.gov/pubmed/20354968)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20354968
+pmid-id: '[20354968](https://pubmed.ncbi.nlm.nih.gov/20354968/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20354968/
 relevant-urls: ''
 full-bibliographic-reference: Brookhart MA, Rassen JA, Schneeweiss S. Instrumental
   variable methods in comparative safety and effectiveness research. Pharmacoepidemiol

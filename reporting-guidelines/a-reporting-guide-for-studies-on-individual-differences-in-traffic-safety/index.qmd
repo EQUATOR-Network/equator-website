@@ -4,8 +4,8 @@ title: A reporting guide for studies on individual differences in traffic safety
 acronym: ''
 provided-for: Reporting accident prediction studies.
 rg-doi: ''
-pmid-id: '[20846555](http://www.ncbi.nlm.nih.gov/pubmed/20846555)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20846555
+pmid-id: '[20846555](https://pubmed.ncbi.nlm.nih.gov/20846555/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20846555/
 relevant-urls: ''
 full-bibliographic-reference: af Wåhlberg AE. A reporting guide for studies on individual
   differences in traffic safety. J Safety Res. 2010;41(4):381-383.

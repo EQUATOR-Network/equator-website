@@ -5,8 +5,8 @@ title: 'Recommendations for the improved effectiveness and reporting of telemedi
 acronym: ''
 provided-for: Reporting telemedicine programs in developing countries.
 rg-doi: ''
-pmid-id: '[26103465](http://www.ncbi.nlm.nih.gov/pubmed/26103465)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26103465
+pmid-id: '[26103465](https://pubmed.ncbi.nlm.nih.gov/26103465/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26103465/
 relevant-urls: ''
 full-bibliographic-reference: 'Khanal S, Burgon J, Leonard S, Griffiths M, Eddowes
   LA. Recommendations for the Improved Effectiveness and Reporting of Telemedicine

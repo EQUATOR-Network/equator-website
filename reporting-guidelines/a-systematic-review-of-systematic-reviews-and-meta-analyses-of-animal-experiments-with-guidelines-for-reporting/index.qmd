@@ -5,8 +5,8 @@ title: A systematic review of systematic reviews and meta-analyses of animal exp
 acronym: ''
 provided-for: Reporting of systematic reviews and meta-analyses of animal experiments.
 rg-doi: ''
-pmid-id: '[16923604](http://www.ncbi.nlm.nih.gov/pubmed/16923604)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16923604
+pmid-id: '[16923604](https://pubmed.ncbi.nlm.nih.gov/16923604/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16923604/
 relevant-urls: ''
 full-bibliographic-reference: 'Peters JL, Sutton AJ, Jones DR, Rushton L, Abrams KR.
   A systematic review of systematic reviews and meta-analyses of animal experiments

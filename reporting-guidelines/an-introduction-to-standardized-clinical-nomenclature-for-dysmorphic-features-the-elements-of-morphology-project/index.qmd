@@ -5,8 +5,8 @@ title: 'An introduction to standardized clinical nomenclature for dysmorphic fea
 acronym: ''
 provided-for: Standardised terminology to describe human structural malformations.
 rg-doi: ''
-pmid-id: '[20920337](http://www.ncbi.nlm.nih.gov/pubmed/20920337)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20920337
+pmid-id: '[20920337](https://pubmed.ncbi.nlm.nih.gov/20920337/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20920337/
 relevant-urls: ''
 full-bibliographic-reference: 'Biesecker LG. An introduction to standardized clinical
   nomenclature for dysmorphic features: the Elements of Morphology project. BMC Med.

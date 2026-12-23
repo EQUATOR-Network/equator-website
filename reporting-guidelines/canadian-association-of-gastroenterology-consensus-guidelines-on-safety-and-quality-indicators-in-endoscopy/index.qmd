@@ -5,8 +5,8 @@ title: Canadian Association of Gastroenterology consensus guidelines on safety a
 acronym: ''
 provided-for: Safety and quality indicators in endoscopy.
 rg-doi: ''
-pmid-id: '[22308578](http://www.ncbi.nlm.nih.gov/pubmed/22308578)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22308578
+pmid-id: '[22308578](https://pubmed.ncbi.nlm.nih.gov/22308578/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22308578/
 relevant-urls: ''
 full-bibliographic-reference: Armstrong D, Barkun A, Bridges R, Carter R, de Gara
   C, Dube C, Enns R, Hollingworth R, Macintosh D, Borgaonkar M, Forget S, Leontiadis

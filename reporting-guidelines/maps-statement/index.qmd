@@ -12,17 +12,17 @@ relevant-urls: ''
 full-bibliographic-reference: |-
   Petrou S, Rivero-Arias O, Dakin H, Longworth L, Oppe M, Froud R, Gray A. Preferred reporting items for studies mapping onto preference-based outcome measures: The MAPS statement.
 
-  J Med Econ. 2015;1-7. PMID: [26295698](http://www.ncbi.nlm.nih.gov/pubmed/26295698)
+  J Med Econ. 2015;1-7. PMID: [26295698](https://pubmed.ncbi.nlm.nih.gov/26295698/)
 
-  Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](http://www.ncbi.nlm.nih.gov/pubmed/26235547)
+  Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](https://pubmed.ncbi.nlm.nih.gov/26235547/)
 
-  Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](http://www.ncbi.nlm.nih.gov/pubmed/26232268)
+  Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](https://pubmed.ncbi.nlm.nih.gov/26232268/)
 
-  Pharmacoeconomics. 2015. PMID: [26232201](http://www.ncbi.nlm.nih.gov/pubmed/26232201)
+  Pharmacoeconomics. 2015. PMID: [26232201](https://pubmed.ncbi.nlm.nih.gov/26232201/)
 
-  Appl Health Econ Health Policy. 2015. PMID: [26231987](http://www.ncbi.nlm.nih.gov/pubmed/26231987)
+  Appl Health Econ Health Policy. 2015. PMID: [26231987](https://pubmed.ncbi.nlm.nih.gov/26231987/)
 
-  Qual Life Res. 2015. PMID: [26231589](http://www.ncbi.nlm.nih.gov/pubmed/26231589)
+  Qual Life Res. 2015. PMID: [26231589](https://pubmed.ncbi.nlm.nih.gov/26231589/)
 
   Medical Decision Making. 2015. [Full-text article](http://mdm.sagepub.com/content/35/6/NP1.full)
 
@@ -32,7 +32,7 @@ rg-language: English
 explanation-and-elaboration-papers: 'Petrou S, Rivero-Arias O, Dakin H, Longworth
   L, Oppe M, Froud R, Gray A. The MAPS Reporting Statement for Studies Mapping onto
   Generic Preference-Based Outcome Measures: Explanation and Elaboration. Pharmacoeconomics.
-  2015. PMID: [26232200](http://www.ncbi.nlm.nih.gov/pubmed/26232200)'
+  2015. PMID: [26232200](https://pubmed.ncbi.nlm.nih.gov/26232200/)'
 guideline-history: ''
 relevant-more: ''
 website-url: ''

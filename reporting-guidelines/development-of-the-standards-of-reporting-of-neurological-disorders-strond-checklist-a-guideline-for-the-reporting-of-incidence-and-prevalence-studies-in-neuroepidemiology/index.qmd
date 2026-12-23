@@ -14,9 +14,9 @@ full-bibliographic-reference: |-
 
   This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.
 
-  Neurology. 2015;85(9):821-828. PMID: [26163431](http://www.ncbi.nlm.nih.gov/pubmed/26163431)
+  Neurology. 2015;85(9):821-828. PMID: [26163431](https://pubmed.ncbi.nlm.nih.gov/26163431/)
 
-  Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](http://www.ncbi.nlm.nih.gov/pubmed/26088602)
+  Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](https://pubmed.ncbi.nlm.nih.gov/26088602/)
 
 
 # OPTIONAL FIELDS
@@ -26,7 +26,7 @@ explanation-and-elaboration-papers: 'Bennett DA, Brayne C, Feigin VL, Barker-Col
   G, Nagel G, Preux PM, Rothwell PM, Svenson LW. Explanation and Elaboration of the
   Standards of Reporting of Neurological Disorders Checklist: A Guideline for the
   Reporting of Incidence and Prevalence Studies in Neuroepidemiology. Neuroepidemiology.
-  2015;45(2):113-137. PMID: [26390430](http://www.ncbi.nlm.nih.gov/pubmed/26390430)'
+  2015;45(2):113-137. PMID: [26390430](https://pubmed.ncbi.nlm.nih.gov/26390430/)'
 guideline-history: ''
 relevant-more: ''
 website-url: ''

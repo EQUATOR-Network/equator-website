@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Multivariate risk-based heterogeneity in treatment effects (HTE) in
   clinical trials
 rg-doi: ''
-pmid-id: '[20704705](http://www.ncbi.nlm.nih.gov/pubmed/20704705)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20704705
+pmid-id: '[20704705](https://pubmed.ncbi.nlm.nih.gov/20704705/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20704705/
 relevant-urls: ''
 full-bibliographic-reference: 'Kent DM, Rothwell PM, Ioannidis JP, Altman DG, Hayward
   RA. Assessing and reporting heterogeneity in treatment effects in clinical trials:

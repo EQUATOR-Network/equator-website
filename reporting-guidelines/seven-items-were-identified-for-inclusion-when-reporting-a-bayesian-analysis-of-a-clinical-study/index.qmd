@@ -5,8 +5,8 @@ title: Seven items were identified for inclusion when reporting a Bayesian analy
 acronym: ROBUST
 provided-for: Bayesian analysis of a clinical study
 rg-doi: ''
-pmid-id: '[15718115]( http://www.ncbi.nlm.nih.gov/pubmed/15718115)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15718115
+pmid-id: '[15718115]( https://pubmed.ncbi.nlm.nih.gov/15718115/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15718115/
 relevant-urls: ''
 full-bibliographic-reference: Sung L, Hayden J, Greenberg ML, Koren G, Feldman BM,
   Tomlinson GA. Seven items were identified for inclusion when reporting a Bayesian

@@ -5,8 +5,8 @@ title: 'Multiple imputation for missing data in epidemiological and clinical res
 acronym: ''
 provided-for: Analyses affected by missing data and analyses based on multiple imputation
 rg-doi: ''
-pmid-id: '[19564179](http://www.ncbi.nlm.nih.gov/pubmed/19564179)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19564179
+pmid-id: '[19564179](https://pubmed.ncbi.nlm.nih.gov/19564179/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19564179/
 relevant-urls: ''
 full-bibliographic-reference: 'Sterne JA, White IR, Carlin JB, Spratt M, Royston P,
   Kenward MG, Wood AM, Carpenter JR. Multiple imputation for missing data in epidemiological

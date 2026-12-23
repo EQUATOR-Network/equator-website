@@ -4,8 +4,8 @@ title: 'Reporting format for economic evaluation. Part II : Focus on modelling s
 acronym: ''
 provided-for: Economic evaluations based on modelling studies
 rg-doi: ''
-pmid-id: '[10186465](http://www.ncbi.nlm.nih.gov/pubmed/10186465)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10186465
+pmid-id: '[10186465](https://pubmed.ncbi.nlm.nih.gov/10186465/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10186465/
 relevant-urls: ''
 full-bibliographic-reference: 'Nuijten MJ, Pronk MH, Brorens MJ, Hekster YA, Lockefeer
   JH, de Smet PA, Bonsel G, van der Kuy A. Reporting format for economic evaluation.

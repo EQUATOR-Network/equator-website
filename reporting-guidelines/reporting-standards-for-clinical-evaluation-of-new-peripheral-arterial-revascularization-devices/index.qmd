@@ -5,8 +5,8 @@ title: Reporting standards for clinical evaluation of new peripheral arterial re
 acronym: ''
 provided-for: Clinical evaluation of new peripheral arterial revascularization devices
 rg-doi: ''
-pmid-id: '[14514855](http://www.ncbi.nlm.nih.gov/pubmed/14514855)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14514855
+pmid-id: '[14514855](https://pubmed.ncbi.nlm.nih.gov/14514855/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14514855/
 relevant-urls: ''
 full-bibliographic-reference: Sacks D, Marinelli DL, Martin LG, Spies JB; Society
   of Interventional Radiology Technology Assessment Committee. Reporting standards

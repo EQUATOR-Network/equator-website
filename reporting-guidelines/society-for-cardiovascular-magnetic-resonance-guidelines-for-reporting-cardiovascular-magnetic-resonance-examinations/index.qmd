@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Cardiac and vascular imaging findings related to the performance of
   cardiovascular magnetic resonance (CMR) examinations
 rg-doi: ''
-pmid-id: '[19257889](http://www.ncbi.nlm.nih.gov/pubmed/19257889)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19257889
+pmid-id: '[19257889](https://pubmed.ncbi.nlm.nih.gov/19257889/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19257889/
 relevant-urls: ''
 full-bibliographic-reference: Hundley WG, Bluemke D, Bogaert JG, Friedrich MG, Higgins
   CB, Lawson MA, McConnell MV, Raman SV, van Rossum AC, Flamm S, Kramer CM, Nagel

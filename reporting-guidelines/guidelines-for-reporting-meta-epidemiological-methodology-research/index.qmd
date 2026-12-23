@@ -4,8 +4,8 @@ title: Guidelines for reporting meta-epidemiological methodology research
 acronym: ''
 provided-for: Reporting meta-epidemiological methodology research studies.
 rg-doi: ''
-pmid-id: '[28701372](https://www.ncbi.nlm.nih.gov/pubmed/28701372)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28701372
+pmid-id: '[28701372](https://pubmed.ncbi.nlm.nih.gov/28701372/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28701372/
 relevant-urls: ''
 full-bibliographic-reference: Murad MH, Wang Z. Guidelines for reporting meta-epidemiological
   methodology research. Evid Based Med. 2017 Aug;22(4):139-142.

@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting of pregnancy-related information in anti-malarial efficacy
   studies.
 rg-doi: ''
-pmid-id: '[29254487](https://www.ncbi.nlm.nih.gov/pubmed/29254487)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29254487
+pmid-id: '[29254487](https://pubmed.ncbi.nlm.nih.gov/29254487/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29254487/
 relevant-urls: ''
 full-bibliographic-reference: 'Saito M, Gilder ME, Nosten F, Guérin PJ, McGready R.
   Methodology of assessment and reporting of safety in anti-malarial treatment efficacy

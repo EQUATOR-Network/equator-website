@@ -4,8 +4,8 @@ title: 'Too many digits: the presentation of numerical data'
 acronym: ''
 provided-for: Recommendations for rounding summary statistics.
 rg-doi: ''
-pmid-id: '[25877157](http://www.ncbi.nlm.nih.gov/pubmed/25877157)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25877157
+pmid-id: '[25877157](https://pubmed.ncbi.nlm.nih.gov/25877157/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25877157/
 relevant-urls: 'The full-text of this reporting guideline is freely available from:
   <http://adc.bmj.com/content/100/7/608.long>'
 full-bibliographic-reference: 'Cole TJ. Too many digits: the presentation of numerical

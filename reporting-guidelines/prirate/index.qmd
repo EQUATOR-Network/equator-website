@@ -6,8 +6,8 @@ aliases:
 acronym: PRIRATE
 provided-for: Reporting randomised clinical trials in the specialty of Endodontics.
 rg-doi: ''
-pmid-id: '[32196696](https://www.ncbi.nlm.nih.gov/pubmed/32196696)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/32196696
+pmid-id: '[32196696](https://pubmed.ncbi.nlm.nih.gov/32196696/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32196696/
 relevant-urls: ''
 full-bibliographic-reference: 'Nagendrababu V, Duncan HF, Bjørndal L, Kvist T, Priya
   E, Jayaraman J, Pulikkotil SJ, Pigg M, Rechenberg DK, Vaeth M, Dummer PMH. PRIRATE
@@ -20,7 +20,7 @@ rg-language: English
 explanation-and-elaboration-papers: 'Nagendrababu V, Duncan HF, Bjørndal L, Kvist
   T, Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. PRIRATE 2020 guidelines for
   reporting randomized trials in Endodontics: explanation and elaboration. Int Endod
-  J. 2020;53(6):774-803. PMID: [32266988](https://www.ncbi.nlm.nih.gov/pubmed/32266988)'
+  J. 2020;53(6):774-803. PMID: [32266988](https://pubmed.ncbi.nlm.nih.gov/32266988/)'
 guideline-history: ''
 relevant-more: ''
 website-url: <http://pride-endodonticguidelines.org/prirate/>
@@ -30,7 +30,7 @@ additional-information: |-
 
   Nagendrababu V, Duncan HF, Bjørndal L, Kvist T, Priya E, Pulikkotil SJ, Jayaraman J, Dummer PMH. Preferred Reporting Items for RAndomized Trials in Endodontics (PRIRATE) guidelines: a development protocol. Int Endod J. 2019;52(7):974-978.
 
-  PMID: [30702139](https://www.ncbi.nlm.nih.gov/pubmed/30702139)
+  PMID: [30702139](https://pubmed.ncbi.nlm.nih.gov/30702139/)
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

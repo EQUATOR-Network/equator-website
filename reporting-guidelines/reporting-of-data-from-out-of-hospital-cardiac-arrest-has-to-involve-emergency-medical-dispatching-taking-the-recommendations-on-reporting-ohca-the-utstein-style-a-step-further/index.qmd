@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting of the medical emergency dispatch process for out-of-hospital
   cardiac arrest
 rg-doi: ''
-pmid-id: '[21907688](http://www.ncbi.nlm.nih.gov/pubmed/21907688)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21907688
+pmid-id: '[21907688](https://pubmed.ncbi.nlm.nih.gov/21907688/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21907688/
 relevant-urls: ''
 full-bibliographic-reference: Castrén M, Bohm K, Kvam AM, Bovim E, Christensen EF,
   Steen-Hansen JE, Karlsten R. Reporting of data from out-of-hospital cardiac arrest

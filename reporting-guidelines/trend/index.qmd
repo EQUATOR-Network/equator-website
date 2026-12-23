@@ -6,8 +6,8 @@ aliases:
 acronym: TREND
 provided-for: Reporting of intervention evaluation studies using nonrandomized designs
 rg-doi: ''
-pmid-id: '[14998794](http://www.ncbi.nlm.nih.gov/pubmed/14998794)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14998794
+pmid-id: '[14998794](https://pubmed.ncbi.nlm.nih.gov/14998794/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14998794/
 relevant-urls: 'TREND website: <https://www.cdc.gov/hivpartners/php/trend-statement/index.html>'
 full-bibliographic-reference: 'Des Jarlais DC, Lyles C, Crepaz N, Trend Group. Improving
   the reporting quality of nonrandomized evaluations of behavioral and public health

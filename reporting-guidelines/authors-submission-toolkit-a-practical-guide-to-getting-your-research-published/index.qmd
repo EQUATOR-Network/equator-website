@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Best practice in the preparation and submission of manuscripts describing
   sponsored research
 rg-doi: ''
-pmid-id: '[20569069](http://www.ncbi.nlm.nih.gov/pubmed/20569069)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20569069
+pmid-id: '[20569069](https://pubmed.ncbi.nlm.nih.gov/20569069/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20569069/
 relevant-urls: ''
 full-bibliographic-reference: 'Chipperfield L, Citrome L, Clark J, David FS, Enck
   R, Evangelista M, Gonzalez J, Groves T, Magrann J, Mansi B, Miller C, Mooney LA,

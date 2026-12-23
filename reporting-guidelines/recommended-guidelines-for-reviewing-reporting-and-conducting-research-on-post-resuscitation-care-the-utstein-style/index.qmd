@@ -5,8 +5,8 @@ title: 'Recommended guidelines for reviewing, reporting, and conducting research
 acronym: ''
 provided-for: Reporting research during the post-resuscitation period in hospital
 rg-doi: ''
-pmid-id: '[16129543](http://www.ncbi.nlm.nih.gov/pubmed/16129543)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16129543
+pmid-id: '[16129543](https://pubmed.ncbi.nlm.nih.gov/16129543/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16129543/
 relevant-urls: ''
 full-bibliographic-reference: 'Langhelle A, Nolan J, Herlitz J, Castren M, Wenzel
   V, Soreide E, Engdahl J, Steen PA; 2003 Utstein Consensus Symposium. Recommended

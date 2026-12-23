@@ -4,8 +4,8 @@ title: 'Figures in clinical trial reports: current practice & scope for improvem
 acronym: ''
 provided-for: Use of figures in reports of randomised clinical trials
 rg-doi: ''
-pmid-id: '[18021449](http://www.ncbi.nlm.nih.gov/pubmed/18021449)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18021449
+pmid-id: '[18021449](https://pubmed.ncbi.nlm.nih.gov/18021449/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18021449/
 relevant-urls: ''
 full-bibliographic-reference: 'Pocock SJ, Travison TG, Wruck LM. Figures in clinical
   trial reports: current practice & scope for improvement. Trials 2007;8:36.'

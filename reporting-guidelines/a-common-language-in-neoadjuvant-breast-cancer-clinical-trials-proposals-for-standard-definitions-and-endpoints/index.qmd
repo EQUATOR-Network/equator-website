@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Standard definitions and endpoints for neoadjuvant clinical trials in
   breast cancer
 rg-doi: ''
-pmid-id: '[22652232](http://www.ncbi.nlm.nih.gov/pubmed/22652232)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22652232
+pmid-id: '[22652232](https://pubmed.ncbi.nlm.nih.gov/22652232/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22652232/
 relevant-urls: ''
 full-bibliographic-reference: 'Fumagalli D, Bedard PL, Nahleh Z, Michiels S, Sotiriou
   C, Loi S, Sparano JA, Ellis M, Hylton N, Zujewski JA, Hudis C, Esserman L, Piccart

@@ -4,8 +4,8 @@ title: 'Good laboratory practice: preventing introduction of bias at the bench'
 acronym: ''
 provided-for: Reporting of animal experiments modeling human stroke
 rg-doi: ''
-pmid-id: '[18703798](http://www.ncbi.nlm.nih.gov/pubmed/18703798)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18703798
+pmid-id: '[18703798](https://pubmed.ncbi.nlm.nih.gov/18703798/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18703798/
 relevant-urls: ''
 full-bibliographic-reference: 'Macleod MR, Fisher M, O''Collins V, Sena ES, Dirnagl
   U, Bath PM, Buchan A, van der Worp HB, Traystman R, Minematsu K, Donnan GA, Howells

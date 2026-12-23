@@ -5,8 +5,8 @@ title: Proposed best practice for statisticians in the reporting and publication
 acronym: ''
 provided-for: Pharmaceutical industry-sponsored clinical trials
 rg-doi: ''
-pmid-id: '[20187020](http://www.ncbi.nlm.nih.gov/pubmed/20187020)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20187020
+pmid-id: '[20187020](https://pubmed.ncbi.nlm.nih.gov/20187020/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20187020/
 relevant-urls: ''
 full-bibliographic-reference: Matcham J, Julious S, Pyke S, O'Kelly M, Todd S, Seldrup
   J, Day S. Proposed best practice for statisticians in the reporting and publication

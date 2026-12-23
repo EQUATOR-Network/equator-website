@@ -4,8 +4,8 @@ title: Guidelines for the reporting of treatment trials for alcohol use disorder
 acronym: ''
 provided-for: Reporting results of alcohol treatment trials.
 rg-doi: ''
-pmid-id: '[26259958](http://www.ncbi.nlm.nih.gov/pubmed/26259958)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/26259958
+pmid-id: '[26259958](https://pubmed.ncbi.nlm.nih.gov/26259958/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26259958/
 relevant-urls: ''
 full-bibliographic-reference: Witkiewitz K, Finney JW, Harris AH, Kivlahan DR, Kranzler
   HR. Guidelines for the reporting of treatment trials for alcohol use disorders.

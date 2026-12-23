@@ -4,8 +4,8 @@ title: Guidelines for reporting non-randomised studies
 acronym: ''
 provided-for: Non-randomised studies
 rg-doi: ''
-pmid-id: '[15353903]( http://www.ncbi.nlm.nih.gov/pubmed/15353903)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15353903
+pmid-id: '[15353903]( https://pubmed.ncbi.nlm.nih.gov/15353903/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15353903/
 relevant-urls: ''
 full-bibliographic-reference: Reeves BC, Gaus W. Guidelines for reporting non-randomised
   studies. Forsch Komplementarmed Klass Naturheilkd. 2004;11 Suppl 1:46-52.

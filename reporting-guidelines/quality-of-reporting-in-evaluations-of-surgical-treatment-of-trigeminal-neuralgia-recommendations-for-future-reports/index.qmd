@@ -5,8 +5,8 @@ title: 'Quality of reporting in evaluations of surgical treatment of trigeminal 
 acronym: ''
 provided-for: Reporting outcomes of surgical treatment of trigeminal neuralgia
 rg-doi: ''
-pmid-id: '[12823880](http://www.ncbi.nlm.nih.gov/pubmed/12823880)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/12823880
+pmid-id: '[12823880](https://pubmed.ncbi.nlm.nih.gov/12823880/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/12823880/
 relevant-urls: ''
 full-bibliographic-reference: 'Zakrzewska JM, Lopez BC. Quality of reporting in evaluations
   of surgical treatment of trigeminal neuralgia: recommendations for future reports.

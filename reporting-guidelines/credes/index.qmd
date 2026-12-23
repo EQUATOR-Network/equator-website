@@ -6,8 +6,8 @@ acronym: CREDES
 provided-for: Reporting of Delphi studies in the context of studies using the Delphi
   technique for the development of best practice guidance in palliative care.
 rg-doi: ''
-pmid-id: '[28190381](https://www.ncbi.nlm.nih.gov/pubmed/28190381)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28190381
+pmid-id: '[28190381](https://pubmed.ncbi.nlm.nih.gov/28190381/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28190381/
 relevant-urls: ''
 full-bibliographic-reference: 'Jünger S, Payne SA, Brine J, Radbruch L, Brearley SG.
   Guidance on Conducting and REporting DElphi Studies (CREDES) in palliative care:

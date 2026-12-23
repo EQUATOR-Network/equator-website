@@ -5,8 +5,8 @@ title: More medical journals should inform their contributors about three key pr
 acronym: ''
 provided-for: Graph construction
 rg-doi: ''
-pmid-id: '[16980140](http://www.ncbi.nlm.nih.gov/pubmed/16980140)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/16980140
+pmid-id: '[16980140](https://pubmed.ncbi.nlm.nih.gov/16980140/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/16980140/
 relevant-urls: ''
 full-bibliographic-reference: Puhan MA, ter RG, Eichler K, Steurer J, Bachmann LM.
   More medical journals should inform their contributors about three key principles

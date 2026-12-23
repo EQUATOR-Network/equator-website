@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting of clinical trials that record electrodermal activity (EDA)
   at acupuncture points (acupoints)
 rg-doi: ''
-pmid-id: '[21440875](http://www.ncbi.nlm.nih.gov/pubmed/21440875)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21440875
+pmid-id: '[21440875](https://pubmed.ncbi.nlm.nih.gov/21440875/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21440875/
 relevant-urls: ''
 full-bibliographic-reference: 'Colbert AP, Spaulding K, Larsen A, Ahn AC, Cutro JA.
   Electrodermal activity at acupoints: literature review and recommendations for reporting

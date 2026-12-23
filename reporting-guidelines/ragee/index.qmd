@@ -6,12 +6,12 @@ aliases:
 acronym: RAGEE
 provided-for: Predictive validity studies of violence risk assessments
 rg-doi: '10.1037/lhb0000090'
-pmid-id: '[25133921](http://www.ncbi.nlm.nih.gov/pubmed/25133921)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25133921
+pmid-id: '[25133921](https://pubmed.ncbi.nlm.nih.gov/25133921/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25133921/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1037/lhb0000090) of RAGEE.
 full-bibliographic-reference: |-
-  Singh JP, Yang S, Mulvey EP; The RAGEE Group. Reporting Guidance for Violence Risk Assessment Predictive Validity Studies: The RAGEE Statement. Law Hum Behav. 2015; 39: 15-22. PMID: [25133921](http://www.ncbi.nlm.nih.gov/pubmed/25133921) [full text](https://doi.org/10.1037/lhb0000090)
+  Singh JP, Yang S, Mulvey EP; The RAGEE Group. Reporting Guidance for Violence Risk Assessment Predictive Validity Studies: The RAGEE Statement. Law Hum Behav. 2015; 39: 15-22. PMID: [25133921](https://pubmed.ncbi.nlm.nih.gov/25133921/) [full text](https://doi.org/10.1037/lhb0000090)
 
 
 # OPTIONAL FIELDS

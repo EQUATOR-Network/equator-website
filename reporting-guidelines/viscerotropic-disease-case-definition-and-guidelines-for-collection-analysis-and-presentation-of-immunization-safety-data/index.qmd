@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Definitions for viscerotropic disease as an adverse event following
   immunization
 rg-doi: ''
-pmid-id: '[22561144](http://www.ncbi.nlm.nih.gov/pubmed/22561144)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22561144
+pmid-id: '[22561144](https://pubmed.ncbi.nlm.nih.gov/22561144/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22561144/
 relevant-urls: ''
 full-bibliographic-reference: 'Gershman MD, Staples JE, Bentsi-Enchill AD, Breugelmans
   JG, Brito GS, Camacho LA, Cottin P, Domingo C, Durbin A, Gascon J, Guenaneche F,

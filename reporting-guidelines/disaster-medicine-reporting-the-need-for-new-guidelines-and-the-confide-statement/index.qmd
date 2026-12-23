@@ -4,8 +4,8 @@ title: 'Disaster medicine reporting: the need for new guidelines and the CONFIDE
 acronym: CONFIDE
 provided-for: Reporting field interventions in disasters and emergencies
 rg-doi: ''
-pmid-id: '[21143395](http://www.ncbi.nlm.nih.gov/pubmed/21143395)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21143395
+pmid-id: '[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21143395/
 relevant-urls: ''
 full-bibliographic-reference: 'Bradt DA, Aitken P. Disaster medicine reporting: the
   need for new guidelines and the CONFIDE statement. Emerg Med Australas. 2010;22(6):483-487.'

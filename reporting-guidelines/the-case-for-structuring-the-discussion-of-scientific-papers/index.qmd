@@ -4,8 +4,8 @@ title: The case for structuring the discussion of scientific papers
 acronym: ''
 provided-for: The discussion section of scientific papers
 rg-doi: ''
-pmid-id: '[10231230](http://www.ncbi.nlm.nih.gov/pubmed/10231230)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/10231230
+pmid-id: '[10231230](https://pubmed.ncbi.nlm.nih.gov/10231230/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/10231230/
 relevant-urls: ''
 full-bibliographic-reference: Docherty M, Smith R. The case for structuring the discussion
   of scientific papers. BMJ. 1999;318(7193):1224-1225.

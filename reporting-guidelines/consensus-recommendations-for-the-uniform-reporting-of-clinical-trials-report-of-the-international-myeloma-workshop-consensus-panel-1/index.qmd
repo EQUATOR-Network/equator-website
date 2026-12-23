@@ -5,8 +5,8 @@ title: 'Consensus recommendations for the uniform reporting of clinical trials: 
 acronym: ''
 provided-for: Myeloma clinical trials
 rg-doi: ''
-pmid-id: '[21292775](http://www.ncbi.nlm.nih.gov/pubmed/21292775)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21292775
+pmid-id: '[21292775](https://pubmed.ncbi.nlm.nih.gov/21292775/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21292775/
 relevant-urls: ''
 full-bibliographic-reference: 'Rajkumar SV, Harousseau JL, Durie B, Anderson KC, Dimopoulos
   M, Kyle R, Blade J, Richardson P, Orlowski R, Siegel D, Jagannath S, Facon T, Avet-Loiseau

@@ -6,8 +6,8 @@ aliases:
 acronym: PRICE 2020
 provided-for: Reporting case reports in the specialty of Endodontology.
 rg-doi: ''
-pmid-id: '[32090342](https://www.ncbi.nlm.nih.gov/pubmed/32090342)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/32090342
+pmid-id: '[32090342](https://pubmed.ncbi.nlm.nih.gov/32090342/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32090342/
 relevant-urls: ''
 full-bibliographic-reference: 'Nagendrababu V, Chong BS, McCabe P, Shah PK, Priya
   E, Jayaraman J, Pulikkotil SJ, Setzer FC, Sunde PT, Dummer PMH. PRICE 2020 guidelines
@@ -20,7 +20,7 @@ rg-language: English
 explanation-and-elaboration-papers: 'Nagendrababu V, Chong BS, McCabe P, Shah PK,
   Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. PRICE 2020 guidelines for reporting
   case reports in Endodontics: explanation and elaboration. Int Endod J. 2020. PMID:
-  [32221975](https://www.ncbi.nlm.nih.gov/pubmed/32221975)'
+  [32221975](https://pubmed.ncbi.nlm.nih.gov/32221975/)'
 guideline-history: ''
 relevant-more: ''
 website-url: <http://pride-endodonticguidelines.org/price/>
@@ -28,7 +28,7 @@ additional-languages: ''
 additional-information: |-
   The protocol for guideline development is available at:
 
-  Nagendrababu V, Chong BS, McCabe P, Shah PK, Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. Guidelines for reporting the quality of clinical case reports in Endodontics: a development protocol. Int Endod J. 2019 Jun;52(6):775-778. PMID: [30586165](https://www.ncbi.nlm.nih.gov/pubmed/30586165)
+  Nagendrababu V, Chong BS, McCabe P, Shah PK, Priya E, Jayaraman J, Pulikkotil SJ, Dummer PMH. Guidelines for reporting the quality of clinical case reports in Endodontics: a development protocol. Int Endod J. 2019 Jun;52(6):775-778. PMID: [30586165](https://pubmed.ncbi.nlm.nih.gov/30586165/)
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

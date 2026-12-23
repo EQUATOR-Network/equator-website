@@ -28,11 +28,11 @@ guideline-history: |-
 
   **STROCSS 2019**
 
-  Agha R, Abdall-Razak A, Crossley E, Dowlut N, Iosifidis C, Mathew G. STROCSS 2019 Guideline: Strengthening the reporting of cohort studies in surgery. Int J Surg. 2019;72:156-165. PMID: [31704426](https://www.ncbi.nlm.nih.gov/pubmed/31704426)
+  Agha R, Abdall-Razak A, Crossley E, Dowlut N, Iosifidis C, Mathew G. STROCSS 2019 Guideline: Strengthening the reporting of cohort studies in surgery. Int J Surg. 2019;72:156-165. PMID: [31704426](https://pubmed.ncbi.nlm.nih.gov/31704426/)
 
   **STROCSS 2017**
 
-  Agha RA, Borrelli MR, Vella-Baldacchino M, Thavayogan R, Orgill DP; STROCSS Group. The STROCSS statement: Strengthening the Reporting of Cohort Studies in Surgery. Int J Surg. 2017;46:198–202. PMID: [28890409](https://www.ncbi.nlm.nih.gov/pubmed/28890409)
+  Agha RA, Borrelli MR, Vella-Baldacchino M, Thavayogan R, Orgill DP; STROCSS Group. The STROCSS statement: Strengthening the Reporting of Cohort Studies in Surgery. Int J Surg. 2017;46:198–202. PMID: [28890409](https://pubmed.ncbi.nlm.nih.gov/28890409/)
 relevant-more: ''
 website-url: <http://www.strocssguideline.com/>
 additional-languages: The STROCSS 2017 Checklist is available in [Turkish (PDF)](STROCSS-Turkish-translation.pdf).

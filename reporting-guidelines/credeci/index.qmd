@@ -5,8 +5,8 @@ title: 'Criteria for Reporting the Development and Evaluation of Complex Interve
 acronym: CReDECI 2
 provided-for: Reporting the development and evaluation of complex interventions
 rg-doi: ''
-pmid-id: '[25935741](http://www.ncbi.nlm.nih.gov/pubmed/25935741)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25935741
+pmid-id: '[25935741](https://pubmed.ncbi.nlm.nih.gov/25935741/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25935741/
 relevant-urls: ''
 full-bibliographic-reference: 'Möhler R, Köpke S, Meyer G. Criteria for Reporting
   the Development and Evaluation of Complex Interventions in healthcare: revised guideline
@@ -18,7 +18,7 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: 'Möhler R, Bartoszek G, Köpke S, Meyer G. Proposed criteria for
   reporting the development and evaluation of complex interventions in healthcare
-  (CReDECI): guideline development. Int J Nurs Stud. 2012;49(1):40-46. PMID: [21924424](http://www.ncbi.nlm.nih.gov/pubmed/21924424)'
+  (CReDECI): guideline development. Int J Nurs Stud. 2012;49(1):40-46. PMID: [21924424](https://pubmed.ncbi.nlm.nih.gov/21924424/)'
 relevant-more: ''
 website-url: ''
 additional-languages: ''

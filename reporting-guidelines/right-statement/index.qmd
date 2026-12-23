@@ -4,8 +4,8 @@ title: 'A Reporting Tool for Practice Guidelines in Health Care: The RIGHT State
 acronym: RIGHT
 provided-for: Reporting practice guidelines in health care.
 rg-doi: ''
-pmid-id: '[27893062](https://www.ncbi.nlm.nih.gov/pubmed/27893062)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/27893062
+pmid-id: '[27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27893062/
 relevant-urls: 'The abstract for the RIGHT Statement is available at: <http://annals.org/aim/article/2587367/reporting-tool-practice-guidelines-health-care-right-statement>'
 full-bibliographic-reference: 'Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132.'
 
@@ -32,7 +32,7 @@ relevant-more: |-
   [**RIGHT for CPM**](/reporting-guidelines/the-reporting-checklist-for-chinese-patent-medicine-guidelines-right-for-cpm/): Li X, Huang L, Wang L, Jin X, Zhou Q, Ma Y, Wang Q, Wang T, Hu X, Ye D, Mao Y, Xie Z, Chen Y, Wen C. The reporting checklist for Chinese patent medicine guidelines: RIGHT for CPM. Pharmacol Res. 2024;199:107015. PMID: [38036197](https://pubmed.ncbi.nlm.nih.gov/38036197/)
 website-url: <http://www.right-statement.org/>
 additional-languages: |-
-  The RIGHT Statement is also available in [Italian](http://www.evidence.it/articolodettaglio/209/it/512/right-statement-strumento-per-il-reporting-delle-linee-guida-pe/articolo) and in [German](https://www.ncbi.nlm.nih.gov/pubmed/29128430).
+  The RIGHT Statement is also available in [Italian](http://www.evidence.it/articolodettaglio/209/it/512/right-statement-strumento-per-il-reporting-delle-linee-guida-pe/articolo) and in [German](https://pubmed.ncbi.nlm.nih.gov/29128430/).
 
   The RIGHT checklist is also available in Chinese (simplified), Chinese (traditional), German, Italian, Japanese.
 

@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Flow cytometry minimal residual disease analysis and reporting in multiple
   myeloma.
 rg-doi: ''
-pmid-id: '[25619868](http://www.ncbi.nlm.nih.gov/pubmed/25619868)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25619868
+pmid-id: '[25619868](https://pubmed.ncbi.nlm.nih.gov/25619868/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25619868/
 relevant-urls: ''
 full-bibliographic-reference: Arroz M, Came N, Lin P, Chen W, Yuan C, Lagoo A, Monreal
   M, de Tute R, Vergilio JA, Rawstron AC, Paiva B. Consensus guidelines on plasma

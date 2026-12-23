@@ -6,8 +6,8 @@ title: 'Basic Statistical Reporting for Articles Published in Biomedical Journal
 acronym: SAMPL
 provided-for: Basic statistical reporting for articles published in biomedical journals
 rg-doi: ''
-pmid-id: '[25441757](http://www.ncbi.nlm.nih.gov/pubmed/25441757)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25441757
+pmid-id: '[25441757](https://pubmed.ncbi.nlm.nih.gov/25441757/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25441757/
 relevant-urls: Download the [SAMPL Guidelines (PDF)](SAMPL-Guidelines-6-27-13.pdf)
 full-bibliographic-reference: 'Lang TA, Altman DG. Basic statistical reporting for
   articles published in biomedical journals: the "Statistical Analyses and Methods

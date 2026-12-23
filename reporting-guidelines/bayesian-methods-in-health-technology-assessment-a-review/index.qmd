@@ -4,8 +4,8 @@ title: 'Bayesian methods in health technology assessment: a review'
 acronym: BayesWatch
 provided-for: Bayesian methods in health technology assessments
 rg-doi: ''
-pmid-id: '[11134920](http://www.ncbi.nlm.nih.gov/pubmed/11134920)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/11134920
+pmid-id: '[11134920](https://pubmed.ncbi.nlm.nih.gov/11134920/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/11134920/
 relevant-urls: ''
 full-bibliographic-reference: 'Spiegelhalter DJ, Myles JP, Jones DR, Abrams KR. Bayesian
   methods in health technology assessment: a review. Health Technol Assess. 2000;4(38):1-130.'

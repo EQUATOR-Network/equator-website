@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting clinical results derived from patients undergoing surgical
   procedures for atrial fibrillation
 rg-doi: ''
-pmid-id: '[17307507](http://www.ncbi.nlm.nih.gov/pubmed/17307507)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/17307507
+pmid-id: '[17307507](https://pubmed.ncbi.nlm.nih.gov/17307507/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/17307507/
 relevant-urls: ''
 full-bibliographic-reference: Shemin RJ, Cox JL, Gillinov AM, Blackstone EH, Bridges
   CR; Workforce on Evidence-Based Surgery of the Society of Thoracic Surgeons. Guidelines

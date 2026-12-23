@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting applied adaptive design methodology in randomised controlled
   trials.
 rg-doi: ''
-pmid-id: '[28720094](https://www.ncbi.nlm.nih.gov/pubmed/28720094)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/28720094
+pmid-id: '[28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28720094/
 relevant-urls: ''
 full-bibliographic-reference: Mistry P, Dunn JA, Marshall A. A literature review of
   applied adaptive design methodology within the field of oncology in randomised controlled

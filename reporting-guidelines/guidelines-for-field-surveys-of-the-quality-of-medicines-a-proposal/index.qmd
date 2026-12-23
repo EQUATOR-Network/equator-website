@@ -4,8 +4,8 @@ title: 'Guidelines for field surveys of the quality of medicines: a proposal'
 acronym: MEDQUARG
 provided-for: Field surveys of the quality of medicines
 rg-doi: ''
-pmid-id: '[19320538]( http://www.ncbi.nlm.nih.gov/pubmed/19320538)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19320538
+pmid-id: '[19320538]( https://pubmed.ncbi.nlm.nih.gov/19320538/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19320538/
 relevant-urls: ''
 full-bibliographic-reference: 'Newton PN, Lee SJ, Goodman C, Fernandez FM, Yeung S,
   Phanouvong S, Kaur H, Amin AA, Whitty CJ, Kokwaro GO, Lindegårdh N, Lukulay P, White

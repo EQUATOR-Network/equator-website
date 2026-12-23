@@ -4,8 +4,8 @@ title: Improving the reporting of clinical case series
 acronym: ''
 provided-for: Reporting case series data
 rg-doi: ''
-pmid-id: '[15860297](http://www.ncbi.nlm.nih.gov/pubmed/15860297)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15860297
+pmid-id: '[15860297](https://pubmed.ncbi.nlm.nih.gov/15860297/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15860297/
 relevant-urls: ''
 full-bibliographic-reference: Jabs DA. Improving the Reporting of Clinical Case Series.
   Am J Ophthalmol. 2005;139(5):900-905.

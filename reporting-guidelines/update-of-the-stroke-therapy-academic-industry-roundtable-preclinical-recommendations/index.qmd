@@ -4,8 +4,8 @@ title: Update of the stroke therapy academic industry roundtable preclinical rec
 acronym: ''
 provided-for: Preclinical testing of purported acute stroke therapies
 rg-doi: ''
-pmid-id: '[19246690](http://www.ncbi.nlm.nih.gov/pubmed/19246690)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19246690
+pmid-id: '[19246690](https://pubmed.ncbi.nlm.nih.gov/19246690/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19246690/
 relevant-urls: ''
 full-bibliographic-reference: Fisher M, Feuerstein G, Howells DW, Hurn PD, Kent TA,
   Savitz SI, Lo EH; STAIR Group. Update of the stroke therapy academic industry roundtable

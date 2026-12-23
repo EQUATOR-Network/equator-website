@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting on the radiological evaluation and endovascular treatment
   of intracranial, cerebral aneurysms
 rg-doi: ''
-pmid-id: '[19246711](http://www.ncbi.nlm.nih.gov/pubmed/19246711)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19246711
+pmid-id: '[19246711](https://pubmed.ncbi.nlm.nih.gov/19246711/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19246711/
 relevant-urls: ''
 full-bibliographic-reference: Meyers PM, Schumacher HC, Higashida RT, Derdeyn CP,
   Nesbit GM, Sacks D, Wechsler LR, Bederson JB, Lavine SD, Rasmussen P. Reporting

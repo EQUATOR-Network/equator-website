@@ -4,8 +4,8 @@ title: Biospecimen reporting for improved study quality (BRISQ)
 acronym: BRISQ
 provided-for: Biospecimen reporting
 rg-doi: ''
-pmid-id: '[21433001](http://www.ncbi.nlm.nih.gov/pubmed/21433001)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21433001
+pmid-id: '[21433001](https://pubmed.ncbi.nlm.nih.gov/21433001/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21433001/
 relevant-urls: ''
 full-bibliographic-reference: Moore HM, Kelly AB, Jewell SD, McShane LM, Clark DP,
   Greenspan R, Hayes DF, Hainaut P, Kim P, Mansfield EA, Potapova O, Riegman P, Rubinstein

@@ -4,8 +4,8 @@ title: 'Qualitative research: standards, challenges, and guidelines'
 acronym: ''
 provided-for: Qualitative inquiry in medical research
 rg-doi: ''
-pmid-id: '[11513933](http://www.ncbi.nlm.nih.gov/pubmed/11513933)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/11513933
+pmid-id: '[11513933](https://pubmed.ncbi.nlm.nih.gov/11513933/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/11513933/
 relevant-urls: ''
 full-bibliographic-reference: 'Malterud K. Qualitative research: standards, challenges,
   and guidelines. Lancet. 2001;358(9280):483-488.'

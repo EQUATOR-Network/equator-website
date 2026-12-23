@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Defining, reporting and interpreting nonrandomized studies of treatment
   effects using secondary data sources
 rg-doi: ''
-pmid-id: '[19793072](http://www.ncbi.nlm.nih.gov/pubmed/19793072)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/19793072
+pmid-id: '[19793072](https://pubmed.ncbi.nlm.nih.gov/19793072/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19793072/
 relevant-urls: ''
 full-bibliographic-reference: 'Berger ML, Mamdani M, Atkins D, Johnson ML. Good research
   practices for comparative effectiveness research: Defining, reporting and interpreting

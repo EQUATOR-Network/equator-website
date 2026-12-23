@@ -4,8 +4,8 @@ title: Reporting participation in case-control studies
 acronym: ''
 provided-for: Participation in case-control studies
 rg-doi: ''
-pmid-id: '[11880750]( http://www.ncbi.nlm.nih.gov/pubmed/11880750)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/11880750
+pmid-id: '[11880750]( https://pubmed.ncbi.nlm.nih.gov/11880750/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/11880750/
 relevant-urls: ''
 full-bibliographic-reference: Olson SH, Voigt LF, Begg CB, Weiss NS. Reporting participation
   in case-control studies. Epidemiology. 2002;13(2):123-126.

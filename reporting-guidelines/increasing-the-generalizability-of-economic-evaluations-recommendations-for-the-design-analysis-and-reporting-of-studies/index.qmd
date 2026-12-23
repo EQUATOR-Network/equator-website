@@ -5,8 +5,8 @@ title: 'Increasing the generalizability of economic evaluations: recommendations
 acronym: ''
 provided-for: Economic evaluations
 rg-doi: ''
-pmid-id: '[15921055](http://www.ncbi.nlm.nih.gov/pubmed/15921055)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/15921055
+pmid-id: '[15921055](https://pubmed.ncbi.nlm.nih.gov/15921055/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/15921055/
 relevant-urls: ''
 full-bibliographic-reference: 'Drummond M, Manca A, Sculpher M. Increasing the generalizability
   of economic evaluations: recommendations for the design, analysis, and reporting

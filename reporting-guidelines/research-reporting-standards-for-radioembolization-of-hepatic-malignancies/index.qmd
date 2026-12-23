@@ -4,8 +4,8 @@ title: Research reporting standards for radioembolization of hepatic malignancie
 acronym: ''
 provided-for: Reporting clinical studies of radioembolization of hepatic malignancies
 rg-doi: ''
-pmid-id: '[21353979](http://www.ncbi.nlm.nih.gov/pubmed/21353979)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21353979
+pmid-id: '[21353979](https://pubmed.ncbi.nlm.nih.gov/21353979/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21353979/
 relevant-urls: ''
 full-bibliographic-reference: Salem R, Lewandowski RJ, Gates VL, Nutting CW, Murthy
   R, Rose SC, Soulen MC, Geschwind JF, Kulik L, Kim YH, Spreafico C, Maccauro M, Bester

@@ -26,7 +26,7 @@ guideline-history: ''
 relevant-more: |-
   **Generic**
 
-  [**RIGHT Statement**](/reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://www.ncbi.nlm.nih.gov/pubmed/27893062)
+  [**RIGHT Statement**](/reporting-guidelines/right-statement/): Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132. PMID: [27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)
 
   **Specialised**
 

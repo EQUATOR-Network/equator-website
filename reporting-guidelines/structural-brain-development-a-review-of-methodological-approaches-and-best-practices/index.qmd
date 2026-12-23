@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting methodological detail in longitudinal structural brain imaging
   studies.
 rg-doi: ''
-pmid-id: '[29221915](https://www.ncbi.nlm.nih.gov/pubmed/29221915)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/29221915
+pmid-id: '[29221915](https://pubmed.ncbi.nlm.nih.gov/29221915/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/29221915/
 relevant-urls: ''
 full-bibliographic-reference: 'Vijayakumar N, Mills KL, Alexander-Bloch A, Tamnes
   CK, Whittle S. Structural brain development: A review of methodological approaches

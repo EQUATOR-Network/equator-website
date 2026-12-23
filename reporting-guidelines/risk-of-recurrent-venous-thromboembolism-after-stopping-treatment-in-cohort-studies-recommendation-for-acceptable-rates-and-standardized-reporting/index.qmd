@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting risk of recurrent venous thromboembolism (VTE) after stopping
   anticoagulant therapy
 rg-doi: ''
-pmid-id: '[20738761](http://www.ncbi.nlm.nih.gov/pubmed/20738761)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20738761
+pmid-id: '[20738761](https://pubmed.ncbi.nlm.nih.gov/20738761/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20738761/
 relevant-urls: ''
 full-bibliographic-reference: 'Kearon C, Iorio A, Palareti G; Subcommittee on Control
   of Anticoagulation of the SSC of the ISTH. Risk of recurrent venous thromboembolism

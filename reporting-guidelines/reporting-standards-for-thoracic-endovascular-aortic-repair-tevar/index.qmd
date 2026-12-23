@@ -4,8 +4,8 @@ title: Reporting standards for thoracic endovascular aortic repair (TEVAR)
 acronym: ''
 provided-for: Reporting thoracic endovascular aortic repair (TEVAR)
 rg-doi: ''
-pmid-id: '[20888533](http://www.ncbi.nlm.nih.gov/pubmed/20888533)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20888533
+pmid-id: '[20888533](https://pubmed.ncbi.nlm.nih.gov/20888533/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20888533/
 relevant-urls: ''
 full-bibliographic-reference: Fillinger MF, Greenberg RK, McKinsey JF, Chaikof EL;
   Society for Vascular Surgery Ad Hoc Committee on TEVAR Reporting Standards. Reporting

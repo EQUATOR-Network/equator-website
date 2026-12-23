@@ -4,8 +4,8 @@ title: 'Reporting outcomes of back pain trials: a modified Delphi study'
 acronym: ''
 provided-for: Reporting of patient-reported outcomes in low back pain trials
 rg-doi: ''
-pmid-id: '[21596600](http://www.ncbi.nlm.nih.gov/pubmed/21596600)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21596600
+pmid-id: '[21596600](https://pubmed.ncbi.nlm.nih.gov/21596600/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21596600/
 relevant-urls: ''
 full-bibliographic-reference: 'Froud R, Eldridge S, Kovacs F, Breen A, Bolton J, Dunn
   K, Fritz J, Keller A, Kent P, Lauridsen HH, Ostelo R, Pincus T, van Tulder M, Vogel

@@ -7,8 +7,8 @@ acronym: ''
 provided-for: Reporting of the prevalence and severity of periodontal diseases in
   epidemiological studies.
 rg-doi: ''
-pmid-id: '[25808877]( https://www.ncbi.nlm.nih.gov/pubmed/25808877)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/25808877
+pmid-id: '[25808877]( https://pubmed.ncbi.nlm.nih.gov/25808877/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25808877/
 relevant-urls: ''
 full-bibliographic-reference: 'Holtfreter B, Albandar JM, Dietrich T, Dye BA, Eaton
   KA, Eke PI, Papapanou PN, Kocher T; Joint EU/USA Periodontal Epidemiology Working

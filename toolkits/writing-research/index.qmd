@@ -92,7 +92,7 @@ Find examples of good reporting in:
 
 - [Randomised trials](https://pubmed.ncbi.nlm.nih.gov/40228832/), including
   [trials of non-pharmacological
-  interventions](https://www.ncbi.nlm.nih.gov/pubmed/18283207)
+  interventions](https://pubmed.ncbi.nlm.nih.gov/18283207/)
 - [Observational
   studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2020496/)
 - [Trial abstracts](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211558/)
@@ -102,7 +102,7 @@ Find examples of good reporting in:
   reviews](https://pubmed.ncbi.nlm.nih.gov/25555855/)
 - [Diagnostic accuracy studies](https://pubmed.ncbi.nlm.nih.gov/28137831/)
 - [Prediction modelling
-  studies](https://www.ncbi.nlm.nih.gov/pubmed/25560730)
+  studies](https://pubmed.ncbi.nlm.nih.gov/25560730/)
 - [Quality improvement
   studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2602740/)
 - [Trial protocols](https://pubmed.ncbi.nlm.nih.gov/40294956/)
@@ -110,7 +110,7 @@ Find examples of good reporting in:
 ## Reporting medical research {#sec-Howto}
 
 An essential “How to…”
-[article](https://www.ncbi.nlm.nih.gov/pubmed/23656235) published in *The
+[article](https://pubmed.ncbi.nlm.nih.gov/23656235/) published in *The
 International Journal of Clinical Practice* by former EQUATOR members Iveta
 Simera and Doug Altman on scientific writing and the key principles of
 responsible research reporting.

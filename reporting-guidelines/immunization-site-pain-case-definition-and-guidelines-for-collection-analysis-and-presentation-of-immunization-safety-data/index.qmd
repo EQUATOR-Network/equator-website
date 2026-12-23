@@ -5,8 +5,8 @@ title: 'Immunization site pain: case definition and guidelines for collection, a
 acronym: ''
 provided-for: Definition of immunization site pain as an adverse event following immunization
 rg-doi: ''
-pmid-id: '[22521267](http://www.ncbi.nlm.nih.gov/pubmed/22521267)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22521267
+pmid-id: '[22521267](https://pubmed.ncbi.nlm.nih.gov/22521267/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22521267/
 relevant-urls: ''
 full-bibliographic-reference: 'Gidudu JF, Walco GA, Taddio A, Zempsky WT, Halperin
   SA, Calugar A, Gibbs NA, Hennig R, Jovancevic M, Netterlid E, O''Connor T, Oleske

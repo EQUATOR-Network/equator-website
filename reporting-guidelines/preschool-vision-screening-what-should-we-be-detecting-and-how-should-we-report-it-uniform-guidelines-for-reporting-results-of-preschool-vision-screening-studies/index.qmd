@@ -6,8 +6,8 @@ title: 'Preschool vision screening: what should we be detecting and how should w
 acronym: ''
 provided-for: Reporting results of preschool vision screening studies
 rg-doi: ''
-pmid-id: '[14566312](http://www.ncbi.nlm.nih.gov/pubmed/14566312)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/14566312
+pmid-id: '[14566312](https://pubmed.ncbi.nlm.nih.gov/14566312/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/14566312/
 relevant-urls: ''
 full-bibliographic-reference: 'Donahue SP, Arnold RW, Ruben JB; AAPOS Vision Screening
   Committee. Preschool vision screening: what should we be detecting and how should

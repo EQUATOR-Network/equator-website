@@ -6,8 +6,8 @@ acronym: ''
 provided-for: Reporting ankle-foot orthosis (AFO) intervention studies in children
   with cerebral palsy (CP)
 rg-doi: ''
-pmid-id: '[20384548](http://www.ncbi.nlm.nih.gov/pubmed/20384548)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20384548
+pmid-id: '[20384548](https://pubmed.ncbi.nlm.nih.gov/20384548/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20384548/
 relevant-urls: ''
 full-bibliographic-reference: Ridgewell E, Dobson F, Bach T, Baker R. A systematic
   review to determine best practice reporting guidelines for AFO interventions in

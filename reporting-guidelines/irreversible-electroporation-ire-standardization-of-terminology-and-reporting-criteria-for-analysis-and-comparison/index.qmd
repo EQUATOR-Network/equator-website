@@ -5,8 +5,8 @@ title: 'Irreversible Electroporation (IRE) : Standardization of Terminology and 
 acronym: ''
 provided-for: Reporting image-guided irreversible electroporation ablation therapy
 rg-doi: ''
-pmid-id: '[26966472](https://www.ncbi.nlm.nih.gov/pubmed/26966472)'
-pmid-url: https://www.ncbi.nlm.nih.gov/pubmed/26966472
+pmid-id: '[26966472](https://pubmed.ncbi.nlm.nih.gov/26966472/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26966472/
 relevant-urls: ''
 full-bibliographic-reference: 'Wendler JJ, Fischbach K, Ricke J, Jürgens J, Fischbach
   F, Köllermann J, Porsch M, Baumunk D, Schostak M, Liehr UB, Pech M. Irreversible

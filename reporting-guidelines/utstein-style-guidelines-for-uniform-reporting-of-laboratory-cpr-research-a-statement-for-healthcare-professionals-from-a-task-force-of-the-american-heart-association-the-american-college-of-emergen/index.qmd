@@ -4,8 +4,8 @@ title: Utstein-style guidelines for uniform reporting of laboratory CPR research
 acronym: ''
 provided-for: Reporting data from laboratory studies of CPR
 rg-doi: ''
-pmid-id: '[8901707](http://www.ncbi.nlm.nih.gov/pubmed/8901707)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/8901707
+pmid-id: '[8901707](https://pubmed.ncbi.nlm.nih.gov/8901707/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/8901707/
 relevant-urls: ''
 full-bibliographic-reference: Idris AH, Becker LB, Ornato JP, Hedges JR, Bircher NG,
   Chandra NC, Cummins RO, Dick W, Ebmeyer U, Halperin HR, Hazinski MF, Kerber RE,

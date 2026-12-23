@@ -5,8 +5,8 @@ title: Guidelines for the design, conduct and reporting of human intervention st
 acronym: ''
 provided-for: Human intervention studies to evaluate the health benefits of foods
 rg-doi: ''
-pmid-id: '[22129662](http://www.ncbi.nlm.nih.gov/pubmed/22129662)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/22129662
+pmid-id: '[22129662](https://pubmed.ncbi.nlm.nih.gov/22129662/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/22129662/
 relevant-urls: ''
 full-bibliographic-reference: Welch RW, Antoine JM, Berta JL, Bub A, de Vries J, Guarner
   F, Hasselwander O, Hendriks H, Jäkel M, Koletzko BV, Patterson CC, Richelle M, Skarp

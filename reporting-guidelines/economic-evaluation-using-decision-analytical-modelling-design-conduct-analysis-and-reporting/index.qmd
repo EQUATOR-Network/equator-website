@@ -5,8 +5,8 @@ title: 'Economic evaluation using decision analytical modelling: design, conduct
 acronym: ''
 provided-for: Economic evaluations using decision analytical modelling
 rg-doi: ''
-pmid-id: '[21482590](http://www.ncbi.nlm.nih.gov/pubmed/21482590)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21482590
+pmid-id: '[21482590](https://pubmed.ncbi.nlm.nih.gov/21482590/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21482590/
 relevant-urls: ''
 full-bibliographic-reference: 'Petrou S, Gray A. Economic evaluation using decision
   analytical modelling: design, conduct, analysis, and reporting. BMJ. 2011;342:d1766.'

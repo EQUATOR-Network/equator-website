@@ -5,8 +5,8 @@ acronym: ''
 provided-for: A simple framework to guide authors in the appropriate number of decimal
   places to use when reporting risk ratios.
 rg-doi: ''
-pmid-id: '[25918351](http://www.ncbi.nlm.nih.gov/pubmed/25918351)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/25918351
+pmid-id: '[25918351](https://pubmed.ncbi.nlm.nih.gov/25918351/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/25918351/
 relevant-urls: 'The full-text of this reporting guideline is freely available from:
   <http://www.bmj.com/content/350/bmj.h1845>'
 full-bibliographic-reference: 'Cole TJ. Setting number of decimal places for reporting

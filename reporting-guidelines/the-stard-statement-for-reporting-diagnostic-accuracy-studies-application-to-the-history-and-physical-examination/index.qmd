@@ -4,8 +4,8 @@ title: 'The STARD statement for reporting diagnostic accuracy studies: applicati
 acronym: ''
 provided-for: Diagnostic accuracy studies of the history and physical examination
 rg-doi: ''
-pmid-id: '[18347878](http://www.ncbi.nlm.nih.gov/pubmed/18347878)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/18347878
+pmid-id: '[18347878](https://pubmed.ncbi.nlm.nih.gov/18347878/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18347878/
 relevant-urls: ''
 full-bibliographic-reference: 'Simel DL, Rennie D, Bossuyt PM. The STARD statement
   for reporting diagnostic accuracy studies: application to the history and physical

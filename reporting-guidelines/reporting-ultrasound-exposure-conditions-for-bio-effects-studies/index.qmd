@@ -4,8 +4,8 @@ title: Guidance on reporting ultrasound exposure conditions for bio-effects stud
 acronym: ''
 provided-for: Reporting ultrasound exposure conditions for bio-effects studies
 rg-doi: ''
-pmid-id: '[21257086](http://www.ncbi.nlm.nih.gov/pubmed/21257086)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21257086
+pmid-id: '[21257086](https://pubmed.ncbi.nlm.nih.gov/21257086/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21257086/
 relevant-urls: ''
 full-bibliographic-reference: ter Haar G, Shaw A, Pye S, Ward B, Bottomley F, Nolan
   R, Coady AM. Guidance on reporting ultrasound exposure conditions for bio-effects

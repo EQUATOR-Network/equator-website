@@ -4,8 +4,8 @@ title: Publication of population data for forensic purposes
 acronym: ''
 provided-for: Reporting of population genetic data for forensic purposes
 rg-doi: ''
-pmid-id: '[20215025](http://www.ncbi.nlm.nih.gov/pubmed/20215025)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/20215025
+pmid-id: '[20215025](https://pubmed.ncbi.nlm.nih.gov/20215025/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20215025/
 relevant-urls: ''
 full-bibliographic-reference: Carracedo A, Butler JM, Gusmão L, Parson W, Roewer L,
   Schneider PM. Publication of population data for forensic purposes. Forensic Sci

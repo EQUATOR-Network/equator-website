@@ -5,8 +5,8 @@ acronym: ''
 provided-for: Detailed reporting of different aspects of financial conflicts of interest
   (fCOI)
 rg-doi: ''
-pmid-id: '[21686297]( http://www.ncbi.nlm.nih.gov/pubmed/21686297)'
-pmid-url: http://www.ncbi.nlm.nih.gov/pubmed/21686297
+pmid-id: '[21686297]( https://pubmed.ncbi.nlm.nih.gov/21686297/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21686297/
 relevant-urls: ''
 full-bibliographic-reference: Paula A Rochon, John Hoey, An-Wen Chan, Lorraine E Ferris,
   Joel Lexchin, Sunila R Kalkar, Melanie Sekeres, Wei Wu, Marleen Van Laethem, Andrea
