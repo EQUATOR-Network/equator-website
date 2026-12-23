@@ -45,12 +45,13 @@ community-created recommendations that ensure <br> [everyone]{#typewriter-words
 .emphasise} can understand and use your work.
 :::
 
+[[›]{.chevron} About the EQUATOR Network](#about-equator){.modern-link}
 
 [[›]{.chevron} What are reporting guidelines?](#sec-what-are-rgs){.modern-link}
 
 [[›]{.chevron} View popular reporting guidelines](#general-reporting-guidelines){.modern-link}
 
-[[›]{.chevron} Reporting guideline translations](/about/reporting-guidelines-translations.qmd){.modern-link}
+<!-- [[›]{.chevron} Reporting guideline translations](/about/reporting-guidelines-translations.qmd){.modern-link} -->
 
 [[›]{.chevron} Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline){.modern-link}
 
