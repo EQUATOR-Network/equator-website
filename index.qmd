@@ -45,11 +45,6 @@ community-created recommendations that ensure <br> [everyone]{#typewriter-words
 .emphasise} can understand and use your work.
 :::
 
-::: hero-buttons
-::: hero-actions
-[Search 700+ reporting guidelines](reporting-guidelines/index.qmd){.btn-action-primary .btn-action .btn-primary .btn .btn-lg role="button"}
-[Help me choose a guideline](about/which-reporting-guideline.qmd){.btn .btn-lg .btn-choose role="button"}
-:::
 
 [[›]{.chevron} What are reporting guidelines?](#sec-what-are-rgs){.modern-link}
 
@@ -58,6 +53,11 @@ community-created recommendations that ensure <br> [everyone]{#typewriter-words
 [[›]{.chevron} Reporting guideline translations](/about/reporting-guidelines-translations.qmd){.modern-link}
 
 [[›]{.chevron} Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline){.modern-link}
+
+::: hero-buttons
+::: hero-actions
+[Search reporting guidelines](reporting-guidelines/index.qmd){.btn-action-primary .btn-action .btn-primary .btn .btn-lg role="button"} [Help me choose a guideline](about/which-reporting-guideline.qmd){.btn .btn-lg .btn-choose role="button"}
+:::
 :::
 
 <!-- hero buttons -->
