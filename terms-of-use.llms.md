@@ -27,7 +27,3 @@ A cookie is a message given to a web browser by a web server. The message is the
 You may need to change the settings on your browser to be able to accept these cookies. This does not affect your ability to access the site in any way.
 
 Please view our privacy policy for more detailed information about the cookies used on this website.
-
-If you sign up to receive the EQUATOR Newsletter, we may also automatically collect technical information about how you interact with the EQUATOR newsletter to help us improve our newsletter.
-
-We improve our website by using Microsoft Clarity to see how you use our website. By using our site, you agree that we and Microsoft can collect and use this data.
