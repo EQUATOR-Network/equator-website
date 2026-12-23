@@ -37,12 +37,21 @@ listing:
       report-section: "Section of report"
     categories: true
 ---
+You can search by:
 
-Search the table below to find a reporting guideline that is appropriate for your research. 
+- Guideline name or acronym (e.g. CONSORT or STROBE)
+- Type of research (e.g. randomised trial or qualitative study)
+- Clinical area
+- Section of your research report
+- Keywords describing your research
 
-You can also use our [guide](/about/which-reporting-guideline.qmd) to help you choose an appropriate reporting guideline by study stage and design.
+You can also narrow your results using the study-type
+categories.
 
-Translations of some key reporting guidelines can be found [here](/about/reporting-guidelines-translations.qmd). You can search reporting guidelines under development [here](/reporting-guidelines/under-development/index.qmd). 
+**Not sure which guideline to use?** [Use our guide to choosing a reporting guideline](/about/which-reporting-guideline.qmd).
+
+[Explore reporting guidelines under development](/reporting-guidelines/under-development/index.qmd)
+or [find available translations](/about/reporting-guidelines-translations.qmd).
 
 
 {{< include /_partials/_how_to_use_accordian.qmd >}}
