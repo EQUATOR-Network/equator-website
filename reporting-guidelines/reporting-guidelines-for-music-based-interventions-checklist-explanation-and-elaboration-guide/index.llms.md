@@ -10,9 +10,11 @@ Reporting of music-based interventions
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.imr.2025.101200) of the guidance.
+
 **PubMed ID**
 
-[\[40837149\](https://pubmed.ncbi.nlm.nih.gov/40837149/](https://pubmed.ncbi.nlm.nih.gov/%5B40837149%5D(https://pubmed.ncbi.nlm.nih.gov/40837149//)
+[40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/)
 
 **Downloads**
 
@@ -36,7 +38,7 @@ Reporting of music-based interventions
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Robb SL, Story KM, Harman E, Burns DS, Bradt J, Edwards E, Golden TL, Gold C, Iversen JR, Habibi A, Johnson JK, Lense M, Perkins SM, Springs S. Reporting guidelines for music-based interventions checklist: Explanation and elaboration guide. Integr Med Res. 2025; 14 :101200. PMID: [40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/) [full text](https://linkinghub.elsevier.com/retrieve/pii/S2213-4220(25)00080-0)
+Robb SL, Story KM, Harman E, Burns DS, Bradt J, Edwards E, Golden TL, Gold C, Iversen JR, Habibi A, Johnson JK, Lense M, Perkins SM, Springs S. Reporting guidelines for music-based interventions checklist: Explanation and elaboration guide. Integr Med Res. 2025; 14 :101200. PMID: [40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/) [full text](https://doi.org/10.1016/j.imr.2025.101200)
 
 ## Additional information
 

@@ -52,14 +52,14 @@ Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Ag
 \
 This guideline was published simultaneously in 5 journals. You can read the guideline in any of these journals using the links below.\
 \
-BMJ 2025; 388:e081123. PMID: [40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/) [full text](https://www.bmj.com/content/389/bmj-2024-081123.long)\
-JAMA 2025; 333:1998-2005 PMID: [40228499](https://pubmed.ncbi.nlm.nih.gov/40228499/) [full text](https://jamanetwork.com/journals/jama/fullarticle/2832868)\
-Lancet 2025; 405: 1633-1640. PMID: [40245901](https://pubmed.ncbi.nlm.nih.gov/40245901/) [full text](https://linkinghub.elsevier.com/retrieve/pii/S0140-6736(25)00672-5)\
-Nat Med 2025; 31:1776-1783 PMID: [40229553](https://pubmed.ncbi.nlm.nih.gov/40229553/) [full text](https://www.nature.com/articles/s41591-025-03635-5)\
-PLoS Med 2025; 22(4): e1004587. PMID: [40228477](https://pubmed.ncbi.nlm.nih.gov/40228477/) [full text](https://dx.plos.org/10.1371/journal.pmed.1004587)\
+BMJ 2025; 389:e081123. PMID: [40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/) [full text](https://doi.org/10.1136/bmj-2024-081123)\
+JAMA 2025; 333:1998-2005 PMID: [40228499](https://pubmed.ncbi.nlm.nih.gov/40228499/) [full text](https://doi.org/10.1001/jama.2025.4347)\
+Lancet 2025; 405: 1633-1640. PMID: [40245901](https://pubmed.ncbi.nlm.nih.gov/40245901/) [full text](https://doi.org/10.1016/s0140-6736(25)00672-5)\
+Nat Med 2025; 31:1776-1783 PMID: [40229553](https://pubmed.ncbi.nlm.nih.gov/40229553/) [full text](https://doi.org/10.1038/s41591-025-03635-5)\
+PLoS Med 2025; 22(4): e1004587. PMID: [40228477](https://pubmed.ncbi.nlm.nih.gov/40228477/) [full text](https://doi.org/10.1371/journal.pmed.1004587)\
 \
 **Explanation and Elaboration paper**\
-Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Aggarwal R, Berkwits M, Berlin JA, Bhandari N, Butcher NJ, Campbell MK, Chidebe RCW, Elbourne D, Farmer A, Fergusson DA, Golub RM, Goodman SN, Hoffmann TC, Ioannidis JPA, Kahan BC, Knowles RL, Lamb SE, Lewis S, Loder E, Offringa M, Ravaud P, Richards DP, Rockhold FW, Schriger DL, Siegried NL, Staniszewska S, Taylor RS, Thabane L, Torgerson D, Vohra S, White IR, Boutron I.CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025; 388:e081124.PMID: [40228832](https://pubmed.ncbi.nlm.nih.gov/40228832/) [full text](https://www.bmj.com/content/389/bmj-2024-081124)
+Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Aggarwal R, Berkwits M, Berlin JA, Bhandari N, Butcher NJ, Campbell MK, Chidebe RCW, Elbourne D, Farmer A, Fergusson DA, Golub RM, Goodman SN, Hoffmann TC, Ioannidis JPA, Kahan BC, Knowles RL, Lamb SE, Lewis S, Loder E, Offringa M, Ravaud P, Richards DP, Rockhold FW, Schriger DL, Siegfried NL, Staniszewska S, Taylor RS, Thabane L, Torgerson D, Vohra S, White IR, Boutron I.CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025; 389: e081124. PMID: [40228832](https://pubmed.ncbi.nlm.nih.gov/40228832/) [full text](https://doi.org/10.1136/bmj-2024-081124)
 
 ## Additional information
 

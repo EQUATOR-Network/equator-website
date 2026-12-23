@@ -12,13 +12,15 @@ A reporting checklist for surgical prehabilitation trials
 
 **Relevant URLs** **(full-text if available)**
 
-A downloadable checklist for SOS-Prehab can be found [here](SOS-Prehab-2025-editable-checklist.docx).
-
 **PubMed ID**
 
-[\<41830558\>](https://pubmed.ncbi.nlm.nih.gov/%3C41830558%3E/)
+[41830558](https://pubmed.ncbi.nlm.nih.gov/41830558/)
 
 **Downloads**
+
+Downloadab the [SOS-Prehab checklist](SOS-Prehab-2025-editable-checklist.docx)\
+\
+Download the SOS-Prehab [Explanation and Elaboration](https://doi.org/10.1093/bjs/znaf302).
 
 ## Bibliographic reference
 
@@ -40,7 +42,7 @@ A downloadable checklist for SOS-Prehab can be found [here](SOS-Prehab-2025-edit
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Gillis C, McIsaac DI, Santa Mina D, Chevalier S, Baldini G, Carli F, Scheede-Bergdahl C, Edgar L, Smrk V, Avery L, Bessissow A, Coca Martinez M, Copeland R, Dalton SO, Danjoux G, Denehy L, Engel D, Grimmett C, Grocott MP, Gill HL, Jack S, Jensen BT, Levett D, Martinez-Palli G, Merchant Z, Moore J, Pecorelli N, Randall I, Riedel B, Schierbeck G, Slooter G, West M, Fiore JF Jr; Standards for reporting research methods, interventions, and Outcomes in Surgical Prehabilitation studies (SOS-Prehab). Br J Surg. 2026 Mar 4;113(3):znaf302
+Gillis C, McIsaac DI, Santa Mina D, Chevalier S, Baldini G, Carli F, Scheede-Bergdahl C, Edgar L, Smrk V, Avery L, Bessissow A, Coca Martinez M, Copeland R, Dalton SO, Danjoux G, Denehy L, Engel D, Grimmett C, Grocott MP, Gill HL, Jack S, Jensen BT, Levett D, Martinez-Palli G, Merchant Z, Moore J, Pecorelli N, Randall I, Riedel B, Schierbeck G, Slooter G, West M, Fiore JF Jr; Standards for reporting research methods, interventions, and Outcomes in Surgical Prehabilitation studies (SOS-Prehab). Br J Surg. 2026; 113: znaf302. PMID: [41830558](https://pubmed.ncbi.nlm.nih.gov/41830558/) [full text](https://doi.org/10.1093/bjs/znaf302)
 
 ## Additional information
 

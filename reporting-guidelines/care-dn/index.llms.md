@@ -12,14 +12,15 @@ CARE-DN provides consensus-based reporting guideline extension specifically for 
 
 **Relevant URLs** **(full-text if available)**
 
-A fillable checklist can be found [here](https://care.healthandresilience.org/).\
-The CARE-DN Explanation and Elaboration can be found [here](CARE-DN_round_2-E-E.pdf).
+Complete an interactive [CARE-DN checklist](https://care.healthandresilience.org/), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 
 [41555957.](https://pubmed.ncbi.nlm.nih.gov/41555957./)
 
 **Downloads**
+
+Download the CARE-DN [Explanation and Elaboration](CARE-DN_round_2-E-E.pdf).
 
 ## Bibliographic reference
 
