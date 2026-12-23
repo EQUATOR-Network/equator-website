@@ -1,5 +1,6 @@
 ---
 title: How to integrate reporting guidelines in your journal’s workflow
+description: "Guidance for journals and editors on using reporting guidelines"
 ---
 
 Thank you for exploring the world of reporting guidelines and journals.

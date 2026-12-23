@@ -1,5 +1,6 @@
 ---
 title: Welcome to our toolkit for peer reviewing health research!
+description: "Resources to help peer reviewers judge how transparently research is reported"
 ---
 
 ## Using the resources you find here will help you decide whether a research manuscript contains enough detail to judge its quality
