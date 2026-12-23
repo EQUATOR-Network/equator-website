@@ -1,5 +1,15 @@
 [
   {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/about/people/gcollins.html",
@@ -986,13 +996,11 @@
     ]
   },
   {
-    "listing": "/about/equator-network.html",
+    "listing": "/news/index.html",
     "items": [
-      "/about/people/gcollins.html",
-      "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
-      "/about/people/thoffman.html",
-      "/about/people/zbian.html"
+      "/news/posts/2026-11-20-david-moher-award/index.html",
+      "/news/posts/2026-01-11-BMJ-spirit/index.html",
+      "/news/posts/2026-10-22-website-redesign/index.html"
     ]
   },
   {
@@ -1003,14 +1011,6 @@
       "/about/people/pravaud.html",
       "/about/people/zbian.html",
       "/about/people/jioannidis.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/posts/2026-11-20-david-moher-award/index.html",
-      "/news/posts/2026-01-11-BMJ-spirit/index.html",
-      "/news/posts/2026-10-22-website-redesign/index.html"
     ]
   },
   {
