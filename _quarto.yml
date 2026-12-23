@@ -152,4 +152,6 @@ format:
       - _scripts/gtm-head.html
     include-before-body: 
       - _scripts/gtm-body.html
+      - _scripts/gtranslate.html
+      
 
