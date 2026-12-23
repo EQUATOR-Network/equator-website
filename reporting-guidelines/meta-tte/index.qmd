@@ -1,8 +1,6 @@
 ---
 # REQUIRED FIELDS
 title: 'Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement'
-aliases: |-
-  - /reporting-guidelines/under-development/meta-tte-transparent-reporting-of-meta-analyses-of-time-to-event-outcomes-based-on-aggregate-data-from-randomised-trials-of-interventions/
 acronym: 'META-TTE'
 provided-for: |-
   Reporting systematic reviews, in particular the PRISMA statement, with key items for meta-analysis of time-to-event outcomes based on aggregate data from randomised controlled trial
