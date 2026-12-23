@@ -4,7 +4,9 @@ Guidance on these details exists within single fields. Elliott-Sale and colleagu
 
 Interest is growing. In October 2026 the American Heart Association and three partner societies published a Female Life Stage framework for cardiovascular care. In November 2026 the US National Institutes of Health asked for comment on menopause common data elements. Neither is a reporting guideline for published research.
 
-WHRS-Report will be a checklist with an explanation and elaboration document. It will cover: the life stage of female participants and how it was determined; use of hormonal contraception and hormone therapy; pregnancy and lactation status; how eligibility criteria affected the inclusion of women at each life stage; whether results are presented by sex and by life stage, including where no difference was found; and a statement of which women the findings apply to. It will apply to clinical trials and observational studies in humans that enroll female participants, in any clinical field. It is designed to be used alongside CONSORT, STROBE and SAGER, and does not replace any of them. WHRS-Report is the reporting component of the Women’s Health Research Standard, which is being developed by Dr. Kayla Osterhoff. Only the reporting guideline is the subject of this registration.
+WHRS-Report will be a checklist with an explanation and elaboration document. It will cover: the life stage of female participants and how it was determined; use of hormonal contraception and hormone therapy; pregnancy and lactation status; how eligibility criteria affected the inclusion of women at each life stage; whether results are presented by sex and by life stage, including where no difference was found; and a statement of which women the findings apply to. It will apply to clinical trials and observational studies in humans that enroll female participants, in any clinical field. It is designed to be used alongside CONSORT, STROBE and SAGER, and does not replace any of them.
+
+WHRS-Report is the reporting component of the Women’s Health Research Standard, which is being developed by Dr. Kayla Osterhoff.
 
 Registered: 23 December 2026
 

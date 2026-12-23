@@ -6,7 +6,9 @@ AGGRE will cover educational games designed for health professionals. It will no
 
 AGGRE will focus on reporting how the game was developed (content development, mechanic selection, testing) and the details of the game as implemented (rules, components, printable materials). It will not cover the reporting of study outcomes.
 
-Project page: <https://www.mededgamer.org/reporting-guidelines> Registered: 23 December 2026
+Project page: <https://www.mededgamer.org/reporting-guidelines>
+
+Registered: 23 December 2026
 
 Last updated:
 
