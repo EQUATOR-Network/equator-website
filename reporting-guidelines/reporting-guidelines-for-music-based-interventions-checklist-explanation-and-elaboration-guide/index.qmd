@@ -5,12 +5,12 @@ acronym: ''
 provided-for: |-
   Reporting of music-based interventions
 rg-doi: '10.1016/j.imr.2025.101200'
-pmid-id: '[40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/'
+pmid-id: '[40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/40837149/
 relevant-urls: |-
-  
+  Read the [full text](https://doi.org/10.1016/j.imr.2025.101200) of the guidance.
 full-bibliographic-reference: |-
-  Robb SL, Story KM, Harman E, Burns DS, Bradt J, Edwards E, Golden TL, Gold C, Iversen JR, Habibi A, Johnson JK, Lense M, Perkins SM, Springs S. Reporting guidelines for music-based interventions checklist: Explanation and elaboration guide. Integr Med Res. 2025; 14 :101200. PMID: [40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/) [full text](https://linkinghub.elsevier.com/retrieve/pii/S2213-4220(25)00080-0)
+  Robb SL, Story KM, Harman E, Burns DS, Bradt J, Edwards E, Golden TL, Gold C, Iversen JR, Habibi A, Johnson JK, Lense M, Perkins SM, Springs S. Reporting guidelines for music-based interventions checklist: Explanation and elaboration guide. Integr Med Res. 2025; 14 :101200. PMID: [40837149](https://pubmed.ncbi.nlm.nih.gov/40837149/) [full text](https://doi.org/10.1016/j.imr.2025.101200)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English

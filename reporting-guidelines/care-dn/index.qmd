@@ -4,17 +4,15 @@ title: An Extension of the CARE Guidelines for Dry Needling Case Reports (CARE-D
 aliases:
   - /reporting-guidelines/care-dn-an-extension-of-the-care-guidelines-for-dry-needling-case-reports/
 acronym: CARE-DN
-provided-for: CARE-DN provides consensus-based reporting guideline extension specifically
-  for dry needling case reports.
-rg-doi: 10.7759/cureus.101789.
+provided-for: CARE-DN provides consensus-based reporting guideline extension specifically for dry needling case reports.
+rg-doi: '10.7759/cureus.101789'
 pmid-id: '[41555957.](https://pubmed.ncbi.nlm.nih.gov/41555957/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/41555957/
 relevant-urls: |-
-  A fillable checklist can be found [here](https://care.healthandresilience.org/).
+  Complete an interactive [CARE-DN checklist](https://care.healthandresilience.org/), which you can save and upload when submitting your paper to a journal.
 
-  The CARE-DN Explanation and Elaboration can be found [here](CARE-DN_round_2-E-E.pdf).
-full-bibliographic-reference: 'Tzigkounakis G, Simati K, Georgiadis K, Kostaridou V, Battersby P, Calvo S, Herrero P, Kuzdzal A, McEvoy J, Sánchez Milá Z, Velázquez Saornil J, Voight M, Wang T, Stefanakis M. CARE-DN: An Extension of the CARE Guidelines for Dry Needling Case Reports. Cureus. 2026 Jan 18;18(1):e101789. PMID: [41555957](https://pubmed.ncbi.nlm.nih.gov/41555957/). [full text](https://doi.org/10.7759/cureus.101789)'
-
+full-bibliographic-reference: |-
+  Tzigkounakis G, Simati K, Georgiadis K, Kostaridou V, Battersby P, Calvo S, Herrero P, Kuzdzal A, McEvoy J, Sánchez Milá Z, Velázquez Saornil J, Voight M, Wang T, Stefanakis M. CARE-DN: An Extension of the CARE Guidelines for Dry Needling Case Reports. Cureus. 2026 Jan 18;18(1):e101789. PMID: [41555957](https://pubmed.ncbi.nlm.nih.gov/41555957/). [full text](https://doi.org/10.7759/cureus.101789)
 
 # OPTIONAL FIELDS
 rg-language: ''
@@ -56,8 +54,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
-
+downloads: |-
+  Download the CARE-DN [Explanation and Elaboration](CARE-DN_round_2-E-E.pdf).
 
 # LIST FIELDS
 categories:
