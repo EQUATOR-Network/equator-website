@@ -10,7 +10,7 @@ Reporting evidence-based practice policy analysis and program evaluation
 
 **Relevant URLs** **(full-text if available)**
 
-Read the full text of the [guidance](http://www.doi.org/10.1097/NCQ.0000000000000925)
+Read the [full text](http://www.doi.org/10.1097/NCQ.0000000000000925) of the guidance.
 
 **PubMed ID**
 
@@ -38,7 +38,7 @@ Read the full text of the [guidance](http://www.doi.org/10.1097/NCQ.000000000000
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-‘Waldrop JB, Dunlap JJ, Reynolds SS. Evidence-Based Practice Policy Analysis and Program Evaluation Reporting Guidelines. J Nurs Care Qual. 2026; 41:103-106’
+Waldrop JB, Dunlap JJ, Reynolds SS. Evidence-Based Practice Policy Analysis and Program Evaluation Reporting Guidelines. J Nurs Care Qual. 2026; 41:103-106. PMID: [41264777](https://pubmed.ncbi.nlm.nih.gov/41264777/) [full text](http://www.doi.org/10.1097/NCQ.0000000000000925)
 
 ## Additional information
 

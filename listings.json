@@ -1,5 +1,15 @@
 [
   {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/about/people/gcollins.html",
@@ -809,7 +819,6 @@
       "/reporting-guidelines/under-development/enlight-field-field-research-extension-of-the-enlight-checklist-and-guidelines-for-daylight-electric-and-mixed-field-research/index.html",
       "/reporting-guidelines/under-development/epic-enhanced-prevalence-and-incidence-criteria/index.html",
       "/reporting-guidelines/under-development/pitnet/index.html",
-      "/reporting-guidelines/under-development/evidence-based-practice-policy-analysis-and-program-evaluation-reporting-guidelines/index.html",
       "/reporting-guidelines/under-development/fair-fidelity-to-acupuncture-intervention-reporting/index.html",
       "/reporting-guidelines/under-development/fair-omics-reporting-for-meta-analysis/index.html",
       "/reporting-guidelines/under-development/global-guidance-list-for-the-reporting-of-bibliometric-analyses/index.html",
@@ -986,13 +995,11 @@
     ]
   },
   {
-    "listing": "/about/equator-network.html",
+    "listing": "/news/index.html",
     "items": [
-      "/about/people/gcollins.html",
-      "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
-      "/about/people/thoffman.html",
-      "/about/people/zbian.html"
+      "/news/posts/2026-11-20-david-moher-award/index.html",
+      "/news/posts/2026-01-11-BMJ-spirit/index.html",
+      "/news/posts/2026-10-22-website-redesign/index.html"
     ]
   },
   {
@@ -1003,14 +1010,6 @@
       "/about/people/pravaud.html",
       "/about/people/zbian.html",
       "/about/people/jioannidis.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/posts/2026-11-20-david-moher-award/index.html",
-      "/news/posts/2026-01-11-BMJ-spirit/index.html",
-      "/news/posts/2026-10-22-website-redesign/index.html"
     ]
   },
   {

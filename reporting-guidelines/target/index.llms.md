@@ -16,6 +16,8 @@ Download the checklist [here](https://target-guideline.org/files/TARGET_checklis
 
 **PubMed ID**
 
+[40903028](http://www.ncbi.nlm.nih.gov/pubmed/40903028)
+
 **Downloads**
 
 ## Bibliographic reference
@@ -42,8 +44,8 @@ Cashin AG, Hansford HJ, Hernán MA, Swanson SA, Lee H, Jones MD, Dahabreh IJ, Di
 \
 This guideline was published simultaneously in 2 journals. You can read the guideline in any of these journals using the links below.\
 \
-BMJ 2025; 390: e087179. PMID: [40903028](https://pubmed.ncbi.nlm.nih.gov/40903028/) [full text](https://www.bmj.com/content/390/bmj-2025-087179.long)\
-JAMA 2025; 334: 1084-1093. PMID: [40899949](https://pubmed.ncbi.nlm.nih.gov/40899949/) [full text](https://jamanetwork.com/journals/jama/fullarticle/2837724)
+BMJ 2025; 390: e087179. PMID: [40903028](https://pubmed.ncbi.nlm.nih.gov/40903028/) [full text](https://doi.org/10.1136/bmj-2025-087179)\
+JAMA 2025; 334: 1084-1093. PMID: [40899949](https://pubmed.ncbi.nlm.nih.gov/40899949/) [full text](https://doi.org/10.1001/jama.2025.13350)
 
 ## Additional information
 
