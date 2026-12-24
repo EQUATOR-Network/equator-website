@@ -6,7 +6,11 @@
 
 **Provided for**
 
+Reporting results of latent class analysis
+
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://doi.org/10.1016/j.sapharm.2016.11.011) of the guidance
 
 **PubMed ID**
 
@@ -34,7 +38,7 @@
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Schreiber JB. Latent Class Analysis: An example for reporting results. Res Social Adm Pharm. 2016.
+Schreiber JB. Latent Class Analysis: An example for reporting results. Res Social Adm Pharm. 2017; 13: 1196-1201. PMID: [27955976](https://pubmed.ncbi.nlm.nih.gov/27955976/) [full text](https://doi.org/10.1016/j.sapharm.2016.11.011)
 
 ## Additional information
 

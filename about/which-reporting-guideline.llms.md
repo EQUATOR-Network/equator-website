@@ -43,6 +43,7 @@ For other study designs, [search all reporting guidelines](../reporting-guidelin
 | A clinical trial | [SAPS for clinical trials](../reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.llms.md) |
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](../reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.llms.md) |
 | An observational study | [SAPI](../reporting-guidelines/sapi/index.llms.md) |
+| Health economics | HEAPs |
 
 ## Reporting my own study
 
