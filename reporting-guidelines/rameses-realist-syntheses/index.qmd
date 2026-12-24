@@ -1,41 +1,31 @@
 ---
 # REQUIRED FIELDS
-title: 'Preferred reporting items for studies mapping onto preference-based outcome
-  measures: The MAPS statement'
-acronym: MAPS
-provided-for: Reporting of studies that map onto generic preference-based outcome
-  measures.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+title: 'RAMESES publication standards: realist syntheses'
+acronym: 'RAMESES: realist syntheses'
+provided-for: Reporting realist syntheses
+rg-doi: '10.1186/1741-7015-11-21'
+pmid-id: '[23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/23360677/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syhntheses.\
+
+  A full report of the RAMESES project is available at:\
+
+  Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
 full-bibliographic-reference: |-
-  Petrou S, Rivero-Arias O, Dakin H, Longworth L, Oppe M, Froud R, Gray A. Preferred reporting items for studies mapping onto preference-based outcome measures: The MAPS statement.
+  Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: realist syntheses.
 
-  J Med Econ. 2015;1-7. PMID: [26295698](https://pubmed.ncbi.nlm.nih.gov/26295698/)
+  BMC Med. 2013;11:21. PMID: [23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/) [full text](https://doi.org/10.1186/1741-7015-11-21)
 
-  Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](https://pubmed.ncbi.nlm.nih.gov/26235547/)
-
-  Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](https://pubmed.ncbi.nlm.nih.gov/26232268/)
-
-  Pharmacoeconomics. 2015. PMID: [26232201](https://pubmed.ncbi.nlm.nih.gov/26232201/)
-
-  Appl Health Econ Health Policy. 2015. PMID: [26231987](https://pubmed.ncbi.nlm.nih.gov/26231987/)
-
-  Qual Life Res. 2015. PMID: [26231589](https://pubmed.ncbi.nlm.nih.gov/26231589/)
-
-  Medical Decision Making. 2015. [Full-text article](http://mdm.sagepub.com/content/35/6/NP1.full)
+  J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih.gov/23356726/) [full text](https://pubmed.ncbi.nlm.nih.gov/23356726/)
 
 
 # OPTIONAL FIELDS
 rg-language: English
-explanation-and-elaboration-papers: 'Petrou S, Rivero-Arias O, Dakin H, Longworth
-  L, Oppe M, Froud R, Gray A. The MAPS Reporting Statement for Studies Mapping onto
-  Generic Preference-Based Outcome Measures: Explanation and Elaboration. Pharmacoeconomics.
-  2015. PMID: [26232200](https://pubmed.ncbi.nlm.nih.gov/26232200/)'
+explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: ''
+website-url: <http://www.ramesesproject.org/>
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -53,7 +43,7 @@ categories:
 # - Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
-- Economic evaluations
+# - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
@@ -64,7 +54,7 @@ categories:
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-# - Systematic reviews/Meta-analyses/Reviews
+- Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 clinical-specialty:
 # - Allergy
@@ -138,34 +128,26 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- algorithm
-- algorithms
-- checklist
-- cost
-- costs
-- economic
-- economic evaluation
-- economic evaluation studies
-- economic evaluation study
-- economic evaluations
-- economics
-- health economic evaluation
-- health economic evaluations
-- health economics
-- health utility
-- map
-- mapping
-- mapping onto preference based measures reporting standards
-- mapping research
-- mapping studies
-- mapping study
-- maps
-- MAPS statement
-- outcome
-- outcome measure
-- outcome measures
-- outcomes
-- preference based
+- evidence syntheses
+- evidence synthesis
+- policy
+- RAMESES
+- realist
+- realist evidence syntheses
+- realist evidence synthesis
+- realist inquiry
+- realist philosophy
+- realist research
+- realist review
+- realist reviews
+- realist syntheses
+- realist synthesis
+- realist systematic reviews
+- review
+- reviews
+- systematic
+- systematic review
+- systematic reviews
 
 ---
 

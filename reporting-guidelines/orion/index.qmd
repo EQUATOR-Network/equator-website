@@ -5,18 +5,19 @@ aliases:
   - /reporting-guidelines/the-orion-statement-guidelines-for-transparent-reporting-of-outbreak-reports-and-intervention-studies-of-nosocomial-infection/
 acronym: ORION
 provided-for: Outbreak reports and intervention studies of nosocomial infection.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1093/jac/dkm055'
+pmid-id: '[17387116](https://pubmed.ncbi.nlm.nih.gov/17387116/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/17387116/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/jac/dkm055) of ORION.
 full-bibliographic-reference: |-
-  Stone SP, Cooper BS, Kibbler CC, Cookson BD, Roberts JA, Medley GF, Duckworth G, Lai R, Ebrahim S, Brown EM, Wiffen PJ, Davey PG. The ORION statement: guidelines for transparent reporting of Outbreak Reports and Intervention studies Of Nosocomial infection.
+  Stone SP, Cooper BS, Kibbler CC, Cookson BD, Roberts JA, Medley GF, Duckworth G, Lai R, Ebrahim S, Brown EM, Wiffen PJ, Davey PG. The ORION statement: guidelines for transparent reporting of Outbreak Reports and Intervention studies Of Nosocomial infection.\
 
-  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.
+  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
 
-  J Antimicrob Chemother. 2007;59(5):833-840. PMID: [17387116](https://pubmed.ncbi.nlm.nih.gov/17387116/)
+  J Antimicrob Chemother. 2007;59(5):833-840. PMID: [17387116](https://pubmed.ncbi.nlm.nih.gov/17387116/)[full text](https://doi.org/10.1093/jac/dkm055)
 
-  Lancet Infect Dis. 2007;7(4):282–288. PMID: [17376385](https://pubmed.ncbi.nlm.nih.gov/17376385/)
+  Lancet Infect Dis. 2007;7(4):282–288. PMID: [17376385](https://pubmed.ncbi.nlm.nih.gov/17376385/) [full text](https://doi.org/10.1016/s1473-3099(07)70082-8)
 
 
 # OPTIONAL FIELDS

@@ -1,21 +1,25 @@
 ---
 # REQUIRED FIELDS
-title: 'RAMESES publication standards: realist syntheses'
-acronym: 'RAMESES: realist syntheses'
-provided-for: Reporting realist syntheses
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
+title: 'RAMESES publication standards: meta-narrative reviews'
+aliases:
+  - /reporting-guidelines/rameses-publication-standards-meta-narrative-reviews/
+acronym: 'RAMESES: meta-narrative reviews'
+provided-for: Reporting meta-narrative reviews
+rg-doi: '10.1186/1741-7015-11-20'
+pmid-id: '[23360661](https://pubmed.ncbi.nlm.nih.gov/23360661/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/23360661'
 relevant-urls: |-
-  A full report of the RAMESES project is available at:
+  Reads the [full text](https://doi.org/10.1186/1741-7015-11-20) of RAMSES: meta-narrative reviews.\
+
+  A full report of the RAMESES project is available at:\
 
   Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
 full-bibliographic-reference: |-
-  Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: realist syntheses.
+  Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: meta-narrative reviews.\
 
-  BMC Med. 2013;11:21. PMID: [23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)
+  BMC Med. 2013;11:20. PMID: [23360661](https://pubmed.ncbi.nlm.nih.gov/23360661/) [full text](https://doi.org/10.1186/1741-7015-11-20)
 
-  J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih.gov/23356726/)
+  J Adv Nurs. 2013;69(5):987–1004. PMID: [23356699](https://pubmed.ncbi.nlm.nih.gov/23356699/) [full text](https://doi.org/10.1111/jan.12092)
 
 
 # OPTIONAL FIELDS
@@ -128,19 +132,19 @@ report-section:
 keyword:
 - evidence syntheses
 - evidence synthesis
-- policy
+- meta analysis
+- meta narrative
+- meta narrative evidence syntheses
+- meta narrative evidence synthesis
+- meta narrative review
+- meta narrative reviews
+- meta narrative syntheses
+- meta narrative synthesis
+- mixed method
+- mixed methods
+- narrative
+- qualitative
 - RAMESES
-- realist
-- realist evidence syntheses
-- realist evidence synthesis
-- realist inquiry
-- realist philosophy
-- realist research
-- realist review
-- realist reviews
-- realist syntheses
-- realist synthesis
-- realist systematic reviews
 - review
 - reviews
 - systematic

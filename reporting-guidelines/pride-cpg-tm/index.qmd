@@ -5,15 +5,13 @@ aliases:
   - /reporting-guidelines/preferred-reporting-items-for-the-development-of-evidence-based-clinical-practice-guidelines-in-traditional-medicine-pride-cpg-tm-explanation-and-elaboration/
 acronym: PRIDE-CPG-TM
 provided-for: Reporting of clinical practice guidelines in traditional medicine.
-rg-doi: ''
+rg-doi: '10.1016/j.eujim.2016.07.027'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: 'The PRIDE-CPG-TM guideline can be accessed at: [http://dx.doi.org/10.1016/j.eujim.2016.07.027](https://dx.doi.org/10.1016/j.eujim.2016.07.027)'
-full-bibliographic-reference: 'Choia J, Choia T-Y, Juna JH, Leeb JA, Lee MS. Preferred
-  Reporting Items for the Development of Evidence-based Clinical Practice Guidelines
-  in Traditional Medicine (PRIDE-CPG-TM): Explanation and elaboration. Eur J Integr
-  Med. 2016; 8(6):905-915.'
-
+relevant-urls: |-
+  Read the [full text](https://dx.doi.org/10.1016/j.eujim.2016.07.027) of PRIDE-CPG-TM.
+full-bibliographic-reference: |-
+  Choia J, Choia T-Y, Juna JH, Leeb JA, Lee MS. Preferred Reporting Items for the Development of Evidence-based Clinical Practice Guidelines in Traditional Medicine (PRIDE-CPG-TM): Explanation and elaboration. Eur J Integr Med. 2016; 8(6):905-915. [full text](https://dx.doi.org/10.1016/j.eujim.2016.07.027)
 
 # OPTIONAL FIELDS
 rg-language: English

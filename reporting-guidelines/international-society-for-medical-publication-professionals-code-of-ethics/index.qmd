@@ -2,14 +2,12 @@
 # REQUIRED FIELDS
 title: International Society for Medical Publication Professionals Code of Ethics
 acronym: ''
-provided-for: Medical writers and communicators, publication planners, editors, publishers,
-  and other professions
+provided-for: Medical writers and communicators, publication planners, editors, publishers, and other professions
 rg-doi: ''
 pmid-id: ''
 pmid-url: ''
 relevant-urls: ''
-full-bibliographic-reference: 'International Society for Medical Publication Professionals
-  Code of Ethics. The full-text is available from the ISMPP website: [Code of Ethics](http://www.ismpp.org/ethics)'
+full-bibliographic-reference: 'International Society for Medical Publication Professionals Code of Ethics. The full-text is available from the ISMPP website: [Code of Ethics](http://www.ismpp.org/ethics)'
 
 
 # OPTIONAL FIELDS

@@ -1,20 +1,18 @@
 ---
 # REQUIRED FIELDS
-title: 'Preparing raw clinical data for publication: guidance for journal editors,
-  authors, and peer reviewers'
+title: 'Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers'
 acronym: ''
-provided-for: De-identifying datasets to ensure patient privacy when sharing clinical
-  research data
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
+provided-for: De-identifying datasets to ensure patient privacy when sharing clinical research data
+rg-doi: '10.1136/bmj.c181'
+pmid-id: '[20110312](https://pubmed.ncbi.nlm.nih.gov/20110312/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/20110312/'
 relevant-urls: ''
 full-bibliographic-reference: |-
-  Hrynaszkiewicz I, Norton ML, Vickers AJ, Altman DG. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers.
+  Hrynaszkiewicz I, Norton ML, Vickers AJ, Altman DG. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers.\
 
-  BMJ. 2010;340:c181. PMID: [20110312](https://pubmed.ncbi.nlm.nih.gov/20110312/)
+  BMJ. 2010;340:c181. PMID: [20110312](https://pubmed.ncbi.nlm.nih.gov/20110312/) [full text](https://doi.org/10.1136/bmj.c181)
 
-  Trials. 2010;11:9 PMID: [20113465](https://pubmed.ncbi.nlm.nih.gov/20113465/)
+  Trials. 2010;11:9 PMID: [20113465](https://pubmed.ncbi.nlm.nih.gov/20113465/) [full text](https://pubmed.ncbi.nlm.nih.gov/20113465/)
 
 
 # OPTIONAL FIELDS

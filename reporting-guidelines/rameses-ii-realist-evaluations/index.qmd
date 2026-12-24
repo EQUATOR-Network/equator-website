@@ -1,22 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'RAMESES publication standards: meta-narrative reviews'
-acronym: 'RAMESES: meta-narrative reviews'
-provided-for: Reporting meta-narrative reviews
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
+title: RAMESES II reporting standards for realist evaluations
+aliases:
+  - /reporting-guidelines/rameses-publication-standards-realist-syntheses/
+acronym: RAMESES II
+provided-for: Reporting realist evaluations.
+rg-doi: '10.1186/s12916-016-0643-1'
+pmid-id: '[27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27342217/
 relevant-urls: |-
-  A full report of the RAMESES project is available at:
-
-  Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
+  Read the [full text](https://doi.org/10.1186/s12916-016-0643-1) of RAMESES II
 full-bibliographic-reference: |-
-  Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: meta-narrative reviews.
-
-  BMC Med. 2013;11:20. PMID: [23360661](https://pubmed.ncbi.nlm.nih.gov/23360661/)
-
-  J Adv Nurs. 2013;69(5):987–1004. PMID: [23356699](https://pubmed.ncbi.nlm.nih.gov/23356699/)
-
+  Wong G, Westhorp G, Manzano A, Greenhalgh J, Jagosh J, Greenhalgh T. RAMESES II reporting standards for realist evaluations. BMC Med. 2016;14(1):96. PMID: [27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/) [full text](https://doi.org/10.1186/s12916-016-0643-1)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -28,7 +23,7 @@ additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
-other: ''
+other: 'Read the protocol for development of this guideline: [RAMESES II protocol](https://pubmed.ncbi.nlm.nih.gov/26238395/)'
 other-relevant-research: ''
 sticky: false
 downloads: ''
@@ -44,15 +39,15 @@ categories:
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
-# - Mixed methods studies
+- Mixed methods studies
 # - Observational studies
 # - Other
 # - Patent landscapes
-# - Qualitative research
+- Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-- Systematic reviews/Meta-analyses/Reviews
+# - Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 clinical-specialty:
 # - Allergy
@@ -126,26 +121,37 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- evidence syntheses
-- evidence synthesis
-- meta analysis
-- meta narrative
-- meta narrative evidence syntheses
-- meta narrative evidence synthesis
-- meta narrative review
-- meta narrative reviews
-- meta narrative syntheses
-- meta narrative synthesis
-- mixed method
-- mixed methods
-- narrative
-- qualitative
+- evaluation
+- evaluations
+- initiative evaluation
+- initiatives evaluation
+- policy evaluation
+- policy evaluations
+- program evaluation
+- program evaluations
+- programme evaluation
+- programme evaluations
+- programme theories
+- programme theory
 - RAMESES
-- review
-- reviews
-- systematic
-- systematic review
-- systematic reviews
+- RAMESES 2
+- RAMESES II
+- RE
+- real world
+- real world experience
+- real world experiences
+- realist
+- realist approach
+- realist evaluation
+- realist evaluations
+- realist evaluator
+- realist evaluators
+- realist philosophy
+- realist programme
+- realist theories
+- realist theory
+- theory driven
+- theory driven evaluation
 
 ---
 

@@ -1,0 +1,171 @@
+---
+# REQUIRED FIELDS
+title: 'Preferred reporting items for studies mapping onto preference-based outcome measures: The MAPS statement'
+aliases:
+  - /reporting-guidelines/maps-statement/
+acronym: MAPS
+provided-for: Reporting of studies that map onto generic preference-based outcome measures.
+rg-doi: '10.3111/13696998.2015.1070554'
+pmid-id: '[26295698](https://pubmed.ncbi.nlm.nih.gov/26295698/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/26295698/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3111/13696998.2015.1070554) of MAPS.
+full-bibliographic-reference: |-
+  Petrou S, Rivero-Arias O, Dakin H, Longworth L, Oppe M, Froud R, Gray A. Preferred reporting items for studies mapping onto preference-based outcome measures: The MAPS statement. \
+
+  J Med Econ. 2015; 18: 851-857. PMID: [26295698](https://pubmed.ncbi.nlm.nih.gov/26295698/) [full text](https://doi.org/10.3111/13696998.2015.1070554)
+
+  Int J Technol Assess Health Care. 2015;31(4):1-6. PMID: [26235547](https://pubmed.ncbi.nlm.nih.gov/26235547/) [full text](https://doi.org/10.1017/s0266462315000379)
+
+  Health Qual Life Outcomes. 2015;13(1):106. PMID: [26232268](https://pubmed.ncbi.nlm.nih.gov/26232268/) [full text](https://doi.org/10.1186/s12955-015-0305-6)
+
+  Pharmacoeconomics. 2015; 33: 985-991. PMID: [26232201](https://pubmed.ncbi.nlm.nih.gov/26232201/) [full text](https://doi.org/10.1007/s40273-015-0319-2)
+
+  Appl Health Econ Health Policy. 2015; 13: 437-443. PMID: [26231987](https://pubmed.ncbi.nlm.nih.gov/26231987/) [full text](https://doi.org/10.1007/s40258-015-0191-4)
+
+  Qual Life Res. 2015; 25: 275-281. PMID: [26231589](https://pubmed.ncbi.nlm.nih.gov/26231589/) [full text](https://pubmed.ncbi.nlm.nih.gov/26231589/)
+
+  Medical Decision Making. 2015; 35: NP1-NP8. PMID: [29669469](https://pubmed.ncbi.nlm.nih.gov/29669469/) [full text](https://doi.org/10.1177/0272989x15598332)
+
+
+# OPTIONAL FIELDS
+rg-language: English
+explanation-and-elaboration-papers: |-
+  Petrou S, Rivero-Arias O, Dakin H, Longworth L, Oppe M, Froud R, Gray A. The MAPS Reporting Statement for Studies Mapping onto Generic Preference-Based Outcome Measures: Explanation and Elaboration. Pharmacoeconomics. 2015; 33: 993-1011. PMID: [26232200](https://pubmed.ncbi.nlm.nih.gov/26232200/) [full text](https://doi.org/10.1007/s40273-015-0312-9)
+guideline-history: ''
+relevant-more: ''
+website-url: ''
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+sticky: false
+downloads: ''
+
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+# - Clinical trials
+# - Diagnosis/Prognosis/Prediction
+- Economic evaluations
+# - Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+# - Observational studies
+# - Other
+# - Patent landscapes
+# - Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+# - Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+# - Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+# - Neurology
+# - Nuclear medicine
+# - Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+# - Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+# - Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+- No clinical specialty specified
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+# - Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+# - Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+- Whole report
+# - No report section specified
+keyword:
+- algorithm
+- algorithms
+- checklist
+- cost
+- costs
+- economic
+- economic evaluation
+- economic evaluation studies
+- economic evaluation study
+- economic evaluations
+- economics
+- health economic evaluation
+- health economic evaluations
+- health economics
+- health utility
+- map
+- mapping
+- mapping onto preference based measures reporting standards
+- mapping research
+- mapping studies
+- mapping study
+- maps
+- MAPS statement
+- outcome
+- outcome measure
+- outcome measures
+- outcomes
+- preference based
+
+---
+
+{{< include ../_template.qmd >}}
