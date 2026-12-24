@@ -10,7 +10,7 @@ Reporting mixed research in the field of counseling
 
 **Relevant URLs** **(full-text if available)**
 
-[Access](https://onlinelibrary.wiley.com/doi/10.1002/j.1556-6678.2010.tb00151.x) this reporting guideline.
+Read the [full text](https://doi.org/10.1002/j.1556-6678.2010.tb00151.x) of the guidance.
 
 **PubMed ID**
 
@@ -36,7 +36,7 @@ Reporting mixed research in the field of counseling
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Leech NL, Onwuegbuzie AJ. Guidelines for conducting and reporting mixed research in the field of counseling and beyond. Journal of Counseling and Development. 2010;88(1):61-69.
+Leech NL, Onwuegbuzie AJ. Guidelines for conducting and reporting mixed research in the field of counseling and beyond. Journal of Counseling and Development. 2010;88(1):61-69. [full text](https://doi.org/10.1002/j.1556-6678.2010.tb00151.x)
 
 ## Additional information
 

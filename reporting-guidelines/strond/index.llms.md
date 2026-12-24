@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-GROW
+STROND
 
 **Provided for**
 
-Reporting oncology real-world evidence (RWE) studies.
+Reporting of incidence and prevalence studies in neuroepidemiology.
 
 **Relevant URLs** **(full-text if available)**
 
-Access the [GROW interactive checklist tool](https://grow.esmo.org/).
+Read the [full text](https://doi.org/10.1007/s10654-015-0034-5) of STROND.
 
 **PubMed ID**
+
+[26088602](https://pubmed.ncbi.nlm.nih.gov/26088602/)
 
 **Downloads**
 
@@ -38,9 +40,12 @@ Access the [GROW interactive checklist tool](https://grow.esmo.org/).
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Castelo-Branco L, Pellat A, Martins-Branco D, Valachis A, Derksen JWG, Suijkerbuijk KPM, Dafni U, Dellaporta T, Vogel A, Prelaj A, Groenwold RHH, Martins H, Stahel R, Bliss J, Kather J, Ribelles N, Perrone F, Hall PS, Dienstmann R, Booth CM, Pentheroudakis G, Delaloge S, Koopman M. ESMO Guidance for Reporting Oncology real-World evidence (GROW).\
-Ann Oncol. 2023:S0923-7534(23)04018-8. PMID: [37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/)\
-ESMO Real World Data and Digital Oncology (2023). [Link to full-text](https://www.esmorwd.org/article/S2949-8201(23)00003-6/fulltext)
+Bennett DA, Brayne C, Feigin VL, Barker-Collo S, Brainin M, Davis D, Gallo V, Jetté N, Karch A, Kurtzke JF, Lavados PM, Logroscino G, Nagel G, Preux PM, Rothwell PM, Svenson LW. Development of the Standards of Reporting of Neurological Disorders (STROND) checklist: A guideline for the reporting of incidence and prevalence studies in neuroepidemiology.\
+\
+This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
+\
+Neurology. 2015;85(9):821-828. PMID: [26163431](https://pubmed.ncbi.nlm.nih.gov/26163431/) [full text](https://doi.org/10.1212/wnl.0000000000001866)\
+Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](https://pubmed.ncbi.nlm.nih.gov/26088602/) [full text](https://doi.org/10.1007/s10654-015-0034-5)
 
 ## Additional information
 
@@ -56,7 +61,7 @@ English
 
 **Clinical area**
 
-- Oncology
+- Neurology
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -64,12 +69,14 @@ English
 
 **Reporting guideline website URL**
 
-<https://www.esmo.org/scales-and-tools/esmo-guidance-for-reporting-oncology-real-world-evidence-esmo-grow>
-
 **Previous versions of this guideline / Guideline history**
 
 **Other**
 
 **Additional Information**
+
+Resources produced during the development of this reporting guideline:\
+[Project outline (PDF)](6010_Guidelines+for+the+Reporting+of+Neuro-Epidemiological+Studies.pdf) (March 2013)\
+[Conference presentation (PDF)](6028_ICNE_Nice_talk_Nov_2012.pdf) outlining the project
 
 ## Related reporting guidelines

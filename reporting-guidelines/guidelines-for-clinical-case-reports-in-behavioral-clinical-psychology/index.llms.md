@@ -10,6 +10,8 @@ Clinical case reports in behavioural clinical psychology
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://aepc.es/ijchp/articulos_pdf/ijchp-304.pdf) of the guidance
+
 **PubMed ID**
 
 **Downloads**
@@ -34,7 +36,7 @@ Clinical case reports in behavioural clinical psychology
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Virues-Ortega J and Moreno-Rodriguez R. Guidelines for clinical case reports in behavioral clinical psychology. Int J Clin Health Psychology. 2008;8(3): 765-777.
+Virues-Ortega J and Moreno-Rodriguez R. Guidelines for clinical case reports in behavioral clinical psychology. Int J Clin Health Psychology. 2008;8(3): 765-777. [full text](https://aepc.es/ijchp/articulos_pdf/ijchp-304.pdf)
 
 ## Additional information
 

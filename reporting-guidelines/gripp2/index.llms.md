@@ -12,11 +12,15 @@ Reporting patient and public involvement in health and social care research.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1136/bmj.j3453) of GRIPP2.\
+\
 Complete an interactive [GRIPP2 checklist long form](../../reporting-guidelines/gripp2/gripp2-checklist-long.llms.md), which you can save and upload when submitting your paper to a journal.\
 \
 Complete an interactive [GRIPP2 checklist short form](../../reporting-guidelines/gripp2/gripp2-checklist-short.llms.md), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
+
+[28768629](https://pubmed.ncbi.nlm.nih.gov/28768629/)
 
 **Downloads**
 

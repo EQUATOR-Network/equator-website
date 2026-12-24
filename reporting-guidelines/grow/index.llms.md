@@ -4,15 +4,21 @@
 
 **Reporting guideline acronym**
 
-GIST
+GROW
 
 **Provided for**
 
-Guidelines for Intersectional Analysis in Science and Technology, for example, gender and race, or geographical location and caste
+Reporting oncology real-world evidence (RWE) studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.annonc.2023.10.001) of GROW.\
+\
+Complete an interactive \[GROW\] checklist\](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
+
 **PubMed ID**
+
+[37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/)
 
 **Downloads**
 
@@ -36,7 +42,10 @@ Guidelines for Intersectional Analysis in Science and Technology, for example, g
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Schiebinger L, Nielsen MW, Gissi E, Heidari S, Horton R, Nadeau KC, Ngila D, Noble SU, Paik HY, Tadesse GA, Zeng EY, Zou J, Marsh J. Guidelines for Intersectional Analysis in Science and Technology: Implementation and Checklist Development. European Science Editing 2025; 51: e162101
+Castelo-Branco L, Pellat A, Martins-Branco D, Valachis A, Derksen JWG, Suijkerbuijk KPM, Dafni U, Dellaporta T, Vogel A, Prelaj A, Groenwold RHH, Martins H, Stahel R, Bliss J, Kather J, Ribelles N, Perrone F, Hall PS, Dienstmann R, Booth CM, Pentheroudakis G, Delaloge S, Koopman M. ESMO Guidance for Reporting Oncology real-World evidence (GROW).\
+\
+Ann Oncol. 2023:S0923-7534(23)04018-8. PMID: [37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/) [full text](https://doi.org/10.1016/j.annonc.2023.10.001)\
+ESMO Real World Data and Digital Oncology 2023; 1:100003. PMID: [41647770](https://pubmed.ncbi.nlm.nih.gov/41647770/) [full text](https://doi.org/10.1016/j.esmorw.2023.10.001)
 
 ## Additional information
 
@@ -46,22 +55,21 @@ English
 
 **Availability in additional languages**
 
-Read more on the considerations for Intersectional analysis for science and\
-technology [here](https://www.nature.com/articles/s41586-025-08774-w).
-
 **Study design**
 
-- No study design specified
+- Observational studies
 
 **Clinical area**
 
-- No clinical specialty specified
+- Oncology
 
 **Applies to the whole report or to individual sections of the report?**
 
 - Whole report
 
 **Reporting guideline website URL**
+
+<https://www.esmo.org/scales-and-tools/esmo-guidance-for-reporting-oncology-real-world-evidence-esmo-grow>
 
 **Previous versions of this guideline / Guideline history**
 
