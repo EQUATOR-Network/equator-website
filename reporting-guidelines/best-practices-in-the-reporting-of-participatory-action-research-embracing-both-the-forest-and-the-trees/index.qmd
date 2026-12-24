@@ -1,16 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Best practices in the reporting of participatory action research: Embracing
-  both the forest and the trees'
+title: 'Best practices in the reporting of participatory action research: Embracing both the forest and the trees'
 acronym: ''
 provided-for: Participatory action research
-rg-doi: ''
+rg-doi: '10.1177/0011000010376416'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: 'Smith L, Rosenzweig L, Schmidt M. Best practices in
-  the reporting of participatory action research: Embracing both the forest and the
-  trees. The Counselling Psychologist. 2010;38(8):1115-1138.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1177/0011000010376416) of the guidance.
+full-bibliographic-reference: |-
+  Smith L, Rosenzweig L, Schmidt M. Best practices in the reporting of participatory action research: Embracing both the forest and the trees. The Counselling Psychologist. 2010;38(8):1115-1138. [full text](https://doi.org/10.1177/0011000010376416)
 
 
 # OPTIONAL FIELDS

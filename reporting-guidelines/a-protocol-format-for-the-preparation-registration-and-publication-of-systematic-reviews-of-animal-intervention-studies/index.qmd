@@ -1,15 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: A protocol format for the preparation, registration and publication of systematic
-  reviews of animal intervention studies
+title: A protocol format for the preparation, registration and publication of systematic reviews of animal intervention studies
 acronym: ''
 provided-for: Protocols for systematic reviews of animal intervention studies.
-rg-doi: ''
+rg-doi: '10.1002/ebm2.7'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: 'The full-text of this reporting guideline is available at: <https://doi.org/10.1002/ebm2.7>'
-full-bibliographic-reference: 'de Vries RBM, Hooijmans CR, Langendam MW, van Luijk J, Leenaars M, Ritskes-Hoitinga M, Wever KE. A protocol format for the preparation, registration and publication of systematic reviews of animal intervention studies. Evidence-based Preclinical Medicine. 2015;2(1): 1–9.'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/ebm2.7) of this guidance.
+full-bibliographic-reference: |-
+  de Vries RBM, Hooijmans CR, Langendam MW, van Luijk J, Leenaars M, Ritskes-Hoitinga M, Wever KE. A protocol format for the preparation, registration and publication of systematic reviews of animal intervention studies. Evidence-based Preclinical Medicine. 2015;2(1): 1–9.  [full text](https://doi.org/10.1002/ebm2.7)
 
 # OPTIONAL FIELDS
 rg-language: English

@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Conflict of Interest in Peer -Reviewed Medical Journals
-acronym: ''
-provided-for: Conflict of interest in peer-reviewed medical journals
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: 'The conflict of interest policy is available at: <http://www.wame.org/conflict-of-interest-in-peer-reviewed-medical-journals>'
-full-bibliographic-reference: Fletcher R, Ferris L, World Association of Medical Editors
-  (WAME) Editorial Policy and Publication Ethics Committees. Conflict of Interest
-  in Peer-Reviewed Medical Journals. WAME 2009.
-
+title: A tool to analyze the transferability of health promotion interventions
+aliases:
+  - /reporting-guidelines/a-tool-to-analyze-the-transferability-of-health-promotion-interventions/
+acronym: ASTAIRE
+provided-for: Analysing transferability and to support the development and adaptation of health promotion interventions to new settings.
+rg-doi: '10.1186/1471-2458-13-1184'
+pmid-id: '[24341441](https://pubmed.ncbi.nlm.nih.gov/24341441/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/24341441/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/1471-2458-13-1184) of ASTAIRE.
+full-bibliographic-reference: |-
+  Cambon L, Minary L, Ridde V, Alla F. A tool to analyze the transferability of health promotion interventions. BMC Public Health 2013, 13:1184. PMID: [24341441](https://pubmed.ncbi.nlm.nih.gov/24341441/) [full text](https://doi.org/10.1186/1471-2458-13-1184)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -18,7 +19,10 @@ explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
 website-url: ''
-additional-languages: ''
+additional-languages: |-
+  This reporting guideline has also been published in French:\
+
+  Cambon L, Minary L, Ridde V, Alla F. [ASTAIRE: Tool for the analysis of the transferability and facilitation of the adaptation of interventions in health promotion, V2-2014]. Sante Publique. 2014;26(6):787-794. PMID: [25629673](https://pubmed.ncbi.nlm.nih.gov/25629673/)
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
@@ -98,44 +102,49 @@ report-section:
 # - Appendix
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
-- Conflict of interest
-# - Data
+# - Conflict of interest
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
-# - Study characteristics (participants etc.)
+- Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
 # - Whole report
 # - No report section specified
 keyword:
-- COI
-- COI disclosure
-- COI policies
-- COI policy
-- COIs
-- competing interest
-- competing interests
-- conflict
-- conflict of interest
-- conflict of interest policies
-- conflict of interest policy
-- conflict of interests
-- conflicts of interest
-- declaration
-- declarations
-- disclosure
+- adapt
+- adaptation
+- analysis tool
+- ASTAIRE
+- ASTAIRE tool
+- checklist
+- complex intervention
+- complex interventions
+- health promotion
+- health promotion intervention
+- health promotion interventions
+- implement
+- implementation
+- intervention transfer
+- intervention transferability
+- knowledge transfer
+- primary intervention
+- research transfer
+- tool
+- transfer
+- transferability
 
 ---
 

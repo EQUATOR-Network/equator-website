@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: AMWA ‒ EMWA ‒ ISMPP Joint Position Statement on the Role of Professional Medical
-  Writers
-acronym: ''
-provided-for: Professional medical writers who develop medical and scientific publications.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: 'The full-text of this statement is available at: [AMWA‒EMWA‒ISMPP
-  Joint Position Statement (PDF)](http://www.ismpp.org/assets/docs/Inititives/amwa-emwa-ismpp%20joint%20position%20statement%20on%20the%20role%20of%20professional%20medical%20writers_january%202017.pdf)'
-full-bibliographic-reference: Winchester C. AMWA‒EMWA‒ISMPP Joint Position Statement
-  on the Role of Professional Medical Writers. Medical Writing. 2017;26(1).
-
+title: Development of a Reporting Guideline for Trochim’s Concept Mapping
+aliases:
+  - /reporting-guidelines/development-of-a-reporting-guideline-for-trochims-concept-mapping/
+acronym: ConMapT
+provided-for: Reporting of concept mapping research.
+rg-doi: '10.3390/mps8020024'
+pmid-id: '[40126242](https://pubmed.ncbi.nlm.nih.gov/40126242/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/40126242/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3390/mps8020024) of ConMapT.
+full-bibliographic-reference: |-
+  Pantha S, Jones M, Gray R. Development of a Reporting Guideline for Trochim’s Concept Mapping. Methods Protoc. 2025;8(2):24. PMID: [40126242](https://pubmed.ncbi.nlm.nih.gov/40126242/) [full text](https://doi.org/10.3390/mps8020024)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -20,7 +20,10 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: ''
+additional-information: |-
+  [Read the protocol](https://pubmed.ncbi.nlm.nih.gov/35742523/) for the development of this reporting guideline.
+
+  [Read the systematic review](https://pubmed.ncbi.nlm.nih.gov/37888033/) that informed the development of this reporting guideline.
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -39,7 +42,7 @@ categories:
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
-# - Mixed methods studies
+- Mixed methods studies
 # - Observational studies
 # - Other
 # - Patent landscapes
@@ -48,7 +51,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -95,13 +98,13 @@ clinical-specialty:
 - No clinical specialty specified
 report-section:
 # - Abstract
-- Acknowledgements
+# - Acknowledgements
 # - Appendix
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
-- Conflict of interest
+# - Conflict of interest
 # - Data
-- Ethical issues (consent etc.)
+# - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
@@ -118,19 +121,22 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- American Medical Writers Association
-- AMWA
-- EMWA
-- European Medical Writers Association
-- International Society for Medical Publication Professionals
-- ISMPP
-- medical writer
-- medical writers
-- position statement
-- professional medical writer
+- cluster map
+- clustering
+- concept map
+- concept mapping
+- ConMapT
+- GCM
+- group concept mapping
+- map
+- mapping
+- mixed method
+- mixed methods
+- Trochim
+- Trochim?s concept mapping
 
 ---
 

@@ -5,20 +5,21 @@ aliases:
   - /reporting-guidelines/acurate-a-guide-for-reporting-sham-controls-in-trials-using-acupuncture/
 acronym: ACURATE
 provided-for: Reporting sham acupuncture in clinical trials.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1111/jebm.12524'
+pmid-id: '[36959765](https://pubmed.ncbi.nlm.nih.gov/36959765/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/36959765/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/jebm.12524) of ACURATE.
 full-bibliographic-reference: |-
-  Lee YS, Kim SY, Lee H, Chae Y, Lee MS. ACURATE: A guide for reporting sham controls in trials using acupuncture.
+  Lee YS, Kim SY, Lee H, Chae Y, Lee MS. ACURATE: A guide for reporting sham controls in trials using acupuncture.\
 
-  This guideline was published simultaneously in 3 journals. You can read the guideline in any of these journals using the links below.
+  This guideline was published simultaneously in 3 journals. You can read the guideline in any of these journals using the links below.\
 
-  J Evid Based Med. 2023;16(1):82-90. PMID: [36959765](https://pubmed.ncbi.nlm.nih.gov/36959765/)
+  J Evid Based Med. 2023;16(1):82-90. PMID: [36959765](https://pubmed.ncbi.nlm.nih.gov/36959765/) [full text](https://doi.org/10.1111/jebm.12524)
 
-  Integr Med Res. 2023;12(2):100955. PMID: [37250752](https://pubmed.ncbi.nlm.nih.gov/37250752/)
+  Integr Med Res. 2023;12(2):100955. PMID: [37250752](https://pubmed.ncbi.nlm.nih.gov/37250752/) [full text](https://doi.org/10.1016/j.imr.2023.100955)
 
-  J Acupunct Meridian Stud. 2023;16(3):119-126. PMID: [37381034](https://pubmed.ncbi.nlm.nih.gov/37381034/)
+  J Acupunct Meridian Stud. 2023;16(3):119-126. PMID: [37381034](https://pubmed.ncbi.nlm.nih.gov/37381034/) [full text](https://doi.org/10.51507/j.jams.2023.16.3.119)
 
 
 # OPTIONAL FIELDS

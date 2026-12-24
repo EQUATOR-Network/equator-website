@@ -3,13 +3,13 @@
 title: 'Defining Group Care Programs: An Index of Reporting Standards'
 acronym: ''
 provided-for: Reporting standards for group care programmes.
-rg-doi: ''
+rg-doi: '10.1007/s10566-011-9143-9'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: 'The full-text of this reporting guideline is available at: <https://link.springer.com/article/10.1007/s10566-011-9143-9>'
-full-bibliographic-reference: 'Lee BR, Barth RP. Defining Group Care Programs: An
-  Index of Reporting Standards. Child & Youth Care Forum. 2011. 40;253–266.'
-
+relevant-urls: |-
+  Read the [full text](https://www.doi.org/10.1007/s10566-011-9143-9/).
+full-bibliographic-reference: |-
+  Lee BR, Barth RP. Defining Group Care Programs: An Index of Reporting Standards. Child & Youth Care Forum. 2011. 40;253–266. [full text](https://www.doi.org/10.1007/s10566-011-9143-9/)
 
 # OPTIONAL FIELDS
 rg-language: English

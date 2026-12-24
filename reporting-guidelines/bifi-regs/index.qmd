@@ -1,24 +1,27 @@
 ---
 # REQUIRED FIELDS
 title: 'Biofield therapies: Guidelines for reporting clinical trials'
+aliases:
+  - /reporting-guidelines/biofield-therapies-guidelines-for-reporting-clinical-trials/
 acronym: BiFi REGs
 provided-for: Reporting biofield therapy trials.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1016/j.ctim.2023.103011'
+pmid-id: '[38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/38307809/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.ctim.2023.103011) of BiFi REFs
 full-bibliographic-reference: |-
-  Hammerschlag R, Sprengel ML, Baldwin AL. Biofield therapies: Guidelines for reporting clinical trials.
+  Hammerschlag R, Sprengel ML, Baldwin AL. Biofield therapies: Guidelines for reporting clinical trials.\
 
-  This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.
+  This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.\
 
-  Complement Ther Med. 2024;82:103011. PMID: [38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/)
+  Complement Ther Med. 2024;82:103011. PMID: [38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/) [full text](https://doi.org/10.1016/j.ctim.2023.103011)
 
-  Explore (NY). 2024;20(2):196-205. PMID: [38307816](https://pubmed.ncbi.nlm.nih.gov/38307816/)
+  Explore (NY). 2024;20(2):196-205. PMID: [38307816](https://pubmed.ncbi.nlm.nih.gov/38307816/) [full text](https://doi.org/10.1016/j.explore.2023.08.001)
 
-  Glob Adv Integr Med Health. 2024;13:27536130231202501. PMID: [38304734](https://pubmed.ncbi.nlm.nih.gov/38304734/)
+  Glob Adv Integr Med Health. 2024;13:27536130231202501. PMID: [38304734](https://pubmed.ncbi.nlm.nih.gov/38304734/) [full text](https://doi.org/10.1177/27536130231202501)
 
-  J Integr Complement Med. 2024;30(2):133-145. PMID: [38300148](https://pubmed.ncbi.nlm.nih.gov/38300148/)
+  J Integr Complement Med. 2024;30(2):133-145. PMID: [38300148](https://pubmed.ncbi.nlm.nih.gov/38300148/) [full text](https://doi.org/10.1089/jicm.2024.29128.rh)
 
 
 # OPTIONAL FIELDS

@@ -1,35 +1,36 @@
 ---
 # REQUIRED FIELDS
-title: A tool to analyze the transferability of health promotion interventions
-acronym: ASTAIRE
-provided-for: Analysing transferability and to support the development and adaptation
-  of health promotion interventions to new settings.
-rg-doi: ''
+title: 'Checklist for Theoretical Report in Epidemiological Studies (CRT-EE) : explanation and elaboration'
+aliases:
+  - /reporting-guidelines/checklist-for-theoretical-report-in-epidemiological-studies-crt-ee-explanation-and-elaboration/
+acronym: CRT-EE
+provided-for: Reporting of aspects related to the theory/theoretical model used in epidemiological studies.
+rg-doi: '10.1590/S0103-73312021310124'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: Cambon L, Minary L, Ridde V, Alla F. A tool to analyze
-  the transferability of health promotion interventions. BMC Public Health 2013, 13:1184.
-  [Access full-text](http://www.biomedcentral.com/1471-2458/13/1184)
+relevant-urls: |-
+  Read the [full-text](https://doi.org/10.1590/S0103-73312021310124) of CRT-EE.
+full-bibliographic-reference: |-
+  de Souza Filho BAB, Tritany EF, Struchiner CJ. Checklist for Theoretical Report in Epidemiological Studies (CRT-EE): explanation and elaboration. Physis Rev Saúde Coletiva. 2021;31(01):e310124. [full-text](https://doi.org/10.1590/S0103-73312021310124)
 
 
 # OPTIONAL FIELDS
-rg-language: English
+rg-language: ''
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: ''
+website-url: <https://crt-statement.org/>
 additional-languages: |-
-  This reporting guideline has also been published in French:
+  The CRT-EE reporting guideline is available in [Portuguese](https://www.scielo.br/j/physis/a/VbRxN5JykBvV3SRSm8TDj5v/?lang=pt).
 
-  Cambon L, Minary L, Ridde V, Alla F. [ASTAIRE: Tool for the analysis of the transferability and facilitation of the adaptation of interventions in health promotion, V2-2014]. Sante Publique. 2014;26(6):787-794. PMID: [25629673](https://pubmed.ncbi.nlm.nih.gov/25629673/)
+  The CRT-EE checklist is available in [Portuguese](https://crt-statement.org/crt-ee/).
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: '[CRT-EE checklist](https://crt-statement.org/elementor-1356/)'
 
 
 # LIST FIELDS
@@ -37,21 +38,21 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-# - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+- Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -103,48 +104,41 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
-- Study characteristics (participants etc.)
+# - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- adapt
-- adaptation
-- analysis tool
-- ASTAIRE
-- ASTAIRE tool
 - checklist
-- complex intervention
-- complex interventions
-- health promotion
-- health promotion intervention
-- health promotion interventions
-- implement
-- implementation
-- intervention transfer
-- intervention transferability
-- knowledge transfer
-- primary intervention
-- research transfer
-- tool
-- transfer
-- transferability
+- checklists
+- CRT-EE
+- epidemiological
+- epidemiology
+- observational studies
+- observational study
+- theoretical
+- theoretical model
+- theoretical report
+- theoretical reports
+- theories
+- theory
+- theory model
 
 ---
 
