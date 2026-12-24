@@ -1,40 +1,41 @@
 ---
 # REQUIRED FIELDS
-title: 'The OHStat Guidelines for Reporting Observational Studies and Clinical Trials
-  in Oral Health Research: Manuscript Checklist'
+title: 'The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: Manuscript Checklist'
+aliases:
+  - /reporting-guidelines/the-ohstat-guidelines-for-reporting-observational-studies-and-clinical-trials-in-oral-health-research-manuscript-checklist/
 acronym: OHStat
 provided-for: Reporting observational studies and clinical trials in oral health research.
 rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+pmid-id: '[39001724](https://pubmed.ncbi.nlm.nih.gov/39001724/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/39001724/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.adaj.2024.06.006) of OHStat.
 full-bibliographic-reference: |-
-  Best AM, Lang TA, Greenberg BL, Gunsolley JC, Ioannidou E; Task Force on Design and Analysis in Oral Health Research. The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: Manuscript Checklist.
+  Best AM, Lang TA, Greenberg BL, Gunsolley JC, Ioannidou E; Task Force on Design and Analysis in Oral Health Research. The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: Manuscript Checklist.\
 
-  This guideline was published simultaneously in 5 journals. You can read the guideline in any of these journals using the links below.
+  This guideline was published simultaneously in 5 journals. You can read the guideline in any of these journals using the links below.\
 
-  J Am Dent Assoc. 2024:S0002-8177(24)00315-5. PMID: [39001724](https://pubmed.ncbi.nlm.nih.gov/39001724/)
+  J Am Dent Assoc. 2024:S0002-8177(24)00315-5. PMID: [39001724](https://pubmed.ncbi.nlm.nih.gov/39001724/) [full text](https://doi.org/10.1016/j.adaj.2024.06.006)
 
-  J Endod. 2024:S0099-2399(24)00302-9. PMID: [39007795](https://pubmed.ncbi.nlm.nih.gov/39007795/)
+  J Endod. 2024:S0099-2399(24)00302-9. PMID: [39007795](https://pubmed.ncbi.nlm.nih.gov/39007795/) [full text](https://doi.org/10.1016/j.joen.2024.05.007)
 
-  J Dent Res. 2024:220345241247028. PMID: [38993043](https://pubmed.ncbi.nlm.nih.gov/38993043/)
+  J Dent Res. 2024:220345241247028. PMID: [38993043](https://pubmed.ncbi.nlm.nih.gov/38993043/) [full text](https://doi.org/10.1177/00220345241247028)
 
-  J Oral Maxillofac Surg. 2024:S0278-2391(24)00585-8. PMID: [39033786](https://pubmed.ncbi.nlm.nih.gov/39033786/)
+  J Oral Maxillofac Surg. 2024:S0278-2391(24)00585-8. PMID: [39033786](https://pubmed.ncbi.nlm.nih.gov/39033786/) [full text](https://doi.org/10.1016/j.joms.2024.06.175)
 
-  Angle Orthod (2024). [Link to full-text](https://meridian.allenpress.com/angle-orthodontist/article/doi/10.2319/OHStat_Guidelines.1/501485/The-OHStat-guidelines-for-reporting-observational).
+  Angle Orthod. 2024; 94; 479-487. [full text](https://doi.org/10.2319/OHStat_Guidelines.1)\
 
+  **Explanation and Elaboration**\
+  
+    Best AM, Lang TA, Greenberg BL, Gunsolley JC, Ioannidou E; Task Force on Design and Analysis in Oral Health Research. The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: explanation and elaboration.\
 
+  J Am Dent Assoc. 2024; 155: e1-e21. PMID: [39001723](https://pubmed.ncbi.nlm.nih.gov/39001723/) [full text](https://doi.org/10.1016/j.adaj.2024.06.007)
+
+  JDR Clin Trans Res. 2024: 10: 209-226. PMID: [38993046](https://pubmed.ncbi.nlm.nih.gov/38993046/) [full text](https://doi.org/10.1177/23800844241247029)
+guideline-history: ''
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: |-
-  Best AM, Lang TA, Greenberg BL, Gunsolley JC, Ioannidou E; Task Force on Design and Analysis in Oral Health Research. The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: explanation and elaboration.
-
-  J Am Dent Assoc. 2024:S0002-8177(24)00316-7. PMID: [39001723](https://pubmed.ncbi.nlm.nih.gov/39001723/)
-
-  JDR Clin Trans Res. 2024:23800844241247029. PMID: [38993046](https://pubmed.ncbi.nlm.nih.gov/38993046/)
-
-  J Oral Maxillofac Surg. 2024. [Link to full-text](https://www.joms.org/article/S0278-2391(24)00584-6/fulltext).
-guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''

@@ -4,15 +4,14 @@ title: 'Strengthening the reporting of empirical simulation studies: Introducing
 aliases:
   - /reporting-guidelines/strengthening-the-reporting-of-empirical-simulation-studies-introducing-the-stress-guidelines/
 acronym: STRESS
-provided-for: Reporting of discrete-event simulation, system dynamics and agent-based
-  simulation models within the field of Operational Research and Management Science.
-rg-doi: ''
+provided-for: Reporting of discrete-event simulation, system dynamics and agent-based simulation models within the field of Operational Research and Management Science.
+rg-doi: '10.1080/17477778.2018.1442155'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: 'The full-text of the STRESS guideline is freely available at: <https://doi.org/10.1080/17477778.2018.1442155>'
-full-bibliographic-reference: 'Monks T, Currie CSM, Onggo BS, Robinson S, Kunc M,
-  Taylor SJE. Strengthening the reporting of empirical simulation studies: Introducing
-  the STRESS guidelines. J Simulation. 2018.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/17477778.2018.1442155) of STRESS.
+full-bibliographic-reference: |-
+  Monks T, Currie CSM, Onggo BS, Robinson S, Kunc M, Taylor SJE. Strengthening the reporting of empirical simulation studies: Introducing the STRESS guidelines. J Simulation. 2018; 13: 55-67. [full text](https://doi.org/10.1080/17477778.2018.1442155)
 
 
 # OPTIONAL FIELDS

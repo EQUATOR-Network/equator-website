@@ -3,19 +3,19 @@
 title: Reporting guidelines for population pharmacokinetic analyses
 acronym: ''
 provided-for: Reporting population pharmacokinetic analyses.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1002/jcph.532'
+pmid-id: '[26148467](https://pubmed.ncbi.nlm.nih.gov/26148467/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/26148467/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/jcph.532) of the guidance.
 full-bibliographic-reference: |-
-  Dykstra K, Mehrotra N, Tornøe CW, Kastrissios H, Patel B, Al-Huniti N, Jadhav P, Wang Y, Byon W. Reporting guidelines for population pharmacokinetic analyses.
+  Dykstra K, Mehrotra N, Tornøe CW, Kastrissios H, Patel B, Al-Huniti N, Jadhav P, Wang Y, Byon W. Reporting guidelines for population pharmacokinetic analyses.\
 
-  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.
+  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
 
-  J Clin Pharmacol. 2015;55(8):875-887. PMID: [26148467](https://pubmed.ncbi.nlm.nih.gov/26148467/)
+  J Clin Pharmacol. 2015;55(8):875-887. PMID: [26148467](https://pubmed.ncbi.nlm.nih.gov/26148467/) [full text](https://doi.org/10.1002/jcph.532)
 
-  J Pharmacokinet Pharmacodyn. 2015;42(3):301-314. PMID: [25925797](https://pubmed.ncbi.nlm.nih.gov/25925797/)
-
+  J Pharmacokinet Pharmacodyn. 2015;42(3):301-314. PMID: [25925797](https://pubmed.ncbi.nlm.nih.gov/25925797/) [full text](https://doi.org/10.1007/s10928-015-9417-1)
 
 # OPTIONAL FIELDS
 rg-language: English

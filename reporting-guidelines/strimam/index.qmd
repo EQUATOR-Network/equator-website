@@ -7,12 +7,12 @@ acronym: 'STRIMAM'
 provided-for: |-
   Reporting interventions in moxibustion using animal models.
 rg-doi: 'j.joim.2026.11.006'
-pmid-id: ''
-pmid-url: 
+pmid-id: '[43161104](https://pubmed.ncbi.nlm.nih.gov/43161104/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/43161104/
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.joim.2026.11.006) of STRIMAM.
 full-bibliographic-reference: |-
-  Deng ZH, Chen ML, Wu LY, Wang ZQ, Qi Q, Li GN, Zhong R, Guo J, Huang Y, Wu HG. STRIMAM: STandards for Reporting Interventions in Moxibustion using Animal Models. J Integr Med 2016. [full text](https://doi.org/10.1016/j.joim.2026.11.006)
+  Deng ZH, Chen ML, Wu LY, Wang ZQ, Qi Q, Li GN, Zhong R, Guo J, Huang Y, Wu HG. STRIMAM: STandards for Reporting Interventions in Moxibustion using Animal Models. J Integr Med 2026;  [full text](https://doi.org/10.1016/j.joim.2026.11.006)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English

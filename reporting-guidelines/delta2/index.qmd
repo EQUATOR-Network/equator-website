@@ -1,36 +1,34 @@
 ---
 # REQUIRED FIELDS
-title: DELTA 2 guidance on choosing the target difference and undertaking and reporting
-  the sample size calculation for a randomised controlled trial
+title: DELTA 2 guidance on choosing the target difference and undertaking and reporting the sample size calculation for a randomised controlled trial
+aliases:
+  - /reporting-guidelines/reporting-guidelines/specifying-the-target-difference-in-the-primary-outcome-for-a-randomised-controlled-trial-guidance-for-researchers/
 acronym: DELTA2
-provided-for: Reporting the target difference (the effect size) in the sample size
-  calculation of a randomised controlled trial.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+provided-for: Reporting the target difference (the effect size) in the sample size calculation of a randomised controlled trial.
+rg-doi: '10.1136/bmj.k3750'
+pmid-id: '[30560792](https://pubmed.ncbi.nlm.nih.gov/30560792/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/30560792/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1136/bmj.k3750) of DELTA2.
 full-bibliographic-reference: |-
-  Cook JA, Julious SA, Sones W, Hampson LV, Hewitt C, Berlin JA, Ashby D, Emsley R, Fergusson DA, Walters SJ, Wilson ECF, Maclennan G, Stallard N, Rothwell JC, Bland M, Brown L, Ramsay CR, Cook A, Armstrong D, Altman D, Vale LD. DELTA2 guidance on choosing the target difference and undertaking and reporting the sample size calculation for a randomised controlled trial.
+  Cook JA, Julious SA, Sones W, Hampson LV, Hewitt C, Berlin JA, Ashby D, Emsley R, Fergusson DA, Walters SJ, Wilson ECF, Maclennan G, Stallard N, Rothwell JC, Bland M, Brown L, Ramsay CR, Cook A, Armstrong D, Altman D, Vale LD. DELTA2 guidance on choosing the target difference and undertaking and reporting the sample size calculation for a randomised controlled trial.\
 
-  This guideline was published simultaneously in 2 journals. You can read the guideline in either of the journals using the links below.
+  This guideline was published simultaneously in 2 journals. You can read the guideline in either of the journals using the links below.\
 
-  Trials. 2018;19(1):606. PMID: [30400926](https://pubmed.ncbi.nlm.nih.gov/30400926/)
+  BMJ. 2018;363:k3750. PMID: [30560792](https://pubmed.ncbi.nlm.nih.gov/30560792/) [full text](https://doi.org/10.1136/bmj.k3750) 
 
-  BMJ. 2018;363:k3750. PMID: [30560792](https://pubmed.ncbi.nlm.nih.gov/30560792/)
-
+  Trials. 2018;19(1):606. PMID: [30400926](https://pubmed.ncbi.nlm.nih.gov/30400926/) [full text](https://doi.org/10.1186/s13063-018-2884-0)
 
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: ''
-guideline-history: 'Cook JA, Hislop J, Altman DG, Fayers P, Briggs AH, Ramsay CR,
-  Norrie JD, Harvey IM, Buckley B, Fergusson D, Ford I, Vale LD; DELTA group. Specifying
-  the target difference in the primary outcome for a randomised controlled trial:
-  guidance for researchers. Trials. 2015;16:12. PMID: [25928502](https://pubmed.ncbi.nlm.nih.gov/25928502/)'
+guideline-history: |-
+  Cook JA, Hislop J, Altman DG, Fayers P, Briggs AH, Ramsay CR, Norrie JD, Harvey IM, Buckley B, Fergusson D, Ford I, Vale LD; DELTA group. Specifying the target difference in the primary outcome for a randomised controlled trial: guidance for researchers. Trials. 2015;16:12. PMID: [25928502](https://pubmed.ncbi.nlm.nih.gov/25928502/) [full text](https://doi.org/10.1186/s13063-014-0526-8)
 relevant-more: ''
 website-url: ''
 additional-languages: ''
 additional-information: |-
-  [Read the protocol](https://pubmed.ncbi.nlm.nih.gov/28606102/) for development of this guideline.
+  [Read the protocol](https://pubmed.ncbi.nlm.nih.gov/28606102/) for development of this guideline.\
 
   [Read](https://pubmed.ncbi.nlm.nih.gov/30305155/) about the development of the DELTA2 guidance.
 relevant-editorials: ''

@@ -1,17 +1,15 @@
 ---
 # REQUIRED FIELDS
 title: WIDER recommendations for reporting of behaviour change interventions
+aliases:
+  - /reporting-guidelines/wider-recommendations-for-reporting-of-behaviour-change-interventions/
 acronym: WIDER
-provided-for: Scientific reporting of behavior change interventions (BCIs) and evaluations
-  of BCIs
+provided-for: Scientific reporting of behavior change interventions (BCIs) and evaluations of BCIs
 rg-doi: ''
 pmid-id: ''
 pmid-url: ''
 relevant-urls: Download the [WIDER recommendations (PDF)](http://www.implementationscience.com/content/supplementary/1748-5908-7-70-s4.pdf)
-full-bibliographic-reference: WIDER recommendations for reporting of behaviour change
-  interventions. On behalf of the Workgroup for Intervention Development and Evaluation
-  Research.
-
+full-bibliographic-reference: WIDER recommendations for reporting of behaviour change interventions. On behalf of the Workgroup for Intervention Development and Evaluation Research.
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -20,10 +18,7 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: 'Albrecht L, Archibald M, Arseneau D, Scott SD. Development
-  of a checklist to assess the quality of reporting of knowledge translation interventions
-  using the Workgroup for Intervention Development and Evaluation Research (WIDER)
-  recommendations. Implement Sci. 2013;8:52. PMID: [23680355](https://pubmed.ncbi.nlm.nih.gov/23680355/)'
+additional-information: 'Albrecht L, Archibald M, Arseneau D, Scott SD. Development of a checklist to assess the quality of reporting of knowledge translation interventions using the Workgroup for Intervention Development and Evaluation Research (WIDER) recommendations. Implement Sci. 2013;8:52. PMID: [23680355](https://pubmed.ncbi.nlm.nih.gov/23680355/)'
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

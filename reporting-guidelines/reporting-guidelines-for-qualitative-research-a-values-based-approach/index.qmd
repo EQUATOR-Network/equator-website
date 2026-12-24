@@ -3,13 +3,13 @@
 title: 'Reporting guidelines for qualitative research: a values-based approach'
 acronym: ''
 provided-for: 'Reporting guidelines for qualitative research: a values-based approach'
-rg-doi: 10.1080/14780887.2024.2382244
+rg-doi: '10.1080/14780887.2024.2382244'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: 'Braun V, Clarke V. Reporting guidelines for qualitative
-  research: a values-based approach. Qualitative Research in Psychology 2025; 22:
-  399-438.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/14780887.2024.2382244) of the guidance.
+full-bibliographic-reference: |-
+  Braun V, Clarke V. Reporting guidelines for qualitative research: a values-based approach. Qualitative Research in Psychology 2025; 22: 399-438. [full text](https://doi.org/10.1080/14780887.2024.2382244)
 
 
 # OPTIONAL FIELDS

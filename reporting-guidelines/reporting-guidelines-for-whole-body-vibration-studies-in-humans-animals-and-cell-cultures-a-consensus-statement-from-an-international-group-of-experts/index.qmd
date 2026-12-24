@@ -1,18 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting Guidelines for Whole -Body Vibration Studies in Humans, Animals
-  and Cell Cultures: A Consensus Statement from an International Group of Experts'
+title: 'Reporting Guidelines for Whole -Body Vibration Studies in Humans, Animals and Cell Cultures: A Consensus Statement from an International Group of Experts'
 acronym: ''
 provided-for: Reporting of whole-body vibration (WBV) studies.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: Read the [full-text of this reporting guideline](https://www.mdpi.com/2079-7737/10/10/965).
-full-bibliographic-reference: 'van Heuvelen MJG, Rittweger J, Judex S, Sañudo B, Seixas
-  A, Fuermaier ABM, Tucha O, Nyakas C, Marín PJ, Taiar R, Stark C, Schoenau E, Sá-Caputo
-  DC, Bernardo-Filho M, van der Zee EA. Reporting Guidelines for Whole-Body Vibration
-  Studies in Humans, Animals and Cell Cultures: A Consensus Statement from an International
-  Group of Experts. Biology. 2021;10(10):965.'
+rg-doi: '10.3390/biology10100965'
+pmid-id: '[34681065](https://pubmed.ncbi.nlm.nih.gov/34681065/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/34681065/'
+relevant-urls: |-
+  Read the [full-text](https://doi.org/10.3390/biology10100965) of the guidance.
+full-bibliographic-reference: |-
+  van Heuvelen MJG, Rittweger J, Judex S, Sañudo B, Seixas A, Fuermaier ABM, Tucha O, Nyakas C, Marín PJ, Taiar R, Stark C, Schoenau E, Sá-Caputo DC, Bernardo-Filho M, van der Zee EA. Reporting Guidelines for Whole-Body Vibration Studies in Humans, Animals and Cell Cultures: A Consensus Statement from an International Group of Experts. Biology. 2021;10(10):965. PMID: [34681065](https://pubmed.ncbi.nlm.nih.gov/34681065/) [full-text](https://doi.org/10.3390/biology10100965) 
 
 
 # OPTIONAL FIELDS

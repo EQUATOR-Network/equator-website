@@ -3,17 +3,17 @@
 title: Standardized outcomes reporting in metabolic and bariatric surgery
 acronym: ''
 provided-for: Reporting standardised outcomes in metabolic and bariatric surgery research.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1007/s11695-015-1645-3'
+pmid-id: '[25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/25802064/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s11695-015-1645-3) of the guidance.
 full-bibliographic-reference: |-
-  Brethauer SA, Kim J, El Chaar M, Papasavas P, Eisenberg D, Rogers A, Ballem N, Kligman M, Kothari S; ASMBS Clinical Issues Committee. Standardized outcomes reporting in metabolic and bariatric surgery.
+  Brethauer SA, Kim J, El Chaar M, Papasavas P, Eisenberg D, Rogers A, Ballem N, Kligman M, Kothari S; ASMBS Clinical Issues Committee. Standardized outcomes reporting in metabolic and bariatric surgery.\
 
-  Surg Obes Relat Dis. 2015;11(3):489-506. PMID: [26093765](https://pubmed.ncbi.nlm.nih.gov/26093765/)
+  Obes Surg. 2015;25(4):587-606. PMID: [25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/) [full text](https://doi.org/10.1007/s11695-015-1645-3)
 
-  Obes Surg. 2015;25(4):587-606. PMID: [25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/)
-
+  Surg Obes Relat Dis. 2015;11(3):489-506. PMID: [26093765](https://pubmed.ncbi.nlm.nih.gov/26093765/) [full text](https://doi.org/10.1016/j.soard.2015.02.003)
 
 # OPTIONAL FIELDS
 rg-language: English
