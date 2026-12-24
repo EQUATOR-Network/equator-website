@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for Reporting on Norm -Referenced and Criterion -Referenced Scores
-acronym: GRoNC
-provided-for: Reporting on Norm-referenced and Criterion-referenced Scores for psychological
-  tests
-rg-doi: 10.1177/10731911251371395
+title: Guidelines for reporting research using systematic coding of observed human behaviour (SCOBe)
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-research-using-systematic-coding-of-observed-human-behaviour-scobe/
+acronym: 'SCOBe'
+provided-for: Reporting of systematic coding of observed human behaviour (SCOBe) research.
+rg-doi: '10.1007/s11135-024-01969-9'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: 'Timmerman ME, De Bildt A, Urban J. The GRoNC: Guidelines
-  for Reporting on Norm-Referenced and Criterion-Referenced Scores. Assessment 2025;
-  doi: 10.1177/10731911251371395'
+relevant-urls: |-
+  Read the [full text](https://www.doi.org/10.1007/s11135-024-01969-9) of SCOBe
+full-bibliographic-reference: |-
+  Hillen MA, Hoeben EM, Kok R, McHale C, Sexton MM, van der Asdonk S, van de Bongardt D, Bowman B, Brown R, Branje S, Chorney J, Donker MH, Ejbye-Ernst P, Geeraerts S, Van der Giessen D, Humphris G, Larsen H, Philpot R, Portell M, Yuan S, van der Veen C, Noordman J. Guidelines for reporting research using systematic coding of observed human behaviour (SCOBe). Qual Quant. 2024. [full text](https://www.doi.org/10.1007/s11135-024-01969-9)
 
 
 # OPTIONAL FIELDS
@@ -22,11 +23,11 @@ website-url: ''
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
-primary-guideline: Read the full GRoNC guidance [here](https://journals.sagepub.com/doi/10.1177/10731911251371395).
+primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: '[SCOBe checklist (Word)](SCOBe-checklist.docx)  [SCOBe checklist (PDF)](SCOBe-checklist.pdf)'
 
 
 # LIST FIELDS
@@ -40,7 +41,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -48,7 +49,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -100,7 +101,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -109,7 +110,7 @@ report-section:
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -118,10 +119,22 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- No keywords provided
+- behavior
+- behavioral coding
+- behaviour
+- behavioural coding
+- code
+- codes
+- coding
+- coding behaviour
+- data
+- observation
+- observational
+- observed human behaviour
+- SCOBe
 
 ---
 

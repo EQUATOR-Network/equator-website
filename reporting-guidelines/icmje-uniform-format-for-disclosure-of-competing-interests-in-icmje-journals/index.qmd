@@ -7,8 +7,7 @@ rg-doi: ''
 pmid-id: ''
 pmid-url: ''
 relevant-urls: Download the [disclosure form (Word)](http://www.icmje.org/downloads/coi_disclosure.docx).
-full-bibliographic-reference: 'ICMJE: Uniform Format for Disclosure of Competing Interests
-  in ICMJE Journals. Updated February 2021.'
+full-bibliographic-reference: 'ICMJE: Uniform Format for Disclosure of Competing Interests in ICMJE Journals. Updated February 2021.'
 
 
 # OPTIONAL FIELDS
@@ -19,8 +18,7 @@ relevant-more: ''
 website-url: ''
 additional-languages: ''
 additional-information: ''
-relevant-editorials: Read an [ICMJE editorial (PDF)](http://www.icmje.org/news-and-editorials/proposed-disclosure-form-editorial.pdf)
-  about competing interests disclosure.
+relevant-editorials: Read an [ICMJE editorial (PDF)](http://www.icmje.org/news-and-editorials/proposed-disclosure-form-editorial.pdf) about competing interests disclosure.
 primary-guideline: ''
 other: ''
 other-relevant-research: ''

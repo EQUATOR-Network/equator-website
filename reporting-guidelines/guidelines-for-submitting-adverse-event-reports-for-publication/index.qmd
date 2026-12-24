@@ -3,16 +3,17 @@
 title: Guidelines for submitting adverse event reports for publication
 acronym: ''
 provided-for: Adverse event reports
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.2165/00002018-200730050-00001'
+pmid-id: '[17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/17472416/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.2165/00002018-200730050-00001) of the guidance.
 full-bibliographic-reference: |-
-  Kelly WN, Arellano FM, Barnes J, Bergman U, Edwards RI, Fernandez AM, Freedman SB, Goldsmith DI, Huang K, Jones JK, McLeay R, Moore N, Stather RH, Trenque T, Troutman WG, van Puijenbroek E, Williams F, Wise RP; International Society of Pharmacoepidemiology; International Society of Pharmacovigilance. Guidelines for submitting adverse event reports for publication.
+  Kelly WN, Arellano FM, Barnes J, Bergman U, Edwards RI, Fernandez AM, Freedman SB, Goldsmith DI, Huang K, Jones JK, McLeay R, Moore N, Stather RH, Trenque T, Troutman WG, van Puijenbroek E, Williams F, Wise RP; International Society of Pharmacoepidemiology; International Society of Pharmacovigilance. Guidelines for submitting adverse event reports for publication.\
 
-  Drug Saf. 2007;30(5):367-373. PMID: [17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/)
+  Drug Saf. 2007;30(5):367-373. PMID: [17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/) [full text](https://doi.org/10.2165/00002018-200730050-00001)
 
-  Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.ncbi.nlm.nih.gov/17471601/)
+  Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.ncbi.nlm.nih.gov/17471601/) [full text](https://doi.org/10.1002/pds.1399)
 
 
 # OPTIONAL FIELDS

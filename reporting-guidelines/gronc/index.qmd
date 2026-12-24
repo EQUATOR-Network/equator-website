@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for Reporting on Latent Trajectory Studies (GRoLTS)
-acronym: GRoLTS
-provided-for: Reporting the results of latent trajectory analysis across research
-  fields.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: 'The full-text of the this reporting guideline is available at: <http://www.tandfonline.com/doi/full/10.1080/10705511.2016.1247646?scroll=top&needAccess=true>'
-full-bibliographic-reference: 'van de Schoot R, Sijbrandij M, Winter SD, Depaoli S,
-  Vermunt JK. Guidelines for Reporting on Latent Trajectory Studies (GRoLTS). Structural
-  Equation Modeling: A Multidisciplinary Journal. 2017;24(3):451-467.'
+title: Guidelines for Reporting on Norm -Referenced and Criterion-Referenced Scores
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-on-norm-referenced-and-criterion-referenced-scores/
+acronym: GRoNC
+provided-for: Reporting on Norm-referenced and Criterion-referenced Scores for psychological tests
+rg-doi: 10.1177/10731911251371395
+pmid-id: '[40991398](https://pubmed.ncbi.nlm.nih.gov/40991398/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/40991398/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1177/10731911251371395) of GRoNC.
+full-bibliographic-reference: |-
+  Timmerman ME, De Bildt A, Urban J. The GRoNC: Guidelines for Reporting on Norm-Referenced and Criterion-Referenced Scores. Assessment 2025; 33: 954-972. [full text](https://doi.org/10.1177/10731911251371395)
 
 
 # OPTIONAL FIELDS
@@ -22,7 +23,7 @@ website-url: ''
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
-primary-guideline: ''
+primary-guideline: Read the full GRoNC guidance [here](https://journals.sagepub.com/doi/10.1177/10731911251371395).
 other: ''
 other-relevant-research: ''
 sticky: false
@@ -100,7 +101,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -112,51 +113,16 @@ report-section:
 # - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
-- Results
+# - Results
 # - Statistical analysis plan-whole report
-- Statistical methods and analyses
+# - Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- checklist
-- checklists
-- data
-- GRoLTS
-- latent
-- latent class
-- latent class growth analysis
-- latent classes
-- latent growth mixture modeling
-- latent growth mixture modelling
-- latent trajectory analyses
-- latent trajectory analysis
-- latent trajectory model
-- latent trajectory models
-- latent trajectory studies
-- latent trajectory study
-- LCGA
-- LCGA studies
-- LCGA study
-- LGMM
-- LGMM studies
-- LGMM study
-- mixture model framework
-- mixture modeling
-- mixture modelling
-- SEM
-- statistic
-- statistical
-- statistical analyses
-- statistical analysis
-- statistical method
-- statistical methods
-- statistical model
-- statistical models
-- statistical technique
-- statistical techniques
+- No keywords provided
 
 ---
 

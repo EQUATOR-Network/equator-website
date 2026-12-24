@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for reporting research using systematic coding of observed human
-  behaviour (SCOBe)
-acronym: ''
-provided-for: Reporting of systematic coding of observed human behaviour (SCOBe) research.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: '[Read the full-text](https://link.springer.com/article/10.1007/s11135-024-01969-9)
-  of this guideline.'
-full-bibliographic-reference: Hillen MA, Hoeben EM, Kok R, McHale C, Sexton MM, van
-  der Asdonk S, van de Bongardt D, Bowman B, Brown R, Branje S, Chorney J, Donker
-  MH, Ejbye-Ernst P, Geeraerts S, Van der Giessen D, Humphris G, Larsen H, Philpot
-  R, Portell M, Yuan S, van der Veen C, Noordman J. Guidelines for reporting research
-  using systematic coding of observed human behaviour (SCOBe). Qual Quant. 2024.
+title: 'Guidelines for reporting of health interventions using mobile phones: mobile health (mHealth) evidence reporting and assessment (mERA) checklist'
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-of-health-interventions-using-mobile-phones-mobile-health-mhealth-evidence-reporting-and-assessment-mera-checklist/
+acronym: mERA
+provided-for: Reporting of mobile health (mHealth) interventions.
+rg-doi: '10.1136/bmj.i1174'
+pmid-id: '[26988021](https://pubmed.ncbi.nlm.nih.gov/26988021/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/26988021/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1136/bmj.i1174) of mERA.
+full-bibliographic-reference: |-
+  Agarwal S, LeFevre AE, Lee J, L''Engle K, Mehl G, Sinha C, Labrique A; for the WHO mHealth Technical Evidence Review Group. Guidelines for reporting of health interventions using mobile phones: mobile health (mHealth) evidence reporting and assessment (mERA) checklist. BMJ 2016;352:i1174. PMID: [26988021](https://pubmed.ncbi.nlm.nih.gov/26988021/) [full text](https://doi.org/10.1136/bmj.i1174)
 
 
 # OPTIONAL FIELDS
@@ -23,13 +21,16 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: ''
+additional-information: |-
+  A viewpoint article about this reporting guideline is available at:
+
+  Agarwal S, Lefevre AE, Labrique AB. A Call to Digital Health Practitioners: New Guidelines Can Help Improve the Quality of Digital Health Evidence. JMIR Mhealth Uhealth. 2017;5(10):e136. PMID: [28986340](https://pubmed.ncbi.nlm.nih.gov/28986340/)
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: '[SCOBe checklist (Word)](SCOBe-checklist.docx)  [SCOBe checklist (PDF)](SCOBe-checklist.pdf)'
+downloads: ''
 
 
 # LIST FIELDS
@@ -37,10 +38,10 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
 - Observational studies
@@ -103,16 +104,16 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -124,19 +125,33 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- behavior
-- behavioral coding
-- behaviour
-- behavioural coding
-- code
-- codes
-- coding
-- coding behaviour
-- data
-- observation
-- observational
-- observed human behaviour
-- SCOBe
+- checklist
+- checklists
+- ICT
+- ICT intervention
+- ICT interventions
+- intervention
+- interventions
+- mERA
+- mERA checklist
+- mhealth
+- mHealth evidence reporting and assessment (mERA) checklist
+- mhealth intervention
+- mhealth interventions
+- mHealth research
+- mHealth studies
+- mHealth study
+- mobile
+- mobile health
+- mobile health intervention
+- mobile health interventions
+- mobile intervention
+- mobile interventions
+- mobile phone
+- mobile phones
+- mobiles
+- WHO
+- WHO mHealth Technical Evidence Review Group
 
 ---
 

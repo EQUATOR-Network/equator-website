@@ -1,24 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Improving reporting of Meta -Ethnography : The e MERGe Reporting Guidance'
-acronym: eMERGe
-provided-for: Reporting of meta-ethnography studies.
-rg-doi: ''
+title: Guidelines for Reporting on Latent Trajectory Studies (GRoLTS)
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-on-latent-trajectory-studies-grolts/
+acronym: GRoLTS
+provided-for: Reporting the results of latent trajectory analysis across research fields.
+rg-doi: '10.1080/10705511.2016.1247646'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/10705511.2016.1247646) of GRoLTS.
 full-bibliographic-reference: |-
-  France EF,  Cunningham M,  Ring N, Uny I,  Duncan EAS, Jepson RG, Maxwell M, Roberts RJ, Turley RL, Booth A, Britten N, Flemming K, Gallagher I, Garside R, Hannes K, Lewin S, Noblit GW, Pope C, Thomas J, Vanstone M, Higginbottom GMA, Noyes J. Improving reporting of Meta-Ethnography: The eMERGe Reporting Guidance.
-
-  This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.
-
-  BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/)
-
-  J Adv Nurs. 2019. PMID: [30644123](https://pubmed.ncbi.nlm.nih.gov/30644123/)
-
-  Psychooncology. 2019. PMID: [30644150](https://pubmed.ncbi.nlm.nih.gov/30644150/)
-
-  Review of Education, 2019.[doi.org/10.1002/rev3.3147](https://onlinelibrary.wiley.com/doi/10.1002/rev3.3147)
+  van de Schoot R, Sijbrandij M, Winter SD, Depaoli S, Vermunt JK. Guidelines for Reporting on Latent Trajectory Studies (GRoLTS). Structural Equation Modeling: A Multidisciplinary Journal. 2017;24(3):451-467. [full text](https://doi.org/10.1080/10705511.2016.1247646)
 
 
 # OPTIONAL FIELDS
@@ -26,18 +19,9 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <http://emergeproject.org/>
+website-url: ''
 additional-languages: ''
-additional-information: |-
-  Read the [protocol](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-015-0068-0) for the development of this reporting guideline.
-
-  Watch three films about this reporting guideline produced by the eMERGe development team:
-
-  [eMERGe reporting guidance for meta-ethnography – their format, content and use (YouTube)](https://www.youtube.com/watch?v=SenAIq8ck0s) (N. Ring) (12 minutes 26 seconds)
-
-  [eMERGe reporting guidance – the wider context and their possible use (YouTube)](https://www.youtube.com/watch?v=1CvXm526AbY) (J. Noyes) (8 minutes 45 seconds)
-
-  [Overview of the eMERGe project and development of the reporting guidance (YouTube)](https://www.youtube.com/watch?v=A9HzPnYm0RA) (E. France) (11 minutes 27 seconds)
+additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -60,12 +44,12 @@ categories:
 # - Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-# - No study design specified
+- No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -117,7 +101,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -129,26 +113,51 @@ report-section:
 # - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
-# - Results
+- Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
+- Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- EMERGE
-- ethnographies
-- ethnography
-- meta
-- meta ethnographies
-- meta-ethnography
-- qualitative evidence synthesis
-- systematic analytic synthesis
-- theories
-- theory
-- theory-based
+- checklist
+- checklists
+- data
+- GRoLTS
+- latent
+- latent class
+- latent class growth analysis
+- latent classes
+- latent growth mixture modeling
+- latent growth mixture modelling
+- latent trajectory analyses
+- latent trajectory analysis
+- latent trajectory model
+- latent trajectory models
+- latent trajectory studies
+- latent trajectory study
+- LCGA
+- LCGA studies
+- LCGA study
+- LGMM
+- LGMM studies
+- LGMM study
+- mixture model framework
+- mixture modeling
+- mixture modelling
+- SEM
+- statistic
+- statistical
+- statistical analyses
+- statistical analysis
+- statistical method
+- statistical methods
+- statistical model
+- statistical models
+- statistical technique
+- statistical techniques
 
 ---
 

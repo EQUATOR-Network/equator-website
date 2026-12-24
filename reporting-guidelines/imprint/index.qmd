@@ -1,21 +1,23 @@
 ---
 # REQUIRED FIELDS
-title: 'Improving the reporting of clinical trials of infertility treatments (IMPRINT)
-  : modifying the CONSORT statement'
+title: 'Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement'
+aliases:
+  - /reporting-guidelines/improving-the-reporting-of-clinical-trials-of-infertility-treatments-imprint-modifying-the-consort-statement/
 acronym: IMPRINT
 provided-for: Reporting of clinical trials testing infertility treatment.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: '10.1093/humrep/deu218'
+pmid-id: '[25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/25217611/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/humrep/deu218) of IMPRINT
 full-bibliographic-reference: |-
-  Harbin Consensus Conference Workshop Group; Conference Chairs, Legro RS, Wu X; Scientific Committee, Barnhart KT, Farquhar C, Fauser BC, Mol B. Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement.
+  Harbin Consensus Conference Workshop Group; Conference Chairs, Legro RS, Wu X; Scientific Committee, Barnhart KT, Farquhar C, Fauser BC, Mol B. Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement.\
 
-  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.
+  This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
 
-  Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/)
+  Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/) [full text](https://doi.org/10.1093/humrep/deu218)
 
-  Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih.gov/25225072/)
+  Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih.gov/25225072/) [full text](https://doi.org/10.1016/j.fertnstert.2014.08.002)
 
 
 # OPTIONAL FIELDS
