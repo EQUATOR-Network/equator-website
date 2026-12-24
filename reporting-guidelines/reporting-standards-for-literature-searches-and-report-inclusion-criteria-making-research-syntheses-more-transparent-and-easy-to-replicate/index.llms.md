@@ -10,9 +10,11 @@ Reporting the methods used in a literature search.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this reporting guideline is available at: <http://onlinelibrary.wiley.com/doi/10.1002/jrsm.1127/abstract>
+Read the [full text](https://doi.org/10.1002/jrsm.1127) of the guidance.
 
 **PubMed ID**
+
+[26035472](https://pubmed.ncbi.nlm.nih.gov/26035472/)
 
 **Downloads**
 
@@ -36,7 +38,7 @@ The full-text of this reporting guideline is available at: <http://onlinelibrary
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Atkinson KM, Koenka AC, Sanchez CE, Moshontz H, Cooper H. Reporting standards for literature searches and report inclusion criteria: making research syntheses more transparent and easy to replicate. Research Synthesis Methods. 2015;6(1): 87–95.
+Atkinson KM, Koenka AC, Sanchez CE, Moshontz H, Cooper H. Reporting standards for literature searches and report inclusion criteria: making research syntheses more transparent and easy to replicate. Research Synthesis Methods. 2015;6(1): 87–95. PMID: [26035472](https://pubmed.ncbi.nlm.nih.gov/26035472/) [full text](https://doi.org/10.1002/jrsm.1127)
 
 ## Additional information
 
@@ -65,8 +67,5 @@ English
 **Other**
 
 **Additional Information**
-
-For terminology and reporting of citation searching use the TARCiS Checklist\
-[Word](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.docx) \| [PDF](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.pdf) \| [TARCiS website](https://ub.unibas.ch/de/ub-medizin/tarcis/)
 
 ## Related reporting guidelines

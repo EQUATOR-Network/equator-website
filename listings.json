@@ -1,5 +1,14 @@
 [
   {
+    "listing": "/index.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/jharwood.html",
+      "/about/people/jdebeyer.html",
+      "/about/people/pdhiman.html"
+    ]
+  },
+  {
     "listing": "/about/equator-network.html",
     "items": [
       "/about/people/gcollins.html",
@@ -10,12 +19,31 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/about/international-equator-centres.html",
+    "items": [
+      "/about/people/dmoher.html",
+      "/about/people/thoffman.html",
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
+    ]
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/posts/2026-11-20-david-moher-award/index.html",
+      "/news/posts/2026-01-11-BMJ-spirit/index.html",
+      "/news/posts/2026-10-22-website-redesign/index.html"
+    ]
+  },
+  {
+    "listing": "/about/uk-equator-centre.html",
     "items": [
       "/about/people/gcollins.html",
       "/about/people/jharwood.html",
       "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html"
+      "/about/people/pdhiman.html",
+      "/about/people/daltman.html"
     ]
   },
   {
@@ -524,7 +552,7 @@
       "/reporting-guidelines/credeci/index.html",
       "/reporting-guidelines/criteria-for-describing-and-evaluating-training-interventions-in-healthcare-professions-cre-depth/index.html",
       "/reporting-guidelines/criteria-for-evaluation-of-novel-markers-of-cardiovascular-risk-a-scientific-statement-from-the-american-heart-association/index.html",
-      "/reporting-guidelines/specifying-the-target-difference-in-the-primary-outcome-for-a-randomised-controlled-trial-guidance-for-researchers/index.html",
+      "/reporting-guidelines/delta2/index.html",
       "/reporting-guidelines/did-metab-checklist/index.html",
       "/reporting-guidelines/data-processing-strategies-to-determine-maximum-oxygen-uptake-a-systematic-scoping-review-and-experimental-comparison-with-guidelines-for-reporting/index.html",
       "/reporting-guidelines/data-linkage-in-pharmacoepidemiology-a-call-for-rigorous-evaluation-and-reporting/index.html",
@@ -937,11 +965,10 @@
       "/reporting-guidelines/the-chest-wall-injury-society-recommendations-for-reporting-studies-of-surgical-stabilization-of-rib-fractures/index.html",
       "/reporting-guidelines/the-doctrine-guidelines-defined-criteria-to-report-innovations-in-education/index.html",
       "/reporting-guidelines/greenbean/index.html",
-      "/reporting-guidelines/the-hugenet-huge-review-handbook-version-1-0-guidelines-for-systematic-review-and-meta-analysis-of-gene-disease-association-studies/index.html",
       "/reporting-guidelines/ideal/index.html",
       "/reporting-guidelines/the-intraoperative-complications-assessment-and-reporting-with-universal-standards-icarus-global-surgical-collaboration-project-development-of-criteria-for-reporting-adverse-events-during-surgical/index.html",
       "/reporting-guidelines/leading/index.html",
-      "/reporting-guidelines/the-ohstat-guidelines-for-reporting-observational-studies-and-clinical-trials-in-oral-health-research-manuscript-checklist/index.html",
+      "/reporting-guidelines/ohstat/index.html",
       "/reporting-guidelines/orion/index.html",
       "/reporting-guidelines/the-picots-comtec-framework-for-defining-digital-health-interventions-an-ispor-special-interest-group-report/index.html",
       "/reporting-guidelines/retrieve/index.html",
@@ -956,9 +983,9 @@
       "/reporting-guidelines/stard-ai/index.html",
       "/reporting-guidelines/strocss/index.html",
       "/reporting-guidelines/super/index.html",
-      "/reporting-guidelines/scribe-statement/index.html",
+      "/reporting-guidelines/scribe/index.html",
       "/reporting-guidelines/tripod-llm/index.html",
-      "/reporting-guidelines/the-test-adaptation-reporting-standards-tares-reporting-test-adaptations/index.html",
+      "/reporting-guidelines/tares/index.html",
       "/reporting-guidelines/the-adapted-autobiographical-interview-a-systematic-review-and-proposal-for-conduct-and-reporting/index.html",
       "/reporting-guidelines/the-case-for-structuring-the-discussion-of-scientific-papers/index.html",
       "/reporting-guidelines/the-importance-of-uniform-venous-terminology-in-reports-on-varicose-veins/index.html",
@@ -990,34 +1017,6 @@
       "/reporting-guidelines/what-should-be-done-to-tackle-ghostwriting-in-the-medical-literature/index.html",
       "/reporting-guidelines/icheck-dh-guidelines-and-checklist-for-the-reporting-on-digital-health-implementations/index.html",
       "/reporting-guidelines/brimful-of-starlite-toward-standards-for-reporting-literature-searches/index.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/posts/2026-11-20-david-moher-award/index.html",
-      "/news/posts/2026-01-11-BMJ-spirit/index.html",
-      "/news/posts/2026-10-22-website-redesign/index.html"
-    ]
-  },
-  {
-    "listing": "/about/international-equator-centres.html",
-    "items": [
-      "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
-      "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
-    ]
-  },
-  {
-    "listing": "/about/uk-equator-centre.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/jharwood.html",
-      "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html",
-      "/about/people/daltman.html"
     ]
   }
 ]

@@ -12,6 +12,8 @@ Reporting systemtic reviews in ethics
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.12688/bioethopenres.17486.1) of RESERVE.
+
 **PubMed ID**
 
 **Downloads**
@@ -36,7 +38,7 @@ Reporting systemtic reviews in ethics
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Kahrass H, Borry P, Gastmans C et al. RESERVE - REporting of SystEmatic ReViews in Ethics: development, explanations and examples \[version 1; peer review: 1 approved, 1 approved with reservations\]. Bioethics Open Research 2023, 1:4. [full text](https://doi.org/10.12688/bioethopenres.17486.1)
+Kahrass H, Borry P, Gastmans C, Ives J, van der Graaf R, Strech S, Mertz M. RESERVE - REporting of SystEmatic ReViews in Ethics: development, explanations and examples \[version 1; peer review: 1 approved, 1 approved with reservations\]. Bioethics Open Research 2023, 1:4. [full text](https://doi.org/10.12688/bioethopenres.17486.1)
 
 ## Additional information
 

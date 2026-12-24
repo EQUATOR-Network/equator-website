@@ -10,6 +10,8 @@ Reporting guidelines for qualitative research: a values-based approach
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1080/14780887.2024.2382244) of the guidance.
+
 **PubMed ID**
 
 **Downloads**
@@ -34,7 +36,7 @@ Reporting guidelines for qualitative research: a values-based approach
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Braun V, Clarke V. Reporting guidelines for qualitative research: a values-based approach. Qualitative Research in Psychology 2025; 22: 399-438.
+Braun V, Clarke V. Reporting guidelines for qualitative research: a values-based approach. Qualitative Research in Psychology 2025; 22: 399-438. [full text](https://doi.org/10.1080/14780887.2024.2382244)
 
 ## Additional information
 

@@ -10,9 +10,11 @@ Reporting of whole-body vibration (WBV) studies.
 
 **Relevant URLs** **(full-text if available)**
 
-Read the [full-text of this reporting guideline](https://www.mdpi.com/2079-7737/10/10/965).
+Read the [full-text](https://doi.org/10.3390/biology10100965) of the guidance.
 
 **PubMed ID**
+
+[34681065](https://pubmed.ncbi.nlm.nih.gov/34681065/)
 
 **Downloads**
 
@@ -36,7 +38,7 @@ Read the [full-text of this reporting guideline](https://www.mdpi.com/2079-7737/
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-van Heuvelen MJG, Rittweger J, Judex S, Sañudo B, Seixas A, Fuermaier ABM, Tucha O, Nyakas C, Marín PJ, Taiar R, Stark C, Schoenau E, Sá-Caputo DC, Bernardo-Filho M, van der Zee EA. Reporting Guidelines for Whole-Body Vibration Studies in Humans, Animals and Cell Cultures: A Consensus Statement from an International Group of Experts. Biology. 2021;10(10):965.
+van Heuvelen MJG, Rittweger J, Judex S, Sañudo B, Seixas A, Fuermaier ABM, Tucha O, Nyakas C, Marín PJ, Taiar R, Stark C, Schoenau E, Sá-Caputo DC, Bernardo-Filho M, van der Zee EA. Reporting Guidelines for Whole-Body Vibration Studies in Humans, Animals and Cell Cultures: A Consensus Statement from an International Group of Experts. Biology. 2021;10(10):965. PMID: [34681065](https://pubmed.ncbi.nlm.nih.gov/34681065/) [full-text](https://doi.org/10.3390/biology10100965)
 
 ## Additional information
 

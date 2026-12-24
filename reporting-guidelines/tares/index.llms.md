@@ -4,13 +4,17 @@
 
 **Reporting guideline acronym**
 
-OHStat
+TARES
 
 **Provided for**
 
-Reporting observational studies and clinical trials in oral health research.
+Reporting of test adaptations.
 
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://doi.org/10.1080/15305058.2023.2294266) of TARES.\
+\
+Access the TARES [checklists](https://tares-statement.org/wp/checklist/).
 
 **PubMed ID**
 
@@ -36,13 +40,7 @@ Reporting observational studies and clinical trials in oral health research.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Best AM, Lang TA, Greenberg BL, Gunsolley JC, Ioannidou E; Task Force on Design and Analysis in Oral Health Research. The OHStat Guidelines for Reporting Observational Studies and Clinical Trials in Oral Health Research: Manuscript Checklist.\
-This guideline was published simultaneously in 5 journals. You can read the guideline in any of these journals using the links below.\
-J Am Dent Assoc. 2024:S0002-8177(24)00315-5. PMID: [39001724](https://pubmed.ncbi.nlm.nih.gov/39001724/)\
-J Endod. 2024:S0099-2399(24)00302-9. PMID: [39007795](https://pubmed.ncbi.nlm.nih.gov/39007795/)\
-J Dent Res. 2024:220345241247028. PMID: [38993043](https://pubmed.ncbi.nlm.nih.gov/38993043/)\
-J Oral Maxillofac Surg. 2024:S0278-2391(24)00585-8. PMID: [39033786](https://pubmed.ncbi.nlm.nih.gov/39033786/)\
-Angle Orthod (2024). [Link to full-text](https://meridian.allenpress.com/angle-orthodontist/article/doi/10.2319/OHStat_Guidelines.1/501485/The-OHStat-guidelines-for-reporting-observational).
+Iliescu D, Bartram D, Zeinoun P, Ziegler M, Elosua P, Sireci S, Geisinger KF, Odendaal A, Oliveri ME, Twing J, Camara W. The Test Adaptation Reporting Standards (TARES): reporting test adaptations. International Journal of Testing. 2024; 24(1):80-102. [full text](https://doi.org/10.1080/15305058.2023.2294266)
 
 ## Additional information
 
@@ -54,19 +52,19 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
-- Observational studies
+- No study design specified
 
 **Clinical area**
 
-- Dentistry
+- Psychology
 
 **Applies to the whole report or to individual sections of the report?**
 
 - Whole report
 
 **Reporting guideline website URL**
+
+<https://tares-statement.org/>
 
 **Previous versions of this guideline / Guideline history**
 
@@ -75,3 +73,5 @@ English
 **Additional Information**
 
 ## Related reporting guidelines
+
+The full-text of the TARES reporting guideline is available from the [TARES website](https://tares-statement.org/wp/download/).

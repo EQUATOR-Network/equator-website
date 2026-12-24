@@ -16,6 +16,8 @@ Read the [full text](https://doi.org/10.1016/j.joim.2026.11.006) of STRIMAM.
 
 **PubMed ID**
 
+[43161104](https://pubmed.ncbi.nlm.nih.gov/43161104/)
+
 **Downloads**
 
 ## Bibliographic reference
@@ -38,7 +40,7 @@ Read the [full text](https://doi.org/10.1016/j.joim.2026.11.006) of STRIMAM.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Deng ZH, Chen ML, Wu LY, Wang ZQ, Qi Q, Li GN, Zhong R, Guo J, Huang Y, Wu HG. STRIMAM: STandards for Reporting Interventions in Moxibustion using Animal Models. J Integr Med 2016. [full text](https://doi.org/10.1016/j.joim.2026.11.006)
+Deng ZH, Chen ML, Wu LY, Wang ZQ, Qi Q, Li GN, Zhong R, Guo J, Huang Y, Wu HG. STRIMAM: STandards for Reporting Interventions in Moxibustion using Animal Models. J Integr Med 2026; [full text](https://doi.org/10.1016/j.joim.2026.11.006)
 
 ## Additional information
 

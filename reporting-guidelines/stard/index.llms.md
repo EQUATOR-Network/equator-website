@@ -20,6 +20,8 @@ Complete an interactive [STARD flow diagam](../../reporting-guidelines/stard/sta
 
 **PubMed ID**
 
+[26511519](https://pubmed.ncbi.nlm.nih.gov/26511519/)
+
 **Downloads**
 
 [STARD 2015 checklist (PDF)](STARD-2015-checklist.pdf)\

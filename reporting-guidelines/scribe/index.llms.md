@@ -12,7 +12,11 @@ Reporting single-case research.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.jclinepi.2016.04.006) of SCRIBE.
+
 **PubMed ID**
+
+[27101888](https://pubmed.ncbi.nlm.nih.gov/27101888/)
 
 **Downloads**
 
@@ -37,16 +41,18 @@ Reporting single-case research.
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Tate RL, Perdices M, Rosenkoetter U, Shadish W, Vohra S, Barlow DH, Horner R, Kazdin A, Kratochwill T, McDonald S, Sampson M, Shamseer L, Togher L, Albin R, Backman C, Douglas J, Evans JJ, Gast D, Manolov R, Mitchell G, Nickels L, Nikles J, Ownsworth T, Rose M, Schmid CH and Wilson B. The Single-Case Reporting Guideline In BEhavioural Interventions (SCRIBE) 2016 Statement.\
+\
 This guideline was published simultaneously in 9 journals. You can read the guideline in any of these journals using the links below.\
-J Clin Epidemiol. 2016;73:142-152. PMID: [27101888](https://pubmed.ncbi.nlm.nih.gov/27101888/)\
+\
+J Clin Epidemiol. 2016;73:142-152. PMID: [27101888](https://pubmed.ncbi.nlm.nih.gov/27101888/) [full text](https://doi.org/10.1016/j.jclinepi.2016.04.006)\
 Arch Sci Psychol. 2016;4(1):1-9. doi: [10.1037/arc0000026](http://psycnet.apa.org/journals/arc/4/1/1.html)\
-Aphasiology. 2016;30(7):862-876. PMID: [27279674](https://pubmed.ncbi.nlm.nih.gov/27279674/)\
-Phys Ther. 2016;96(7):e1-e10. PMID: [27371692](https://pubmed.ncbi.nlm.nih.gov/27371692/)\
-Am J Occup Ther. 2016;70(4):7004320010p1-11. PMID: \[27294998\
-\](https://pubmed.ncbi.nlm.nih.gov/27294998/)J Sch Psychol. 2016;56:133-142. PMID: [27268573](https://pubmed.ncbi.nlm.nih.gov/27268573/)\
-Can J Occup Ther. 2016;83(3):184-195. PMID: \[27231387\
-\](https://pubmed.ncbi.nlm.nih.gov/27231387/)Evid Based Commun Assess Interv. 2016;10(1):44-58. PMID: \[27499802\
-\](https://pubmed.ncbi.nlm.nih.gov/27499802/)Neuropsychol Rehabil. 2016:1-15. PMID: [27499422](https://pubmed.ncbi.nlm.nih.gov/27499422/)
+Aphasiology. 2016;30(7):862-876. PMID: [27279674](https://pubmed.ncbi.nlm.nih.gov/27279674/) [full text](https://doi.org/10.1080/02687038.2016.1178022)\
+Phys Ther. 2016;96(7):e1-e10. PMID: [27371692](https://pubmed.ncbi.nlm.nih.gov/27371692/) [full text](https://doi.org/10.2522/ptj.2016.96.7.e1)\
+Am J Occup Ther. 2016;70(4):7004320010p1-11. PMID: [27294998](https://pubmed.ncbi.nlm.nih.gov/27294998/) [full text](https://doi.org/10.5014/ajot.2016.704002)\
+J Sch Psychol. 2016;56:133-142. PMID: [27268573](https://pubmed.ncbi.nlm.nih.gov/27268573/) [full text](https://doi.org/10.1016/j.jsp.2016.04.001)\
+Can J Occup Ther. 2016;83(3):184-195. PMID: [27231387](https://pubmed.ncbi.nlm.nih.gov/27231387/) [full text](https://doi.org/10.1177/0008417416648124)\
+Evid Based Commun Assess Interv. 2016;10(1):44-58. PMID: [27499802](https://pubmed.ncbi.nlm.nih.gov/27499802/) [full text](https://doi.org/10.1080/17489539.2016.1190525)\
+Neuropsychol Rehabil. 2016:1-15. PMID: [27499422](https://pubmed.ncbi.nlm.nih.gov/27499422/) [full text](https://doi.org/10.1080/09602011.2016.1190533)
 
 ## Additional information
 

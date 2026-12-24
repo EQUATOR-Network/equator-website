@@ -12,7 +12,7 @@ Reporting of discrete-event simulation, system dynamics and agent-based simulati
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the STRESS guideline is freely available at: <https://doi.org/10.1080/17477778.2018.1442155>
+Read the [full text](https://doi.org/10.1080/17477778.2018.1442155) of STRESS.
 
 **PubMed ID**
 
@@ -38,7 +38,7 @@ The full-text of the STRESS guideline is freely available at: <https://doi.org/1
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Monks T, Currie CSM, Onggo BS, Robinson S, Kunc M, Taylor SJE. Strengthening the reporting of empirical simulation studies: Introducing the STRESS guidelines. J Simulation. 2018.
+Monks T, Currie CSM, Onggo BS, Robinson S, Kunc M, Taylor SJE. Strengthening the reporting of empirical simulation studies: Introducing the STRESS guidelines. J Simulation. 2018; 13: 55-67. [full text](https://doi.org/10.1080/17477778.2018.1442155)
 
 ## Additional information
 

@@ -10,7 +10,11 @@ Reporting standardised outcomes in metabolic and bariatric surgery research.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1007/s11695-015-1645-3) of the guidance.
+
 **PubMed ID**
+
+[25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/)
 
 **Downloads**
 
@@ -35,8 +39,9 @@ Reporting standardised outcomes in metabolic and bariatric surgery research.
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Brethauer SA, Kim J, El Chaar M, Papasavas P, Eisenberg D, Rogers A, Ballem N, Kligman M, Kothari S; ASMBS Clinical Issues Committee. Standardized outcomes reporting in metabolic and bariatric surgery.\
-Surg Obes Relat Dis. 2015;11(3):489-506. PMID: [26093765](https://pubmed.ncbi.nlm.nih.gov/26093765/)\
-Obes Surg. 2015;25(4):587-606. PMID: [25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/)
+\
+Obes Surg. 2015;25(4):587-606. PMID: [25802064](https://pubmed.ncbi.nlm.nih.gov/25802064/) [full text](https://doi.org/10.1007/s11695-015-1645-3)\
+Surg Obes Relat Dis. 2015;11(3):489-506. PMID: [26093765](https://pubmed.ncbi.nlm.nih.gov/26093765/) [full text](https://doi.org/10.1016/j.soard.2015.02.003)
 
 ## Additional information
 

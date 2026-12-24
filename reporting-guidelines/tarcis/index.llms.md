@@ -66,6 +66,8 @@ English
 
 **Reporting guideline website URL**
 
+https://ub.unibas.ch/de/ub-medizin/tarcis/
+
 **Previous versions of this guideline / Guideline history**
 
 **Other**
@@ -73,3 +75,6 @@ English
 **Additional Information**
 
 ## Related reporting guidelines
+
+For terminology and reporting of citation searching use the TARCiS Checklist\
+[Word](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.docx) \| [PDF](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.pdf) \| [TARCiS website](https://ub.unibas.ch/de/ub-medizin/tarcis/)
