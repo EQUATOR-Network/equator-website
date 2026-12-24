@@ -16,6 +16,9 @@ website:
   bread-crumbs: false
   repo-url: https://github.com/EQUATOR-Network/equator-website
   repo-actions: [issue, source]
+  cookie-consent:
+    type: express
+    policy-url: privacy-policy.qmd
   navbar:
     title: false
     background: light
