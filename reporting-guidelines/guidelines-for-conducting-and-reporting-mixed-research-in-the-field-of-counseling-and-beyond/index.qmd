@@ -1,17 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for conducting and reporting mixed research in the field of counseling
-  and beyond
+title: Guidelines for conducting and reporting mixed research in the field of counseling and beyond
 acronym: ''
 provided-for: Reporting mixed research in the field of counseling
-rg-doi: ''
+rg-doi: '10.1002/j.1556-6678.2010.tb00151.x'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: '[Access](https://onlinelibrary.wiley.com/doi/10.1002/j.1556-6678.2010.tb00151.x)
-  this reporting guideline.'
-full-bibliographic-reference: Leech NL, Onwuegbuzie AJ. Guidelines for conducting
-  and reporting mixed research in the field of counseling and beyond. Journal of Counseling
-  and Development. 2010;88(1):61-69.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/j.1556-6678.2010.tb00151.x) of the guidance.
+full-bibliographic-reference: |-
+  Leech NL, Onwuegbuzie AJ. Guidelines for conducting and reporting mixed research in the field of counseling and beyond. Journal of Counseling and Development. 2010;88(1):61-69. [full text](https://doi.org/10.1002/j.1556-6678.2010.tb00151.x)
 
 
 # OPTIONAL FIELDS

@@ -5,10 +5,12 @@ aliases:
   - /reporting-guidelines/gripp2-reporting-checklists-tools-to-improve-reporting-of-patient-and-public-involvement-in-research
 acronym: GRIPP2
 provided-for: Reporting patient and public involvement in health and social care research.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
+rg-doi: '10.1136/bmj.j3453'
+pmid-id: '[28768629](https://pubmed.ncbi.nlm.nih.gov/28768629/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/28768629/'
 relevant-urls: |-
+  Read the [full text](https://doi.org/10.1136/bmj.j3453) of GRIPP2.\
+  
   Complete an interactive [GRIPP2 checklist long form](gripp2-checklist-long.qmd), which you can save and upload when submitting your paper to a journal.\
   
   Complete an interactive [GRIPP2 checklist short form](gripp2-checklist-short.qmd), which you can save and upload when submitting your paper to a journal.

@@ -6,11 +6,10 @@ provided-for: Clinical case reports in behavioural clinical psychology
 rg-doi: ''
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: 'Virues-Ortega J and Moreno-Rodriguez R. Guidelines
-  for clinical case reports in behavioral clinical psychology. Int J Clin Health Psychology.
-  2008;8(3): 765-777.'
-
+relevant-urls: |-
+  Read the [full text](https://aepc.es/ijchp/articulos_pdf/ijchp-304.pdf) of the guidance
+full-bibliographic-reference: |-
+  Virues-Ortega J and Moreno-Rodriguez R. Guidelines for clinical case reports in behavioral clinical psychology. Int J Clin Health Psychology. 2008;8(3): 765-777. [full text](https://aepc.es/ijchp/articulos_pdf/ijchp-304.pdf)
 
 # OPTIONAL FIELDS
 rg-language: English

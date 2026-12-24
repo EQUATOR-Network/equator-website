@@ -5,17 +5,17 @@ aliases:
   - /reporting-guidelines/guidelines-for-reporting-reliability-and-agreement-studies-grras-were-proposed/
 acronym: GRRAS
 provided-for: Reliability/Agreement studies.
-rg-doi: ''
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
+rg-doi: 'j.jclinepi.2010.03.002'
+pmid-id: '[21130355](https://pubmed.ncbi.nlm.nih.gov/21130355/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/21130355/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jclinepi.2010.03.002) of GRRAS.
 full-bibliographic-reference: |-
-  Kottner J, Audigé L, Brorson S, Donner A, Gajeweski BJ, Hróbjartsson A, Robersts C, Shoukri M, Streiner DL. Guidelines for reporting reliability and agreement studies (GRRAS) were proposed.
+  Kottner J, Audigé L, Brorson S, Donner A, Gajeweski BJ, Hróbjartsson A, Robersts C, Shoukri M, Streiner DL. Guidelines for reporting reliability and agreement studies (GRRAS) were proposed.\
 
   J Clin Epidemiol.2011; 64: 96-106 PMID: [21130355](https://pubmed.ncbi.nlm.nih.gov/21130355/) [full text](https://doi.org/10.1016/j.jclinepi.2010.03.002)
 
   Int J Nurs Stud. 2011; 48: 661-671. PMID: [21514934](https://pubmed.ncbi.nlm.nih.gov/21514934/) [full text](https://doi.org/10.1016/j.ijnurstu.2011.01.016)
-
 
 # OPTIONAL FIELDS
 rg-language: English

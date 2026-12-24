@@ -1,17 +1,23 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for Intersectional Analysis in Science and Technology
-acronym: GIST
-provided-for: Guidelines for Intersectional Analysis in Science and Technology, for
-  example, gender and race, or geographical location and caste
-rg-doi: 10.3897/ese.2025.e162102
-pmid-id: ''
-pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: 'Schiebinger L, Nielsen MW, Gissi E, Heidari S, Horton
-  R, Nadeau KC, Ngila D, Noble SU, Paik HY, Tadesse GA, Zeng EY, Zou J, Marsh J. Guidelines
-  for Intersectional Analysis in Science and Technology: Implementation and Checklist
-  Development. European Science Editing 2025; 51: e162101'
+title: ESMO Guidance for Reporting Oncology real -World evidence (GROW)
+aliases:
+  - /reporting-guidelines/esmo-guidance-for-reporting-oncology-real-world-evidence-grow/
+acronym: GROW
+provided-for: Reporting oncology real-world evidence (RWE) studies.
+rg-doi: '10.1016/j.annonc.2023.10.001'
+pmid-id: '[37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/)'
+pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/37848160/'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.annonc.2023.10.001) of GROW.\
+  
+  Complete an interactive [GROW] checklist](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
+full-bibliographic-reference: |-
+  Castelo-Branco L, Pellat A, Martins-Branco D, Valachis A, Derksen JWG, Suijkerbuijk KPM, Dafni U, Dellaporta T, Vogel A, Prelaj A, Groenwold RHH, Martins H, Stahel R, Bliss J, Kather J, Ribelles N, Perrone F, Hall PS, Dienstmann R, Booth CM, Pentheroudakis G, Delaloge S, Koopman M. ESMO Guidance for Reporting Oncology real-World evidence (GROW).\
+
+  Ann Oncol. 2023:S0923-7534(23)04018-8. PMID: [37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/) [full text](https://doi.org/10.1016/j.annonc.2023.10.001)
+
+  ESMO Real World Data and Digital Oncology 2023; 1:100003. PMID: [41647770](https://pubmed.ncbi.nlm.nih.gov/41647770/) [full text](https://doi.org/10.1016/j.esmorw.2023.10.001)
 
 
 # OPTIONAL FIELDS
@@ -19,19 +25,15 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: ''
-additional-languages: |-
-  Read more on the considerations for Intersectional analysis for science and
-
-  technology [here](https://www.nature.com/articles/s41586-025-08774-w).
+website-url: <https://www.esmo.org/scales-and-tools/esmo-guidance-for-reporting-oncology-real-world-evidence-esmo-grow>
+additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
-primary-guideline: Read the full guidance [here](https://ese.arphahub.com/article/162102/).
+primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
 downloads: ''
-
 
 # LIST FIELDS
 categories:
@@ -44,7 +46,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -52,7 +54,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -75,7 +77,7 @@ clinical-specialty:
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
 # - Occupational therapy
-# - Oncology
+- Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
@@ -96,7 +98,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- No clinical specialty specified
+# - No clinical specialty specified
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -125,7 +127,32 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- No keywords provided
+- AI
+- artificial intelligence
+- cancer
+- checklist
+- checklists
+- data
+- dataset
+- datasets
+- deep learning
+- DL
+- epidemiology
+- ESMO
+- ESMO Guidance for Reporting Oncology Real-World Evidence
+- ESMO-GROW
+- European Society for Medical Oncology
+- flow diagram
+- flowchart
+- GROW
+- machine learning
+- ML
+- observational
+- oncology
+- real world data
+- real-world evidence
+- RWD
+- RWE
 
 ---
 

@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: ESMO Guidance for Reporting Oncology real -World evidence (GROW)
-acronym: GROW
-provided-for: Reporting oncology real-world evidence (RWE) studies.
-rg-doi: ''
+title: Guidelines for Intersectional Analysis in Science and Technology
+aliases:
+  - /reporting-guidelines/guidelines-for-intersectional-analysis-in-science-and-technology/
+acronym: GIST
+provided-for: Guidelines for Intersectional Analysis in Science and Technology, for example, gender and race, or geographical location and caste
+rg-doi: '10.3897/ese.2025.e162102'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: Access the [GROW interactive checklist tool](https://grow.esmo.org/).
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3897/ese.2025.e162102) of GIST.
 full-bibliographic-reference: |-
-  Castelo-Branco L, Pellat A, Martins-Branco D, Valachis A, Derksen JWG, Suijkerbuijk KPM, Dafni U, Dellaporta T, Vogel A, Prelaj A, Groenwold RHH, Martins H, Stahel R, Bliss J, Kather J, Ribelles N, Perrone F, Hall PS, Dienstmann R, Booth CM, Pentheroudakis G, Delaloge S, Koopman M. ESMO Guidance for Reporting Oncology real-World evidence (GROW).
-
-  Ann Oncol. 2023:S0923-7534(23)04018-8. PMID: [37848160](https://pubmed.ncbi.nlm.nih.gov/37848160/)
-
-  ESMO Real World Data and Digital Oncology (2023). [Link to full-text](https://www.esmorwd.org/article/S2949-8201(23)00003-6/fulltext)
+  Schiebinger L, Nielsen MW, Gissi E, Heidari S, Horton R, Nadeau KC, Ngila D, Noble SU, Paik HY, Tadesse GA, Zeng EY, Zou J, Marsh J. Guidelines for Intersectional Analysis in Science and Technology: Implementation and Checklist Development. European Science Editing 2025; 51: e162101. [full text](https://doi.org/10.3897/ese.2025.e162102)
 
 
 # OPTIONAL FIELDS
@@ -20,15 +19,19 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <https://www.esmo.org/scales-and-tools/esmo-guidance-for-reporting-oncology-real-world-evidence-esmo-grow>
-additional-languages: ''
+website-url: ''
+additional-languages: |-
+  Read more on the considerations for Intersectional analysis for science and
+
+  technology [here](https://www.nature.com/articles/s41586-025-08774-w).
 additional-information: ''
 relevant-editorials: ''
-primary-guideline: ''
+primary-guideline: Read the full guidance [here](https://ese.arphahub.com/article/162102/).
 other: ''
 other-relevant-research: ''
 sticky: false
 downloads: ''
+
 
 # LIST FIELDS
 categories:
@@ -41,7 +44,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -49,7 +52,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-# - No study design specified
+- No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -72,7 +75,7 @@ clinical-specialty:
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
 # - Occupational therapy
-- Oncology
+# - Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
@@ -93,7 +96,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-# - No clinical specialty specified
+- No clinical specialty specified
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -122,32 +125,7 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- AI
-- artificial intelligence
-- cancer
-- checklist
-- checklists
-- data
-- dataset
-- datasets
-- deep learning
-- DL
-- epidemiology
-- ESMO
-- ESMO Guidance for Reporting Oncology Real-World Evidence
-- ESMO-GROW
-- European Society for Medical Oncology
-- flow diagram
-- flowchart
-- GROW
-- machine learning
-- ML
-- observational
-- oncology
-- real world data
-- real-world evidence
-- RWD
-- RWE
+- No keywords provided
 
 ---
 
