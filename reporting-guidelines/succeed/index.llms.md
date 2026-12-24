@@ -8,6 +8,8 @@ SUCCEED
 
 **Provided for**
 
+Reporting studies of scaling evidence-informed interventions
+
 **Relevant URLs** **(full-text if available)**
 
 Read the full text of the [SUCCEED recommendations](https://www.bmj.com/content/394/bmj-2026-069389)

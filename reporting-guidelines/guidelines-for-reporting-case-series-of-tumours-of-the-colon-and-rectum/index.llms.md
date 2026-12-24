@@ -6,7 +6,11 @@
 
 **Provided for**
 
+Reporting case series of tumours of the colon and rectum
+
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://www.doi.org/10.1007/s101510050023) of the guidance.
 
 **PubMed ID**
 
@@ -32,7 +36,7 @@
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Rubino M, Pragnell MVC. Guidelines for reporting case series of tumours of the colon and rectum. Techniques in Coloproctology. 1999;3(2):93-97.
+Rubino M, Pragnell MVC. Guidelines for reporting case series of tumours of the colon and rectum. Techniques in Coloproctology. 1999;3(2):93-97. [full text](https://www.doi.org/10.1007/s101510050023)
 
 ## Additional information
 

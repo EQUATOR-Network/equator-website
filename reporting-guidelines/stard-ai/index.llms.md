@@ -8,6 +8,8 @@ STARD-AI
 
 **Provided for**
 
+Studies that evaluate the diagnostic accuracy of artificial intelligence tools
+
 **Relevant URLs** **(full-text if available)**
 
 Read the [full text](https://doi.org/10.1038/s41591-025-03953-8) of STARD-AI.

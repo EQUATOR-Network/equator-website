@@ -6,7 +6,11 @@
 
 **Provided for**
 
+Care reports
+
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://doi.org/10.1186/1472-6920-4-4) of the guidance.
 
 **PubMed ID**
 
@@ -34,7 +38,7 @@
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions to authors for case reporting are limited: a review of a core journal list. BMC Med Educ. 2004;4:4.
+Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions to authors for case reporting are limited: a review of a core journal list. BMC Med Educ. 2004;4:4. [full text](https://doi.org/10.1186/1472-6920-4-4)
 
 ## Additional information
 

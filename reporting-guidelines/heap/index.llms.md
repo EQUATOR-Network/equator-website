@@ -8,6 +8,8 @@ HEAP
 
 **Provided for**
 
+Health economics analysis plans
+
 **Relevant URLs** **(full-text if available)**
 
 Read the full-text of the [HEAPs recommendations](https://doi.org/10.1016/j.jval.2020.10.002)
