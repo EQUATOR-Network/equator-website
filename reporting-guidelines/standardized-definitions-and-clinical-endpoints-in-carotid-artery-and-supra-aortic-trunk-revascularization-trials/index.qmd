@@ -1,17 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: Standardized definitions and clinical endpoints in carotid artery and supra-aortic
-  trunk revascularization trials
+title: Standardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials
 acronym: ''
-provided-for: ''
-rg-doi: ''
+provided-for: 'Reporting tandardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials'
+rg-doi: '10.1002/ccd.22560'
 pmid-id: '[20506555](https://pubmed.ncbi.nlm.nih.gov/20506555/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/20506555/
-relevant-urls: ''
-full-bibliographic-reference: Nedeltchev K, Pattynama PM, Biaminoo G, Diehm N, Jaff
-  MR, Hopkins LN, Ramee S, van Sambeek M, Talen A, Vermassen F, Cremonesi A; DEFINE
-  Group. Standardized definitions and clinical endpoints in carotid artery and supra-aortic
-  trunk revascularization trials. Catheter Cardiovasc Interv. 2010;76(3):333-344.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/ccd.22560) of the guidance.
+full-bibliographic-reference: |-
+  Nedeltchev K, Pattynama PM, Biaminoo G, Diehm N, Jaff MR, Hopkins LN, Ramee S, van Sambeek M, Talen A, Vermassen F, Cremonesi A; DEFINE Group. Standardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials. Catheter Cardiovasc Interv. 2010;76(3):333-344. PMID: [20506555](https://pubmed.ncbi.nlm.nih.gov/20506555/) [full text](https://doi.org/10.1002/ccd.22560)
 
 
 # OPTIONAL FIELDS

@@ -1,5 +1,7 @@
 ---
 title: Reporting guidelines, writing guides, and checklists
+aliases:
+  - /about-us/what-is-a-reporting-guideline/
 ---
 
 ## What are reporting guidelines? {#reporting-guidelines}

@@ -2,8 +2,7 @@
 # REQUIRED FIELDS
 title: 'Content of Health Economics Analysis Plans (HEAPs) for Trial-Based Economic Evaluations: Expert Delphi Consensus Survey'
 acronym: 'HEAP'
-provided-for: |-
-  
+provided-for: "Health economics analysis plans"
 rg-doi: '10.1016/j.jval.2020.10.002'
 pmid-id: '[33840432](https://pubmed.ncbi.nlm.nih.gov/33840432/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/33840432/

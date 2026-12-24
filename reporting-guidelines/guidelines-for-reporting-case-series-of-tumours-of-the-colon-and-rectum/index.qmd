@@ -2,13 +2,13 @@
 # REQUIRED FIELDS
 title: Guidelines for reporting case series of tumours of the colon and rectum
 acronym: ''
-provided-for: ''
-rg-doi: ''
+provided-for: 'Reporting case series of tumours of the colon and rectum'
+rg-doi: '10.1007/s101510050023'
 pmid-id: ''
 pmid-url: ''
-relevant-urls: ''
-full-bibliographic-reference: Rubino M, Pragnell MVC. Guidelines for reporting case
-  series of tumours of the colon and rectum. Techniques in Coloproctology. 1999;3(2):93-97.
+relevant-urls: |-
+  Read the [full text](https://www.doi.org/10.1007/s101510050023) of the guidance.
+full-bibliographic-reference: Rubino M, Pragnell MVC. Guidelines for reporting case series of tumours of the colon and rectum. Techniques in Coloproctology. 1999;3(2):93-97. [full text](https://www.doi.org/10.1007/s101510050023)
 
 
 # OPTIONAL FIELDS

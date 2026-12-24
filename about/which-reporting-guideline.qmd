@@ -1,5 +1,7 @@
 ---
 title: "Which reporting guideline should I use?"
+aliases:
+  - /toolkits/selecting-the-appropriate-reporting-guideline/
 subtitle: "Find the main reporting guideline for your study"
 description: "A guide to choosing a reporting guideline by study stage and design."
 css: /assets/css/guideline-finder.css

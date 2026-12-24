@@ -4,7 +4,7 @@ title: The STARD-AI reporting guideline for diagnostic accuracy studies using ar
 aliases:
   - /reporting-guidelines/the-stard-ai-reporting-guideline-for-diagnostic-accuracy-studies-using-artificial-intelligence/
 acronym: STARD-AI
-provided-for: ''
+provided-for: 'Studies that evaluate the diagnostic accuracy of artificial intelligence tools'
 rg-doi: 10.1038/s41591-025-03953-8
 pmid-id: '[40954311](https://pubmed.ncbi.nlm.nih.gov/40954311/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/40954311/

@@ -1,16 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Instructions to authors for case reporting are limited: a review of a core
-  journal list'
+title: 'Instructions to authors for case reporting are limited: a review of a core journal list'
 acronym: ''
-provided-for: ''
-rg-doi: ''
+provided-for: 'Care reports'
+rg-doi: '10.1186/1472-6920-4-4'
 pmid-id: '[15043755](https://pubmed.ncbi.nlm.nih.gov/15043755/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/15043755/
-relevant-urls: ''
-full-bibliographic-reference: 'Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions
-  to authors for case reporting are limited: a review of a core journal list. BMC
-  Med Educ. 2004;4:4.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/1472-6920-4-4) of the guidance.
+full-bibliographic-reference: |-
+  Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions to authors for case reporting are limited: a review of a core journal list. BMC Med Educ. 2004;4:4. [full text](https://doi.org/10.1186/1472-6920-4-4)
 
 
 # OPTIONAL FIELDS

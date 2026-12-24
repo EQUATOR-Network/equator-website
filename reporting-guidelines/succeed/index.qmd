@@ -2,8 +2,7 @@
 # REQUIRED FIELDS
 title: 'SUCCEED guideline for reporting studies of scaling evidence-informed interventions, with explanations and examples'
 acronym: 'SUCCEED'
-provided-for: |-
-  
+provided-for: "Reporting studies of scaling evidence-informed interventions"
 rg-doi: '10.1136/bmj-2026-069389'
 pmid-id: '[42468985](https://pubmed.ncbi.nlm.nih.gov/42468985/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/42468985/
