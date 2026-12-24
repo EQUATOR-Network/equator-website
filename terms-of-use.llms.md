@@ -20,10 +20,4 @@ We respect the privacy of people who use our website. View our [privacy policy](
 
 ## Site access and cookies
 
-The website monitors access to the site for the purpose of system administration of the web server and statistical monitoring of website usage. This may include ‘cookies’.
-
-A cookie is a message given to a web browser by a web server. The message is then stored on your PC by the browser in a text file called cookie.txt. Every time the browser obtains a page from the server this cookie message is sent back. A cookie can be used to identify users and personalise their visit by customising web pages for them.
-
-You may need to change the settings on your browser to be able to accept these cookies. This does not affect your ability to access the site in any way.
-
-Please view our privacy policy for more detailed information about the cookies used on this website.
+We use cookies and similar technologies as described in our Privacy Policy. You can change your choices at any time using “Cookie preferences” at the foot of any page.
