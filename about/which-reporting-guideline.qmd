@@ -11,25 +11,37 @@ tbl-colwidths: [65,35]
 back-to-top-navigation: true
 ---
 
-Choose where you are in your research, then find the description that best matches your study. Check the guideline's page for the current checklist and for any extensions.
+Choose where you are in your research, then find the description that best
+matches your study. Check the guideline's page for the current checklist
+and for any extensions.
 
-::: {.grid .finder-start}
+:::::: {.grid .finder-start}
 ::: {.g-col-12 .g-col-md-4}
-[**I am planning a study**<br>Protocols and statistical analysis plans](#planning)
+[**I am planning a study**<br>Protocols and statistical analysis
+plans](#planning)
 :::
+
 ::: {.g-col-12 .g-col-md-4}
-[**I am reporting my own study**<br>Primary research of all designs](#primary)
+[**I am reporting my own study**<br>Primary research of all
+designs](#primary)
 :::
+
 ::: {.g-col-12 .g-col-md-4}
-[**I am bringing evidence together**<br>Reviews, meta-analyses and clinical practice guidelines](#secondary)
+[**I am bringing evidence together**<br>Reviews, meta-analyses and clinical
+practice guidelines](#secondary)
 :::
-:::
+::::::
 
 Or [search all reporting guidelines](/reporting-guidelines/index.qmd).
 
-::: {.callout-tip}
+::: callout-tip
 ## More than one guideline may apply
-For example, a randomised trial with an economic evaluation may need both [CONSORT](/reporting-guidelines/consort/index.qmd) and [CHEERS](/reporting-guidelines/cheers/index.qmd). Start with the guideline for your main study design, then add others that cover particular methods or data.
+
+For example, a randomised trial with an economic evaluation may need both
+[CONSORT](/reporting-guidelines/consort/index.qmd) and
+[CHEERS](/reporting-guidelines/cheers/index.qmd). Start with the guideline
+for your main study design, then add others that cover particular methods
+or data.
 :::
 
 ## Planning a study {#planning}
@@ -37,105 +49,147 @@ For example, a randomised trial with an economic evaluation may need both [CONSO
 ### Protocols
 
 | If you are writing a protocol for... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | A clinical trial | [SPIRIT](/reporting-guidelines/spirit/index.qmd) |
 | A systematic review or meta-analysis | [PRISMA-P](/reporting-guidelines/prisma-protocols/index.qmd) |
 
-For other study designs, [search all reporting guidelines](/reporting-guidelines/index.qmd).
+For other study designs, [search all reporting
+guidelines](/reporting-guidelines/index.qmd).
 
 ::: {.callout-note collapse="true"}
 ## Does your trial need a SPIRIT extension?
-- Artificial intelligence intervention: [SPIRIT-AI](/reporting-guidelines/spirit-ai/index.qmd)
-- Patient-reported outcomes: [SPIRIT-PRO](/reporting-guidelines/spirit-pro/index.qmd)
-- Reporting of outcomes: [SPIRIT-Outcomes](/reporting-guidelines/spirit-outcomes/index.qmd)
-- Factorial design: [SPIRIT factorial](/reporting-guidelines/spirit-factorial/index.qmd)
-- N-of-1 trial: [SPENT](/reporting-guidelines/spirit-extension-n-of-1-trials-spent-2019/index.qmd)
 
-Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT 2025.
+- Artificial intelligence intervention:
+  [SPIRIT-AI](/reporting-guidelines/spirit-ai/index.qmd)
+- Patient-reported outcomes:
+  [SPIRIT-PRO](/reporting-guidelines/spirit-pro/index.qmd)
+- Reporting of outcomes:
+  [SPIRIT-Outcomes](/reporting-guidelines/spirit-outcomes/index.qmd)
+- Factorial design: [SPIRIT
+  factorial](/reporting-guidelines/spirit-factorial/index.qmd)
+- N-of-1 trial:
+  [SPENT](/reporting-guidelines/spirit-extension-n-of-1-trials-spent-2019/index.qmd)
+
+Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT
+2025.
 :::
 
 ### Statistical analysis plans
 
 | If your analysis plan is for... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | A clinical trial | [SAPS for clinical trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
 | An observational study | [SAPI](/reporting-guidelines/sapi/index.qmd) |
+| Health economics | HEAPs |
 
 ## Reporting my own study {#primary}
 
-Jump to: [clinical trials](#clinical-trials), [observational studies](#observational-studies), [prediction, diagnosis and prognosis](#prediction-diagnosis-and-prognosis), [qualitative research](#qualitative-research) or [other study types](#other-study-types).
+Jump to: [clinical trials](#clinical-trials), [observational
+studies](#observational-studies), [prediction, diagnosis and
+prognosis](#prediction-diagnosis-and-prognosis), [qualitative
+research](#qualitative-research) or [other study
+types](#other-study-types).
 
-### Clinical trials
+### Clinical trials {#clinical-trials}
 
-| If you are reporting... | Use |
-|:--|:--|
-| A randomised trial | [CONSORT](/reporting-guidelines/consort/index.qmd) |
+| If you are reporting... | Use                                                |
+|:------------------------------------|:------------------------------------|
+| A randomised trial      | [CONSORT](/reporting-guidelines/consort/index.qmd) |
 
 ::: {.callout-note collapse="true"}
 ## Does your trial need a CONSORT extension?
+
 **Design**
 
-- [Cluster](/reporting-guidelines/consort-cluster/index.qmd), [stepped wedge cluster](/reporting-guidelines/consort-sw-crt/index.qmd) or [crossover](/reporting-guidelines/consort-2010-statement-extension-to-randomised-crossover-trials/index.qmd)
-- [Pilot or feasibility](/reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/index.qmd)
-- [Non-inferiority or equivalence](/reporting-guidelines/consort-non-inferiority/index.qmd), [pragmatic](/reporting-guidelines/consort-pragmatic/index.qmd) or [N-of-1](/reporting-guidelines/consort-cent/index.qmd)
-- [Multi-arm](/reporting-guidelines/consort-multi-arm/index.qmd), [factorial](/reporting-guidelines/consort-factorial/index.qmd) or [within-person](/reporting-guidelines/consort-within-person/index.qmd)
+- [Cluster](/reporting-guidelines/consort-cluster/index.qmd), [stepped
+  wedge cluster](/reporting-guidelines/consort-sw-crt/index.qmd) or
+  [crossover](/reporting-guidelines/consort-2010-statement-extension-to-randomised-crossover-trials/index.qmd)
+- [Pilot or
+  feasibility](/reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/index.qmd)
+- [Non-inferiority or
+  equivalence](/reporting-guidelines/consort-non-inferiority/index.qmd),
+  [pragmatic](/reporting-guidelines/consort-pragmatic/index.qmd) or
+  [N-of-1](/reporting-guidelines/consort-cent/index.qmd)
+- [Multi-arm](/reporting-guidelines/consort-multi-arm/index.qmd),
+  [factorial](/reporting-guidelines/consort-factorial/index.qmd) or
+  [within-person](/reporting-guidelines/consort-within-person/index.qmd)
 
 **Intervention**
 
-- [Non-pharmacological](/reporting-guidelines/consort-non-pharmacological/index.qmd), [social or psychological](/reporting-guidelines/consort-spi/index.qmd) or [artificial intelligence](/reporting-guidelines/consort-ai/index.qmd)
-- [Herbal](/reporting-guidelines/consort-herbal/index.qmd) or [acupuncture (STRICTA)](/reporting-guidelines/consort-stricta/index.qmd)
+- [Non-pharmacological](/reporting-guidelines/consort-non-pharmacological/index.qmd),
+  [social or psychological](/reporting-guidelines/consort-spi/index.qmd) or
+  [artificial intelligence](/reporting-guidelines/consort-ai/index.qmd)
+- [Herbal](/reporting-guidelines/consort-herbal/index.qmd) or [acupuncture
+  (STRICTA)](/reporting-guidelines/consort-stricta/index.qmd)
 
 **Outcomes and sections**
 
-- [Harms](/reporting-guidelines/consort-harms/index.qmd), [patient-reported outcomes](/reporting-guidelines/consort-pro/index.qmd), [outcomes](/reporting-guidelines/consort-outcomes/index.qmd) or [abstracts](/reporting-guidelines/consort-abstracts/index.qmd)
+- [Harms](/reporting-guidelines/consort-harms/index.qmd), [patient-reported
+  outcomes](/reporting-guidelines/consort-pro/index.qmd),
+  [outcomes](/reporting-guidelines/consort-outcomes/index.qmd) or
+  [abstracts](/reporting-guidelines/consort-abstracts/index.qmd)
 
-Many extensions were written for CONSORT 2010. Use them alongside CONSORT 2025.
+Many extensions were written for CONSORT 2010. Use them alongside CONSORT
+2025.
 :::
 
-### Observational studies
+### Observational studies {#observational-studies}
 
 | If you are reporting... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | A cohort, case-control or cross-sectional study | [STROBE](/reporting-guidelines/strobe/index.qmd) |
 | An observational study using routinely collected health data, such as electronic health records | [RECORD](/reporting-guidelines/record/index.qmd) |
 | A genetic association study | [STREGA](/reporting-guidelines/strobe-strega/index.qmd) |
 
 ::: {.callout-note collapse="true"}
 ## Does your study need a STROBE or RECORD extension?
-- Conference or journal abstract: [STROBE for abstracts](/reporting-guidelines/strobe-abstracts/index.qmd)
-- Mendelian randomisation: [STROBE-MR](/reporting-guidelines/strobe-mr/index.qmd)
-- Molecular epidemiology: [STROBE-ME](/reporting-guidelines/strobe-me/index.qmd)
-- Nutritional epidemiology: [STROBE-nut](/reporting-guidelines/strobe-nut/index.qmd)
-- Neonatal infection: [STROBE-NI](/reporting-guidelines/strobe-ni/index.qmd)
-- Respondent-driven sampling: [STROBE-RDS](/reporting-guidelines/strobe-rds/index.qmd)
-- Veterinary research: [STROBE-Vet](/reporting-guidelines/strobe-vet-statement/index.qmd)
-- Pharmacoepidemiology using routine data: [RECORD-PE](/reporting-guidelines/record-pe/index.qmd)
+
+- Conference or journal abstract: [STROBE for
+  abstracts](/reporting-guidelines/strobe-abstracts/index.qmd)
+- Mendelian randomisation:
+  [STROBE-MR](/reporting-guidelines/strobe-mr/index.qmd)
+- Molecular epidemiology:
+  [STROBE-ME](/reporting-guidelines/strobe-me/index.qmd)
+- Nutritional epidemiology:
+  [STROBE-nut](/reporting-guidelines/strobe-nut/index.qmd)
+- Neonatal infection:
+  [STROBE-NI](/reporting-guidelines/strobe-ni/index.qmd)
+- Respondent-driven sampling:
+  [STROBE-RDS](/reporting-guidelines/strobe-rds/index.qmd)
+- Veterinary research:
+  [STROBE-Vet](/reporting-guidelines/strobe-vet-statement/index.qmd)
+- Pharmacoepidemiology using routine data:
+  [RECORD-PE](/reporting-guidelines/record-pe/index.qmd)
 :::
 
-### Prediction, diagnosis and prognosis
+### Prediction, diagnosis and prognosis {#prediction-diagnosis-and-prognosis}
 
 | If your study... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | Develops or evaluates a prediction model, using regression or machine learning | [TRIPOD+AI](/reporting-guidelines/tripod/index.qmd) |
 | Estimates the accuracy of a diagnostic test | [STARD](/reporting-guidelines/stard/index.qmd) |
 | Evaluates a tumour marker for prognosis | [REMARK](/reporting-guidelines/remark/index.qmd) |
 | Predicts risk using genetic information | [GRIPS](/reporting-guidelines/grips/index.qmd) |
 | Applies artificial intelligence to medical imaging | [CLAIM](/reporting-guidelines/claim/index.qmd) |
 
-For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diagnostic accuracy, including [STARD-AI](/reporting-guidelines/stard-ai/index.qmd)) applies. For large language models, see [TRIPOD-LLM](/reporting-guidelines/tripod-llm/index.qmd).
+For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD
+(diagnostic accuracy, including
+[STARD-AI](/reporting-guidelines/stard-ai/index.qmd)) applies. For large
+language models, see
+[TRIPOD-LLM](/reporting-guidelines/tripod-llm/index.qmd).
 
-### Qualitative research
+### Qualitative research {#qualitative-research}
 
 | If you are reporting... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | Interviews or focus groups | [COREQ](/reporting-guidelines/coreq/index.qmd) |
 | Any other qualitative research, or a broader qualitative design | [SRQR](/reporting-guidelines/srqr/index.qmd) |
 
-### Other study types
+### Other study types {#other-study-types}
 
 | If you are reporting... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | A medical problem experienced by one or more patients (case report) | [CARE](/reporting-guidelines/care/index.qmd) |
 | Research using laboratory animals | [ARRIVE](/reporting-guidelines/arrive/index.qmd) |
 | Work to improve the quality of health care | [SQUIRE](/reporting-guidelines/squire/index.qmd) |
@@ -145,7 +199,7 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 ## Bringing evidence together {#secondary}
 
 | If you are reporting... | Use |
-|:--|:--|
+|:------------------------------------|:------------------------------------|
 | A systematic review, with or without meta-analysis | [PRISMA](/reporting-guidelines/prisma/index.qmd) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](/reporting-guidelines/moose/index.qmd) |
 | A scoping review | [PRISMA-ScR](/reporting-guidelines/prisma-scr/index.qmd) |
@@ -153,21 +207,32 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 
 ::: {.callout-note collapse="true"}
 ## Does your review need a PRISMA extension?
-- Abstract: [PRISMA for Abstracts](/reporting-guidelines/prisma-abstracts/index.qmd)
+
+- Abstract: [PRISMA for
+  Abstracts](/reporting-guidelines/prisma-abstracts/index.qmd)
 - Literature searches: [PRISMA-S](/reporting-guidelines/prisma-s/index.qmd)
-- Network meta-analysis: [PRISMA-NMA](/reporting-guidelines/prisma-extension-network-meta-analyses/index.qmd)
-- Individual participant data: [PRISMA-IPD](/reporting-guidelines/prisma-ipd/index.qmd)
-- Diagnostic test accuracy: [PRISMA-DTA](/reporting-guidelines/prisma-dta/index.qmd)
+- Network meta-analysis:
+  [PRISMA-NMA](/reporting-guidelines/prisma-extension-network-meta-analyses/index.qmd)
+- Individual participant data:
+  [PRISMA-IPD](/reporting-guidelines/prisma-ipd/index.qmd)
+- Diagnostic test accuracy:
+  [PRISMA-DTA](/reporting-guidelines/prisma-dta/index.qmd)
 - Harms: [PRISMA harms](/reporting-guidelines/prisma-harms/index.qmd)
-- Health equity: [PRISMA-Equity](/reporting-guidelines/prisma-equity/index.qmd)
-- Living systematic review: [PRISMA-LSR](/reporting-guidelines/prisma-lsr/index.qmd)
-- Outcome measurement instruments: [PRISMA-COSMIN](/reporting-guidelines/prisma-cosmin/index.qmd)
+- Health equity:
+  [PRISMA-Equity](/reporting-guidelines/prisma-equity/index.qmd)
+- Living systematic review:
+  [PRISMA-LSR](/reporting-guidelines/prisma-lsr/index.qmd)
+- Outcome measurement instruments:
+  [PRISMA-COSMIN](/reporting-guidelines/prisma-cosmin/index.qmd)
 :::
 
 ## Did you involve patients or the public? {#ppi}
 
-Whatever your study design, use [GRIPP2](/reporting-guidelines/gripp2/index.qmd), alongside your main guideline, to report patient and public involvement.
+Whatever your study design, use
+[GRIPP2](/reporting-guidelines/gripp2/index.qmd), alongside your main
+guideline, to report patient and public involvement.
 
 ## Still not sure?
 
-[Search all reporting guidelines](/reporting-guidelines/index.qmd), including those for more specialised study types.
+[Search all reporting guidelines](/reporting-guidelines/index.qmd),
+including those for more specialised study types.

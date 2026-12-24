@@ -2,13 +2,14 @@
 # REQUIRED FIELDS
 title: 'Latent Class Analysis: An example for reporting results'
 acronym: ''
-provided-for: ''
-rg-doi: ''
+provided-for: 'Reporting results of latent class analysis'
+rg-doi: '10.1016/j.sapharm.2016.11.011'
 pmid-id: '[27955976](https://pubmed.ncbi.nlm.nih.gov/27955976/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/27955976/
-relevant-urls: ''
-full-bibliographic-reference: 'Schreiber JB. Latent Class Analysis: An example for
-  reporting results. Res Social Adm Pharm. 2016.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.sapharm.2016.11.011) of the guidance
+full-bibliographic-reference: |-
+  Schreiber JB. Latent Class Analysis: An example for reporting results. Res Social Adm Pharm. 2017; 13: 1196-1201. PMID: [27955976](https://pubmed.ncbi.nlm.nih.gov/27955976/) [full text](https://doi.org/10.1016/j.sapharm.2016.11.011)
 
 
 # OPTIONAL FIELDS
