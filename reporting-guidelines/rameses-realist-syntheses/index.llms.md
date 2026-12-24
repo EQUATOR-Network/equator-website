@@ -4,15 +4,23 @@
 
 **Reporting guideline acronym**
 
-RATS
+RAMESES: realist syntheses
 
 **Provided for**
 
-Qualitative research reviews
+Reporting realist syntheses
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syhntheses.\
+\
+A full report of the RAMESES project is available at:\
+\
+Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
+
 **PubMed ID**
+
+[23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)
 
 **Downloads**
 
@@ -36,7 +44,9 @@ Qualitative research reviews
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Clark JP: *How to peer review a qualitative manuscript*. In *Peer Review in Health Sciences*. Second edition. Edited by Godlee F, Jefferson T. London: BMJ Books; 2003:219-235.
+Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: realist syntheses.\
+BMC Med. 2013;11:21. PMID: [23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/) [full text](https://doi.org/10.1186/1741-7015-11-21)\
+J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih.gov/23356726/) [full text](https://pubmed.ncbi.nlm.nih.gov/23356726/)
 
 ## Additional information
 
@@ -48,7 +58,7 @@ English
 
 **Study design**
 
-- Qualitative research
+- Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
 
@@ -59,6 +69,8 @@ English
 - Whole report
 
 **Reporting guideline website URL**
+
+<http://www.ramesesproject.org/>
 
 **Previous versions of this guideline / Guideline history**
 

@@ -4,18 +4,19 @@
 
 **Reporting guideline acronym**
 
-RAMESES: realist syntheses
+RAMESES II
 
 **Provided for**
 
-Reporting realist syntheses
+Reporting realist evaluations.
 
 **Relevant URLs** **(full-text if available)**
 
-A full report of the RAMESES project is available at:\
-Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidance, publication standards and training materials for realist and meta-narrative reviews: the RAMESES (Realist And Meta-narrative Evidence Syntheses – Evolving Standards) project. Southampton (UK): NIHR Journals Library; 2014 Sep. PMID: [25642521](https://pubmed.ncbi.nlm.nih.gov/25642521/)
+Read the [full text](https://doi.org/10.1186/s12916-016-0643-1) of RAMESES II
 
 **PubMed ID**
+
+[27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/)
 
 **Downloads**
 
@@ -39,9 +40,7 @@ Wong G, Greenhalgh T, Westhorp G, Pawson R. Development of methodological guidan
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: realist syntheses.\
-BMC Med. 2013;11:21. PMID: [23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)\
-J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih.gov/23356726/)
+Wong G, Westhorp G, Manzano A, Greenhalgh J, Jagosh J, Greenhalgh T. RAMESES II reporting standards for realist evaluations. BMC Med. 2016;14(1):96. PMID: [27342217](https://pubmed.ncbi.nlm.nih.gov/27342217/) [full text](https://doi.org/10.1186/s12916-016-0643-1)
 
 ## Additional information
 
@@ -53,7 +52,8 @@ English
 
 **Study design**
 
-- Systematic reviews/Meta-analyses/Reviews
+- Mixed methods studies
+- Qualitative research
 
 **Clinical area**
 
@@ -70,6 +70,8 @@ English
 **Previous versions of this guideline / Guideline history**
 
 **Other**
+
+Read the protocol for development of this guideline: [RAMESES II protocol](https://pubmed.ncbi.nlm.nih.gov/26238395/)
 
 **Additional Information**
 

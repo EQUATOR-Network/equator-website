@@ -12,7 +12,7 @@ Reporting analyses using complex sample survey data.
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the full-text](https://academic.oup.com/jssam/advance-article/doi/10.1093/jssam/smac040/7136601) of the PRICSSA guideline.
+Read the [full text](https://doi.org/10.1093/jssam/smac040) of PRICSSA.
 
 **PubMed ID**
 
@@ -38,7 +38,7 @@ Reporting analyses using complex sample survey data.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Seidenberg AB, Moser RP, West BT. Preferred Reporting Items for Complex Sample Survey Analysis (PRICSSA). J Surv Stat Methodol. 2023;smac040.
+Seidenberg AB, Moser RP, West BT. Preferred Reporting Items for Complex Sample Survey Analysis (PRICSSA). J Surv Stat Methodol. 2023; 11: 743-757. [full text](https://doi.org/10.1093/jssam/smac040)
 
 ## Additional information
 

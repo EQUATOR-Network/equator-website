@@ -12,7 +12,7 @@ Reporting of clinical practice guidelines in traditional medicine.
 
 **Relevant URLs** **(full-text if available)**
 
-The PRIDE-CPG-TM guideline can be accessed at: [http://dx.doi.org/10.1016/j.eujim.2016.07.027](https://dx.doi.org/10.1016/j.eujim.2016.07.027)
+Read the [full text](https://dx.doi.org/10.1016/j.eujim.2016.07.027) of PRIDE-CPG-TM.
 
 **PubMed ID**
 
@@ -38,7 +38,7 @@ The PRIDE-CPG-TM guideline can be accessed at: [http://dx.doi.org/10.1016/j.euji
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Choia J, Choia T-Y, Juna JH, Leeb JA, Lee MS. Preferred Reporting Items for the Development of Evidence-based Clinical Practice Guidelines in Traditional Medicine (PRIDE-CPG-TM): Explanation and elaboration. Eur J Integr Med. 2016; 8(6):905-915.
+Choia J, Choia T-Y, Juna JH, Leeb JA, Lee MS. Preferred Reporting Items for the Development of Evidence-based Clinical Practice Guidelines in Traditional Medicine (PRIDE-CPG-TM): Explanation and elaboration. Eur J Integr Med. 2016; 8(6):905-915. [full text](https://dx.doi.org/10.1016/j.eujim.2016.07.027)
 
 ## Additional information
 
