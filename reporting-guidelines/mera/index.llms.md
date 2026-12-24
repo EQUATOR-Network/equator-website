@@ -4,15 +4,19 @@
 
 **Reporting guideline acronym**
 
-GRoNC
+mERA
 
 **Provided for**
 
-Reporting on Norm-referenced and Criterion-referenced Scores for psychological tests
+Reporting of mobile health (mHealth) interventions.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1136/bmj.i1174) of mERA.
+
 **PubMed ID**
+
+[26988021](https://pubmed.ncbi.nlm.nih.gov/26988021/)
 
 **Downloads**
 
@@ -36,7 +40,7 @@ Reporting on Norm-referenced and Criterion-referenced Scores for psychological t
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Timmerman ME, De Bildt A, Urban J. The GRoNC: Guidelines for Reporting on Norm-Referenced and Criterion-Referenced Scores. Assessment 2025; doi: 10.1177/10731911251371395
+Agarwal S, LeFevre AE, Lee J, L’’Engle K, Mehl G, Sinha C, Labrique A; for the WHO mHealth Technical Evidence Review Group. Guidelines for reporting of health interventions using mobile phones: mobile health (mHealth) evidence reporting and assessment (mERA) checklist. BMJ 2016;352:i1174. PMID: [26988021](https://pubmed.ncbi.nlm.nih.gov/26988021/) [full text](https://doi.org/10.1136/bmj.i1174)
 
 ## Additional information
 
@@ -48,7 +52,9 @@ English
 
 **Study design**
 
-- No study design specified
+- Clinical trials
+- Experimental studies
+- Observational studies
 
 **Clinical area**
 
@@ -56,7 +62,7 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Intervention (exposure)
 
 **Reporting guideline website URL**
 
@@ -65,5 +71,8 @@ English
 **Other**
 
 **Additional Information**
+
+A viewpoint article about this reporting guideline is available at:\
+Agarwal S, Lefevre AE, Labrique AB. A Call to Digital Health Practitioners: New Guidelines Can Help Improve the Quality of Digital Health Evidence. JMIR Mhealth Uhealth. 2017;5(10):e136. PMID: [28986340](https://pubmed.ncbi.nlm.nih.gov/28986340/)
 
 ## Related reporting guidelines

@@ -4,17 +4,21 @@
 
 **Reporting guideline acronym**
 
-IMPRINT
+SCOBe
 
 **Provided for**
 
-Reporting of clinical trials testing infertility treatment.
+Reporting of systematic coding of observed human behaviour (SCOBe) research.
 
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://www.doi.org/10.1007/s11135-024-01969-9) of SCOBe
 
 **PubMed ID**
 
 **Downloads**
+
+[SCOBe checklist (Word)](SCOBe-checklist.docx) [SCOBe checklist (PDF)](SCOBe-checklist.pdf)
 
 ## Bibliographic reference
 
@@ -36,10 +40,7 @@ Reporting of clinical trials testing infertility treatment.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Harbin Consensus Conference Workshop Group; Conference Chairs, Legro RS, Wu X; Scientific Committee, Barnhart KT, Farquhar C, Fauser BC, Mol B. Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement.\
-This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
-Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/)\
-Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih.gov/25225072/)
+Hillen MA, Hoeben EM, Kok R, McHale C, Sexton MM, van der Asdonk S, van de Bongardt D, Bowman B, Brown R, Branje S, Chorney J, Donker MH, Ejbye-Ernst P, Geeraerts S, Van der Giessen D, Humphris G, Larsen H, Philpot R, Portell M, Yuan S, van der Veen C, Noordman J. Guidelines for reporting research using systematic coding of observed human behaviour (SCOBe). Qual Quant. 2024. [full text](https://www.doi.org/10.1007/s11135-024-01969-9)
 
 ## Additional information
 
@@ -51,16 +52,16 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
+- Observational studies
 
 **Clinical area**
 
-- Obstetrics and gynaecology
+- No clinical specialty specified
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
+- Procedure/Method
 
 **Reporting guideline website URL**
 

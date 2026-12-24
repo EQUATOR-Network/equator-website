@@ -10,7 +10,11 @@ Adverse event reports
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.2165/00002018-200730050-00001) of the guidance.
+
 **PubMed ID**
+
+[17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/)
 
 **Downloads**
 
@@ -34,9 +38,10 @@ Adverse event reports
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Kelly WN, Arellano FM, Barnes J, Bergman U, Edwards RI, Fernandez AM, Freedman SB, Goldsmith DI, Huang K, Jones JK, McLeay R, Moore N, Stather RH, Trenque T, Troutman WG, van Puijenbroek E, Williams F, Wise RP; International Society of Pharmacoepidemiology; International Society of Pharmacovigilance. Guidelines for submitting adverse event reports for publication.\
-Drug Saf. 2007;30(5):367-373. PMID: [17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/)\
-Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.ncbi.nlm.nih.gov/17471601/)
+Kelly WN, Arellano FM, Barnes J, Bergman U, Edwards RI, Fernandez AM, Freedman SB, Goldsmith DI, Huang K, Jones JK, McLeay R, Moore N, Stather RH, Trenque T, Troutman WG, van Puijenbroek E, Williams F, Wise RP; International Society of Pharmacoepidemiology; International Society of Pharmacovigilance. Guidelines for submitting adverse event reports for publication.\
+\
+Drug Saf. 2007;30(5):367-373. PMID: [17472416](https://pubmed.ncbi.nlm.nih.gov/17472416/) [full text](https://doi.org/10.2165/00002018-200730050-00001)\
+Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.ncbi.nlm.nih.gov/17471601/) [full text](https://doi.org/10.1002/pds.1399)
 
 ## Additional information
 

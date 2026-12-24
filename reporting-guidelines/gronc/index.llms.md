@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-GRoLTS
+GRoNC
 
 **Provided for**
 
-Reporting the results of latent trajectory analysis across research fields.
+Reporting on Norm-referenced and Criterion-referenced Scores for psychological tests
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the this reporting guideline is available at: <http://www.tandfonline.com/doi/full/10.1080/10705511.2016.1247646?scroll=top&needAccess=true>
+Read the [full text](https://doi.org/10.1177/10731911251371395) of GRoNC.
 
 **PubMed ID**
+
+[40991398](https://pubmed.ncbi.nlm.nih.gov/40991398/)
 
 **Downloads**
 
@@ -38,7 +40,7 @@ The full-text of the this reporting guideline is available at: <http://www.tandf
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-van de Schoot R, Sijbrandij M, Winter SD, Depaoli S, Vermunt JK. Guidelines for Reporting on Latent Trajectory Studies (GRoLTS). Structural Equation Modeling: A Multidisciplinary Journal. 2017;24(3):451-467.
+Timmerman ME, De Bildt A, Urban J. The GRoNC: Guidelines for Reporting on Norm-Referenced and Criterion-Referenced Scores. Assessment 2025; 33: 954-972. [full text](https://doi.org/10.1177/10731911251371395)
 
 ## Additional information
 
@@ -58,9 +60,7 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Data
-- Results
-- Statistical methods and analyses
+- Whole report
 
 **Reporting guideline website URL**
 

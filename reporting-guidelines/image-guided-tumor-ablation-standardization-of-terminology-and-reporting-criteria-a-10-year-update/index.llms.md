@@ -10,7 +10,11 @@ Reporting the various aspects of image-guided ablation therapy
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1148/radiol.14132958) of the guidance.
+
 **PubMed ID**
+
+[24927329](https://pubmed.ncbi.nlm.nih.gov/24927329/)
 
 **Downloads**
 
@@ -35,8 +39,9 @@ Reporting the various aspects of image-guided ablation therapy
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
 Ahmed M, Solbiati L, Brace CL, Breen DJ, Callstrom MR, Charboneau JW, Chen MH, Choi BI, de Baère T, Dodd GD 3rd, Dupuy DE, Gervais DA, Gianfelice D, Gillams AR, Lee FT Jr, Leen E, Lencioni R, Littrup PJ, Livraghi T, Lu DS, McGahan JP, Meloni MF, Nikolic B, Pereira PL, Liang P, Rhim H, Rose SC, Salem R, Sofocleous CT, Solomon SB, Soulen MC, Tanaka M, Vogl TJ, Wood BJ, Goldberg SN; International Working Group on Image-guided Tumor Ablation; Interventional Oncology Sans Frontières Expert Panel; Technology Assessment Committee of the Society of Interventional Radiology; Standard of Practice Committee of the Cardiovascular and Interventional Radiological Society of Europe. Image-guided Tumor Ablation: Standardization of Terminology and Reporting Criteria—A 10-Year Update.\
-Radiology. 2014; 273(1): 241–260. PMID: [24927329](https://pubmed.ncbi.nlm.nih.gov/24927329/)\
-J Vasc Interv Radiol. 2014;25(11):1691-705.e4. PMID: [25442132](https://pubmed.ncbi.nlm.nih.gov/25442132/)
+\
+Radiology. 2014; 273(1): 241–260. PMID: [24927329](https://pubmed.ncbi.nlm.nih.gov/24927329/) [full text](https://doi.org/10.1148/radiol.14132958)\
+J Vasc Interv Radiol. 2014;25(11):1691-705.e4. PMID: [25442132](https://pubmed.ncbi.nlm.nih.gov/25442132/) [full text](https://doi.org/10.1016/j.jvir.2014.08.027)
 
 ## Additional information
 

@@ -12,7 +12,11 @@ Reporting of meta-ethnography studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12874-018-0600-0) of eMERGe.
+
 **PubMed ID**
+
+[30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/)
 
 **Downloads**
 
@@ -36,12 +40,14 @@ Reporting of meta-ethnography studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-France EF,  Cunningham M,  Ring N, Uny I,  Duncan EAS, Jepson RG, Maxwell M, Roberts RJ, Turley RL, Booth A, Britten N, Flemming K, Gallagher I, Garside R, Hannes K, Lewin S, Noblit GW, Pope C, Thomas J, Vanstone M, Higginbottom GMA, Noyes J. Improving reporting of Meta-Ethnography: The eMERGe Reporting Guidance.\
+France EF, Cunningham M, Ring N, Uny I, Duncan EAS, Jepson RG, Maxwell M, Roberts RJ, Turley RL, Booth A, Britten N, Flemming K, Gallagher I, Garside R, Hannes K, Lewin S, Noblit GW, Pope C, Thomas J, Vanstone M, Higginbottom GMA, Noyes J. Improving reporting of Meta-Ethnography: The eMERGe Reporting Guidance.\
+\
 This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.\
-BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/)\
-J Adv Nurs. 2019. PMID: [30644123](https://pubmed.ncbi.nlm.nih.gov/30644123/)\
-Psychooncology. 2019. PMID: [30644150](https://pubmed.ncbi.nlm.nih.gov/30644150/)\
-Review of Education, 2019.[doi.org/10.1002/rev3.3147](https://onlinelibrary.wiley.com/doi/10.1002/rev3.3147)
+\
+BMC Med Res Methodol. 2019;19(1):25. PMID: [30709371](https://pubmed.ncbi.nlm.nih.gov/30709371/) [full text](https://doi.org/10.1186/s12874-018-0600-0)\
+J Adv Nurs. 2019; 75: 1126-1139. PMID: [30644123](https://pubmed.ncbi.nlm.nih.gov/30644123/) [full text](https://doi.org/10.1111/jan.13809)\
+Psychooncology. 2019; 28: 447-458. PMID: [30644150](https://pubmed.ncbi.nlm.nih.gov/30644150/) [full text](https://doi.org/10.1002/pon.4915)\
+Review of Education, 2019; 7: 430-451. [full text](https://doi.org/10.1002/rev3.314)
 
 ## Additional information
 

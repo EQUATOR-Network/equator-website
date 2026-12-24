@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-mERA
+IMPRINT
 
 **Provided for**
 
-Reporting of mobile health (mHealth) interventions.
+Reporting of clinical trials testing infertility treatment.
 
 **Relevant URLs** **(full-text if available)**
 
-This reporting guideline can be accessed at: <http://www.bmj.com/content/352/bmj.i1174?etoc=>
+Read the [full text](https://doi.org/10.1093/humrep/deu218) of IMPRINT
 
 **PubMed ID**
+
+[25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/)
 
 **Downloads**
 
@@ -38,7 +40,12 @@ This reporting guideline can be accessed at: <http://www.bmj.com/content/352/bmj
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Agarwal S, LeFevre AE, Lee J, L’Engle K, Mehl G, Sinha C, Labrique A; for the WHO mHealth Technical Evidence Review Group. Guidelines for reporting of health interventions using mobile phones: mobile health (mHealth) evidence reporting and assessment (mERA) checklist. BMJ 2016;352:i1174.
+Harbin Consensus Conference Workshop Group; Conference Chairs, Legro RS, Wu X; Scientific Committee, Barnhart KT, Farquhar C, Fauser BC, Mol B. Improving the reporting of clinical trials of infertility treatments (IMPRINT): modifying the CONSORT statement.\
+\
+This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
+\
+Hum Reprod. 2014;29(10):2075-2082. PMID: [25217611](https://pubmed.ncbi.nlm.nih.gov/25217611/) [full text](https://doi.org/10.1093/humrep/deu218)\
+Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih.gov/25225072/) [full text](https://doi.org/10.1016/j.fertnstert.2014.08.002)
 
 ## Additional information
 
@@ -52,15 +59,14 @@ English
 
 - Clinical trials
 - Experimental studies
-- Observational studies
 
 **Clinical area**
 
-- No clinical specialty specified
+- Obstetrics and gynaecology
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Intervention (exposure)
+- Whole report
 
 **Reporting guideline website URL**
 
@@ -69,8 +75,5 @@ English
 **Other**
 
 **Additional Information**
-
-A viewpoint article about this reporting guideline is available at:\
-Agarwal S, Lefevre AE, Labrique AB. A Call to Digital Health Practitioners: New Guidelines Can Help Improve the Quality of Digital Health Evidence. JMIR Mhealth Uhealth. 2017;5(10):e136. PMID: [28986340](https://pubmed.ncbi.nlm.nih.gov/28986340/)
 
 ## Related reporting guidelines

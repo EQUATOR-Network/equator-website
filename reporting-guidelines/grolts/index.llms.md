@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
+GRoLTS
+
 **Provided for**
 
-Reporting of systematic coding of observed human behaviour (SCOBe) research.
+Reporting the results of latent trajectory analysis across research fields.
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the full-text](https://link.springer.com/article/10.1007/s11135-024-01969-9) of this guideline.
+Read the [full text](https://doi.org/10.1080/10705511.2016.1247646) of GRoLTS.
 
 **PubMed ID**
 
 **Downloads**
-
-[SCOBe checklist (Word)](SCOBe-checklist.docx) [SCOBe checklist (PDF)](SCOBe-checklist.pdf)
 
 ## Bibliographic reference
 
@@ -38,7 +38,7 @@ Reporting of systematic coding of observed human behaviour (SCOBe) research.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Hillen MA, Hoeben EM, Kok R, McHale C, Sexton MM, van der Asdonk S, van de Bongardt D, Bowman B, Brown R, Branje S, Chorney J, Donker MH, Ejbye-Ernst P, Geeraerts S, Van der Giessen D, Humphris G, Larsen H, Philpot R, Portell M, Yuan S, van der Veen C, Noordman J. Guidelines for reporting research using systematic coding of observed human behaviour (SCOBe). Qual Quant. 2024.
+van de Schoot R, Sijbrandij M, Winter SD, Depaoli S, Vermunt JK. Guidelines for Reporting on Latent Trajectory Studies (GRoLTS). Structural Equation Modeling: A Multidisciplinary Journal. 2017;24(3):451-467. [full text](https://doi.org/10.1080/10705511.2016.1247646)
 
 ## Additional information
 
@@ -50,7 +50,7 @@ English
 
 **Study design**
 
-- Observational studies
+- No study design specified
 
 **Clinical area**
 
@@ -59,7 +59,8 @@ English
 **Applies to the whole report or to individual sections of the report?**
 
 - Data
-- Procedure/Method
+- Results
+- Statistical methods and analyses
 
 **Reporting guideline website URL**
 
