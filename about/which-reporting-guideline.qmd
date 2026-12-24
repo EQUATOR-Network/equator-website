@@ -81,7 +81,7 @@ Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT
 | A clinical trial | [SAPS for clinical trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
 | An observational study | [SAPI](/reporting-guidelines/sapi/index.qmd) |
-| Health economics | HEAPs |
+| Health economics | [HEAPs](/reporting-guidelines/heaps/index.qmd) |
 
 ## Reporting my own study {#primary}
 
