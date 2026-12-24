@@ -10,6 +10,8 @@ Participatory action research
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1177/0011000010376416) of the guidance.
+
 **PubMed ID**
 
 **Downloads**
@@ -34,7 +36,7 @@ Participatory action research
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Smith L, Rosenzweig L, Schmidt M. Best practices in the reporting of participatory action research: Embracing both the forest and the trees. The Counselling Psychologist. 2010;38(8):1115-1138.
+Smith L, Rosenzweig L, Schmidt M. Best practices in the reporting of participatory action research: Embracing both the forest and the trees. The Counselling Psychologist. 2010;38(8):1115-1138. [full text](https://doi.org/10.1177/0011000010376416)
 
 ## Additional information
 

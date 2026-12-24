@@ -10,7 +10,7 @@ Protocols for systematic reviews of animal intervention studies.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this reporting guideline is available at: <https://doi.org/10.1002/ebm2.7>
+Read the [full text](https://doi.org/10.1002/ebm2.7) of this guidance.
 
 **PubMed ID**
 
@@ -36,7 +36,7 @@ The full-text of this reporting guideline is available at: <https://doi.org/10.1
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-de Vries RBM, Hooijmans CR, Langendam MW, van Luijk J, Leenaars M, Ritskes-Hoitinga M, Wever KE. A protocol format for the preparation, registration and publication of systematic reviews of animal intervention studies. Evidence-based Preclinical Medicine. 2015;2(1): 1–9.
+de Vries RBM, Hooijmans CR, Langendam MW, van Luijk J, Leenaars M, Ritskes-Hoitinga M, Wever KE. A protocol format for the preparation, registration and publication of systematic reviews of animal intervention studies. Evidence-based Preclinical Medicine. 2015;2(1): 1–9. [full text](https://doi.org/10.1002/ebm2.7)
 
 ## Additional information
 

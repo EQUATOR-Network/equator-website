@@ -10,7 +10,7 @@ Reporting standards for group care programmes.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this reporting guideline is available at: <https://link.springer.com/article/10.1007/s10566-011-9143-9>
+Read the [full text](https://www.doi.org/10.1007/s10566-011-9143-9/).
 
 **PubMed ID**
 
@@ -36,7 +36,7 @@ The full-text of this reporting guideline is available at: <https://link.springe
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Lee BR, Barth RP. Defining Group Care Programs: An Index of Reporting Standards. Child & Youth Care Forum. 2011. 40;253–266.
+Lee BR, Barth RP. Defining Group Care Programs: An Index of Reporting Standards. Child & Youth Care Forum. 2011. 40;253–266. [full text](https://www.doi.org/10.1007/s10566-011-9143-9/)
 
 ## Additional information
 

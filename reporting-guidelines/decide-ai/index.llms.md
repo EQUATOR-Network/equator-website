@@ -12,11 +12,13 @@ Reporting of studies describing the early-stage live clinical evaluation of AI-b
 
 **Relevant URLs** **(full-text if available)**
 
-Read the full-text of the DECIDE-AI reporting guideline in the [BMJ](https://www.bmj.com/content/377/bmj-2022-070904) or [Nature Medicine](https://www.nature.com/articles/s41591-022-01772-9)\
+Read the [full text](https://doi.org/10.1136/bmj-2022-070904) of DECIDE-AI.\
 \
 Complete an interactive [DECIDE-AI checklist](../../reporting-guidelines/decide-ai/decide-ai-checklist.llms.md), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
+
+[35584845](https://pubmed.ncbi.nlm.nih.gov/35584845/)
 
 **Downloads**
 
@@ -44,8 +46,8 @@ Vasey B, Nagendran M, Campbell B, Clifton DA, Collins GS, Denaxas S, Denniston A
 \
 This guideline was published simultaneously in 2 journals. You can read the guideline in either of these journals using the links below.\
 \
-Nat Med. 2022;28(5):924-933. PMID: [35585198](https://pubmed.ncbi.nlm.nih.gov/35585198/)\
-BMJ. 2022;377:e070904. PMID: [35584845](https://pubmed.ncbi.nlm.nih.gov/35584845/)
+BMJ. 2022;377:e070904. PMID: [35584845](https://pubmed.ncbi.nlm.nih.gov/35584845/) [full text](https://doi.org/10.1136/bmj-2022-070904)\
+Nat Med. 2022;28(5):924-933. PMID: [35585198](https://pubmed.ncbi.nlm.nih.gov/35585198/) [full text](https://doi.org/10.1038/s41591-022-01772-9)
 
 ## Additional information
 

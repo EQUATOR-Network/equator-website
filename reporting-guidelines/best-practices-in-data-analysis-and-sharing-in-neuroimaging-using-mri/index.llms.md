@@ -10,7 +10,7 @@ Reporting in neuroimaging using magnetic resonance imaging (MRI).
 
 **Relevant URLs** **(full-text if available)**
 
-Full-text access to this reporting guideline and available checklists is available at: <http://www.humanbrainmapping.org/COBIDASreport>
+Read the [full text](http://www.humanbrainmapping.org/COBIDASreport)
 
 **PubMed ID**
 
@@ -36,7 +36,7 @@ Full-text access to this reporting guideline and available checklists is availab
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline J-B, Proal E, Thirion B, Van Essen DC, White T, Yeo BTT. Best Practices in Data Analysis and Sharing in Neuroimaging using MRI. 2016;bioRxiv. doi: [10.1101/054262](http://www.humanbrainmapping.org/cobidas).
+Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline J-B, Proal E, Thirion B, Van Essen DC, White T, Yeo BTT. Best Practices in Data Analysis and Sharing in Neuroimaging using MRI. 2016; bioRxiv 054262. [full text](https://doi.org/10.1101/054262)
 
 ## Additional information
 
@@ -78,6 +78,7 @@ English
 **Additional Information**
 
 A commentary about this reporting guideline has been published in Nature Neuroscience:\
-Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline JB, Proal E, Thirion B, Van Essen DC, White T, Yeo BT. Best practices in data analysis and sharing in neuroimaging using MRI. Nat Neurosci. 2017;20(3):299-303. PMID: [28230846](https://pubmed.ncbi.nlm.nih.gov/28230846/)
+\
+Nichols TE, Das S, Eickhoff SB, Evans AC, Glatard T, Hanke M, Kriegeskorte N, Milham MP, Poldrack RA, Poline JB, Proal E, Thirion B, Van Essen DC, White T, Yeo BT. Best practices in data analysis and sharing in neuroimaging using MRI. Nat Neurosci. 2017;20(3):299-303. PMID: [28230846](https://pubmed.ncbi.nlm.nih.gov/28230846/) [full text](https://doi.org/10.1038/nn.4500)
 
 ## Related reporting guidelines

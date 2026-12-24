@@ -4,15 +4,19 @@
 
 **Reporting guideline acronym**
 
-BiFi REGs
+ASTAIRE
 
 **Provided for**
 
-Reporting biofield therapy trials.
+Analysing transferability and to support the development and adaptation of health promotion interventions to new settings.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/1471-2458-13-1184) of ASTAIRE.
+
 **PubMed ID**
+
+[24341441](https://pubmed.ncbi.nlm.nih.gov/24341441/)
 
 **Downloads**
 
@@ -36,31 +40,34 @@ Reporting biofield therapy trials.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Hammerschlag R, Sprengel ML, Baldwin AL. Biofield therapies: Guidelines for reporting clinical trials.\
-This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.\
-Complement Ther Med. 2024;82:103011. PMID: [38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/)\
-Explore (NY). 2024;20(2):196-205. PMID: [38307816](https://pubmed.ncbi.nlm.nih.gov/38307816/)\
-Glob Adv Integr Med Health. 2024;13:27536130231202501. PMID: [38304734](https://pubmed.ncbi.nlm.nih.gov/38304734/)\
-J Integr Complement Med. 2024;30(2):133-145. PMID: [38300148](https://pubmed.ncbi.nlm.nih.gov/38300148/)
+Cambon L, Minary L, Ridde V, Alla F. A tool to analyze the transferability of health promotion interventions. BMC Public Health 2013, 13:1184. PMID: [24341441](https://pubmed.ncbi.nlm.nih.gov/24341441/) [full text](https://doi.org/10.1186/1471-2458-13-1184)
 
 ## Additional information
 
 **Language**
 
+English
+
 **Availability in additional languages**
+
+This reporting guideline has also been published in French:\
+\
+Cambon L, Minary L, Ridde V, Alla F. \[ASTAIRE: Tool for the analysis of the transferability and facilitation of the adaptation of interventions in health promotion, V2-2014\]. Sante Publique. 2014;26(6):787-794. PMID: [25629673](https://pubmed.ncbi.nlm.nih.gov/25629673/)
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
+- No study design specified
 
 **Clinical area**
 
-- Complementary and alternative medicine
+- No clinical specialty specified
 
 **Applies to the whole report or to individual sections of the report?**
 
+- Data
 - Intervention (exposure)
+- Procedure/Method
+- Study characteristics (participants etc.)
 
 **Reporting guideline website URL**
 

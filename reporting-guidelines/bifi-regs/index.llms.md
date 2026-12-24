@@ -4,15 +4,19 @@
 
 **Reporting guideline acronym**
 
+BiFi REGs
+
 **Provided for**
 
-Professional medical writers who develop medical and scientific publications.
+Reporting biofield therapy trials.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this statement is available at: [AMWA‒EMWA‒ISMPP Joint Position Statement (PDF)](http://www.ismpp.org/assets/docs/Inititives/amwa-emwa-ismpp%20joint%20position%20statement%20on%20the%20role%20of%20professional%20medical%20writers_january%202017.pdf)
+Read the [full text](https://doi.org/10.1016/j.ctim.2023.103011) of BiFi REFs
 
 **PubMed ID**
+
+[38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/)
 
 **Downloads**
 
@@ -36,29 +40,33 @@ The full-text of this statement is available at: [AMWA‒EMWA‒ISMPP Joint Posi
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Winchester C. AMWA‒EMWA‒ISMPP Joint Position Statement on the Role of Professional Medical Writers. Medical Writing. 2017;26(1).
+Hammerschlag R, Sprengel ML, Baldwin AL. Biofield therapies: Guidelines for reporting clinical trials.\
+\
+This guideline was published simultaneously in 4 journals. You can read the guideline in any of these journals using the links below.\
+\
+Complement Ther Med. 2024;82:103011. PMID: [38307809](https://pubmed.ncbi.nlm.nih.gov/38307809/) [full text](https://doi.org/10.1016/j.ctim.2023.103011)\
+Explore (NY). 2024;20(2):196-205. PMID: [38307816](https://pubmed.ncbi.nlm.nih.gov/38307816/) [full text](https://doi.org/10.1016/j.explore.2023.08.001)\
+Glob Adv Integr Med Health. 2024;13:27536130231202501. PMID: [38304734](https://pubmed.ncbi.nlm.nih.gov/38304734/) [full text](https://doi.org/10.1177/27536130231202501)\
+J Integr Complement Med. 2024;30(2):133-145. PMID: [38300148](https://pubmed.ncbi.nlm.nih.gov/38300148/) [full text](https://doi.org/10.1089/jicm.2024.29128.rh)
 
 ## Additional information
 
 **Language**
 
-English
-
 **Availability in additional languages**
 
 **Study design**
 
-- No study design specified
+- Clinical trials
+- Experimental studies
 
 **Clinical area**
 
-- No clinical specialty specified
+- Complementary and alternative medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Acknowledgements
-- Conflict of interest
-- Ethical issues (consent etc.)
+- Intervention (exposure)
 
 **Reporting guideline website URL**
 

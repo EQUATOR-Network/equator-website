@@ -4,15 +4,19 @@
 
 **Reporting guideline acronym**
 
+ConMapT
+
 **Provided for**
 
-Conflict of interest in peer-reviewed medical journals
+Reporting of concept mapping research.
 
 **Relevant URLs** **(full-text if available)**
 
-The conflict of interest policy is available at: <http://www.wame.org/conflict-of-interest-in-peer-reviewed-medical-journals>
+Read the [full text](https://doi.org/10.3390/mps8020024) of ConMapT.
 
 **PubMed ID**
+
+[40126242](https://pubmed.ncbi.nlm.nih.gov/40126242/)
 
 **Downloads**
 
@@ -36,7 +40,7 @@ The conflict of interest policy is available at: <http://www.wame.org/conflict-o
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Fletcher R, Ferris L, World Association of Medical Editors (WAME) Editorial Policy and Publication Ethics Committees. Conflict of Interest in Peer-Reviewed Medical Journals. WAME 2009.
+Pantha S, Jones M, Gray R. Development of a Reporting Guideline for Trochim’s Concept Mapping. Methods Protoc. 2025;8(2):24. PMID: [40126242](https://pubmed.ncbi.nlm.nih.gov/40126242/) [full text](https://doi.org/10.3390/mps8020024)
 
 ## Additional information
 
@@ -48,7 +52,7 @@ English
 
 **Study design**
 
-- No study design specified
+- Mixed methods studies
 
 **Clinical area**
 
@@ -56,7 +60,7 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Conflict of interest
+- Whole report
 
 **Reporting guideline website URL**
 
@@ -65,5 +69,8 @@ English
 **Other**
 
 **Additional Information**
+
+[Read the protocol](https://pubmed.ncbi.nlm.nih.gov/35742523/) for the development of this reporting guideline.\
+[Read the systematic review](https://pubmed.ncbi.nlm.nih.gov/37888033/) that informed the development of this reporting guideline.
 
 ## Related reporting guidelines

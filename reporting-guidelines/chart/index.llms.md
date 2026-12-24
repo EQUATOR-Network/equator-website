@@ -12,11 +12,15 @@ Reporting recommendations for studies evaluating the performance of generative a
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12916-025-04274-w) of CHART.\
+\
 Complete an interactive [CHART](../../reporting-guidelines/chart/chart-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.\
 \
 Complete an interactive [CHART for Abstracts](../../reporting-guidelines/chart/chart-abstract-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
+
+[40745595](https://pubmed.ncbi.nlm.nih.gov/40745595/)
 
 **Downloads**
 
@@ -50,11 +54,11 @@ Huo B, Collins G, Chartash D, Thirunavukarasu A, Flanagin A, Iorio A, Cacciamani
 \
 This guideline was published simultaneously in 6 journals. You can read the guideline in any of these journals using the links below.\
 \
-Annals of Family Medicine 2025; 23: online. PMID: [40750305](https://pubmed.ncbi.nlm.nih.gov/40750305/) [full text](https://www.annfammed.org/content/early/2025/07/29/afm.250386)\
-Artificial Intelligence in Medicine 2025; 168: 103222: PMID: [40753040](https://pubmed.ncbi.nlm.nih.gov/40753040/) [full text](https://www.sciencedirect.com/science/article/pii/S0933365725001575)\
-BMC Medicine 2025; 23: 447. PMID: [40745595](https://pubmed.ncbi.nlm.nih.gov/40745595/) [full text](https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-025-04274-w)\
-British Journal of Surgery 2025; 112: znaf142. PMID: [40747825](https://pubmed.ncbi.nlm.nih.gov/40747825/) [full text](https://academic.oup.com/bjs/article/112/8/znaf142/8220472)\
-JAMA Network Open 2025; 8: e2530220. PMID: [40747871](https://pubmed.ncbi.nlm.nih.gov/40747871/) [full text](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837224)\
+Annals of Family Medicine 2025; 23: online. PMID: [40750305](https://pubmed.ncbi.nlm.nih.gov/40750305/) [full text](https://doi.org/10.1370/afm.250386)\
+Artificial Intelligence in Medicine 2025; 168: 103222: PMID: [40753040](https://pubmed.ncbi.nlm.nih.gov/40753040/) [full text](https://doi.org/10.1016/j.artmed.2025.103222)\
+BMC Medicine 2025; 23: 447. PMID: [40745595](https://pubmed.ncbi.nlm.nih.gov/40745595/) [full text](https://doi.org/10.1186/s12916-025-04274-w)\
+British Journal of Surgery 2025; 112: znaf142. PMID: [40747825](https://pubmed.ncbi.nlm.nih.gov/40747825/) [full text](https://doi.org/10.1093/bjs/znaf142)\
+JAMA Network Open 2025; 8: e2530220. PMID: [40747871](https://pubmed.ncbi.nlm.nih.gov/40747871/) [full text](https://doi.org/10.1001/jamanetworkopen.2025.30220)\
 \
 **Explanation and Elaboration**\
 CHART Collaborative. Reporting guideline for chatbot health advice studies: the Chatbot Assessment Reporting Tool (CHART) statement. BMJ Med; 2025; e001632. PMID: [40761518](https://pubmed.ncbi.nlm.nih.gov/40761518/) [full text](https://bmjmedicine.bmj.com/content/4/1/e001632)

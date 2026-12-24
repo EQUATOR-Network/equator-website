@@ -12,7 +12,7 @@ Reporting of aspects related to the theory/theoretical model used in epidemiolog
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the full-text](https://www.scielo.br/j/physis/a/VbRxN5JykBvV3SRSm8TDj5v/?lang=en#) of the CRT-EE reporting guideline.
+Read the [full-text](https://doi.org/10.1590/S0103-73312021310124) of CRT-EE.
 
 **PubMed ID**
 
@@ -40,7 +40,7 @@ Reporting of aspects related to the theory/theoretical model used in epidemiolog
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-de Souza Filho BAB, Tritany EF, Struchiner CJ. Checklist for Theoretical Report in Epidemiological Studies (CRT-EE): explanation and elaboration. Physis Rev Saúde Coletiva. 2021;31(01):e310124.
+de Souza Filho BAB, Tritany EF, Struchiner CJ. Checklist for Theoretical Report in Epidemiological Studies (CRT-EE): explanation and elaboration. Physis Rev Saúde Coletiva. 2021;31(01):e310124. [full-text](https://doi.org/10.1590/S0103-73312021310124)
 
 ## Additional information
 

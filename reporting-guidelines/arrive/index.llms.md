@@ -16,6 +16,8 @@ Full text PDF documents of the ARRIVE (Animal Research: Reporting of In Vivo Exp
 
 **PubMed ID**
 
+[32663219](https://pubmed.ncbi.nlm.nih.gov/32663219/)
+
 **Downloads**
 
 ## Bibliographic reference
@@ -41,16 +43,17 @@ Full text PDF documents of the ARRIVE (Animal Research: Reporting of In Vivo Exp
 Percie du Sert N, Hurst V, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cuthill IC, Dirnagl U, Emerson M, Garner P, Holgate ST, Howells DW, Karp NA, Lazic SE, Lidster K, MacCallum CJ, Macleod M, Pearl EJ, Petersen O, Rawle F, Peynolds P, Rooney K, Sena ES, Silberberg SD, Steckler T and Wurbel H. The ARRIVE Guidelines 2.0: updated guidelines for reporting animal research.\
 \
 This guideline was published simultaneously in 7 journals. You can read the guideline in any of these journals using the links below.\
-PLoS Biol. 2020;18(7):e3000411. PMID: [32663219](https://pubmed.ncbi.nlm.nih.gov/32663219/)\
-BMC Vet Res. 2020;16(1):242. PMID: [32660541](https://pubmed.ncbi.nlm.nih.gov/32660541/)\
-BMJ Open Science. 2020;4:[e100115 (PDF)](https://openscience.bmj.com/content/bmjos/4/1/e100115.full.pdf).\
-Br J Pharmacol. 2020. PMID: [32662519](https://pubmed.ncbi.nlm.nih.gov/32662519/)\
-Exp Physiol. 2020. PMID: [32666546](https://pubmed.ncbi.nlm.nih.gov/32666546/)\
-J Cereb Blood Flow Metab. 2020. PMID: [32663096](https://pubmed.ncbi.nlm.nih.gov/32663096/)\
-J Physiol. 2020. PMID: [32666574](https://pubmed.ncbi.nlm.nih.gov/32666574/)\
+\
+PLoS Biol. 2020; 18: e3000411. PMID: [32663219](https://pubmed.ncbi.nlm.nih.gov/32663219/) [full text](https://doi.org/10.1371/journal.pbio.3000410)\
+BMC Vet Res. 2020; 16: 242. PMID: [32660541](https://pubmed.ncbi.nlm.nih.gov/32660541/) [full text](https://doi.org/10.1186/s12917-020-02451-y)\
+BMJ Open Science. 2020; 4: e100115. PMID: [34095516](https://pubmed.ncbi.nlm.nih.gov/34095516/) [full text](https://doi.org/10.1136/bmjos-2020-100115)\
+Br J Pharmacol. 2020;177: 3617–3624. PMID: [32662519](https://pubmed.ncbi.nlm.nih.gov/32662519/) [full text](https://doi.org/10.1111/bph.15193)\
+Exp Physiol. 2020; 106: 1459-1466. PMID: [32666546](https://pubmed.ncbi.nlm.nih.gov/32666546/) [full text](https://doi.org/10.1113/ep088870)\
+J Cereb Blood Flow Metab. 2020; 105: 1459-1466. PMID: [32663096](https://pubmed.ncbi.nlm.nih.gov/32663096/) [full text](https://doi.org/10.1113/ep088870)\
+J Physiol. 2020; 598: 3793-3801. PMID: [32666574](https://pubmed.ncbi.nlm.nih.gov/32666574/) [full text](https://doi.org/10.1113/jp280389)\
 \
 **Explanation and Elaboration**\
-Percie du Sert N, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cuthill IC, Dirnagl U, Emerson M, Garner P, Holgate ST, Howells DW, Hurst V, Karp NA, Lazic SE, Lidster K, MacCallum CJ, Macleod M, Pearl EJ, Petersen O, Rawle F, Peynolds P, Rooney K, Sena ES, Silberberg SD, Steckler T and Wurbel H. Reporting animal research: Explanation and Elaboration for the ARRIVE guidelines 2.0. PLoS Biol. 2020;18(7):e3000411. PMID: [32663221](https://pubmed.ncbi.nlm.nih.gov/32663221/)
+Percie du Sert N, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cuthill IC, Dirnagl U, Emerson M, Garner P, Holgate ST, Howells DW, Hurst V, Karp NA, Lazic SE, Lidster K, MacCallum CJ, Macleod M, Pearl EJ, Petersen O, Rawle F, Peynolds P, Rooney K, Sena ES, Silberberg SD, Steckler T and Wurbel H. Reporting animal research: Explanation and Elaboration for the ARRIVE guidelines 2.0. PLoS Biol. 2020;18(7):e3000411. PMID: [32663221](https://pubmed.ncbi.nlm.nih.gov/32663221/) [full text](https://doi.org/10.1371/journal.pbio.3000411)
 
 ## Additional information
 
