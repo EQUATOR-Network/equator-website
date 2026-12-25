@@ -37,7 +37,8 @@ listing:
 :::
 ::::
 
-::::: {.g-col-lg-8 .g-col-md-9 .hero-content-center}
+::::: {.g-col-12 .g-col-lg-8 .g-col-md-9 .hero-content-center}
+<!-- ::::: {.g-col-lg-8 .g-col-md-9 .hero-content-center} -->
 # Write research with clarity and confidence using **reporting guidelines**:
 
 ::: subtitle
