@@ -124,7 +124,7 @@ resources:
     <div class="arms"><div><div class="box" data-box="an1"></div></div><div><div class="box" data-box="an2"></div></div></div>
   </div>
 
-  <p class="fd-cite">Citation: Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. CONSORT 2025 Statement: updated guideline for reporting randomised trials. BMJ. 2025; 388:e081123. <a href="https://dx.doi.org/10.1136/bmj-2024-081123" target="_blank" rel="noopener">https://dx.doi.org/10.1136/bmj-2024-081123</a>.</p>
+  <p class="fd-cite">Citation: Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. CONSORT 2025 Statement: updated guideline for reporting randomised trials. BMJ. 2025; 389:e081123. <a href="https://dx.doi.org/10.1136/bmj-2024-081123" target="_blank" rel="noopener">https://dx.doi.org/10.1136/bmj-2024-081123</a>.</p>
   <p class="fd-lic">© 2025 Hopewell et al. This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/</a>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.</p>
 
 </div>
