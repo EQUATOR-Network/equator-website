@@ -79,13 +79,17 @@ Complete an interactive Spanish version of the [GRIPP2 checklist short form](../
 
 **Study design**
 
+- Artificial intelligence/Machine learning
 - Clinical practice guidelines
 - Clinical trials
+- Diagnosis/Prognosis/Prediction
 - Economic evaluations
 - Experimental studies
+- Mixed methods studies
 - Observational studies
 - Qualitative research
 - Quality improvement studies
+- Study protocols
 - Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
@@ -94,11 +98,7 @@ Complete an interactive Spanish version of the [GRIPP2 checklist short form](../
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Abstract
-- Narrative sections (discussion etc.)
-- Procedure/Method
-- Results
-- Study characteristics (participants etc.)
+- Whole report
 
 **Reporting guideline website URL**
 
