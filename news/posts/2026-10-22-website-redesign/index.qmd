@@ -17,7 +17,7 @@ Since its founding, the EQUATOR Network has been a trusted source for reporting 
 \- **Easier navigation:** A faster way to [search reporting
 guidelines](/reporting-guidelines/index.qmd) and [research reporting guidelines under development](/reporting-guidelines/under-development/index.qmd)
 
-\- **Refreshed toolkits** [authors](/toolkits/writing-research/index.qmd),
+\- **Refreshed toolkits** for [authors](/toolkits/writing-research/index.qmd),
 [journals](/toolkits/using-guidelines-in-journals/index.qmd), [peer
 reviewers](/toolkits/peer-reviewing-research/index.qmd) and [reporting guideline developers](/toolkits/developing-a-reporting-guideline/index.qmd)
 

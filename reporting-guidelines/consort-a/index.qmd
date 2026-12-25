@@ -12,7 +12,7 @@ pmid-url:
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.imr.2026.101405) of CONSORT-A.
 full-bibliographic-reference: |-
-  Duan Y, Shi L, He X, Moher D, Bian Z, Lee MS, Alraek T, Lee YS, Kim TH, Lee H, Spruyt K, Liu J, Liu C, Yan S, Lee b, Negh E, Poini A, Giovanardi CM, Zaslawski C, Estill J, Matsuura Y, Birch S, Sng KS, Lopes L, Min LS, Xu Z, Luo X, Chen Y, Yu L. CONSORT-A 2026: An Extended Reporting Guideline for Acupuncture Randomized Controlled Trials. Integr Med Res 2026 doi: j.imr.2026.101405 [full text](https://doi.org/10.1016/j.imr.2026.101405)
+  Duan Y, Shi L, He X, Moher D, Bian Z, Lee MS, Alraek T, Lee YS, Kim TH, Lee H, Spruyt K, Liu J, Liu C, Yan S, Lee b, Negh E, Poini A, Giovanardi CM, Zaslawski C, Estill J, Matsuura Y, Birch S, Sng KS, Lopes L, Min LS, Xu Z, Luo X, Chen Y, Yu L. CONSORT-A 2026: An Extended Reporting Guideline for Acupuncture Randomized Controlled Trials. Integr Med Res 2026 doi: 10.1016/j.imr.2026.101405 [full text](https://doi.org/10.1016/j.imr.2026.101405)
 # OPTIONAL FIELDS
 downloads: ''
 rg-language: English

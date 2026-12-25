@@ -140,6 +140,7 @@ Many extensions were written for CONSORT 2010. Use them alongside CONSORT
 |:------------------------------------|:------------------------------------|
 | A cohort, case-control or cross-sectional study | [STROBE](/reporting-guidelines/strobe/index.qmd) |
 | An observational study using routinely collected health data, such as electronic health records | [RECORD](/reporting-guidelines/record/index.qmd) |
+| An observational study that emulates a target trial to estimate causal effects | [TARGET](/reporting-guidelines/target/index.qmd) |
 | A genetic association study | [STREGA](/reporting-guidelines/strobe-strega/index.qmd) |
 
 ::: {.callout-note collapse="true"}
@@ -172,6 +173,7 @@ Many extensions were written for CONSORT 2010. Use them alongside CONSORT
 | Evaluates a tumour marker for prognosis | [REMARK](/reporting-guidelines/remark/index.qmd) |
 | Predicts risk using genetic information | [GRIPS](/reporting-guidelines/grips/index.qmd) |
 | Applies artificial intelligence to medical imaging | [CLAIM](/reporting-guidelines/claim/index.qmd) |
+| Evaluates an AI decision support system in live clinical use at an early stage | [DECIDE-AI](/reporting-guidelines/decide-ai/index.qmd) |
 
 For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD
 (diagnostic accuracy, including
@@ -195,12 +197,15 @@ language models, see
 | Work to improve the quality of health care | [SQUIRE](/reporting-guidelines/squire/index.qmd) |
 | An economic evaluation of a health intervention | [CHEERS](/reporting-guidelines/cheers/index.qmd) |
 | Health estimates for multiple populations, such as global burden of disease | [GATHER](/reporting-guidelines/gather/index.qmd) |
+| A study of health advice or evidence summaries from generative AI chatbots | [CHART](/reporting-guidelines/chart/index.qmd) |
 
 ## Bringing evidence together {#secondary}
 
 | If you are reporting... | Use |
 |:------------------------------------|:------------------------------------|
 | A systematic review, with or without meta-analysis | [PRISMA](/reporting-guidelines/prisma/index.qmd) |
+| A systematic review of interventions that synthesises results without meta-analysis | [SWiM](/reporting-guidelines/swim/index.qmd), with PRISMA |
+| A synthesis of qualitative research | [ENTREQ](/reporting-guidelines/entreq/index.qmd) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](/reporting-guidelines/moose/index.qmd) |
 | A scoping review | [PRISMA-ScR](/reporting-guidelines/prisma-scr/index.qmd) |
 | A clinical practice guideline | [AGREE Reporting Checklist](/reporting-guidelines/agree/index.qmd) or [RIGHT](https://www.equator-network.org/reporting-guidelines/right-statement/) |

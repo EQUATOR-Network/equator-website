@@ -13,7 +13,7 @@ relevant-urls: |-
   
   Complete an interactive [PRISMA 2020 checklist](prisma-checklist.qmd), which you can save and upload when submitting your paper to a journal. \
   
-  Complete an interactive [PRISMA-2020 flow diagam](prisma-flow-diagram.qmd), which you can save and and include in your paper
+  Complete an interactive [PRISMA-2020 flow diagam](prisma-flow-diagram.qmd), which you can save and include in your paper
 
 full-bibliographic-reference: |-
   Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, Mayo-Wilson E, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. \
