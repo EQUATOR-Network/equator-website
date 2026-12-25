@@ -104,8 +104,7 @@ that may better fit your research.]{.lead}
 :::
 
 :::: publisher-logos
-Reporting guidelines are widely endorsed by leading medical journals,
-including:
+Reporting guidelines are widely endorsed by leading medical journals and publishers, including:
 
 ::: logos
 ![Nature logo](assets/logos/nature.png) ![Wiley
