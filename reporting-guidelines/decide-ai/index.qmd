@@ -35,6 +35,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
+search-priority: 1
 downloads: ''
 
 
@@ -136,12 +137,16 @@ keyword:
 - artificial intelligence
 - checklist
 - checklists
+- clinical evaluation
 - clinical AI studies
 - clinical AI study
 - clinical decision support systems
+- early-stage clinical evaluation
+- human factors
+- safety
 - decision support
-- Developmental and Exploratory Clinical Investigations of DEcision support systems
-  driven by Artificial Intelligence (DECIDE-AI)
+- Developmental and Exploratory Clinical Investigations of DEcision support systems driven by Artificial Intelligence
+- decide-AU
 - early
 - early-stage
 

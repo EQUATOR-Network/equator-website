@@ -52,6 +52,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
+search-priority: 1
 downloads: |-
   Download the [CHART checklist](CHART_checklist.docx)\
   
@@ -151,11 +152,22 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
+- chatbot
 - chatbots
+- chatbot Assessment Reporting Tool
+- CHA studies
+- reporting guideline
+- checklist
+- checklists
 - artificial intelligence
+- clinical evidence
 - health advice
+- large language model
 - large language models
 - generative AI
+- generative artificial intelligence
+- AI
+- LLM
 ---
 
 {{< include ../_template.qmd >}}

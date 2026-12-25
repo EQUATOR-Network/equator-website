@@ -39,6 +39,7 @@ primary-guideline: ''
 other: The guideline includes a separate checklist for journal or conference abstracts of LLM-based studies (TRIPOD-LLM for abstracts).
 other-relevant-research: ''
 sticky: false
+search-priority: 1
 downloads: ''
 
 
@@ -147,8 +148,10 @@ keyword:
 - machine learning
 - natural language processing
 - NLP
+- predictive
 - predict
 - prediction
+- TRIPOD
 - TRIPOD extension
 - TRIPOD-LLM
 - TRIPOD-LLM statement

@@ -126,8 +126,28 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- No keywords provided
-
+- target
+- TARGET statement
+- TARGET guideline
+- TARGET checklist
+- TrAnsparent ReportinG of observational studies Emulating a Target trial
+- target trial emulation
+- target trial framework
+- causal inference
+- causal estimand
+- causal contrast
+- comparative effectiveness
+- comparative safety
+- time zero
+- observational studies
+- observational study
+- retrospective study
+- retrospective studies
+- electronic health records
+- routinely collected health data
+- confounding adjustment
+- immortal time bias
+- selection bias
 ---
 
 {{< include ../_template.qmd >}}

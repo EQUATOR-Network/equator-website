@@ -47,6 +47,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
+search-priority: 1
 downloads: |-
   Download the [STARD-AI](https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-025-03953-8/MediaObjects/41591_2025_3953_MOESM3_ESM.pdf) checklist.
 
@@ -143,7 +144,32 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- No keywords provided
+- accuracy
+- checklist
+- diagnosis
+- diagnostic
+- diagnostic accuracy
+- diagnostic accuracy research
+- diagnostic accuracy studies
+- diagnostic accuracy study
+- diagnostic accuracy test
+- diagnostic accuracy testing
+- diagnostic accuracy tests
+- diagnostic test
+- diagnostic test accuracy
+- diagnostic testing
+- flow diagram
+- initiative
+- STARD
+- STARD 2015
+- STARD 2015 checklist
+- STARD 2015 statement
+- STARD checklist
+- STARD initiative
+- STARD statement
+- statement
+- AI
+- artificial intelligence
 
 ---
 

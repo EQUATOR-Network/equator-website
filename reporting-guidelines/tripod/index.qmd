@@ -1,6 +1,6 @@
 ---
 # REQUIRED FIELDS
-title: 'TRIPOD + AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods'
+title: 'TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods'
 aliases:
   - /reporting-guidelines/tripod-statement/
   - /reporting-guidelines/tripod-ai/
@@ -245,6 +245,7 @@ keyword:
 - diagnosis
 - diagnostic
 - diagnostic prediction
+- fairness
 - individual diagnosis
 - individual prognosis
 - machine learning
@@ -253,6 +254,8 @@ keyword:
 - multivariable prediction model
 - multivariable prediction models
 - prediction
+- predictive
+- predictive model
 - prediction model
 - prediction model studies
 - prediction model study
@@ -261,6 +264,7 @@ keyword:
 - predictions
 - prognosis
 - prognostic
+- prognostic model
 - prognostic prediction
 - regression
 - risk of bias
