@@ -129,7 +129,7 @@ primary-guideline: ''
 other: 
 other-relevant-research: ''
 sticky: true
-search-priority: 1
+search-priority: 0
 downloads: |-
   Download the PRISMA 2020 checklist [Word](PRISMA_2020_checklist.docx) / [PDF](PRISMA_2020_checklist.pdf) \
 

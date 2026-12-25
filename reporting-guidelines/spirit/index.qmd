@@ -72,7 +72,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: true
-search-priority: 1
+search-priority: 0
 downloads: |-
   Download the [SPIRIT 2025 Checklist](SPIRIT 2025 checklist.docx)
 

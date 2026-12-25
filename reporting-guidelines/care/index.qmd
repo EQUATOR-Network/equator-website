@@ -66,7 +66,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: true
-search-priority: 1
+search-priority: 0
 downloads: |-
   Download the [CARE checklist (PDF)](CARE-checklist-English-2013.pdf)
 

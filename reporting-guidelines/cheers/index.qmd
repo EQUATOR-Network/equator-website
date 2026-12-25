@@ -105,7 +105,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: true
-search-priority: 1
+search-priority: 0
 downloads: |-
   Download the [CHEERS 2022 checklist](CHEERS-2022-checklist-1.pdf)
 

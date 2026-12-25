@@ -43,6 +43,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
+search-priority: 0
 downloads: |-
   Download the [CLAIM checklist](CLAIMChecklist-6142024.docx)
 
