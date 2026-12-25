@@ -16,7 +16,7 @@ The full-text of the STARD 2015 reporting guideline for diagnostic accuracy stud
 \
 Complete an interactive [STARD-2015 checklist](../../reporting-guidelines/stard/stard-checklist.llms.md), which you can save and upload when submitting your paper to a journal.\
 \
-Complete an interactive [STARD flow diagam](../../reporting-guidelines/stard/stard-flow-diagram.llms.md), which you can save and and include in your paper.
+Complete an interactive [STARD flow diagam](../../reporting-guidelines/stard/stard-flow-diagram.llms.md), which you can save and include in your paper.
 
 **PubMed ID**
 

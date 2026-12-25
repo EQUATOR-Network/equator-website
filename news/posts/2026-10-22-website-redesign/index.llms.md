@@ -22,7 +22,7 @@ Since its founding, the EQUATOR Network has been a trusted source for reporting 
 
 \- **Easier navigation:** A faster way to [search reporting guidelines](../../../reporting-guidelines/index.llms.md) and [research reporting guidelines under development](../../../reporting-guidelines/under-development/index.llms.md)
 
-\- **Refreshed toolkits** [authors](../../../toolkits/writing-research/index.llms.md), [journals](../../../toolkits/using-guidelines-in-journals/index.llms.md), [peer reviewers](../../../toolkits/peer-reviewing-research/index.llms.md) and [reporting guideline developers](../../../toolkits/developing-a-reporting-guideline/index.llms.md)
+\- **Refreshed toolkits** for [authors](../../../toolkits/writing-research/index.llms.md), [journals](../../../toolkits/using-guidelines-in-journals/index.llms.md), [peer reviewers](../../../toolkits/peer-reviewing-research/index.llms.md) and [reporting guideline developers](../../../toolkits/developing-a-reporting-guideline/index.llms.md)
 
 \- **Improved look:** a clean and modern feel to the website
 

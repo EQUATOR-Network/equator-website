@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1136/bmj.n71) of PRISMA 2020. See below 
 \
 Complete an interactive [PRISMA 2020 checklist](../../reporting-guidelines/prisma/prisma-checklist.llms.md), which you can save and upload when submitting your paper to a journal.\
 \
-Complete an interactive [PRISMA-2020 flow diagam](../../reporting-guidelines/prisma/prisma-flow-diagram.llms.md), which you can save and and include in your paper
+Complete an interactive [PRISMA-2020 flow diagam](../../reporting-guidelines/prisma/prisma-flow-diagram.llms.md), which you can save and include in your paper
 
 **PubMed ID**
 

@@ -81,6 +81,7 @@ Jump to: [clinical trials](#clinical-trials), [observational studies](#observati
 |:---|:---|
 | A cohort, case-control or cross-sectional study | [STROBE](../reporting-guidelines/strobe/index.llms.md) |
 | An observational study using routinely collected health data, such as electronic health records | [RECORD](../reporting-guidelines/record/index.llms.md) |
+| An observational study that emulates a target trial to estimate causal effects | [TARGET](../reporting-guidelines/target/index.llms.md) |
 | A genetic association study | [STREGA](../reporting-guidelines/strobe-strega/index.llms.md) |
 
 > **NOTE:**
@@ -103,6 +104,7 @@ Jump to: [clinical trials](#clinical-trials), [observational studies](#observati
 | Evaluates a tumour marker for prognosis | [REMARK](../reporting-guidelines/remark/index.llms.md) |
 | Predicts risk using genetic information | [GRIPS](../reporting-guidelines/grips/index.llms.md) |
 | Applies artificial intelligence to medical imaging | [CLAIM](../reporting-guidelines/claim/index.llms.md) |
+| Evaluates an AI decision support system in live clinical use at an early stage | [DECIDE-AI](../reporting-guidelines/decide-ai/index.llms.md) |
 
 For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diagnostic accuracy, including [STARD-AI](../reporting-guidelines/stard-ai/index.llms.md)) applies. For large language models, see [TRIPOD-LLM](../reporting-guidelines/tripod-llm/index.llms.md).
 
@@ -122,12 +124,15 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | Work to improve the quality of health care | [SQUIRE](../reporting-guidelines/squire/index.llms.md) |
 | An economic evaluation of a health intervention | [CHEERS](../reporting-guidelines/cheers/index.llms.md) |
 | Health estimates for multiple populations, such as global burden of disease | [GATHER](../reporting-guidelines/gather/index.llms.md) |
+| A study of health advice or evidence summaries from generative AI chatbots | [CHART](../reporting-guidelines/chart/index.llms.md) |
 
 ## Bringing evidence together
 
 | If you are reporting… | Use |
 |:---|:---|
 | A systematic review, with or without meta-analysis | [PRISMA](../reporting-guidelines/prisma/index.llms.md) |
+| A systematic review of interventions that synthesises results without meta-analysis | [SWiM](../reporting-guidelines/swim/index.llms.md), with PRISMA |
+| A synthesis of qualitative research | [ENTREQ](../reporting-guidelines/entreq/index.llms.md) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](../reporting-guidelines/moose/index.llms.md) |
 | A scoping review | [PRISMA-ScR](../reporting-guidelines/prisma-scr/index.llms.md) |
 | A clinical practice guideline | [AGREE Reporting Checklist](../reporting-guidelines/agree/index.llms.md) or [RIGHT](https://www.equator-network.org/reporting-guidelines/right-statement/) |

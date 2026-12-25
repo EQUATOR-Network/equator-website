@@ -24,7 +24,7 @@ They break the writing process into manageable pieces. Read the guidance before 
 
 You decide how best to arrange information, and whether to present it in the article body, in a figure or table, or in a supplement.
 
-To learn more about writing skills, develop good writing habits, and how to use reporting guidelines, see you [resources for authors](../toolkits/writing-research/index.llms.md) and our [training courses](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school)
+To learn more about writing skills, develop good writing habits, and how to use reporting guidelines, see our [resources for authors](../toolkits/writing-research/index.llms.md) and our [training courses](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school)
 
 ## Reporting checklists
 

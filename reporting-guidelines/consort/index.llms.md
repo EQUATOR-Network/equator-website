@@ -16,7 +16,7 @@ Read the [full-text](https://doi.org/10.1136/bmj-2024-081123) of CONSORT-2025\
 \
 Complete an interactive [CONSORT-2025](../../reporting-guidelines/consort/consort-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.\
 \
-Complete an interactive [CONSORT-2025 flow diagram](../../reporting-guidelines/consort/consort-flow-diagram.llms.md), which you can save and and include in your paper
+Complete an interactive [CONSORT-2025 flow diagram](../../reporting-guidelines/consort/consort-flow-diagram.llms.md), which you can save and include in your paper
 
 **PubMed ID**
 
