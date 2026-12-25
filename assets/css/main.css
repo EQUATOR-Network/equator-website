@@ -60,3 +60,12 @@ section {
 .quarto-listing-filter .form-control {
     border: 1px solid var(--green-primary);
 }
+
+@media (max-width: 991.98px) {
+  .quarto-listing-table thead { display: none; }
+  .quarto-listing-table, .quarto-listing-table tbody,
+  .quarto-listing-table tr, .quarto-listing-table td { display: block; width: 100%; }
+  .quarto-listing-table tr { padding: .75rem 0; border-bottom: 1px solid #dee2e6; }
+  .quarto-listing-table td { border: 0; padding: .1rem 0; }
+  .quarto-listing-table td:nth-child(n+4) { display: none; }
+}
