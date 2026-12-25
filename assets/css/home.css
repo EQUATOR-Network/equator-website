@@ -1,6 +1,9 @@
 .hero-title-block {
     min-height: 60vh;
 }
+.hero-title-block h1 { font-size: clamp(2rem, 8vw, 3.75rem); }
+@media (max-width: 575.98px) { .subtitle, .btn-primary, .btn-choose { font-size: 1.15rem; } }
+
 #cursor {
     border-right: 8px solid var(--blue-dark);
     margin-right: 2rem;
