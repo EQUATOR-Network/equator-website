@@ -188,7 +188,7 @@
 - [Strengthening tRansparent reporting of reseArch on uNfinished nursing CARE: The RANCARE guideline](https://equator-network.org/reporting-guidelines/rancare/index.llms.md)
 - [GNOSIS : guidelines for neuro-oncology: standards for investigational studies-reporting of phase 1 and phase 2 clinical trials](https://equator-network.org/reporting-guidelines/gnosis-guidelines-for-neuro-oncology-standards-for-investigational-studies-reporting-of-phase-1-and-phase-2-clinical-trials/index.llms.md)
 - [CONSORT extension for reporting N-of- 1 trials (CENT) 2015 Statement](https://equator-network.org/reporting-guidelines/consort-cent/index.llms.md)
-- [Search all Reporting Guidelines](https://equator-network.org/reporting-guidelines/index.llms.md)
+- [Search Reporting Guidelines](https://equator-network.org/reporting-guidelines/index.llms.md)
 - [Reporting format for economic evaluation. Part II : Focus on modelling studies](https://equator-network.org/reporting-guidelines/reporting-format-for-economic-evaluation-part-ii-focus-on-modelling-studies/index.llms.md)
 - [Reporting guidelines for human microbiome research: the STORMS checklist](https://equator-network.org/reporting-guidelines/storms/index.llms.md)
 - [Enhancing reporting quality and impact of early phase dose-finding clinical trials: CONSORT Dose-finding Extension (CONSORT-DEFINE) guidance](https://equator-network.org/reporting-guidelines/consort-define/index.llms.md)
