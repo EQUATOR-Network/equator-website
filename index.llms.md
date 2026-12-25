@@ -27,7 +27,7 @@ These reporting guidelines apply to general, common types of healthcare research
 
 [Search 700+ reporting guidelines](./reporting-guidelines) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
 
-Reporting guidelines are widely endorsed by leading medical journals, including:
+Reporting guidelines are widely endorsed by leading medical journals and publishers, including:
 
 ![Nature logo](assets/logos/nature.png) ![Wiley logo](assets/logos/wiley.png) ![Elsevier logo](assets/logos/elsevier.png) ![BMJ logo](assets/logos/bmj.png) ![BMC logo](assets/logos/bmc.svg)
 
