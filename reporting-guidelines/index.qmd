@@ -1,7 +1,7 @@
 ---
 css: 
     - "/assets/css/rg-table.css" 
-title: "Search all Reporting Guidelines"
+title: "Search Reporting Guidelines"
 description: "Search reporting guidelines for health research by study type, clinical area or section of report"
 aliases:
   - /library

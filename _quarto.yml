@@ -37,7 +37,7 @@ website:
             href: reporting-guidelines/under-development/index.qmd
           - text: Reporting guideline translations
             href: about/reporting-guidelines-translations.qmd
-      - text: How EQUATOR can help?
+      - text: How EQUATOR can help
         menu: 
           - text: Write and report research
             href: toolkits/writing-research/index.qmd
