@@ -26,14 +26,6 @@ Since its founding, the EQUATOR Network has been a trusted source for reporting 
 
 \- **Improved look:** a clean and modern feel to the website
 
-**Future plans for 2027**
-
-We will hopefully have some of the pages translated into different languages.
-
-If you are looking for a translation of a reporting guideline, see our list of available [translations](../../../about/reporting-guidelines-translations.llms.md).
-
-We will also introduce a tool to help researchers identify the most suitable guideline for reporting their study.
-
 ## Feedback
 
 Tell us what you think via our [contact page](../../../about/contact.llms.md).
