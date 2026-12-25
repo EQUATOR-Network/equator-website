@@ -18,6 +18,6 @@ Follow-Up
 
 Analysis
 
-Citation: Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. CONSORT 2025 Statement: updated guideline for reporting randomised trials. BMJ. 2025; 388:e081123. [https://dx.doi.org/10.1136/bmj-2024-081123](https://dx.doi.org/10.1136/bmj-2024-081123).
+Citation: Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, et al. CONSORT 2025 Statement: updated guideline for reporting randomised trials. BMJ. 2025; 389:e081123. [https://dx.doi.org/10.1136/bmj-2024-081123](https://dx.doi.org/10.1136/bmj-2024-081123).
 
 © 2025 Hopewell et al. This is an Open Access article distributed under the terms of the Creative Commons Attribution License ([https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.

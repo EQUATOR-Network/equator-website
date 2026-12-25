@@ -87,9 +87,9 @@ Read the guideline development [protocol](DF-CONSORT-protocol-v1.2_FINAL.pdf).
 ## Related reporting guidelines
 
 **Generic**\
-[**CONSORT 2025 Statement**](../../reporting-guidelines/consort/): Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Aggarwal R, Berkwits M, Berlin JA, Bhandari N, Butcher NJ, Campbell MK, Chidebe RCW, Elbourne D, Farmer A, Fergusson DA, Golub RM, Goodman SN, Hoffmann TC, Ioannidis JPA, Kahan BC, Knowles RL, Lamb SE, Lewis S, Loder E, Offringa M, Ravaud P, Richards DP, Rockhold FW, Schriger DL, Siegried NL, Staniszewska S, Taylor RS, Thabane L, Torgerson D, Vohra S, White IR, Boutron I. CONSORT 2025 statement: updated guideline for reporting randomised trials.\
+[**CONSORT 2025 Statement**](../../reporting-guidelines/consort/): Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Aggarwal R, Berkwits M, Berlin JA, Bhandari N, Butcher NJ, Campbell MK, Chidebe RCW, Elbourne D, Farmer A, Fergusson DA, Golub RM, Goodman SN, Hoffmann TC, Ioannidis JPA, Kahan BC, Knowles RL, Lamb SE, Lewis S, Loder E, Offringa M, Ravaud P, Richards DP, Rockhold FW, Schriger DL, Siegfried NL, Staniszewska S, Taylor RS, Thabane L, Torgerson D, Vohra S, White IR, Boutron I. CONSORT 2025 statement: updated guideline for reporting randomised trials.\
 \
-BMJ 2025; 388:e081123. PMID: [40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/) [full text](https://doi.org/10.1136/bmj-2024-081123)\
+BMJ 2025; 389:e081123. PMID: [40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/) [full text](https://doi.org/10.1136/bmj-2024-081123)\
 JAMA 2025; 333:1998-2005 PMID: [40228499](https://pubmed.ncbi.nlm.nih.gov/40228499/) [full text](https://doi.org/10.1001/jama.2025.4347)\
 Lancet 2025; 405: 1633-1640. PMID: [40245901](https://pubmed.ncbi.nlm.nih.gov/40245901/) [full text](https://doi.org/10.1016/s0140-6736(25)00672-5)\
 Nat Med 2025; 31:1776-1783 PMID: [40229553](https://pubmed.ncbi.nlm.nih.gov/40229553/) [full text](https://doi.org/10.1038/s41591-025-03635-5)\
