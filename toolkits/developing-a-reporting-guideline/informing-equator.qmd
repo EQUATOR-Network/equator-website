@@ -33,8 +33,7 @@ our database quickly and accurately.
 [**Important:**]{.underline} Published reporting guidelines need to be
 freely accessible to their users. We strongly encourage publishing as an
 open-access article or in an open-access journal, with an appropriate
-\[CC-BY licence\](<https://creativecommons.org/>. Read our paper [Reporting
-guidelines should be free to publish, read, and
+[CC-BY licence](https://creativecommons.org/). Read our paper [Reporting guidelines should be free to publish, read, and
 use](https://doi.org/10.7189/jogh.10.0203107).
 
 At a minimum the checklist istself should be published (ideally with a
