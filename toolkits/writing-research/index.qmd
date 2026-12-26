@@ -29,7 +29,7 @@ for your article by reporting it in the best way possible.
 - [Read a “How to…” article on reporting medical research](#sec-Howto)
 - [Use an annotated journal article from Authoraid as
   inspiration](#sec-AuthoraidAnotated)
-- [Follow the ICJME recommendations](#sec-ICJMERecs)
+- [Follow the ICMJE recommendations](#sec-ICMJERecs)
 
 ## EQUATOR Library of Reporting Guidelines {#sec-RGlibrary}
 
@@ -128,7 +128,7 @@ website](http://www.authoraid.info/en/resources/details/648/) presents a
 journal article from *PLoS ONE* with annotated comments on aspects of the
 scientific writing.
 
-## ICMJE Recommendations {#sec-ICJMERecs}
+## ICMJE Recommendations {#sec-ICMJERecs}
 
 [Recommendations for the Conduct, Reporting, Editing, and Publication of
 Scholarly Work in Medical Journals](http://www.icmje.org/recommendations/)

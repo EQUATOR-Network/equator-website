@@ -146,7 +146,7 @@ keyword:
 - artificial intelligence
 - foundation models
 - large language models
-- medical imagine
+- medical imaging
 - refine
 - imaging
 - imaging studies

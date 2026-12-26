@@ -1,7 +1,7 @@
 ---
 # REQUIRED FIELDS
 title: 'AID-RT: Standardising Artificial Intelligence Documentation in RadioTherapy with a domain-specific model card'
-acronym: 'aid-rt'
+acronym: 'AID-RT'
 provided-for: |-
   Consensus-based model card for documenting artificial intelligence in radiotherapy.
 rg-doi: '10.1016/j.phro.2026.100940'

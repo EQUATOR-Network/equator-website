@@ -146,7 +146,7 @@ keyword:
 - safety
 - decision support
 - Developmental and Exploratory Clinical Investigations of DEcision support systems driven by Artificial Intelligence
-- decide-AU
+- decide-AI
 - early
 - early-stage
 
