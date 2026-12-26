@@ -23,7 +23,7 @@ Read the [full text](https://doi.org/10.1002/j.1556-6678.2010.tb00151.x) of the 
 |  |  |
 |----|----|
 | [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
-| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews |
 | [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
 | [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
 | [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |

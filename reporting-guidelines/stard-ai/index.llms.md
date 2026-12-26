@@ -29,7 +29,7 @@ Download the [STARD-AI](https://static-content.springer.com/esm/art%3A10.1038%2F
 |  |  |
 |----|----|
 | [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
-| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews |
 | [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
 | [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
 | [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |

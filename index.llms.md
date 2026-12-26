@@ -7,6 +7,8 @@
 community-created recommendations that ensure\
 everyone can understand and use your work.
 
+[Search reporting guidelines](reporting-guidelines/index.llms.md) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
+
 [› About the EQUATOR Network](#about-equator)
 
 [› What are reporting guidelines?](#sec-what-are-rgs)
@@ -14,8 +16,6 @@ everyone can understand and use your work.
 [› View popular reporting guidelines](#general-reporting-guidelines)
 
 [› Tell us about a new reporting guideline](#sec-tell-us-about-a-new-reporting-guideline)
-
-[Search reporting guidelines](reporting-guidelines/index.llms.md) [Help me choose a guideline](about/which-reporting-guideline.llms.md)
 
 ![Blurred background colours](assets/images/radial1.svg) ![Blurred background colours](assets/images/radial2.svg)
 

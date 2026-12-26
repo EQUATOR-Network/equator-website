@@ -29,7 +29,7 @@ Read the [full text](http://www.doi.org/10.1001/jama.2017.18556) of the guidance
 |  |  |
 |----|----|
 | [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
-| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews |
 | [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
 | [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
 | [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |

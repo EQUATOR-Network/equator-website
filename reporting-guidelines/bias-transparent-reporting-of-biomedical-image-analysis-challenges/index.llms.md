@@ -28,7 +28,7 @@ Access the [BIAS checklist (PDF)](https://ars.els-cdn.com/content/image/1-s2.0-S
 |  |  |
 |----|----|
 | [STROBE](../../reporting-guidelines/strobe) | Observational Studies |
-| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews of trials |
+| [PRISMA](../../reporting-guidelines/prisma) | Systematic reviews |
 | [PRISMA-P](../../reporting-guidelines/prisma-protocols/) | Systematic review protocols |
 | [CONSORT](../../reporting-guidelines/consort) | Randomised trials |
 | [SPIRIT](../../reporting-guidelines/spirit) | Randomised trial protocols |
