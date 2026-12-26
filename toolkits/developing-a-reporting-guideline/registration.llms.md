@@ -59,6 +59,6 @@ Authors should ensure that they have the appropriate authority to develop the re
 
 This list is not an exhaustive collection of reporting guidelines under development, but we encourage the community to provide us with links to others that are known to be under development.
 
-**The EQUATOR Network may remove any reporting guideline under development, particularly those registered more than 5 years ago, from these pages at any time at its sole discretion.** 
+**The EQUATOR Network may remove any reporting guideline under development, particularly those registered more than 5 years ago, from these pages at any time at its sole discretion.**
 
 **Once your reporting guideline has been developed and published, see our [instructions](../../toolkits/developing-a-reporting-guideline/informing-equator.llms.md) on next steps. We will remove the entry from the list of reporting guidelines under development, and move the reporting guideline to the main EQUATOR library.**

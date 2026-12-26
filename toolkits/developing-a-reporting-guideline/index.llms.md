@@ -9,7 +9,7 @@ You’ve probably found your way here because you’re aware of problems in how 
 This toolkit will guide you through every step of developing a reporting guideline and support you in getting your reporting guideline into the hands of the researchers who need it. We will cover:
 
 - [Identifying the need for a reporting guideline](../../toolkits/developing-a-reporting-guideline/identifying-the-need-for-a-new-reporting-guideline.llms.md)
-- [Registering your reporting guideline undere development with the EQUATOR Network](../../toolkits/developing-a-reporting-guideline/registration.llms.md)
+- [Registering your reporting guideline under development with the EQUATOR Network](../../toolkits/developing-a-reporting-guideline/registration.llms.md)
 - [Getting ready: Literature reviews, registration, and funding](../../toolkits/developing-a-reporting-guideline/getting-ready-to-develop-your-guideline.llms.md)
 - [Developing your reporting guideline](../../toolkits/developing-a-reporting-guideline/developing-your-reporting-guideline.llms.md)
 - [Writing up and publishing your reporting guideline](../../toolkits/developing-a-reporting-guideline/writing-up-and-publishing-your-reporting-guideline.llms.md)

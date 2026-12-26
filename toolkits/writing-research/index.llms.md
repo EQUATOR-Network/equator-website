@@ -16,7 +16,7 @@ The resources in this toolkit will help you achieve a long and useful life for y
 - [Look at examples of good reporting](#sec-Goodexamples)
 - [Read a “How to…” article on reporting medical research](#sec-Howto)
 - [Use an annotated journal article from Authoraid as inspiration](#sec-AuthoraidAnotated)
-- [Follow the ICJME recommendations](#sec-ICJMERecs)
+- [Follow the ICMJE recommendations](#sec-ICMJERecs)
 
 ## EQUATOR Library of Reporting Guidelines
 

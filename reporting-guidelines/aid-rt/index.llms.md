@@ -4,7 +4,7 @@
 
 **Reporting guideline acronym**
 
-aid-rt
+AID-RT
 
 **Provided for**
 
