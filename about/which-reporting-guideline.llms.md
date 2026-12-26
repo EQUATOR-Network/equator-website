@@ -21,7 +21,7 @@ Or [search all reporting guidelines](../reporting-guidelines/index.llms.md).
 
 | If you are writing a protocol for… | Use |
 |:---|:---|
-| A clinical trial | [SPIRIT](../reporting-guidelines/spirit/index.llms.md) |
+| A randomised trial | [SPIRIT](../reporting-guidelines/spirit/index.llms.md) |
 | A systematic review or meta-analysis | [PRISMA-P](../reporting-guidelines/prisma-protocols/index.llms.md) |
 
 For other study designs, [search all reporting guidelines](../reporting-guidelines/index.llms.md).
@@ -40,16 +40,16 @@ For other study designs, [search all reporting guidelines](../reporting-guidelin
 
 | If your analysis plan is for… | Use |
 |:---|:---|
-| A clinical trial | [SAPS for clinical trials](../reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.llms.md) |
+| A randomised trial | [SAPS for randomised trials](../reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.llms.md) |
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](../reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.llms.md) |
 | An observational study | [SAPI](../reporting-guidelines/sapi/index.llms.md) |
 | Health economics | [HEAPs](../reporting-guidelines/heap/index.llms.md) |
 
 ## Reporting my own study
 
-Jump to: [clinical trials](#clinical-trials), [observational studies](#observational-studies), [prediction, diagnosis and prognosis](#prediction-diagnosis-and-prognosis), [qualitative research](#qualitative-research) or [other study types](#other-study-types).
+Jump to: [randomised trials](#randomised-trials), [observational studies](#observational-studies), [prediction, diagnosis and prognosis](#prediction-diagnosis-and-prognosis), [qualitative research](#qualitative-research) or [other study types](#other-study-types).
 
-### Clinical trials
+### Randomised trials
 
 | If you are reporting… | Use |
 |:---|:---|
