@@ -48,6 +48,13 @@ You can search by:
 You can also narrow your results using the study-type
 categories.
 
+::: {.d-md-none}
+Browse by study type:
+[Observational](index.html#category=Observational%20studies) ·
+[Experimental](index.html#category=Experimental%20studies) ·
+[Qualitative](index.html#category=Qualitative%20research)
+:::
+
 **Not sure which guideline to use?** [Use our guide to choosing a reporting guideline](/about/which-reporting-guideline.qmd).
 
 [Explore reporting guidelines under development](/reporting-guidelines/under-development/index.qmd)
@@ -55,3 +62,15 @@ or [find available translations](/about/reporting-guidelines-translations.qmd).
 
 
 {{< include /_partials/_how_to_use_accordian.qmd >}}
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const box = document.querySelector(".quarto-listing-filter input");
+  if (box) {
+    box.setAttribute("aria-label", "Search reporting guidelines");
+    box.setAttribute("placeholder", "Search by name, topic or study type");
+  }
+});
+</script>
+```

@@ -1,5 +1,7 @@
 ---
 title: "EQUATOR Network: what we do and how we are organised"
+aliases:
+  - /about-us/history/
 listing:
     id: listing
     contents: 
