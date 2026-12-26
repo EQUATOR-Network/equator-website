@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const box = document.querySelector(".quarto-listing-filter input");
   if (box) {
     box.setAttribute("aria-label", "Search reporting guidelines");
-    box.setAttribute("placeholder", "Search by name, topic or study type");
+    box.setAttribute("placeholder", "Search by acronym, name, keyword or study type");
   }
 });
 </script>
