@@ -64,7 +64,7 @@ English
 **Availability in additional languages**
 
 **TRIPOD+AI**\
-The TRIPOD+AI statement and reporting checklist are also available in the following languagues\
+The TRIPOD+AI statement and reporting checklist are also available in the following languages\
 TRIPOD+AI Checklist (Chinese) [Word](TRIPOD-AI-Checklist-Chinese.docx)\
 TRIPOD+AI Abstracts (Chinese) [Word](TRIPOD-AI-Abstract-Chinese.docx)\
 TRIPOD+AI Checklist (Croatian) [PDF](TRIPOD-AI-Croatian.pdf)\

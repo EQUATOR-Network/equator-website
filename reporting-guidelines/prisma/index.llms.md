@@ -105,7 +105,7 @@ QUOROM guideline (PRISMA replaces QUOROM)
 
 [Read the protocol](https://osf.io/xwcv5/) for the PRISMA Statement update.\
 \
-Read about the the processes used to update the PRISMA 2009 statement:\
+Read about the processes used to update the PRISMA 2009 statement:\
 \
 Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Moher D. Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement. J Clin Epidemiol. 2021;134:103-112. PMID: [33577987](https://pubmed.ncbi.nlm.nih.gov/33577987/)\
 \

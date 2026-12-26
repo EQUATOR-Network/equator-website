@@ -14,7 +14,7 @@ Once your reporting guideline is published, please tell us. The EQUATOR Network 
 
 ***Important:*** Published reporting guidelines need to be freely accessible to their users. We strongly encourage publishing as an open-access article or in an open-access journal, with an appropriate [CC-BY licence](https://creativecommons.org/). Read our paper [Reporting guidelines should be free to publish, read, and use](https://doi.org/10.7189/jogh.10.0203107).
 
-At a minimum the checklist istself should be published (ideally with a CC-BY) so the checklist can be freely used. Whilst we can create a bibliographic record for your reporting guideline, we will be unable to host the checklist unless your checklist has been published with the appropriate CC-BY licence or you have an agreement with the publisher, which we will need to have receipt of.
+At a minimum the checklist itself should be published (ideally with a CC-BY) so the checklist can be freely used. Whilst we can create a bibliographic record for your reporting guideline, we will be unable to host the checklist unless your checklist has been published with the appropriate CC-BY licence or you have an agreement with the publisher, which we will need to have receipt of.
 
 If you do not have the funds to publish open access with a CC-BY licence, we strongly encourage you to arrange with the journal beforehand that at least the checklist is provided open-access, free-to-use and distribute.
 

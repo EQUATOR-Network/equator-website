@@ -20,7 +20,7 @@ Read the [full text](https://doi.org/10.1002/ca.22800) of AQUA
 
 **Downloads**
 
-Downlad the [AQUA checklist](AQUA-checklist.pdf)
+Download the [AQUA checklist](AQUA-checklist.pdf)
 
 ## Bibliographic reference
 

@@ -14,7 +14,7 @@ Reporting randomised pilot and feasibility trials conducted in advance of a futu
 
 Read the [full text](https://doi.org/10.1136/bmj.i5239) of CONSORT for randomised and feasibility trials.\
 \
-Complete an interactive [CONSORT-Pilot and Feasbility checklist](../../reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/consort-pilot-checklist.llms.md), which you can save and upload when submitting your paper to a journal.
+Complete an interactive [CONSORT-Pilot and Feasibility checklist](../../reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/consort-pilot-checklist.llms.md), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 

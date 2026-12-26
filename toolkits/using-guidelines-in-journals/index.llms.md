@@ -10,10 +10,8 @@ Unsure about the efficacy of reporting guidelines and how they fit into journals
 
 Excited about reporting guidelines and ready for the next step? Read about [formulating an implementation plan with your journal](../../toolkits/using-guidelines-in-journals/creating-your-journals-reporting-guideline-policy.llms.md) and the [four kinds of implementation plans we offer tools for](../../toolkits/using-guidelines-in-journals/four-possible-implementation-routes.llms.md).
 
-Implementation plan ready? Here’s some suggestions for [introducing your authors, peer reviewers, and readers to the new policy](../../toolkits/using-guidelines-in-journals/launch-and-promote-your-journals-reporting-guideline-policy.llms.md).
+Implementation plan ready? Here are some suggestions for [introducing your authors, peer reviewers, and readers to the new policy](../../toolkits/using-guidelines-in-journals/launch-and-promote-your-journals-reporting-guideline-policy.llms.md).
 
 Time to implement reporting guidelines at your journal? We’ve got [tools and templates](../../toolkits/using-guidelines-in-journals/tools-and-templates-for-implementing-reporting-guidelines.llms.md) for you to incorporate into your workflow.
 
 We hope you find the contents of this toolkit helpful. If you have any questions or concerns, please get in touch with the EQUATOR Network team by [email](../../about/contact.llms.md), on [Twitter](https://twitter.com/EQUATORNetwork), or on [LinkedIn](https://www.linkedin.com/groups/5032663/). We welcome any extra tools or case studies that you would like to contribute from your journal!
-
-### 

@@ -111,7 +111,7 @@ We have centres in the [UK](about/uk-equator-centre.llms.md) (our head office), 
 
 The UK EQUATOR Centre is the headquarters of the EQUATOR Network.
 
-The UK Centre is run by Professor Gary Collins, Department of Applied Health Sciences, based at University of Birmingham, with collaboration from colleagues at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford. The UK EQUATOR Centre maintains this website, a database of reporting guidelines, and works with other organisations to promote transparent reporting and other good research practices. Alongside clinical and meta-research, we specialise in training researchers how to write.
+The UK Centre is run by Professor Gary Collins, Department of Applied Health Sciences, based at the University of Birmingham, with collaboration from colleagues at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford. The UK EQUATOR Centre maintains this website, a database of reporting guidelines, and works with other organisations to promote transparent reporting and other good research practices. Alongside clinical and meta-research, we specialise in training researchers how to write.
 
 #### UK EQUATOR Centre Staff
 

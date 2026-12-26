@@ -12,7 +12,7 @@ Reporting within person randomised trials.
 
 **Relevant URLs** **(full-text if available)**
 
-Read the [full text](https://doi.org/10.1136/bmj.j2835) of CONSORT fo within person randomised trials.\
+Read the [full text](https://doi.org/10.1136/bmj.j2835) of CONSORT for within person randomised trials.\
 \
 Complete an interactive [CONSORT-within person](../../reporting-guidelines/consort-within-person/consort-within-person-checklist.llms.md) checklist, which you can save and upload when submitting your paper to a journal.
 
