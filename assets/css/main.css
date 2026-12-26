@@ -82,3 +82,12 @@ header#title-block-header { overflow-x: clip; }
     max-height: 45vh !important; overflow-y: auto !important;
   }
 }
+
+/* Darker text to meet contrast guidelines */
+.quarto-announcement-content a {
+    color: #1c4fc4;
+}
+.column-margin .rg-table,
+.column-margin .rg-table td {
+    color: #5a6570;
+}
