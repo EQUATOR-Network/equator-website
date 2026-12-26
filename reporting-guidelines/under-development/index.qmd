@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const box = document.querySelector(".quarto-listing-filter input");
   if (box) {
     box.setAttribute("aria-label", "Search guidelines under development");
-    box.setAttribute("placeholder", "Search by title or date registered");
+    box.setAttribute("placeholder", "Search by title, keyword or date registered");
   }
 });
 </script>
