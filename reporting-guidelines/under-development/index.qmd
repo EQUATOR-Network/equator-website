@@ -23,8 +23,20 @@ listing:
     categories: true
 ---
 
-We encourage researchers to register the development of reporting guidelines and extensions here for free and also to keep the register entry up to date by contacting us to update it with the latest progress. This helps duplication of efforts. You can search below for currently registered reporting guidelines under development.\
+We encourage researchers to register the development of reporting guidelines and extensions here for free and also to keep the register entry up to date by contacting us to update it with the latest progress. This helps avoid duplication of effort. You can search below for currently registered reporting guidelines under development.\
 
-Please see our [tooklit](/toolkits/developing-a-reporting-guideline/) on developing a reporting guideline. Once your reporting guideline has been published, an entry will be created in the main [EQUATOR database](/reporting-guidelines/) of reporting guidelines, and your entry in the reporting guidelines under development database will be removed. Any links in papers to the record in the reporting guideline under development will be redirected to the record in the main database. \
+Please see our [toolkit](/toolkits/developing-a-reporting-guideline/) on developing a reporting guideline. Once your reporting guideline has been published, an entry will be created in the main [EQUATOR database](/reporting-guidelines/) of reporting guidelines, and your entry in the reporting guidelines under development database will be removed. Any links in papers to the record in the reporting guideline under development will be redirected to the record in the main database. \
 
 Please see our [instructions](/toolkits/developing-a-reporting-guideline/informing-equator.qmd) on how to inform us.
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const box = document.querySelector(".quarto-listing-filter input");
+  if (box) {
+    box.setAttribute("aria-label", "Search guidelines under development");
+    box.setAttribute("placeholder", "Search by title or date registered");
+  }
+});
+</script>
+```
