@@ -36,7 +36,7 @@ open-access article or in an open-access journal, with an appropriate
 [CC-BY licence](https://creativecommons.org/). Read our paper [Reporting guidelines should be free to publish, read, and
 use](https://doi.org/10.7189/jogh.10.0203107).
 
-At a minimum the checklist istself should be published (ideally with a
+At a minimum the checklist itself should be published (ideally with a
 CC-BY) so the checklist can be freely used. Whilst we can create a
 bibliographic record for your reporting guideline, we will be unable to
 host the checklist unless your checklist has been published with the

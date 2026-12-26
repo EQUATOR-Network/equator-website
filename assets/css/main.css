@@ -91,3 +91,12 @@ header#title-block-header { overflow-x: clip; }
 .column-margin .rg-table td {
     color: #5a6570;
 }
+
+#common-rgs td:first-child { white-space: nowrap; }
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar .navbar-brand-container { flex-shrink: 0; max-width: none; margin-right: 0; }
+  .navbar .navbar-brand { max-width: none; flex-shrink: 0; margin-right: .5rem; }
+  .navbar-brand > img { max-height: 50px; }
+  .navbar .nav-link { white-space: nowrap; }
+}

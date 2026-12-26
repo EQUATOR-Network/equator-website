@@ -32,7 +32,7 @@ journal](creating-your-journals-reporting-guideline-policy.qmd) and the
 [four kinds of implementation plans we offer tools
 for](four-possible-implementation-routes.qmd).
 
-Implementation plan ready? Here’s some suggestions for [introducing your
+Implementation plan ready? Here are some suggestions for [introducing your
 authors, peer reviewers, and readers to the new
 policy](launch-and-promote-your-journals-reporting-guideline-policy.qmd).
 
@@ -47,5 +47,3 @@ questions or concerns, please get in touch with the EQUATOR Network team by
 [Twitter](https://twitter.com/EQUATORNetwork), or on
 [LinkedIn](https://www.linkedin.com/groups/5032663/). We welcome any extra
 tools or case studies that you would like to contribute from your journal!
-
-### 

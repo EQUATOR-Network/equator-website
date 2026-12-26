@@ -139,7 +139,7 @@ keyword:
 - longitudinal
 - longitudinal studies
 - longitudinal study
-- nervous sytem
+- nervous system
 - neurological
 - neurology
 - neuromuscular

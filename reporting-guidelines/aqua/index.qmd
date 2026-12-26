@@ -31,7 +31,7 @@ other: ''
 other-relevant-research: ''
 sticky: false
 downloads: |-
-  Downlad the [AQUA checklist](AQUA-checklist.pdf)
+  Download the [AQUA checklist](AQUA-checklist.pdf)
 
 # LIST FIELDS
 categories:

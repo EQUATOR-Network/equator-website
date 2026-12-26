@@ -9,7 +9,7 @@ pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/27777223/'
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1136/bmj.i5239) of CONSORT for randomised and feasibility trials.\
   
-  Complete an interactive [CONSORT-Pilot and Feasbility checklist](consort-pilot-checklist.qmd), which you can save and upload when submitting your paper to a journal.
+  Complete an interactive [CONSORT-Pilot and Feasibility checklist](consort-pilot-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Eldridge SM, Chan CL, Campbell MJ, Bond CM, Hopewell S, Thabane L, Lancaster GA; on behalf of the PAFS consensus group. CONSORT 2010 statement: extension to randomised pilot and feasibility trials.\
 

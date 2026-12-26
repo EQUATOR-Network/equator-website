@@ -135,7 +135,7 @@ resources:
     if (r[0] === "L") return `<tr class="lab"><td colspan="3">${r[1]}</td></tr>`;
     const [code, text] = r;
     return `<tr><td class="item">${code}</td><td class="txt">${text.replace(/\n/g, "<br>")}</td>` +
-      `<td class="pg"><input type="text" data-key="p${code}" placeholder="page no/paragaph" aria-label="Location, item ${code}"></td></tr>`;
+      `<td class="pg"><input type="text" data-key="p${code}" placeholder="page no/paragraph" aria-label="Location, item ${code}"></td></tr>`;
   }).join("");
 
   const fields = () => [...document.querySelectorAll("#tp-wrap input")];
