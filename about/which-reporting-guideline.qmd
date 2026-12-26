@@ -49,8 +49,8 @@ or data.
 ### Protocols
 
 | If you are writing a protocol for... | Use |
-|:------------------------------------|:------------------------------------|
-| A clinical trial | [SPIRIT](/reporting-guidelines/spirit/index.qmd) |
+|:---|:---|
+| A randomised trial | [SPIRIT](/reporting-guidelines/spirit/index.qmd) |
 | A systematic review or meta-analysis | [PRISMA-P](/reporting-guidelines/prisma-protocols/index.qmd) |
 
 For other study designs, [search all reporting
@@ -77,24 +77,24 @@ Some extensions were written for SPIRIT 2013. Use them alongside SPIRIT
 ### Statistical analysis plans
 
 | If your analysis plan is for... | Use |
-|:------------------------------------|:------------------------------------|
-| A clinical trial | [SAPS for clinical trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
+|:---|:---|
+| A randomised trial | [SAPS for randomised trials](/reporting-guidelines/guidelines-for-the-content-of-statistical-analysis-plans-in-clinical-trials/index.qmd) |
 | An early phase trial (phase I or non-randomised phase II) | [Early phase SAP guideline](/reporting-guidelines/early-phase-clinical-trials-extension-to-guidelines-for-the-content-of-statistical-analysis-plans/index.qmd) |
 | An observational study | [SAPI](/reporting-guidelines/sapi/index.qmd) |
 | Health economics | [HEAPs](/reporting-guidelines/heap/index.qmd) |
 
 ## Reporting my own study {#primary}
 
-Jump to: [clinical trials](#clinical-trials), [observational
+Jump to: [randomised trials](#randomised-trials), [observational
 studies](#observational-studies), [prediction, diagnosis and
 prognosis](#prediction-diagnosis-and-prognosis), [qualitative
 research](#qualitative-research) or [other study
 types](#other-study-types).
 
-### Clinical trials {#clinical-trials}
+### Randomised trials {#randomised-trials}
 
 | If you are reporting... | Use                                                |
-|:------------------------------------|:------------------------------------|
+|:------------------------|:---------------------------------------------------|
 | A randomised trial      | [CONSORT](/reporting-guidelines/consort/index.qmd) |
 
 ::: {.callout-note collapse="true"}
@@ -137,7 +137,7 @@ Many extensions were written for CONSORT 2010. Use them alongside CONSORT
 ### Observational studies {#observational-studies}
 
 | If you are reporting... | Use |
-|:------------------------------------|:------------------------------------|
+|:---|:---|
 | A cohort, case-control or cross-sectional study | [STROBE](/reporting-guidelines/strobe/index.qmd) |
 | An observational study using routinely collected health data, such as electronic health records | [RECORD](/reporting-guidelines/record/index.qmd) |
 | An observational study that emulates a target trial to estimate causal effects | [TARGET](/reporting-guidelines/target/index.qmd) |
@@ -167,7 +167,7 @@ Many extensions were written for CONSORT 2010. Use them alongside CONSORT
 ### Prediction, diagnosis and prognosis {#prediction-diagnosis-and-prognosis}
 
 | If your study... | Use |
-|:------------------------------------|:------------------------------------|
+|:---|:---|
 | Develops or evaluates a prediction model, using regression or machine learning | [TRIPOD+AI](/reporting-guidelines/tripod/index.qmd) |
 | Estimates the accuracy of a diagnostic test | [STARD](/reporting-guidelines/stard/index.qmd) |
 | Evaluates a tumour marker for prognosis | [REMARK](/reporting-guidelines/remark/index.qmd) |
@@ -184,14 +184,14 @@ language models, see
 ### Qualitative research {#qualitative-research}
 
 | If you are reporting... | Use |
-|:------------------------------------|:------------------------------------|
+|:---|:---|
 | Interviews or focus groups | [COREQ](/reporting-guidelines/coreq/index.qmd) |
 | Any other qualitative research, or a broader qualitative design | [SRQR](/reporting-guidelines/srqr/index.qmd) |
 
 ### Other study types {#other-study-types}
 
 | If you are reporting... | Use |
-|:------------------------------------|:------------------------------------|
+|:---|:---|
 | A medical problem experienced by one or more patients (case report) | [CARE](/reporting-guidelines/care/index.qmd) |
 | Research using laboratory animals | [ARRIVE](/reporting-guidelines/arrive/index.qmd) |
 | Work to improve the quality of health care | [SQUIRE](/reporting-guidelines/squire/index.qmd) |
@@ -202,7 +202,7 @@ language models, see
 ## Bringing evidence together {#secondary}
 
 | If you are reporting... | Use |
-|:------------------------------------|:------------------------------------|
+|:---|:---|
 | A systematic review, with or without meta-analysis | [PRISMA](/reporting-guidelines/prisma/index.qmd) |
 | A systematic review of interventions that synthesises results without meta-analysis | [SWiM](/reporting-guidelines/swim/index.qmd), with PRISMA |
 | A synthesis of qualitative research | [ENTREQ](/reporting-guidelines/entreq/index.qmd) |
