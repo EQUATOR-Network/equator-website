@@ -107,37 +107,7 @@ We have centres in the [UK](about/uk-equator-centre.llms.md) (our head office), 
 
 ![University of Birmingham logo](assets/logos/birmingham.png) ![University of Oxford logo](assets/logos/oxford.svg) ![Ottawa Hospital logo](assets/logos/ottawa.png) ![Bond University logo](assets/logos/bond.svg) ![Université Paris Cité logo](assets/logos/paris.jpeg) ![Hong Kong Baptist University logo](assets/logos/hongkongbaptistuniversity.svg)
 
-### The UK EQUATOR Centre
-
-The UK EQUATOR Centre is the headquarters of the EQUATOR Network.
-
-The UK Centre is run by Professor Gary Collins, Department of Applied Health Sciences, based at the University of Birmingham, with collaboration from colleagues at the Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal Sciences (NDORMS), University of Oxford. The UK EQUATOR Centre maintains this website, a database of reporting guidelines, and works with other organisations to promote transparent reporting and other good research practices. Alongside clinical and meta-research, we specialise in training researchers how to write.
-
-#### UK EQUATOR Centre Staff
-
-![Gary Collins, Director](./about/people/gcollins.webp)
-
-##### Gary S. Collins, PhD
-
-Director, Professor of Medical Statistics, University of Birmingham
-
-![James Harwood](./about/people/jharwood.webp)
-
-##### James Harwood, DPhil
-
-Postdoctoral Research Fellow
-
-![Jen de Beyer](./about/people/jdebeyer.webp)
-
-##### Jennifer de Beyer, DPhil
-
-Publication & Dissemination Specialist
-
-![Paula Dhiman](./about/people/pdhiman.jpg)
-
-##### Paula Dhiman, PhD
-
-Associate Professor
+The UK EQUATOR Centre leads the network. [Meet the team](about/uk-equator-centre.llms.md).
 
 ### Ready to use a reporting guideline?
 
