@@ -11,19 +11,19 @@ include-after-body:
   - _scripts/typewriter.html
 include-before-body: 
   - _scripts/jquery.html
-listing: 
-  id: staff-listing
-  grid-columns: 6
-  type: grid
-  fields: [image, title, subtitle]
-  contents: 
-    - /about/people/*qmd
-  include: 
-    centre: uk
-  exclude:
-    title: 
-      - "Doug Altman*"
-  sort: order
+#listing: 
+#  id: staff-listing
+#  grid-columns: 6
+#  type: grid
+#  fields: [image, title, subtitle]
+#  contents: 
+#    - /about/people/*qmd
+#  include: 
+#    centre: uk
+#  exclude:
+#    title: 
+#      - "Doug Altman*"
+#  sort: order
 ---
 
 :::::::::::: quarto-title-block
@@ -319,7 +319,7 @@ logo](assets/logos/hongkongbaptistuniversity.svg){.logo-bigger}
 <!-- logos -->
 
 <!-- about-equator -->
-
+<!-- 
 ::::: {#about-equator-uk .about-equator-uk}
 ### The UK EQUATOR Centre
 
@@ -334,8 +334,10 @@ The UK Centre is run by Professor Gary Collins, Department of Applied Health Sci
 ::: {#staff-listing}
 :::
 
-<!-- /staff listing -->
+
 :::::
+--> 
+The UK EQUATOR Centre leads the network. [Meet the team](/about/uk-equator-centre.qmd).
 
 <!-- {.about-equator-uk id=about-equator-uk} -->
 :::::::
