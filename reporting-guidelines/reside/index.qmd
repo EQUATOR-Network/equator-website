@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: Reporting Eye-tracking Studies In DEntistry  (RESIDE) checklist
 aliases:
-  - /reporting-guideliens/reporting-eye-tracking-studies-in-dentistry-reside-checklist/
+  - /reporting-guidelines/reporting-eye-tracking-studies-in-dentistry-reside-checklist/
 acronym: RESIDE
 provided-for: Reporting of eye-tracking studies in dentistry.
 rg-doi: '10.1016/j.jdent.2022.104359)'

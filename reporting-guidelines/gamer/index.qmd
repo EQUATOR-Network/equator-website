@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: 'Reporting guideline for the use of Generative Artificial intelligence tools in MEdical Research: the GAMER Statement'
 aliases:
-  - /reporting-guidlines/reporting-guideline-for-the-use-of-generative-artificial-intelligence-tools-in-medical-research-the-gamer-statement/
+  - /reporting-guidelines/reporting-guideline-for-the-use-of-generative-artificial-intelligence-tools-in-medical-research-the-gamer-statement/
 acronym: GAMER
 provided-for: Standardised guideline for generative artificial intelligence use in medical research
 rg-doi: 10.1136/bmjebm-2025-113825

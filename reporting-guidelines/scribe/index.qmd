@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: The Single -Case Reporting Guideline In BEhavioural Interventions (SCRIBE) 2016 Statement
 aliases:
-  - /reporting-guidelies/scribe-statement/
+  - /reporting-guidelines/scribe-statement/
 acronym: SCRIBE
 provided-for: Reporting single-case research.
 rg-doi: '10.1016/j.jclinepi.2016.04.006'
