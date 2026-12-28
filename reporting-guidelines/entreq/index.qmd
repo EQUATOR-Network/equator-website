@@ -27,7 +27,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: true
-search-priority: 1
+search-priority: 2
 downloads: |-
   Download the ENTREQ checlist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checklist.docx)
 
