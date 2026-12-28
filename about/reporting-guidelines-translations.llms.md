@@ -45,7 +45,7 @@ Where a guideline has more than one translation file (for example a checklist an
 | [CONSORT for Chinese Herbal Medicine](../reporting-guidelines/consort-chm/) (Traditional Chinese) | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/28654988/) |
 | [CONSORT for Chinese Herbal Medicine](../reporting-guidelines/consort-chm/) (Simplified Chinese) | – | – | [Web page](https://pubmed.ncbi.nlm.nih.gov/28654957/) |
 | [COSMIN](../reporting-guidelines/cosmin/) | [PDF](https://www.cosmin.nl/wp-content/uploads/Chinese-version3.1-COSMIN-Reporting-Guideline-202207.pdf) |  |  |
-| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](https://equator-network.org/reporting-guidelines/improving-the-reporting-of-primary-care-research-consensus-reporting-items-for-studies-in-primary-care-the-crisp-statement/CRISP-Checklist-Chinese-Version.pdf) | – | – |
+| [CRISP](../reporting-guidelines/crisp/) checklist | [PDF](../reporting-guidelines/crisp/CRISP-Checklist-Chinese-Version.pdf) | – | – |
 | [CRISP](../reporting-guidelines/crisp/) checklist explanation & examples | – | – | [Web page](https://www.chinagp.net/CN/10.12114/j.issn.1007-9572.2024.A0025) |
 | [GATHER](../reporting-guidelines/gather/) statement checklist | [PDF](http://gather-statement.org/download/gather-checklist-chinese-pdf/) | [Word](http://gather-statement.org/download/gather-checklist-chinese-docx/) | – |
 | [GRIPP2](../reporting-guidelines/gripp2/) |  |  | [Web page](https://www.doi.org/10.7507/1672-2531.201709138) |
