@@ -1,9 +1,9 @@
-The UK EQUATOR Centre is run by [Professor Gary Collins](../about/people/gcollins.llms.md) at the University of Birmingham. The UK Centre is the head office of the EQUATOR Network. The Centre works with partner organisations and initiatives and contributes to the work of the EQUATOR Network as a whole.
+The UK EQUATOR Centre is run by [Professor Gary Collins](../about/people/gcollins.llms.md) at the [University of Birmingham](https://www.birmingham.ac.uk/). The UK Centre is the head office of the [EQUATOR Network](../about/equator-network.llms.md). The Centre works with partner organisations and initiatives and contributes to the work of the EQUATOR Network as a whole.
 
 The UK EQUATOR Centre’s work includes:
 
-- Development and maintenance of the EQUATOR Network website and resources.
-- Maintaining the world’s only comprehensive database of reporting guidelines.
+- Development and maintenance of the EQUATOR Network website and toolkit for [authors](../toolkits/writing-research/index.llms.md), [peer reviewers](../toolkits/peer-reviewing-research/index.llms.md), [journal editors](../toolkits/using-guidelines-in-journals/index.llms.md) and [guideline developers](../toolkits/developing-a-reporting-guideline/index.llms.md)
+- Maintaining the world’s only comprehensive searchable [database of reporting guidelines](../reporting-guidelines/index.llms.md).
 - [Education and training](https://www.ndorms.ox.ac.uk/study/courses/equator-publication-school) led by the branch at the University of Oxford.
 - Organising workshops, courses, seminars, conferences for researchers, research students, editors and peer reviewers.
 - Collaborative activities to raise reporting standards.
