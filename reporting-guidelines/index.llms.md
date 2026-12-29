@@ -1,10 +1,10 @@
-You can search by:
+Find a reporting guideline for your research. Search by
 
-- Guideline name or acronym (e.g. CONSORT or STROBE)
-- Type of research (e.g. randomised trial or qualitative study)
-- Clinical area
-- Section of your research report
-- Keywords describing your research
+- guideline name or acronym (e.g., CONSORT or STROBE)
+- type of research (e.g., randomised trial or qualitative study)
+- clinical area
+- section of your research report
+- keywords describing your research
 
 You can also narrow your results using the study-type categories.
 
