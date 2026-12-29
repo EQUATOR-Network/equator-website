@@ -55,7 +55,6 @@ English
 **Study design**
 
 - Diagnosis/Prognosis/Prediction
-- Experimental studies
 - Observational studies
 
 **Clinical area**

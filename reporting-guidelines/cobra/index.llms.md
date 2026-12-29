@@ -12,6 +12,8 @@ Citation of bioresources in journal articles
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12916-015-0266-y) of CoBRA.
+
 **PubMed ID**
 
 [25855867](https://pubmed.ncbi.nlm.nih.gov/25855867/)
@@ -40,7 +42,7 @@ Citation of bioresources in journal articles
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bravo E, Calzolari A, De Castro P, Mabile L, Napolitani F, Rossi AM, Cambon-Thomsen A. Developing a guideline to standardize the citation of bioresources in journal articles (CoBRA). BMC Med. 2015;13:33.
+Bravo E, Calzolari A, De Castro P, Mabile L, Napolitani F, Rossi AM, Cambon-Thomsen A. Developing a guideline to standardize the citation of bioresources in journal articles (CoBRA). BMC Med. 2015;13:33. PMID: [25855867](https://pubmed.ncbi.nlm.nih.gov/25855867/) [full text](https://doi.org/10.1186/s12916-015-0266-y)
 
 ## Additional information
 

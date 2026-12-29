@@ -135,7 +135,7 @@ For AI imaging studies, also check whether TRIPOD+AI (prediction) or STARD (diag
 | A synthesis of qualitative research | [ENTREQ](../reporting-guidelines/entreq/index.llms.md) |
 | A meta-analysis of observational studies in epidemiology | [MOOSE](../reporting-guidelines/moose/index.llms.md) |
 | A scoping review | [PRISMA-ScR](../reporting-guidelines/prisma-scr/index.llms.md) |
-| A clinical practice guideline | [AGREE Reporting Checklist](../reporting-guidelines/agree/index.llms.md) or [RIGHT](https://www.equator-network.org/reporting-guidelines/right-statement/) |
+| A clinical practice guideline | [AGREE Reporting Checklist](../reporting-guidelines/agree/index.llms.md) or [RIGHT](../reporting-guidelines/right-statement/) |
 
 > **NOTE:**
 >

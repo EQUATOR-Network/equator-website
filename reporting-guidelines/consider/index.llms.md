@@ -12,8 +12,7 @@ Reporting of health research involving Indigenous peoples.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this reporting guideline is available at:\
-<https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-019-0815-8>
+Read the [full text](https://doi.org/10.1186/s12874-019-0815-8) of CONSIDER.
 
 **PubMed ID**
 
@@ -41,7 +40,7 @@ The full-text of this reporting guideline is available at:\
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Huria T, Palmer SC, Pitama S, Beckert L, Lacey C, Ewen S, Smith LT. Consolidated criteria for strengthening reporting of health research involving indigenous peoples: the CONSIDER statement. BMC Med Res Methodol. 2019;19(1):173.
+Huria T, Palmer SC, Pitama S, Beckert L, Lacey C, Ewen S, Smith LT. Consolidated criteria for strengthening reporting of health research involving indigenous peoples: the CONSIDER statement. BMC Med Res Methodol. 2019;19(1):173. PMID: [31399058](https://pubmed.ncbi.nlm.nih.gov/31399058/) [full text](https://doi.org/10.1186/s12874-019-0815-8)
 
 ## Additional information
 
@@ -53,8 +52,9 @@ English
 
 **Study design**
 
+- Artificial intelligence/Machine learning
+- Clinical trials
 - Diagnosis/Prognosis/Prediction
-- Experimental studies
 - Mixed methods studies
 - Observational studies
 - Qualitative research

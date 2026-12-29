@@ -57,7 +57,6 @@ English
 
 **Study design**
 
-- Experimental studies
 - Observational studies
 
 **Clinical area**

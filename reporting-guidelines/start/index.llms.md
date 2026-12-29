@@ -52,7 +52,7 @@ English
 
 **Study design**
 
-- Experimental studies
+- Diagnosis/Prognosis/Prediction
 - Observational studies
 
 **Clinical area**
