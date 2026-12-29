@@ -6,9 +6,11 @@
 
 **Provided for**
 
-Reporting MTurk data
+Reporting MTurk data
 
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://doi.org/10.3389/fpsyg.2017.01359) of the guidance.
 
 **PubMed ID**
 
@@ -36,7 +38,7 @@ Reporting MTurk data
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Keith MG, Tay L, Harms PD. Systems Perspective of Amazon Mechanical Turk for Organizational Research: Review and Recommendations. Front Psychol. 2017;8:1359.
+Keith MG, Tay L, Harms PD. Systems Perspective of Amazon Mechanical Turk for Organizational Research: Review and Recommendations. Front Psychol. 2017;8:1359. PMID: [28848474](https://pubmed.ncbi.nlm.nih.gov/28848474/) [full text](https://doi.org/10.3389/fpsyg.2017.01359)
 
 ## Additional information
 

@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-EVIDENCE
+VAS-NPH
 
 **Provided for**
 
-Reporting of studies where the primary objective is an evaluation of a digital measurement product or its constituent parts.
+Reporting of studies of ventriculoatrial shunt (VAS) treatment for normal pressure hydrocephalus (NPH).
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the full-text](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215946/) of the EVIDENCE reporting guideline.
+Read the [full text](https://doi.org/10.1016/j.jocn.2024.06.026) of VAS-NPH.
 
 **PubMed ID**
 
-[34179682](https://pubmed.ncbi.nlm.nih.gov/34179682/)
+[39024937](https://pubmed.ncbi.nlm.nih.gov/39024937/)
 
 **Downloads**
 
@@ -40,7 +40,7 @@ Reporting of studies where the primary objective is an evaluation of a digital m
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Manta C, Mahadevan N, Bakker J, Ozen Irmak S, Izmailova E, Park S, Poon JL, Shevade S, Valentine S, Vandendriessche B, Webster C, Goldsack JC. EVIDENCE Publication Checklist for Studies Evaluating Connected Sensor Technologies: Explanation and Elaboration. Digit Biomark. 2021;5(2):127-147.
+Yuri Ferreira M, Oliveira LB, Porto Júnior S, Semione G, Palavani LB, Batista S, Pari Mitre L, Borges PGLB, Abrantes Barros E, Andreão F, Porto Sousa M, Gomez D, Bertani R, Hakim F. Enhancing the quality of evidence, comparability, and reproducibility in ventriculoatrial shunt research for normal pressure hydrocephalus: A systematic review and VAS-NPH reporting guideline. J Clin Neurosci. 2024;126:328-337. PMID: [39024937](https://pubmed.ncbi.nlm.nih.gov/39024937/) [full text](https://doi.org/10.1016/j.jocn.2024.06.026)
 
 ## Additional information
 
@@ -57,7 +57,8 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Neurology
+- Surgery
 
 **Applies to the whole report or to individual sections of the report?**
 

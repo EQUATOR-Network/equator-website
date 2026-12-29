@@ -12,6 +12,8 @@ Reporting of genomics education interventions and their evaluation.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1038/s41436-021-01140-x) of RISE2 Genomics.
+
 **PubMed ID**
 
 [33824503](https://pubmed.ncbi.nlm.nih.gov/33824503/)
@@ -38,7 +40,7 @@ Reporting of genomics education interventions and their evaluation.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Nisselle A, Janinski M, Martyn M, McClaren B, Kaunein N; Reporting Item Standards for Education and its Evaluation in Genomics Expert Group, Barlow-Stewart K, Belcher A, Bernat JA, Best S, Bishop M, Carroll JC, Cornel M, Dissanayake VHW, Dodds A, Dunlop K, Garg G, Gear R, Graves D, Knight K, Korf B, Kumar D, Laurino M, Ma A, Maguire J, Mallett A, McCarthy M, McEwen A, Mulder N, Patel C, Quinlan C, Reed K, Riggs ER, Sinnerbrink I, Slavotinek A, Suppiah V, Terrill B, Tobias ES, Tonkin E, Trumble S, Wessels TM, Metcalfe S, Jordan H, Gaff C. Ensuring best practice in genomics education and evaluation: reporting item standards for education and its evaluation in genomics (RISE2 Genomics). Genet Med. 2021.
+Nisselle A, Janinski M, Martyn M, McClaren B, Kaunein N; Reporting Item Standards for Education and its Evaluation in Genomics Expert Group, Barlow-Stewart K, Belcher A, Bernat JA, Best S, Bishop M, Carroll JC, Cornel M, Dissanayake VHW, Dodds A, Dunlop K, Garg G, Gear R, Graves D, Knight K, Korf B, Kumar D, Laurino M, Ma A, Maguire J, Mallett A, McCarthy M, McEwen A, Mulder N, Patel C, Quinlan C, Reed K, Riggs ER, Sinnerbrink I, Slavotinek A, Suppiah V, Terrill B, Tobias ES, Tonkin E, Trumble S, Wessels TM, Metcalfe S, Jordan H, Gaff C. Ensuring best practice in genomics education and evaluation: reporting item standards for education and its evaluation in genomics (RISE2 Genomics). Genet Med. 2021; 23: 1356-1365. PMID: [33824503](https://pubmed.ncbi.nlm.nih.gov/33824503/) [full text](https://doi.org/10.1038/s41436-021-01140-x)
 
 ## Additional information
 
