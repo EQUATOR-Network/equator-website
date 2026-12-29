@@ -7,7 +7,7 @@ rg-doi: ''
 pmid-id: '[27893062](https://pubmed.ncbi.nlm.nih.gov/27893062/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/27893062/
 relevant-urls: 'The abstract for the RIGHT Statement is available at: <http://annals.org/aim/article/2587367/reporting-tool-practice-guidelines-health-care-right-statement>'
-full-bibliographic-reference: 'Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group.  A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132.'
+full-bibliographic-reference: 'Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünemann HJ, Chan ESY, Falck-Ytter Y, Ahmed F, Barber S, Chen C, Zhang M, Xu B, Tian J, Song F, Shang H, Tang K, Wang Q, Norris SL; for the RIGHT (Reporting Items for Practice Guidelines in Healthcare) Working Group. A Reporting Tool for Practice Guidelines in Health Care: The RIGHT Statement. Ann Intern Med. 2017;166(2):128-132.'
 
 
 # OPTIONAL FIELDS
@@ -39,8 +39,7 @@ additional-languages: |-
   The RIGHT Explanation and Elaboration document is also available in Chinese (simplified).
 
   Visit the [RIGHT Statement website translations page](http://www.right-statement.org/translations) to access these translations.
-additional-information: Read the reporting guideline development [project summary
-  (PDF)](RIGHT-Guideline.pdf).
+additional-information: Read the reporting guideline development [project summary (PDF)](RIGHT-Guideline.pdf).
 relevant-editorials: ''
 primary-guideline: ''
 other: ''

@@ -1,5 +1,5 @@
 ---
-title: 'POCUS-REPORT: The REporting a Time-to-onset Anaysis using Individual Case Safety reports in PharmacoVigilance'
+title: 'RETAICS-PV: The REporting a Time-to-onset Analysis using Individual Case Safety reports in PharmacoVigilance'
 date-registered: 18 June 2025
 year-registered: 2025
 date-updated: null

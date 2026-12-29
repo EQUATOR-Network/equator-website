@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: A systematic review and cluster analysis approach of 103 studies of high-intensity
-  interval training on cardiorespiratory fitness
+title: A systematic review and cluster analysis approach of 103 studies of high-intensity interval training on cardiorespiratory fitness
+aliases:
+  - /reporting-guidelines/a-systematic-review-and-cluster-analysis-approach-of-103-studies-of-high-intensity-interval-training-on-cardiorespiratory-fitness/
 acronym: AGReHIIT
 provided-for: Reporting high-intensity interval training (HIIT) protocols.
-rg-doi: ''
+rg-doi: '10.1093/eurjpc/zwad309'
 pmid-id: '[37738464](https://pubmed.ncbi.nlm.nih.gov/37738464/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/37738464/
-relevant-urls: ''
-full-bibliographic-reference: Cadenas-Sanchez C, Fernández-Rodríguez R, Martínez-Vizcaíno
-  V, de Los Reyes González N, Lavie CJ, Galán-Mercant A, Jiménez-Pavón D. A systematic
-  review and cluster analysis approach of 103 studies of high-intensity interval training
-  on cardiorespiratory fitness. Eur J Prev Cardiol. 2023:zwad309.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/eurjpc/zwad309) of the guidance.
+full-bibliographic-reference: |-
+  Cadenas-Sanchez C, Fernández-Rodríguez R, Martínez-Vizcaíno V, de Los Reyes González N, Lavie CJ, Galán-Mercant A, Jiménez-Pavón D. A systematic review and cluster analysis approach of 103 studies of high-intensity interval training on cardiorespiratory fitness. Eur J Prev Cardiol. 2023:zwad309. PMID: [37738464](https://pubmed.ncbi.nlm.nih.gov/37738464/) [full text](https://doi.org/10.1093/eurjpc/zwad309)
 
 
 # OPTIONAL FIELDS
@@ -134,7 +134,7 @@ keyword:
 - HIIT
 - physical
 - physical activity
-- protcol
+- protocol
 - protocols
 - sport
 - training

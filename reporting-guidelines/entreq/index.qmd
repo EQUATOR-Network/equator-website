@@ -29,7 +29,7 @@ other-relevant-research: ''
 sticky: true
 search-priority: 2
 downloads: |-
-  Download the ENTREQ checlist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checklist.docx)
+  Download the ENTREQ checklist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checklist.docx)
 
 
 # LIST FIELDS

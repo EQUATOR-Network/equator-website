@@ -1,18 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Methodical approaches to determine the rate of radial muscle displacement
-  using tensiomyography: A scoping review and new reporting guideline'
+title: 'Methodical approaches to determine the rate of radial muscle displacement using tensiomyography: A scoping review and new reporting guideline'
 acronym: ''
-provided-for: Reporting of measurement protocols for determining radial muscle displacement
-  using tensiomyography.
-rg-doi: ''
+provided-for: Reporting of measurement protocols for determining radial muscle displacement using tensiomyography
+rg-doi: '10.1016/j.jelekin.2022.102702'
 pmid-id: '[36183503](https://pubmed.ncbi.nlm.nih.gov/36183503/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/36183503/
-relevant-urls: ''
-full-bibliographic-reference: 'Langen G, Sandau I, Ueberschär O, Nosaka K, Behringer
-  M. Methodical approaches to determine the rate of radial muscle displacement using
-  tensiomyography: A scoping review and new reporting guideline. J Electromyogr Kinesiol.
-  2022;67:102702.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jelekin.2022.102702) of the guidance.
+full-bibliographic-reference: |-
+  Langen G, Sandau I, Ueberschär O, Nosaka K, Behringer M. Methodical approaches to determine the rate of radial muscle displacement using tensiomyography: A scoping review and new reporting guideline. J Electromyogr Kinesiol. 2022;67:102702.PMID: [36183503](https://pubmed.ncbi.nlm.nih.gov/36183503/) [full text](https://doi.org/10.1016/j.jelekin.2022.102702)
 
 
 # OPTIONAL FIELDS
@@ -153,7 +150,7 @@ keyword:
 - randomized trials
 - RCT
 - RCTs
-- resistence training
+- resistance training
 - skeletal
 - skeletal muscle
 - sport

@@ -11,7 +11,7 @@ relevant-urls: |-
 full-bibliographic-reference: |-
   Gogovor A, Légaré F, Moher D, Zomahoun HTV, Ben Charif A, Ekanmian G, McLean RKD, Milat A, Wolfenden L, Prévost K, Aubin E, Rochon P. SUCCEED guideline for reporting studies of scaling evidence-informed interventions, with explanations and examples. BMJ. 2026 Jul 17;394:e069389. 
 # OPTIONAL FIELDS
-downloads: 'Download the SUCCEDD checklist as [word](/reporting-guidelines/succeed/SUCCEED_checklist.docx) or [PDF](/reporting-guidelines/succeed/SUCCEED_checklist.pdf)'
+downloads: 'Download the SUCCEED checklist as [word](/reporting-guidelines/succeed/SUCCEED_checklist.docx) or [PDF](/reporting-guidelines/succeed/SUCCEED_checklist.pdf)'
 rg-language: English
 explanation-and-elaboration-papers: 'Gogovor A, Legare F, Moher D, Zomahoun HTV, Ben Charif A, Ekanmian G, McLean RKD, Milat A, wolfenden L, Prévost K, Aubin E, Rochon P. The SUCCEED reporting guideline: explanations and examples 2026. [osf.io/preprints/metaarxiv/8zxfy_v1](https://doi.org/10.31222/osf.io/8zxfy_v1)'
 guideline-history: ''
