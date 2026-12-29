@@ -20,7 +20,7 @@ Read the full text of the [SUCCEED recommendations](https://www.bmj.com/content/
 
 **Downloads**
 
-Download the SUCCEDD checklist as [word](../../reporting-guidelines/succeed/SUCCEED_checklist.docx) or [PDF](../../reporting-guidelines/succeed/SUCCEED_checklist.pdf)
+Download the SUCCEED checklist as [word](../../reporting-guidelines/succeed/SUCCEED_checklist.docx) or [PDF](../../reporting-guidelines/succeed/SUCCEED_checklist.pdf)
 
 ## Bibliographic reference
 

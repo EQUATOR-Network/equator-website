@@ -22,7 +22,7 @@ Complete an interactive [ENTREQ checklist](../../reporting-guidelines/entreq/ENT
 
 **Downloads**
 
-Download the ENTREQ checlist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checklist.docx)
+Download the ENTREQ checklist [PDF](ENTREQ-checklist.pdf) / [Word](ENTREQ-checklist.docx)
 
 ## Bibliographic reference
 

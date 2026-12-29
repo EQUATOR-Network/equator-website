@@ -6,9 +6,11 @@
 
 **Provided for**
 
-Reporting of measurement protocols for determining radial muscle displacement using tensiomyography.
+Reporting of measurement protocols for determining radial muscle displacement using tensiomyography
 
 **Relevant URLs** **(full-text if available)**
+
+Read the [full text](https://doi.org/10.1016/j.jelekin.2022.102702) of the guidance.
 
 **PubMed ID**
 
@@ -36,7 +38,7 @@ Reporting of measurement protocols for determining radial muscle displacement us
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Langen G, Sandau I, Ueberschär O, Nosaka K, Behringer M. Methodical approaches to determine the rate of radial muscle displacement using tensiomyography: A scoping review and new reporting guideline. J Electromyogr Kinesiol. 2022;67:102702.
+Langen G, Sandau I, Ueberschär O, Nosaka K, Behringer M. Methodical approaches to determine the rate of radial muscle displacement using tensiomyography: A scoping review and new reporting guideline. J Electromyogr Kinesiol. 2022;67:102702.PMID: [36183503](https://pubmed.ncbi.nlm.nih.gov/36183503/) [full text](https://doi.org/10.1016/j.jelekin.2022.102702)
 
 ## Additional information
 

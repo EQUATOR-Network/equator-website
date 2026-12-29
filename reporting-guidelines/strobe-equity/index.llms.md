@@ -57,7 +57,7 @@ JAMA Netw Open. 2025;8:e2532512. [PMID 40899932](https://pubmed.ncbi.nlm.nih.gov
 
 **Availability in additional languages**
 
-STROBE-Equity has been translated in [Spanish](https://iris.paho.org/items/c08ed115-9228-4e84-ab25-6dca38ba4fef) and [Portugese](https://iris.paho.org/items/0f65030a-03e2-48f2-bee6-5707aa7afeb4)
+STROBE-Equity has been translated in [Spanish](https://iris.paho.org/items/c08ed115-9228-4e84-ab25-6dca38ba4fef) and [Portuguese](https://iris.paho.org/items/0f65030a-03e2-48f2-bee6-5707aa7afeb4)
 
 **Study design**
 

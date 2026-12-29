@@ -56,7 +56,7 @@ English
 
 Download the [Chinese](https://www.cosmin.nl/wp-content/uploads/Chinese-version3.1-COSMIN-Reporting-Guideline-202207.pdf) translation of COSMIN\
 \
-Download the [Bazillian Portugese](https://www.cosmin.nl/wp-content/uploads/RG_BRPt.pdf) translation of COSMIN
+Download the [Bazillian Portuguese](https://www.cosmin.nl/wp-content/uploads/RG_BRPt.pdf) translation of COSMIN
 
 **Study design**
 

@@ -12,6 +12,8 @@ Reporting high-intensity interval training (HIIT) protocols.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1093/eurjpc/zwad309) of the guidance.
+
 **PubMed ID**
 
 [37738464](https://pubmed.ncbi.nlm.nih.gov/37738464/)
@@ -38,7 +40,7 @@ Reporting high-intensity interval training (HIIT) protocols.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Cadenas-Sanchez C, Fernández-Rodríguez R, Martínez-Vizcaíno V, de Los Reyes González N, Lavie CJ, Galán-Mercant A, Jiménez-Pavón D. A systematic review and cluster analysis approach of 103 studies of high-intensity interval training on cardiorespiratory fitness. Eur J Prev Cardiol. 2023:zwad309.
+Cadenas-Sanchez C, Fernández-Rodríguez R, Martínez-Vizcaíno V, de Los Reyes González N, Lavie CJ, Galán-Mercant A, Jiménez-Pavón D. A systematic review and cluster analysis approach of 103 studies of high-intensity interval training on cardiorespiratory fitness. Eur J Prev Cardiol. 2023:zwad309. PMID: [37738464](https://pubmed.ncbi.nlm.nih.gov/37738464/) [full text](https://doi.org/10.1093/eurjpc/zwad309)
 
 ## Additional information
 

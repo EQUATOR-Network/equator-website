@@ -50,7 +50,7 @@ English
 
 **Availability in additional languages**
 
-[Translations of the checklist](http://cedric-hiv.com/translations/) are avilable in French, Portuguese, Chinese, Spanish and Italian.
+[Translations of the checklist](http://cedric-hiv.com/translations/) are available in French, Portuguese, Chinese, Spanish and Italian.
 
 **Study design**
 
