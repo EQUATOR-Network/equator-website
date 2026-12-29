@@ -55,7 +55,7 @@ categories:
 # - Clinical trials
 - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
 - Observational studies
