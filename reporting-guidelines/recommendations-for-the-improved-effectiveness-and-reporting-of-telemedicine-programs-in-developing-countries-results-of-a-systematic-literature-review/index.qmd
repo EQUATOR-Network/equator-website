@@ -1,17 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Recommendations for the improved effectiveness and reporting of telemedicine
-  programs in developing countries: results of a systematic literature review'
+title: 'Recommendations for the improved effectiveness and reporting of telemedicine programs in developing countries: results of a systematic literature review'
 acronym: ''
 provided-for: Reporting telemedicine programs in developing countries.
-rg-doi: ''
+rg-doi: '10.1089/tmj.2014.0194'
 pmid-id: '[26103465](https://pubmed.ncbi.nlm.nih.gov/26103465/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/26103465/
-relevant-urls: ''
-full-bibliographic-reference: 'Khanal S, Burgon J, Leonard S, Griffiths M, Eddowes
-  LA. Recommendations for the Improved Effectiveness and Reporting of Telemedicine
-  Programs in Developing Countries: Results of a Systematic Literature Review. Telemed
-  J E Health. 2015;21(11):903-915.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1089/tmj.2014.0194) of the guidance.
+full-bibliographic-reference: |-
+  Khanal S, Burgon J, Leonard S, Griffiths M, Eddowes LA. Recommendations for the Improved Effectiveness and Reporting of Telemedicine Programs in Developing Countries: Results of a Systematic Literature Review. Telemed J E Health. 2015;21(11):903-915. PMID: [26103465](https://pubmed.ncbi.nlm.nih.gov/26103465/) [full text](https://doi.org/10.1089/tmj.2014.0194)
 
 
 # OPTIONAL FIELDS
