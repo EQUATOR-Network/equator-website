@@ -12,6 +12,8 @@ Reporting of reliability generalisation meta-analyses
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1002/jrsm.1487) of REGEMA.
+
 **PubMed ID**
 
 [33742752](https://pubmed.ncbi.nlm.nih.gov/33742752/)
@@ -38,7 +40,7 @@ Reporting of reliability generalisation meta-analyses
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez RM, Rubio-Aparicio M, López-García JJ, López-Pina JA, Blázquez-Rincón DM, López-Ibáñez C, López-Nicolás R. Improving the reporting quality of reliability generalization meta-analyses: The REGEMA checklist. Res Synth Methods. 2021.
+Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez RM, Rubio-Aparicio M, López-García JJ, López-Pina JA, Blázquez-Rincón DM, López-Ibáñez C, López-Nicolás R. Improving the reporting quality of reliability generalization meta-analyses: The REGEMA checklist. Res Synth Methods. 2021. PMID: [33742752](https://pubmed.ncbi.nlm.nih.gov/33742752/) [full text](https://doi.org/10.1002/jrsm.1487)
 
 ## Additional information
 

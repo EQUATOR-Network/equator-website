@@ -2,7 +2,7 @@ With the advances in artificial intelligence (AI) over the last two decades, ent
 
 The PRISMA-AI extension development focuses on standardising the reporting of methods and results for clinical studies using AI, reflecting the most relevant technical details required for future reproducibility, and the clinician ability to critically follow and ascertain the relevant outcomes of such studies.
 
-The group leading the project will identify particular requirements for the reporting of AI and related topics (namely machine learning, deep learning, neuronal networking) in systematic reviews, and reach consensus among multi-specialty experts and the lead authors of PRISMA, STARD-AI, CONSORT-AI, SPIRIT-AI, TRIPOD-AI, PROBAST-AI, CLAIM-AI and DECIDE-AI.
+The group leading the project will identify particular requirements for the reporting of AI and related topics (namely machine learning, deep learning, neuronal networking) in systematic reviews, and reach consensus among multi-specialty experts and the lead authors of PRISMA, STARD-AI, CONSORT-AI, SPIRIT-AI, TRIPOD+AI, PROBAST-AI, CLAIM-AI and DECIDE-AI.
 
 The development of this PRISMA extension will follow the steps described in the EQUATOR Toolkit for reporting guidelines, including literature review and consensus exercises. The group plans to publish the PRISMA-AI statement as an open-access document in 2022, and also have it translated to Spanish, French and Chinese.
 
