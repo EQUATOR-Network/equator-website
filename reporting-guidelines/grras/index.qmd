@@ -5,7 +5,7 @@ aliases:
   - /reporting-guidelines/guidelines-for-reporting-reliability-and-agreement-studies-grras-were-proposed/
 acronym: GRRAS
 provided-for: Reliability/Agreement studies.
-rg-doi: 'j.jclinepi.2010.03.002'
+rg-doi: '10.1016/j.jclinepi.2010.03.002'
 pmid-id: '[21130355](https://pubmed.ncbi.nlm.nih.gov/21130355/)'
 pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/21130355/'
 relevant-urls: |-

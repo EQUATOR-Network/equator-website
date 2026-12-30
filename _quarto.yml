@@ -12,7 +12,9 @@ website:
   image: "assets/logos/equator_logo.png"
   image-alt: "EQUATOR Network logo"
   favicon: "assets/favicons/equator-network-16x16.png"
-  search: false 
+  search: false
+#    location: navbar
+#    type: overlay
   bread-crumbs: false
   repo-url: https://github.com/EQUATOR-Network/equator-website
   repo-actions: [issue, source]

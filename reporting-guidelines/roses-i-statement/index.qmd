@@ -1,18 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'CONSISE statement on the reporting of Seroepidemiologic Studies for influenza
-  (ROSES-I statement): an extension of the STROBE statement'
+title: 'CONSISE statement on the reporting of Seroepidemiologic Studies for influenza (ROSES-I statement): an extension of the STROBE statement'
 acronym: ROSES-I
 provided-for: Reporting influenza seroepidemiologic studies.
-rg-doi: ''
+rg-doi: '10.1111/irv.12411'
 pmid-id: '[27417916](https://pubmed.ncbi.nlm.nih.gov/27417916/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/27417916/
-relevant-urls: ''
-full-bibliographic-reference: 'Horby PW, Laurie KL, Cowling BJ, Engelhardt OG, Sturm-Ramirez
-  K, Sanchez JL, Katz JM, Uyeki TM, Wood J, Van Kerkhove MD; CONSISE Steering Committee.
-  CONSISE statement on the reporting of Seroepidemiologic Studies for influenza (ROSES-I
-  statement): an extension of the STROBE statement. Influenza Other Respir Viruses.
-  2016 Jul 15.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/irv.12411) of CONSISE.
+full-bibliographic-reference: |-
+  Horby PW, Laurie KL, Cowling BJ, Engelhardt OG, Sturm-Ramirez K, Sanchez JL, Katz JM, Uyeki TM, Wood J, Van Kerkhove MD; CONSISE Steering Committee. CONSISE statement on the reporting of Seroepidemiologic Studies for influenza (ROSES-I statement): an extension of the STROBE statement. Influenza Other Respir Viruses. 2017; 11:2-14. PMID: [27417916](https://pubmed.ncbi.nlm.nih.gov/27417916/) [full text](https://doi.org/10.1111/irv.12411)
 
 
 # OPTIONAL FIELDS

@@ -5,7 +5,7 @@ aliases:
   - /reporting-guidelines/reporting-eye-tracking-studies-in-dentistry-reside-checklist/
 acronym: RESIDE
 provided-for: Reporting of eye-tracking studies in dentistry.
-rg-doi: '10.1016/j.jdent.2022.104359)'
+rg-doi: '10.1016/j.jdent.2022.104359'
 pmid-id: '[36403692](https://pubmed.ncbi.nlm.nih.gov/36403692/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/36403692/
 relevant-urls: |-

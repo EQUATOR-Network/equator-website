@@ -128,7 +128,7 @@ keyword:
 - equity
 - reporting guideline
 - bias
-- microagressions
+- microaggressions
 - stereotypes
 - nursing
 - diversity

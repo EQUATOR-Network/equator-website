@@ -1,5 +1,5 @@
 ---
-title: 'STROBE-D: Strengthening the Reporting og Observational Studies in Epidemiology for Drowning (STROBE-D): An extension of the STROBE statement for drowning research'
+title: 'STROBE-D: Strengthening the Reporting of Observational Studies in Epidemiology for Drowning (STROBE-D): An extension of the STROBE statement for drowning research'
 date-registered: 10 October 2025
 year-registered: 2025
 date-updated: null
