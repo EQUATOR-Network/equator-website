@@ -28,7 +28,7 @@ dashboards, clinical decision calculators, and bioinformatics pipelines
 created entirely or substantially through AI generation. However, no
 standardized reporting guideline exists to disclose how these AI-built
 scientific web platforms are constructed, verified, and preserved. Existing
-guidelines (such as CONSORT-AI, STARD-AI, or TRIPOD-AI) govern AI
+guidelines (such as CONSORT-AI, STARD-AI, or TRIPOD+AI) govern AI
 algorithms applied to research datasets, while general AI authorship
 checklists (such as CHAT-GUIDE) govern text generation in manuscripts. None
 address the reproducibility, computational accuracy, and data security

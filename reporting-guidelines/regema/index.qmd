@@ -5,14 +5,13 @@ aliases:
   - /reporting-guidelines/improving-the-reporting-quality-of-reliability-generalization-meta-analyses-the-regema-checklist/
 acronym: REGEMA
 provided-for: Reporting of reliability generalisation meta-analyses
-rg-doi: ''
+rg-doi: '10.1002/jrsm.1487'
 pmid-id: '[33742752](https://pubmed.ncbi.nlm.nih.gov/33742752/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/33742752/
-relevant-urls: ''
-full-bibliographic-reference: 'Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez
-  RM, Rubio-Aparicio M, López-García JJ, López-Pina JA, Blázquez-Rincón DM, López-Ibáñez
-  C, López-Nicolás R. Improving the reporting quality of reliability generalization
-  meta-analyses: The REGEMA checklist. Res Synth Methods. 2021.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/jrsm.1487) of REGEMA.
+full-bibliographic-reference: |-
+  Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez RM, Rubio-Aparicio M, López-García JJ, López-Pina JA, Blázquez-Rincón DM, López-Ibáñez C, López-Nicolás R. Improving the reporting quality of reliability generalization meta-analyses: The REGEMA checklist. Res Synth Methods. 2021. PMID: [33742752](https://pubmed.ncbi.nlm.nih.gov/33742752/) [full text](https://doi.org/10.1002/jrsm.1487)
 
 
 # OPTIONAL FIELDS
