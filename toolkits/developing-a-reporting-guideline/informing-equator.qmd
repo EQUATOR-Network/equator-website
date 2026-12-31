@@ -53,9 +53,8 @@ least the checklist is provided open-access, free-to-use and distribute.
 PubMed**
 
 Please complete the [new reporting guideline registration
-form](/toolkits/developing-a-reporting-guideline/New-reporting-guideline-registration.docx),
-and [send it back to us](/about/contact.qmd) with the subject line "New
-reporting guideline".
+form](/toolkits/developing-a-reporting-guideline/New-reporting-guideline-registration.docx), and [send it back to us](mailto:g.s.collins@bham.ac.uk?subject=New%20Reporting%20Guideline
+).
 
 ## When to contact us
 
