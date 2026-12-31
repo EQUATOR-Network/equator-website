@@ -42,6 +42,10 @@ Hemmingsen MN, Nygaard CMT, Kaufmann A, Weltz TK, Larsen A, Forman JL, Wiberg S,
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

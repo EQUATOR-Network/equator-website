@@ -40,6 +40,10 @@ Slayton RB, O’Hagan JJ, Barnes S, Rhea S, Hilscher R, Rubin M, Lofgren E, Sing
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

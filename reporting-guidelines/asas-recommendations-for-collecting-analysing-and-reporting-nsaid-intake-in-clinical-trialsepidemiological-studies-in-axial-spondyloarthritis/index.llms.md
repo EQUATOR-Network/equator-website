@@ -40,6 +40,10 @@ Dougados M, Simon P, Braun J, Burgos-Vargas R, Maksymowych WP, Sieper J, van der
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

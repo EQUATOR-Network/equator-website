@@ -44,6 +44,10 @@ Hillen MA, Hoeben EM, Kok R, McHale C, Sexton MM, van der Asdonk S, van de Bonga
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

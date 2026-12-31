@@ -48,6 +48,10 @@ Niederberger M, Schifano J, Deckert S, Hirt J, Homberg A, Köberich S, Kuhn R, R
 
 ## Additional information
 
+**Record last updated**
+
+25 November 2026
+
 **Language**
 
 English

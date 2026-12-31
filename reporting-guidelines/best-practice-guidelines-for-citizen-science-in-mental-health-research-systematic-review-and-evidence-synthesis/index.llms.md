@@ -40,6 +40,10 @@ Todowede O, Lewandowski F, Kotera Y, Ashmore A, Rennick-Egglestone S, Boyd D, Mo
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

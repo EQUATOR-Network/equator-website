@@ -42,6 +42,10 @@ Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Paediatric Ureteroscopy (P-UR
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

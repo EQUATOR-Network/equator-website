@@ -57,6 +57,10 @@ Res Involv Engagem. 2017;3:13. PMID: [29062538](https://pubmed.ncbi.nlm.nih.gov/
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

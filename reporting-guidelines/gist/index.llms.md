@@ -42,6 +42,10 @@ Schiebinger L, Nielsen MW, Gissi E, Heidari S, Horton R, Nadeau KC, Ngila D, Nob
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

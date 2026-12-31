@@ -44,6 +44,10 @@ Xie R, Xia Y, Chen Y, Li H, Shang H, Kuang X, Xia L, Guo Y. The RIGHT Extension 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

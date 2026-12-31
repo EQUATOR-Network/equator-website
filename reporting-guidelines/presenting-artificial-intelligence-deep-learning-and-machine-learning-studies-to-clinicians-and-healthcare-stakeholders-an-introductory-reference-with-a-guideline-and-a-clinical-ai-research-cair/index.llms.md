@@ -42,6 +42,10 @@ Olczak J, Pavlopoulos J, Prijs J, Ijpma FFA, Doornberg JN, Lundström C, Hedlund
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

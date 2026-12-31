@@ -46,6 +46,10 @@ Hutton B, Salanti G, Caldwell DM, Chaimani A, Schmid CH, Cameron C, Ioannidis JP
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

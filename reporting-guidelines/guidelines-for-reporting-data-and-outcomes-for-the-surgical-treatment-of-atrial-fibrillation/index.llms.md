@@ -40,6 +40,10 @@ Shemin RJ, Cox JL, Gillinov AM, Blackstone EH, Bridges CR; Workforce on Evidence
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

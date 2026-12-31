@@ -42,6 +42,10 @@ Boutron I, Altman DG, Moher D, Schulz KF, Ravaud P; CONSORT NPT Group. CONSORT S
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

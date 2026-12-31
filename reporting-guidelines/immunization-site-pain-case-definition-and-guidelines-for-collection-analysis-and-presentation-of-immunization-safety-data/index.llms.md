@@ -40,6 +40,10 @@ Gidudu JF, Walco GA, Taddio A, Zempsky WT, Halperin SA, Calugar A, Gibbs NA, Hen
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

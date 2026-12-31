@@ -47,6 +47,10 @@ J Pharmacokinet Pharmacodyn. 2015;42(3):301-314. PMID: [25925797](https://pubmed
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

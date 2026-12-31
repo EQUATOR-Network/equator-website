@@ -40,6 +40,10 @@ Meyers PM, Schumacher HC, Higashida RT, Derdeyn CP, Nesbit GM, Sacks D, Wechsler
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

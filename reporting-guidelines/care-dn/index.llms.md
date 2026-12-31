@@ -46,6 +46,10 @@ Tzigkounakis G, Simati K, Georgiadis K, Kostaridou V, Battersby P, Calvo S, Herr
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 **Availability in additional languages**

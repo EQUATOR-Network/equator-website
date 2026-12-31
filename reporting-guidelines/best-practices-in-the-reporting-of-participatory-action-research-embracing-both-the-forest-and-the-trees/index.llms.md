@@ -40,6 +40,10 @@ Smith L, Rosenzweig L, Schmidt M. Best practices in the reporting of participato
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Nisselle A, Janinski M, Martyn M, McClaren B, Kaunein N; Reporting Item Standard
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

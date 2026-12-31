@@ -40,6 +40,10 @@ Black CM, Thorpe K, Venrbux A, Kim HS, Millward SF, Clark TW, Kundu S, Martin LG
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

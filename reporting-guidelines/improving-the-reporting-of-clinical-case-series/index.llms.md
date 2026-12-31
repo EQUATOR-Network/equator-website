@@ -40,6 +40,10 @@ Jabs DA. Improving the Reporting of Clinical Case Series. Am J Ophthalmol. 2005;
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

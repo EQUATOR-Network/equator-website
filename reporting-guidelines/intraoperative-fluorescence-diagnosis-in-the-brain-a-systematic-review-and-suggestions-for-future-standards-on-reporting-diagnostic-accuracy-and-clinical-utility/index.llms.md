@@ -40,6 +40,10 @@ Stummer W, Koch R, Valle RD, Roberts DW, Sanai N, Kalkanis S, Hadjipanayis CG, S
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Reynolds SS, Waldrop JB, Dunlap JJ. Evidence-Based Practice Quality Improvement 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 **Availability in additional languages**

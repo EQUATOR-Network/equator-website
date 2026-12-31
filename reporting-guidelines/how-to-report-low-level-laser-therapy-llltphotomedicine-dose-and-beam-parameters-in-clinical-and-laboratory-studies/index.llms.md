@@ -40,6 +40,10 @@ Jenkins PA, Carroll JD. How to report low-level laser therapy (LLLT)/photomedici
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

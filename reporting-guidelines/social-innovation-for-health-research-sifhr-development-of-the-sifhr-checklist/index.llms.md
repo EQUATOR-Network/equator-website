@@ -44,6 +44,10 @@ Kpokiri EE, Chen E, Li J, Payne S, Shrestha P, Afsana K, Amazigo U, Awor P, de L
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Ribeiro Junior HL, Morais H, Caceres-Loriga FM, da Ascensao Goncalves MA. The IM
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

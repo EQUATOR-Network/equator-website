@@ -40,6 +40,10 @@ Banovac F, Buckley DC, Kuo WT, Lough DM, Martin LG, Millward SF, Clark TW, Kundu
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

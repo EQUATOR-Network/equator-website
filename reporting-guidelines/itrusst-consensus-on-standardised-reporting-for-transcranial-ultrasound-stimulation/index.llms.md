@@ -42,6 +42,10 @@ Martin E, Aubry JF, Schafer M, Verhagen L, Treeby B, Pauly KB. ITRUSST consensus
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

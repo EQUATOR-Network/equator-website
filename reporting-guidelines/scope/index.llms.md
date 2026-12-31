@@ -40,6 +40,10 @@ Rumi M, Walker RJ, Litam KC, Wangdi S, Budiono N, Charnaud S, Collins GS, Dale A
 
 ## Additional information
 
+**Record last updated**
+
+14 December 2026
+
 **Language**
 
 English

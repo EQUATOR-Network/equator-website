@@ -44,6 +44,10 @@ Blom JW, Muth C, Glasziou P, McCormack JP, Perera R, Poortvliet RKE, Numans ME, 
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

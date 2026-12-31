@@ -40,6 +40,10 @@ Hundley WG, Bluemke D, Bogaert JG, Friedrich MG, Higgins CB, Lawson MA, McConnel
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

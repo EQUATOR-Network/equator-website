@@ -30,4 +30,4 @@ Since its founding, the EQUATOR Network has been a trusted source for reporting 
 
 Tell us what you think via our [contact page](../../../about/contact.llms.md).
 
-If you come across any deadlinks, also please [let us know](../../../about/contact.llms.md) so we can fix them.
+If you come across any dead links, also please [let us know](../../../about/contact.llms.md) so we can fix them.

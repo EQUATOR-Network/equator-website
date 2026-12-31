@@ -44,6 +44,10 @@ Cheng C-W, Wu T-X, Shang H-C, Li Y-P, Altman DG, Moher D, Bian Z-X; for the CONS
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

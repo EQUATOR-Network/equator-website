@@ -44,6 +44,10 @@ Roshandel G, Badar F, Barchuk A, Roder DM, Sangrajrang S, Mery L, Nobuyuki H, Ha
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

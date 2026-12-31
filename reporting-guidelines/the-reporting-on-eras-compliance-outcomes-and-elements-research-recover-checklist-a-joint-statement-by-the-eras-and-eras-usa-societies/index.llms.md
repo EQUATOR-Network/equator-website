@@ -44,6 +44,10 @@ Elias KM, Stone AB, McGinigle K, Tankou JI, Scott MJ, Fawcett WJ, Demartines N, 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

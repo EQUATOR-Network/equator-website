@@ -41,6 +41,10 @@ Pharmacoepidemiol Drug Saf. 2017;26(9):1018-1032. PMID: [28913963](https://pubme
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

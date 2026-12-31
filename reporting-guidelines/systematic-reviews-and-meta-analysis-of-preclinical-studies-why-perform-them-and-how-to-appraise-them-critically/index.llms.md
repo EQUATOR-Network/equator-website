@@ -40,6 +40,10 @@ Sena ES, Currie GL, McCann SK, Macleod MR, Howells DW. Systematic reviews and me
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

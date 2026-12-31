@@ -40,6 +40,10 @@ Patricio M, Juliao M, Fareleira F, Young M, Norman G, Vaz CA. A comprehensive ch
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -46,6 +46,10 @@ Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul T, Cusack TP, Ling
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

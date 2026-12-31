@@ -45,6 +45,10 @@ Gagnier JJ, Boon H, Rochon P, Moher D, Barnes J, Bombardier C. Recommendations f
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

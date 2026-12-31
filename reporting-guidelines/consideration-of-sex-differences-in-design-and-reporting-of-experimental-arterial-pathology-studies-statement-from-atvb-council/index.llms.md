@@ -40,6 +40,10 @@ Robinet P, Milewicz DM, Cassis LA, Leeper NJ, Lu HS, Smith JD. Consideration of 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

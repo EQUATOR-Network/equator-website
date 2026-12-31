@@ -16,7 +16,7 @@ The full-text of the STARD 2015 reporting guideline for diagnostic accuracy stud
 \
 Complete an interactive [STARD-2015 checklist](../../reporting-guidelines/stard/stard-checklist.llms.md), which you can save and upload when submitting your paper to a journal.\
 \
-Complete an interactive [STARD flow diagam](../../reporting-guidelines/stard/stard-flow-diagram.llms.md), which you can save and include in your paper.
+Complete an interactive [STARD flow diagram](../../reporting-guidelines/stard/stard-flow-diagram.llms.md), which you can save and include in your paper.
 
 **PubMed ID**
 
@@ -62,6 +62,10 @@ Clinical Chemistry. 2015. pii: clinchem.2015.246280. PMID: [26510957](https://pu
 Cohen JF, Korevaar DA, Altman DG, Bruns DE, Gatsonis CA, Hooft L, Irwig L, Levine D, Reitsma JB, de Vet HCW, Bossuyt PMM. STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration. BMJ Open 2016;6:e012799 PMID: [28137831](https://pubmed.ncbi.nlm.nih.gov/28137831/) [full text](https://doi.org/10.1136/bmjopen-2016-012799)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

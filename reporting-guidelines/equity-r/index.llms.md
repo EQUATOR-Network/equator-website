@@ -20,7 +20,7 @@ Read the [full text](https://doi.org/10.1016/j.outlook.2026.102952) of EQUITY-R.
 
 **Downloads**
 
-Download the EQUITY-R checkist [PDF](EQUITY-R-checklist.pdf)
+Download the EQUITY-R checklist [PDF](EQUITY-R-checklist.pdf)
 
 ## Bibliographic reference
 
@@ -45,6 +45,10 @@ Download the EQUITY-R checkist [PDF](EQUITY-R-checklist.pdf)
 Kirton CA, Valdez A, McLemore MR, Arrington LA, Clarke S, Enriquez M, Fontenot J, Outlaw FH, Relf M, Altizer JT. Reporting guidelines for applying an equity lens in scholarly writing and peer review. Nurs Outlook. 2026; 75: 102952. PMID: [43063545](https://pubmed.ncbi.nlm.nih.gov/43063545/) [full text](https://doi.org/10.1016/j.outlook.2026.102952)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

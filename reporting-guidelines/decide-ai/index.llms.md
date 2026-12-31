@@ -51,6 +51,10 @@ Nat Med. 2022;28(5):924-933. PMID: [35585198](https://pubmed.ncbi.nlm.nih.gov/35
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 **Availability in additional languages**

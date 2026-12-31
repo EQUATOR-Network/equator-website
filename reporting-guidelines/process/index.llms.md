@@ -42,6 +42,10 @@ Mathew G, Sohrabi C, Franchi T, Nicola M, Kerwan A, Agha R; PROCESS Group. Prefe
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

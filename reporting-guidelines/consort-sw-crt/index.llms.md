@@ -48,6 +48,10 @@ Hemming K, Taljaard M, McKenzie JE, Hooper R, Copas A, Thompson JA, Dixon-Woods 
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

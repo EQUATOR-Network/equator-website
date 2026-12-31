@@ -44,6 +44,10 @@ Clark SE, Vera San Juan N, Vindrola-Padros C. Developing Standards for Rapid Eva
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 **Availability in additional languages**

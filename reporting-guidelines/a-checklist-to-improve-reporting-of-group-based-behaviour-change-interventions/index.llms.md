@@ -42,6 +42,10 @@ Borek AJ, Abraham C, Smith JR, Greaves CJ, Tarrant M. A checklist to improve rep
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

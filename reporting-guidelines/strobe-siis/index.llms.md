@@ -53,6 +53,10 @@ Orthop J Sports Med. 2020;8(2):2325967120902908. PMID: [32118084](https://pubmed
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Kearney PM, McCarthy M, Rengarajan S, O’Keeffe LM, Avery K, Chan AW, Devane D,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

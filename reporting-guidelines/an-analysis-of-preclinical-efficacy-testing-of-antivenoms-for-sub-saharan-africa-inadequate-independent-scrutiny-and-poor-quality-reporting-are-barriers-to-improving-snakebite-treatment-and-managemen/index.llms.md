@@ -40,6 +40,10 @@ Ainsworth S, Menzies SK, Casewell NR, Harrison RA. An analysis of preclinical ef
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

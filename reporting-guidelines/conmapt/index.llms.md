@@ -44,6 +44,10 @@ Pantha S, Jones M, Gray R. Development of a Reporting Guideline for Trochim’s 
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

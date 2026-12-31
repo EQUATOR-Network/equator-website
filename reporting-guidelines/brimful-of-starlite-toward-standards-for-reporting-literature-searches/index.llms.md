@@ -42,6 +42,10 @@ Booth A. “Brimful of STARLITE”: toward standards for reporting literature se
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Devleesschauwer B, Charalampous P, Gorasso V, Assunção R, Hilderink H, Idavain
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

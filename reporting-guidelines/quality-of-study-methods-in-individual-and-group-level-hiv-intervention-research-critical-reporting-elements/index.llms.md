@@ -40,6 +40,10 @@ Flores SA, Crepaz N; HIV Prevention Research Synthesis Team. Quality of study me
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

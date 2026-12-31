@@ -40,6 +40,10 @@ Bousquet PJ, Brozek J, Bachert C, Bieber T, Bonini S, Burney P, et al. The CONS
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

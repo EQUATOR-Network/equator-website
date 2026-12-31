@@ -40,6 +40,10 @@ Wendler JJ, Fischbach K, Ricke J, Jürgens J, Fischbach F, Köllermann J, Porsch
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

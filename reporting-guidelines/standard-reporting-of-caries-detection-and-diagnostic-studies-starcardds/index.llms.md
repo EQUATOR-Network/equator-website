@@ -44,6 +44,10 @@ Neuhaus KW, Eggmann F, Kühnisch J, Kapor S, Janjic Rankovic M, Schüler I, Krau
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

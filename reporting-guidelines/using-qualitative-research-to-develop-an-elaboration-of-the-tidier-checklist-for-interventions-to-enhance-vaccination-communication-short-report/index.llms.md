@@ -40,6 +40,10 @@ Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes MD, Hoffmann TC, Lewin S; VIT
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

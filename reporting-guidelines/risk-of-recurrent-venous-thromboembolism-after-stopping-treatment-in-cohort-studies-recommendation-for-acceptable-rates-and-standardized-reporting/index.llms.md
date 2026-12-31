@@ -40,6 +40,10 @@ Kearon C, Iorio A, Palareti G; Subcommittee on Control of Anticoagulation of the
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

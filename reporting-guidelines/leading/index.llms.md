@@ -44,6 +44,10 @@ Eijsbroek VC, Kjell K, Schwartz HA, Boehnke JR, Fried EI, Klein DN, Gustafsson P
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

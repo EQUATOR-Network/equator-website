@@ -40,6 +40,10 @@ Higashida RT, Meyers PM, Phatouros CC, Connors JJ, III, Barr JD, Sacks D; Techno
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

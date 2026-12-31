@@ -40,6 +40,10 @@ Rubino M, Pragnell MVC. Guidelines for reporting case series of tumours of the c
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

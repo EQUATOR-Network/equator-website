@@ -42,6 +42,10 @@ Zhao B, Hu K, Zeng X, Kwong JSW, Li B, Chen H, Tian G, Xiong J, Li Z, Niu J, Jia
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

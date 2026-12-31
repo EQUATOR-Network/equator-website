@@ -44,6 +44,10 @@ Zhou Q, Xing D, Li Q, Zhang J, Luo X, Yang N, Wang X, Yang K, Tian J, Li H, Li B
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

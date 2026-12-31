@@ -12,7 +12,7 @@ Reporting realist syntheses
 
 **Relevant URLs** **(full-text if available)**
 
-Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syhntheses.\
+Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syntheses\
 \
 A full report of the RAMESES project is available at:\
 \
@@ -49,6 +49,10 @@ BMC Med. 2013;11:21. PMID: [23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)
 J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih.gov/23356726/) [full text](https://pubmed.ncbi.nlm.nih.gov/23356726/)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

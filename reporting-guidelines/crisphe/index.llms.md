@@ -42,6 +42,10 @@ Park JS, Page A, Clifford R, Bond C, Seubert L. Refining the CRiSPHe (checklist 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

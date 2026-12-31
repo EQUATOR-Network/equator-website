@@ -40,6 +40,10 @@ Rosa N. Standards for reporting results of refractive surgery. J Refract Surg. 2
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

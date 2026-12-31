@@ -48,6 +48,10 @@ Bottacin WE, de Souza TT, Reis WCT, Melchiors AC. Guidelines for reporting artif
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

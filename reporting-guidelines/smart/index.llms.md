@@ -48,6 +48,10 @@ Olivier JB, Macefield RC, Coyle M, Avery KNL, Blencowe NS, Elliott D. Concise st
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

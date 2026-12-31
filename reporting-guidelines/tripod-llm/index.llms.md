@@ -14,7 +14,7 @@ Reporting of studies that are developing, tuning, prompt engineering or evaluati
 
 [Read the full-text](https://www.nature.com/articles/s41591-024-03425-5) of the TRIPOD-LLM guideline.\
 \
-Complete an interactice [TRIPOD-LLM checklist](https://tripod-llm.vercel.app/), which you can save and upload when submitting your paper to a journal.
+Complete an interactive [TRIPOD-LLM checklist](https://tripod-llm.vercel.app/), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 
@@ -45,6 +45,10 @@ Complete an interactice [TRIPOD-LLM checklist](https://tripod-llm.vercel.app/), 
 Gallifant J, Afshar M, Ameen S, Aphinyanaphongs Y, Chen S, Cacciamani G, Demner-Fushman D, Dligach D, Daneshjou R, Fernandes C, Hansen LH, Landman A, Lehmann L, McCoy LG, Miller T, Moreno A, Munch N, Restrepo D, Savova G, Umeton R, Gichoya JW, Collins GS, Moons KGM, Celi LA, Bitterman DS. The TRIPOD-LLM reporting guideline for studies using large language models. Nat Med. 2025.
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

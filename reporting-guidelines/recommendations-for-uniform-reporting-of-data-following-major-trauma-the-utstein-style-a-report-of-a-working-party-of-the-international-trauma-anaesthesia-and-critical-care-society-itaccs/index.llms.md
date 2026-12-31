@@ -40,6 +40,10 @@ Dick WF, Baskett PJ. Recommendations for uniform reporting of data following maj
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

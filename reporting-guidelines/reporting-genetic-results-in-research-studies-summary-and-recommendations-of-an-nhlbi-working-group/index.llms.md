@@ -42,6 +42,10 @@ Bookman E, Langehorne A, Eckfeldt J, Glass K, Jarvik G, Klag M, Koski G, Motulsk
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

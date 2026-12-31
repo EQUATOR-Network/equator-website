@@ -40,6 +40,10 @@ Iglesias CP, Thompson A, Rogowski WH, Payne K. Reporting Guidelines for the Use 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

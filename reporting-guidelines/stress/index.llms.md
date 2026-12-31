@@ -42,6 +42,10 @@ Monks T, Currie CSM, Onggo BS, Robinson S, Kunc M, Taylor SJE. Strengthening the
 
 ## Additional information
 
+**Record last updated**
+
+31 December 2026
+
 **Language**
 
 English
@@ -68,7 +72,7 @@ English
 
 **Additional Information**
 
-Three 20-item reporting checklists have been developed to stengthen the reporting of empirical simulation studies:\
+Three 20-item reporting checklists have been developed to strengthen the reporting of empirical simulation studies:\
 Discrete-event simulation guidelines [STRESS-DES (Word)](https://www.tandfonline.com/doi/suppl/10.1080/17477778.2018.1442155/suppl_file/tjsm_a_1442155_sm3123.docx)\
 Agent-based simulation guidelines [STRESS-ABS (Word)](https://www.tandfonline.com/doi/suppl/10.1080/17477778.2018.1442155/suppl_file/tjsm_a_1442155_sm3069.docx)\
 System dynamics guidelines [STRESS-SD (Word)](https://www.tandfonline.com/doi/suppl/10.1080/17477778.2018.1442155/suppl_file/tjsm_a_1442155_sm3083.docx)

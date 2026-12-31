@@ -40,6 +40,10 @@ Coroneos CJ, Ignacy TA, Thoma A. Designing and reporting case series in plastic 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

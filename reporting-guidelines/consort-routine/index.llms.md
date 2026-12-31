@@ -46,6 +46,10 @@ Kwakkenbos L, Imran M, McCall SJ, McCord KA, Fröbert O, Hemkens LG, Zwarenstein
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Bodemer N, Müller SM, Okan Y, Garcia-Retamero R, Neumeyer-Gromen A. Do the medi
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

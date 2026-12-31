@@ -40,6 +40,10 @@ Clark TW, Millward SF, Gervais DA, Goldberg SN, Grassi CJ, Kinney TB, Phillips D
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

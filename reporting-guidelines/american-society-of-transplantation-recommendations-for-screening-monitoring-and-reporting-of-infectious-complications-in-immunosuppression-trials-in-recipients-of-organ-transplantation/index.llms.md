@@ -40,6 +40,10 @@ Humar A, Michaels M; AST ID Working Group on Infectious Disease Monitoring. Amer
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Singh JP, Yang S, Mulvey EP; The RAGEE Group. Reporting Guidance for Violence Ri
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

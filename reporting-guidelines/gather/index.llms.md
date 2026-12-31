@@ -51,6 +51,10 @@ PLoS Med. 2016; 13: e1002056. PMID: [27351744](https://pubmed.ncbi.nlm.nih.gov/2
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 English

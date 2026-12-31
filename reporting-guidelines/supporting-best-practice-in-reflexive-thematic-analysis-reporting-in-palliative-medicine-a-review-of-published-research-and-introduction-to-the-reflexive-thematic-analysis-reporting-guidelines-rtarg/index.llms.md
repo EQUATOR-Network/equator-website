@@ -42,6 +42,10 @@ Braun V, Clarke V. Supporting best practice in reflexive thematic analysis repor
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Messiou C, Bonvalot S, Gronchi A, Vanel D, Meyer M, Robinson P, Morosi C, Bloem 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

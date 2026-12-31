@@ -44,6 +44,10 @@ Cacciamani GE, Sholklapper T, Dell’Oglio P, Rocco B, Annino F, Antonelli A, Am
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

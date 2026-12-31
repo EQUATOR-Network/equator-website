@@ -40,6 +40,10 @@ Staquet M, Berzon R, Osoba D, Machin D. Guidelines for reporting results of qual
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

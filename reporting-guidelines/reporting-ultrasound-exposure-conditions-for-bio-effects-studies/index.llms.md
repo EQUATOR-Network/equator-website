@@ -40,6 +40,10 @@ ter Haar G, Shaw A, Pye S, Ward B, Bottomley F, Nolan R, Coady AM. Guidance on r
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

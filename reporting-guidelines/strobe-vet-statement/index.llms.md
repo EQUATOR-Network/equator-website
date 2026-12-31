@@ -51,6 +51,10 @@ J Food Prot. 2016 Dec;79(12):2211-2219. PMID: [28221964](https://pubmed.ncbi.nlm
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

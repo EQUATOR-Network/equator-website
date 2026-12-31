@@ -44,6 +44,10 @@ Blanco M, Prunuske J, DiCorcia M, Learman LA, Mutcheson B, Huang GC. The DoCTRIN
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

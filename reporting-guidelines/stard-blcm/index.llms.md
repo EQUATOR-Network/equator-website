@@ -46,6 +46,10 @@ Kostoulas P, Nielsen SS, Branscum AJ, Johnson WO, Dendukuri N, Dhand NK, Toft N,
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Luke DA, Tsai E, Carothers BJ, Malone S, Prusaczyk B, Combs TB, Vogel MT, Neal J
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

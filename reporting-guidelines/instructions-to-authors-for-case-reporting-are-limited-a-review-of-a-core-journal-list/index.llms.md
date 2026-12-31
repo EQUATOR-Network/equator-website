@@ -42,6 +42,10 @@ Sorinola O, Olufowobi O, Coomarasamy A, Khan KS. Instructions to authors for cas
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

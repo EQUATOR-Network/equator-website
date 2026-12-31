@@ -54,6 +54,10 @@ Lancet Child and Adolescent Health 2026; 10: 284-296. PMID: [42283642](https://p
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

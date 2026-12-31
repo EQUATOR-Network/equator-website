@@ -42,6 +42,10 @@ Waldrop JB, Dunlap JJ, Reynolds SS. Evidence-Based Practice Policy Analysis and 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

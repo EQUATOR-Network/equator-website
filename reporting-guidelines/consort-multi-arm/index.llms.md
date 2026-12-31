@@ -42,6 +42,10 @@ Juszczak E, Altman DG, Hopewell S, Schulz K. Reporting of Multi-Arm Parallel-Gro
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

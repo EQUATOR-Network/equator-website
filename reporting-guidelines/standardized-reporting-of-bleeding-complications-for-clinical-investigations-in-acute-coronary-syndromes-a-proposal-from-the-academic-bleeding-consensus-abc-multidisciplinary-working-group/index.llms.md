@@ -40,6 +40,10 @@ Rao SV, Eikelboom J, Steg PG, Lincoff AM, Weintraub WS, Bassand JP, Rao AK, Gibs
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

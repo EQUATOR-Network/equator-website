@@ -44,6 +44,10 @@ Shelton CL, Klein AA, Bailey CR, El-Boghdadly K. The Anaesthesia Case Report (AC
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

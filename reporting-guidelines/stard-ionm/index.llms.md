@@ -48,6 +48,10 @@ Thirumala PD, Balzer JR, Szelenyi A, Seidel K, Husain AM, Bossuyt PM, Drost G, S
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

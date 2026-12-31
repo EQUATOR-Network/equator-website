@@ -40,6 +40,10 @@ Blignault I, Ritchie J. Revealing the wood and the trees: reporting qualitative 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

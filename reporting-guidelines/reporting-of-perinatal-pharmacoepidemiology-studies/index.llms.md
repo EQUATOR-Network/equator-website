@@ -40,6 +40,10 @@ Margulis AV, Kawai AT, Anthony MS, Rivero-Ferrer E. Perinatal pharmacoepidemiolo
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

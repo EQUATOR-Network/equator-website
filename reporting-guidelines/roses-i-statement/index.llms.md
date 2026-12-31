@@ -12,6 +12,8 @@ Reporting influenza seroepidemiologic studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1111/irv.12411) of CONSISE.
+
 **PubMed ID**
 
 [27417916](https://pubmed.ncbi.nlm.nih.gov/27417916/)
@@ -38,9 +40,13 @@ Reporting influenza seroepidemiologic studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Horby PW, Laurie KL, Cowling BJ, Engelhardt OG, Sturm-Ramirez K, Sanchez JL, Katz JM, Uyeki TM, Wood J, Van Kerkhove MD; CONSISE Steering Committee. CONSISE statement on the reporting of Seroepidemiologic Studies for influenza (ROSES-I statement): an extension of the STROBE statement. Influenza Other Respir Viruses. 2016 Jul 15.
+Horby PW, Laurie KL, Cowling BJ, Engelhardt OG, Sturm-Ramirez K, Sanchez JL, Katz JM, Uyeki TM, Wood J, Van Kerkhove MD; CONSISE Steering Committee. CONSISE statement on the reporting of Seroepidemiologic Studies for influenza (ROSES-I statement): an extension of the STROBE statement. Influenza Other Respir Viruses. 2017; 11:2-14. PMID: [27417916](https://pubmed.ncbi.nlm.nih.gov/27417916/) [full text](https://doi.org/10.1111/irv.12411)
 
 ## Additional information
+
+**Record last updated**
+
+30 December 2026
 
 **Language**
 

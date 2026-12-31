@@ -52,6 +52,10 @@ Medical Decision Making. 2015; 35: NP1-NP8. PMID: [29669469](https://pubmed.ncbi
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

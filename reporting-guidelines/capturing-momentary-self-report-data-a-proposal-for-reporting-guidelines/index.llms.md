@@ -40,6 +40,10 @@ Stone AA, Shiffman S. Capturing momentary, self-report data: a proposal for repo
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

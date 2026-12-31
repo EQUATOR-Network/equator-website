@@ -44,6 +44,10 @@ Yuri Ferreira M, Oliveira LB, Porto Júnior S, Semione G, Palavani LB, Batista S
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

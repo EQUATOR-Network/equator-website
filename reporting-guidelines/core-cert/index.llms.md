@@ -44,6 +44,10 @@ Bünzen C, Knuth J, Bucher M, Weisser B, Schmidt T. CORE-CERT Items as a Minimal
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

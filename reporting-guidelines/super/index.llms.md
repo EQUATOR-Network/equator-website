@@ -44,6 +44,10 @@ Zhang K, Ma Y, Wu J, Shi Q, Barchi LC, Scarci M, Petersen RH, Ng CSH, Hochwald S
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

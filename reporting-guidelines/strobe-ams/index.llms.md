@@ -44,6 +44,10 @@ Tacconelli E, Cataldo MA, Paul M, Leibovici L, Kluytmans J, Schröder W, Foschi 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

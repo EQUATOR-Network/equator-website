@@ -48,6 +48,10 @@ Brouwers MC, Kerkvliet K, Spithoff K, AGREE Next Steps Consortium. The AGREE Rep
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

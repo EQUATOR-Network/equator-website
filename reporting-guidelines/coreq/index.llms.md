@@ -46,6 +46,10 @@ Tong A, Sainsbury P, Craig J. Consolidated criteria for reporting qualitative re
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 English

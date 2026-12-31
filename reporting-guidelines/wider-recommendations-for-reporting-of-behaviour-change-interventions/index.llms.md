@@ -42,6 +42,10 @@ WIDER recommendations for reporting of behaviour change interventions. On behalf
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

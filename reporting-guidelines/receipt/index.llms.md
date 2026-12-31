@@ -40,6 +40,10 @@ Gotham D, Barber MJ, Martin M,…, Hu Y, Scourse R. REcommendations for Clinical
 
 ## Additional information
 
+**Record last updated**
+
+14 December 2026
+
 **Language**
 
 English

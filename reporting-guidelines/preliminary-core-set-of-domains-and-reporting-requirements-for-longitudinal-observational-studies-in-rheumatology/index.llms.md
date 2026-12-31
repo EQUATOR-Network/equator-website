@@ -40,6 +40,10 @@ Wolfe F, Lassere M, van der HD, Stucki G, Suarez-Almazor M, Pincus T, Eberhardt 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

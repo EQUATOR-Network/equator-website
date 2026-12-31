@@ -46,6 +46,10 @@ Duan Y, Ma Y, Shi L, Xu Z, Luo J, Moher D, Rodewald L, Shao R, Yu L, Li Y, Bian 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Schreiber JB. Latent Class Analysis: An example for reporting results. Res Socia
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

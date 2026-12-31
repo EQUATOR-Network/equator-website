@@ -43,6 +43,10 @@ Trials. 2010;11:9 PMID: [20113465](https://pubmed.ncbi.nlm.nih.gov/20113465/) [f
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

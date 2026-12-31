@@ -42,6 +42,10 @@ Konstantinou N, Antonopoulos CN, Tzanis K, Kölbel T, Peterß S, Pichlmaier M, S
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

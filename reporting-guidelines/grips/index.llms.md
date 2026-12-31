@@ -61,6 +61,10 @@ Ann Intern Med. 2011;154(6):421-425. PMID: [21403077](https://pubmed.ncbi.nlm.ni
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

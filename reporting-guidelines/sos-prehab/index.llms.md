@@ -46,6 +46,10 @@ Gillis C, McIsaac DI, Santa Mina D, Chevalier S, Baldini G, Carli F, Scheede-Ber
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 **Availability in additional languages**

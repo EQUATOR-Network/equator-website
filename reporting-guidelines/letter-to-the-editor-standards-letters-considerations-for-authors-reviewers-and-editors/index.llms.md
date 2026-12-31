@@ -42,6 +42,10 @@ Coskun Benlidayi I, Gupta L. LETter To the EditoR Standards (LETTERS): Considera
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Burton A, Altman DG. Missing covariate data within cancer prognostic studies: a 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

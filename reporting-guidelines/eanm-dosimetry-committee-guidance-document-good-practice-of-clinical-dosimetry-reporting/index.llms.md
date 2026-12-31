@@ -40,6 +40,10 @@ Lassmann M, Chiesa C, Flux G, Bardiès M; EANM Dosimetry Committee. EANM Dosimet
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

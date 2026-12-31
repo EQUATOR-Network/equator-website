@@ -40,6 +40,10 @@ Platz E, Jhund PS, Girerd N, Pivetta E, McMurray JJV, Peacock WF, Masip J, Marti
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

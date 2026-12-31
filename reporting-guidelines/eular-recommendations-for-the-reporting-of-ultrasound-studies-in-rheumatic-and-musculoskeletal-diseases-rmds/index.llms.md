@@ -40,6 +40,10 @@ Costantino F, Carmona L, Boers M, Backhaus M, Balint PV, Bruyn GA, Christensen R
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

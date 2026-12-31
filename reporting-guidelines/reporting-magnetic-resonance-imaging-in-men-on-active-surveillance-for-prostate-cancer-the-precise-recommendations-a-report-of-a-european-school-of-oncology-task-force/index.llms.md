@@ -42,6 +42,10 @@ Moore CM, Giganti F, Albertsen P, Allen C, Bangma C, Briganti A, Carroll P, Haid
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

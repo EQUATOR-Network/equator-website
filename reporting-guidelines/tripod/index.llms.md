@@ -57,6 +57,10 @@ Moons KG, Altman DG, Reitsma JB, Ioannidis JP, Macaskill P, Steyerberg EW, Vicke
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 English

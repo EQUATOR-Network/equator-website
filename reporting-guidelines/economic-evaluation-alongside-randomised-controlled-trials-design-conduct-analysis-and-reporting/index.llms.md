@@ -40,6 +40,10 @@ Petrou S, Gray A. Economic evaluation alongside randomised controlled trials: de
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Meltzer LJ, Montgomery-Downs HE, Insana SP, Walsh CM. Use of actigraphy for asse
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

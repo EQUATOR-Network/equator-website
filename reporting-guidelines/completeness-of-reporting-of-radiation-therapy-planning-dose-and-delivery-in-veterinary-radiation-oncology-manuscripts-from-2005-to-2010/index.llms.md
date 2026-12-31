@@ -40,6 +40,10 @@ Keyerleber MA, McEntee MC, Farrelly J, Podgorsak M. Completeness of reporting of
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

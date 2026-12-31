@@ -40,6 +40,10 @@ Biering-Sørensen F, Charlifue S, Chen Y, New PW, Noonan V, Post MWM, Rupp R, Vo
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

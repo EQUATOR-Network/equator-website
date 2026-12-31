@@ -42,6 +42,10 @@ Möhler R, Köpke S, Meyer G. Criteria for Reporting the Development and Evaluat
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

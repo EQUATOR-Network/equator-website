@@ -42,6 +42,10 @@ Ride J, Goranitis I, Meng Y, LaBond C, Lancsar E. A Reporting Checklist for Disc
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

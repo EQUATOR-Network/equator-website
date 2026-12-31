@@ -40,6 +40,10 @@ Simel DL, Rennie D, Bossuyt PM. The STARD statement for reporting diagnostic acc
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

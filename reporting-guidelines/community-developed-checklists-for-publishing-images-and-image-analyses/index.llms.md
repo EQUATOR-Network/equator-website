@@ -42,6 +42,10 @@ Schmied C, Nelson MS, Avilov S, Bakker GJ, Bertocchi C, Bischof J, Boehm U, Broc
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

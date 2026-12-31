@@ -46,6 +46,10 @@ Sharma A, Minh Duc NT, Luu Lam Thang T, Nam NH, Ng SJ, Abbas KS, Huy NT, Maruši
 
 ## Additional information
 
+**Record last updated**
+
+05 December 2026
+
 **Language**
 
 English

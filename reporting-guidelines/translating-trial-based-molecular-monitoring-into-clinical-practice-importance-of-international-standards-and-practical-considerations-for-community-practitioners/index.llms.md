@@ -40,6 +40,10 @@ Akard LP, Wang YL. Translating trial-based molecular monitoring into clinical pr
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

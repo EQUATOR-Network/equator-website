@@ -42,6 +42,10 @@ Bougioukas KI, Liakos A, Tsapas A, Ntzani E, Haidich AB. Preferred Reporting Ite
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

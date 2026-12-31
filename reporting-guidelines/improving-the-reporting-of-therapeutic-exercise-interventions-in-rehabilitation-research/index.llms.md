@@ -40,6 +40,10 @@ Page P, Hoogenboom B, Voight M.Improving the reporting of therapeutic exercise i
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

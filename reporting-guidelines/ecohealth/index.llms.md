@@ -46,6 +46,10 @@ Slutzman JE, Barratt A, Eckelman MJ, McAlister S, MacNeill AJ, Buchbinder R, Cim
 
 ## Additional information
 
+**Record last updated**
+
+10 December 2026
+
 **Language**
 
 English

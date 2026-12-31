@@ -42,6 +42,10 @@ Miloyan B, McFarlane K, Vásquez-Echeverría A. The adapted Autobiographical int
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

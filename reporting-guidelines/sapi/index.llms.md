@@ -48,6 +48,10 @@ Huebner M, Heinze G, Schmidt CO, Lusa L, Sauerbrei W, Ambrogi F, Cadarette S, Jo
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

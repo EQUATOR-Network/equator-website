@@ -44,6 +44,10 @@ Ardern CL, Büttner F, Andrade R, Weir A, Ashe MC, Holden S, Impellizzeri FM, De
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

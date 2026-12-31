@@ -40,6 +40,10 @@ Brown DB, Gould JE, Gervais DA, Goldberg SN, Murthy R, Millward SF, Rilling WS, 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

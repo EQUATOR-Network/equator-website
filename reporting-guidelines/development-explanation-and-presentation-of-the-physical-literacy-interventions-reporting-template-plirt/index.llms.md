@@ -42,6 +42,10 @@ Carl J, Barratt J, Arbour-Nicitopoulos KP, Barnett LM, Dudley DA, Holler P, Keeg
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

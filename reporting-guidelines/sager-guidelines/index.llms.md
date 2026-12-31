@@ -48,6 +48,10 @@ Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex and Gender Equity in Resea
 
 ## Additional information
 
+**Record last updated**
+
+04 December 2026
+
 **Language**
 
 English

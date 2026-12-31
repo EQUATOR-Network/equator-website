@@ -42,6 +42,10 @@ Cleland J, MacLeod A, Ellaway RH. CARDA: Guiding document analyses in health pro
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Wu T, Shang H, Bian Z, Zhang J, Li T, Li Y, Zhang B. Recommendations for reporti
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

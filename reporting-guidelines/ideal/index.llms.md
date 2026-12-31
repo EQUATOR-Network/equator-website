@@ -44,6 +44,10 @@ Bilbro NA, Hirst A, Paez A, Vasey B, Pufulete M, Sedrakyan A, McCulloch P; IDEAL
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

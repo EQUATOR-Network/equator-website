@@ -53,6 +53,10 @@ J Patient Saf. 2026 Sep 11. doi: 10.1097/PTS.0000000000001584 PMID: [42725452](h
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

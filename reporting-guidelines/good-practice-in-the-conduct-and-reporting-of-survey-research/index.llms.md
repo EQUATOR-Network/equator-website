@@ -40,6 +40,10 @@ Kelley K, Clark B, Brown V, Sitzia J. Good practice in the conduct and reporting
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

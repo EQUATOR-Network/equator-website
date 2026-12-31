@@ -42,6 +42,10 @@ Najm A, Costantino F, Alivernini S, Alunno A, Bianchi E, Bignall J, Boyce B, Ca√
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

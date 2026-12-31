@@ -48,6 +48,10 @@ O’Brien BC, Harris IB, Beckman TJ, Reed DA, Cook DA. Standards for reporting q
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 English

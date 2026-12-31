@@ -46,6 +46,10 @@ Goldkuhle M, Bender R, Burdett S, Fisher D, Kreuzberger N, Bajpai R, Cinquini M,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

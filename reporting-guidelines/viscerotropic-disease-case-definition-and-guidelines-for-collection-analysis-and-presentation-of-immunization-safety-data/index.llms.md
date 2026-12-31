@@ -40,6 +40,10 @@ Gershman MD, Staples JE, Bentsi-Enchill AD, Breugelmans JG, Brito GS, Camacho LA
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

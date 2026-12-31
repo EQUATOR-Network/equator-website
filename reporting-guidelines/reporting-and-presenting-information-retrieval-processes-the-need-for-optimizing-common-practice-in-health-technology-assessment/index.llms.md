@@ -40,6 +40,10 @@ Niederstadt C, Droste S. Reporting and presenting information retrieval processe
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

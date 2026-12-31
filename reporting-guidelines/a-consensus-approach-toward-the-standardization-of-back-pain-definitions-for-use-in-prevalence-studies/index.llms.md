@@ -44,6 +44,10 @@ Dionne CE, Dunn KM, Croft PR, Nachemson AL, Buchbinder R, Walker BF, Wyatt M, Ca
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

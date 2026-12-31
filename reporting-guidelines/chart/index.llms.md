@@ -65,6 +65,10 @@ CHART Collaborative. Reporting guideline for chatbot health advice studies: the 
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

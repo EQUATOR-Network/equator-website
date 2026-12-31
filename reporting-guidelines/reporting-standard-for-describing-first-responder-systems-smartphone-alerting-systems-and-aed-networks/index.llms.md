@@ -40,6 +40,10 @@ Müller MP, Metelmann C, Thies KC, Greif R, Scquizzato T, Deakin CD, Auricchio A
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

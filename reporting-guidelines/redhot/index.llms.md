@@ -44,6 +44,10 @@ Dean ME, Coulter MK, Fisher P, Jobst K, Walach H. Reporting data on homeopathic 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -53,6 +53,10 @@ Pilot and Feasibility Studies. 2016;2:64. PMID: [27965879](https://pubmed.ncbi.n
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 English

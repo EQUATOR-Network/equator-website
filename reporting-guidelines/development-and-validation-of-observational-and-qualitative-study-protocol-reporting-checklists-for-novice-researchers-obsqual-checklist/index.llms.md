@@ -42,6 +42,10 @@ Low GK, Subedi S, Omosumwen OF, Jiee SF, Devkota S, Shanmuganathan S, Doyle Z. D
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

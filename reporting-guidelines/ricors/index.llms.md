@@ -44,6 +44,10 @@ Chen KY, Smith S, Ravussin E, Krakoff J, Plasqui G, Tanaka S, Murgatroyd P, Bryc
 
 ## Additional information
 
+**Record last updated**
+
+29 November 2026
+
 **Language**
 
 English

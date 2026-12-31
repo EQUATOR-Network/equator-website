@@ -40,6 +40,10 @@ Benchimol EI, Manuel DG, To T, Griffiths AM, Rabeneck L, Guttmann A. Development
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

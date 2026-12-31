@@ -40,6 +40,10 @@ de Jager DJ, de Mutsert R, Jager KJ, Zoccali C, Dekker FW. Reporting of interact
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

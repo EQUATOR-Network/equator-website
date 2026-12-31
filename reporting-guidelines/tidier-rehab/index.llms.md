@@ -46,6 +46,10 @@ Signal N, Olsen S, Gomes E, McGeorge C, Taylor D, Alder G. Developing the TIDieR
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

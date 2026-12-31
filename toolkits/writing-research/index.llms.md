@@ -30,15 +30,15 @@ Entries in the database contain
 
 - links to their PubMed entry
 
-- links to full text (though this will be dependent on your institutions agreement with the journal)
+- links to full text (though this will be dependent on your institution’s agreement with the journal)
 
 - reporting guideline checklist (where available, subject to copyright)
 
-- links translations (where available)
+- links to translations (where available)
 
 - any other resources (e.g., links to similar reporting guidelines)
 
-You can also use our [guide](../../about/which-reporting-guideline.llms.md) to help your choose a reporting guideline by study stage and design.
+You can also use our [guide](../../about/which-reporting-guideline.llms.md) to help you choose a reporting guideline by study stage and design.
 
 ## Why are reporting guidelines so helpful?
 

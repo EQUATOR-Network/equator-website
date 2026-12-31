@@ -40,6 +40,10 @@ Fumagalli D, Bedard PL, Nahleh Z, Michiels S, Sotiriou C, Loi S, Sparano JA, Ell
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

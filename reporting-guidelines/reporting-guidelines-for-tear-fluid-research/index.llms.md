@@ -43,6 +43,10 @@ Schmeetz J, van de Sande N, Rojas-Carabali W, Mergen B, Bonnet C, Boychev N, Cif
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 **Availability in additional languages**

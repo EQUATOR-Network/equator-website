@@ -40,6 +40,10 @@ Kaptein BL, Pijls B, Koster L, Kärrholm J, Hull M, Niesen A, Heesterbeek P, Cal
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

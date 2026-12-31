@@ -40,6 +40,10 @@ Drummond M, Manca A, Sculpher M. Increasing the generalizability of economic eva
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

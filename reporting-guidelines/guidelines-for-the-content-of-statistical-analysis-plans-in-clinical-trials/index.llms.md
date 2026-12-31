@@ -46,6 +46,10 @@ Gamble C, Krishan A, Stocken D, Lewis S, Juszczak E, Doré C, Williamson PR, Alt
 
 ## Additional information
 
+**Record last updated**
+
+22 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Baker TB, Gustafson DH, Shaw B, Hawkins R, Pingree S, Roberts L, Strecher V. Rel
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

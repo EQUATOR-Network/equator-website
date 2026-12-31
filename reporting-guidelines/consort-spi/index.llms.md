@@ -61,6 +61,10 @@ Full-text access at: <https://trialsjournal.biomedcentral.com/articles/10.1186/s
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

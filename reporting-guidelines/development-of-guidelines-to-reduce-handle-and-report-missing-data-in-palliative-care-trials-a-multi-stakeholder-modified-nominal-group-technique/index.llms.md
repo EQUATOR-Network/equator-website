@@ -42,6 +42,10 @@ Hussain JA, White IR, Johnson MJ, Byrne A, Preston NJ, Haines A, Seddon K, Peter
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

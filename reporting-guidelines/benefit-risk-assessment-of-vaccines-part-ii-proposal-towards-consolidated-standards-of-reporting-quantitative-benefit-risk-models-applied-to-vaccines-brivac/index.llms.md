@@ -45,6 +45,10 @@ Arlegui H, Bollaerts K, Bauchau V, Nachbaur G, Bégaud B, Praet N. Benefit-Risk 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

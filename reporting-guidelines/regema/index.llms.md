@@ -44,6 +44,10 @@ Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez RM, Rubio
 
 ## Additional information
 
+**Record last updated**
+
+30 December 2026
+
 **Language**
 
 English

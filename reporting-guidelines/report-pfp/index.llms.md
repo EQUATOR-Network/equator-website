@@ -47,6 +47,10 @@ Barton CJ, De Oliveira Silva D, Morton S, Collins NJ, Rathleff MS, Vicenzino B, 
 
 ## Additional information
 
+**Record last updated**
+
+29 November 2026
+
 **Language**
 
 English

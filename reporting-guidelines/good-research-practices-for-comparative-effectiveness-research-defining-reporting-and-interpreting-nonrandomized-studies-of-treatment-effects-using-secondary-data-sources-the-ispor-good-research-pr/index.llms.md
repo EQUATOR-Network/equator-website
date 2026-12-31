@@ -40,6 +40,10 @@ Berger ML, Mamdani M, Atkins D, Johnson ML. Good research practices for comparat
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

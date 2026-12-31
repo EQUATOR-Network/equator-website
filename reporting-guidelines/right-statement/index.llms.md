@@ -44,6 +44,10 @@ Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünem
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

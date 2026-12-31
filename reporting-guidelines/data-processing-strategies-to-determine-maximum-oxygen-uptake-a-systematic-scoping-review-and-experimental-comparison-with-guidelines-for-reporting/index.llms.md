@@ -40,6 +40,10 @@ Nolte S, Rein R, Quittmann OJ. Data Processing Strategies to Determine Maximum O
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

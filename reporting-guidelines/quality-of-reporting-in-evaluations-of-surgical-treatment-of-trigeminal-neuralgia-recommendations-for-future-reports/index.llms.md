@@ -40,6 +40,10 @@ Zakrzewska JM, Lopez BC. Quality of reporting in evaluations of surgical treatme
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

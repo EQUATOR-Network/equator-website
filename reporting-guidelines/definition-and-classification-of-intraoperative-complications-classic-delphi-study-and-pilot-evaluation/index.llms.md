@@ -40,6 +40,10 @@ Rosenthal R, Hoffmann H, Clavien PA, Bucher HC, Dell-Kuster S. Definition and cl
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

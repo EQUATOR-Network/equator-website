@@ -40,6 +40,10 @@ Jayaraman MV, Meyers PM, Derdeyn CP, Fraser JF, Hirsch JA, Hussain MS, Blackham 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

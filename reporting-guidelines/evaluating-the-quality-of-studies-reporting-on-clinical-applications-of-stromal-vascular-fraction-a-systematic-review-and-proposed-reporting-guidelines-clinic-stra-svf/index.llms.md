@@ -42,6 +42,10 @@ Ferreira MY, Carvalho Junior JDC, Ferreira LM. Evaluating the quality of studies
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

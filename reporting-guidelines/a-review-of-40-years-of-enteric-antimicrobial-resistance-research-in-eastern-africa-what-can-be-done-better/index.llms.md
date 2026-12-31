@@ -40,6 +40,10 @@ Omulo S, Thumbi SM, Njenga MK, Call DR. A review of 40 years of enteric antimicr
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

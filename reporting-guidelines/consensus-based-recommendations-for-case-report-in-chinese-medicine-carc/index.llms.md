@@ -42,6 +42,10 @@ Fu SF, Cheng CW, Zhang L, Zhong LL, Kun W, Lin J, Zhang BL, Wang YY, Shang HC, B
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

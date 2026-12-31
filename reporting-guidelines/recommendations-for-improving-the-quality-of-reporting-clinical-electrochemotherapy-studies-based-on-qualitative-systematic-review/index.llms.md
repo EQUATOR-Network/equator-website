@@ -40,6 +40,10 @@ Campana LG, Clover AJ, Valpione S, Quaglino P, Gehl J, Kunte C, Snoj M, Cemazar 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

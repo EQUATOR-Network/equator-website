@@ -40,6 +40,10 @@ Castren M, Karlsten R, Lippert F, Christensen EF, Bovim E, Kvam AM, Robertson-St
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

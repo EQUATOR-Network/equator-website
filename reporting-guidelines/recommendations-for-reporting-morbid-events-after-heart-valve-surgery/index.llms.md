@@ -40,6 +40,10 @@ Horstkotte D, Lengyel M, Mistiaen WP, Piper C, Voller H; Working Group on Infect
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Peters JL, Sutton AJ, Jones DR, Rushton L, Abrams KR. A systematic review of sys
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Biering-Sørensen F, Charlifue S, Devivo MJ, Grinnon ST, Kleitman N, Lu Y, Odenk
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

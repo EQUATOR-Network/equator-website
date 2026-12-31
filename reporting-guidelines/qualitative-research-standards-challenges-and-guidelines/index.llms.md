@@ -40,6 +40,10 @@ Malterud K. Qualitative research: standards, challenges, and guidelines. Lancet.
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

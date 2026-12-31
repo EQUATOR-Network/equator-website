@@ -48,6 +48,10 @@ Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in repo
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

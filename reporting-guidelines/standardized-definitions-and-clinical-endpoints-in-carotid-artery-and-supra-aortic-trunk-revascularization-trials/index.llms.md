@@ -6,7 +6,7 @@
 
 **Provided for**
 
-Reporting tandardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials
+Reporting standardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials
 
 **Relevant URLs** **(full-text if available)**
 
@@ -41,6 +41,10 @@ Read the [full text](https://doi.org/10.1002/ccd.22560) of the guidance.
 Nedeltchev K, Pattynama PM, Biaminoo G, Diehm N, Jaff MR, Hopkins LN, Ramee S, van Sambeek M, Talen A, Vermassen F, Cremonesi A; DEFINE Group. Standardized definitions and clinical endpoints in carotid artery and supra-aortic trunk revascularization trials. Catheter Cardiovasc Interv. 2010;76(3):333-344. PMID: [20506555](https://pubmed.ncbi.nlm.nih.gov/20506555/) [full text](https://doi.org/10.1002/ccd.22560)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

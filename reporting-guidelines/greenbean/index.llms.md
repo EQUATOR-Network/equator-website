@@ -44,6 +44,10 @@ Ewen JB, Bablioni C, Collins GS, Ethridge LE, Gotman J, Ikeda A, Karoly PJ, Pott
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

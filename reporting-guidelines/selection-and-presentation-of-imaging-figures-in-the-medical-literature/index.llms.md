@@ -40,6 +40,10 @@ Siontis GC, Patsopoulos NA, Vlahos AP, Ioannidis JP. Selection and presentation 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

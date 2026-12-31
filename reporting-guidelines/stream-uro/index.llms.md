@@ -44,6 +44,10 @@ Kwong JCC, McLoughlin LC, Haider M, Goldenberg MG, Erdman L, Rickard M, Lorenzo 
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

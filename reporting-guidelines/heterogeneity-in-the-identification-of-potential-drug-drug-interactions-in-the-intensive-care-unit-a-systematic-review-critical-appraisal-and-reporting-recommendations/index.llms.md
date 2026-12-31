@@ -42,6 +42,10 @@ Bakker T, Dongelmans DA, Nabovati E, Eslami S, de Keizer NF, Abu-Hanna A, Klopot
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Atkinson KM, Koenka AC, Sanchez CE, Moshontz H, Cooper H. Reporting standards fo
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

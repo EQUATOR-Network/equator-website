@@ -44,6 +44,10 @@ Agarwal S, LeFevre AE, Lee J, L’’Engle K, Mehl G, Sinha C, Labrique A; for t
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

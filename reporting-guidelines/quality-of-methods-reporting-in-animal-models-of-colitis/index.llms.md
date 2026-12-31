@@ -40,6 +40,10 @@ Bramhall M, Flórez-Vargas O, Stevens R, Brass A, Cruickshank S. Quality of meth
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

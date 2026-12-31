@@ -42,6 +42,10 @@ Zrubka Z, Champion A, Holtorf AP, Di Bidino R, Earla JR, Boltyenkov AT, Tabata-K
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

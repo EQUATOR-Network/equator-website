@@ -42,6 +42,10 @@ Gardner IA, Nielsen SS, Whittington RJ, Collins MT, Bakker D, Harris B, Sreevats
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

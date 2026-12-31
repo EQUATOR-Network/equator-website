@@ -8,7 +8,7 @@ RESERVE
 
 **Provided for**
 
-Reporting systemtic reviews in ethics
+Reporting systematic reviews in ethics
 
 **Relevant URLs** **(full-text if available)**
 
@@ -41,6 +41,10 @@ Read the [full text](https://doi.org/10.12688/bioethopenres.17486.1) of RESERVE.
 Kahrass H, Borry P, Gastmans C, Ives J, van der Graaf R, Strech S, Mertz M. RESERVE - REporting of SystEmatic ReViews in Ethics: development, explanations and examples \[version 1; peer review: 1 approved, 1 approved with reservations\]. Bioethics Open Research 2023, 1:4. [full text](https://doi.org/10.12688/bioethopenres.17486.1)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

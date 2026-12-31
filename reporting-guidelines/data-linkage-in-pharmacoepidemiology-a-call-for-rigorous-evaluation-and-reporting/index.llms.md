@@ -40,6 +40,10 @@ Pratt NL, Mack CD, Meyer AM, Davis KJ, Hammill BG, Hampp C, Setoguchi S, Raman S
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

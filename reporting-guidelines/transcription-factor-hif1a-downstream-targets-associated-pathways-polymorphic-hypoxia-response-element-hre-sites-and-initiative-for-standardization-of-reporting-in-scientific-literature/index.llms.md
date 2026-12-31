@@ -40,6 +40,10 @@ Slemc L, Kunej T. Transcription factor HIF1A: downstream targets, associated pat
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

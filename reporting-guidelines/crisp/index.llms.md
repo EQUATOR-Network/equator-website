@@ -44,6 +44,10 @@ Phillips WR, Sturgiss E, Glasziou P, Hartman TCO, Orkin AM, Prathivadi P, Reeve 
 
 ## Additional information
 
+**Record last updated**
+
+21 November 2026
+
 **Language**
 
 English

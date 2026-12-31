@@ -40,6 +40,10 @@ Comenzo RL, Reece D, Palladini G, Seldin D, Sanchorawala V, Landau H, Falk R, We
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

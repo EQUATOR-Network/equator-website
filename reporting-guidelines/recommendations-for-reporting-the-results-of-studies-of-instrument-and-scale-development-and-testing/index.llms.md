@@ -42,6 +42,10 @@ Streiner DL, Kottner J. Recommendations for reporting the results of studies of 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

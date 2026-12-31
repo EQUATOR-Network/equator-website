@@ -42,6 +42,10 @@ Beg MJ. Qualitative Methods in Mental Health Research: Standards for Ethical Inq
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

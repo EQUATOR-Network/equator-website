@@ -53,6 +53,10 @@ J Clin Epidemiol. 2023; 158: 149-165. PMID: [37100738](https://pubmed.ncbi.nlm.n
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 **Availability in additional languages**

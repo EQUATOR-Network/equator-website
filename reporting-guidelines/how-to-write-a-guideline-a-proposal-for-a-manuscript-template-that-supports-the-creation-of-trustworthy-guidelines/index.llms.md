@@ -40,6 +40,10 @@ Nieuwlaat R, Wiercioch W, Brożek JL, Santesso NAM, Kunkle R, Alonso-Coello P, A
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

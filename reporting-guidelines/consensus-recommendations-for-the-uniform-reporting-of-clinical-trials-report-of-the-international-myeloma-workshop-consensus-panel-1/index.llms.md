@@ -40,6 +40,10 @@ Rajkumar SV, Harousseau JL, Durie B, Anderson KC, Dimopoulos M, Kyle R, Blade J,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 **Availability in additional languages**

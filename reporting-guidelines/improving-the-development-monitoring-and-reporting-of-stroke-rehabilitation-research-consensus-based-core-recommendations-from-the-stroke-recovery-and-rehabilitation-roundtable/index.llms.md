@@ -40,6 +40,10 @@ Walker MF, Hoffmann TC, Brady MC, Dean CM, Eng JJ, Farrin AJ, Felix C, Forster A
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

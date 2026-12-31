@@ -40,6 +40,10 @@ Wang R, Lagakos SW, Ware JH, Hunter DJ, Drazen JM. Statistics in medicine–repo
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ James J, Costello JT, Edwards-Price S, Smith T, McAuley A, Scott BE, Dimitrakoul
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

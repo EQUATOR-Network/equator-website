@@ -46,6 +46,10 @@ Duncan E, O’Cathain A, Rousseau N, Croot L, Sworn K, Turner KM, Yardley L, Hod
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

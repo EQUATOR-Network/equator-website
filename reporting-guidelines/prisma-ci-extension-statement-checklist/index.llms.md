@@ -44,6 +44,10 @@ Guise JM, Butler ME, Chang C, Viswanathan M, Pigott T, Tugwell P; Complex Interv
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

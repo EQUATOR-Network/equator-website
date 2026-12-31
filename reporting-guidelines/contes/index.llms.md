@@ -44,6 +44,10 @@ Ekhtiari H, Ghobadi-Azbari P, Thielscher A, Antal A, Li LM, Shereen AD, Cabral-C
 
 ## Additional information
 
+**Record last updated**
+
+05 December 2026
+
 **Language**
 
 English

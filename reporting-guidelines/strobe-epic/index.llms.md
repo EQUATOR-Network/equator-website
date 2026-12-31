@@ -44,6 +44,10 @@ Murthy S, Marchello CS, Hagedoorn NN, Faigan S, Andrews JR, Antillón M, Armah G
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

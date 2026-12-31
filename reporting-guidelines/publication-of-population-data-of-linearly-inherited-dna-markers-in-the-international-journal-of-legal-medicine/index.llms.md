@@ -40,6 +40,10 @@ Parson W, Roewer L. Publication of population data of linearly inherited DNA mar
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

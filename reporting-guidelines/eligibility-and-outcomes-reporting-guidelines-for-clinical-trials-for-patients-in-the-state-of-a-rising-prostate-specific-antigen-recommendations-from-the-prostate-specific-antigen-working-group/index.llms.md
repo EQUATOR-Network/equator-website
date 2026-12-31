@@ -40,6 +40,10 @@ Scher HI, Eisenberger M, D’Amico AV, Halabi S, Small EJ, Morris M, Kattan MW, 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

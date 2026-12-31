@@ -44,6 +44,10 @@ Timmerman ME, De Bildt A, Urban J. The GRoNC: Guidelines for Reporting on Norm-R
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

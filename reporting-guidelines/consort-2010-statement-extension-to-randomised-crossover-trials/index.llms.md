@@ -42,6 +42,10 @@ Dwan K, Li T, Altman DG, Elbourne D. CONSORT 2010 statement: extension to random
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

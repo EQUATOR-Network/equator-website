@@ -40,6 +40,10 @@ Zanoni G, Girolomoni G, Bonetto C, Trotta F, Häusermann P, Opri R, Bonhoeffer J
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

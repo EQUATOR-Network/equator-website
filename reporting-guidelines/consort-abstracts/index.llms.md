@@ -42,6 +42,10 @@ Hopewell S, Clarke M, Moher D, Wager E, Middleton P, Altman DG, Schulz KF, the C
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

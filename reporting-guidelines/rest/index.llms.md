@@ -44,6 +44,10 @@ Launay E, Cohen JF, Bossuyt PM, Buekens P, Deeks J, Dye T, Feltbower R, Ferrari 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

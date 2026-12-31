@@ -42,6 +42,10 @@ Slade SC, Dionne CE, Underwood M, Buchbinder R, Beck B, Bennell K, Brosseau L, C
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

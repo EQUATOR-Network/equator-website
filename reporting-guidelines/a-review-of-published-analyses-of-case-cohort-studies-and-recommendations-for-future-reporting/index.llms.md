@@ -42,6 +42,10 @@ Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published ana
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

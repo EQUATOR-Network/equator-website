@@ -44,6 +44,10 @@ Mirzayi C, Renson A; Genomic Standards Consortium; Massive Analysis and Quality 
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

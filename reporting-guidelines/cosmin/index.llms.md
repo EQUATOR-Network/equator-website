@@ -48,6 +48,10 @@ Download the [COSMIN Explanation & Elaboration](https://www.cosmin.nl/wp-content
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

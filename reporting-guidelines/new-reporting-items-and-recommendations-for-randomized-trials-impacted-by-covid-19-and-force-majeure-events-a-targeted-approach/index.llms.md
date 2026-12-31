@@ -40,6 +40,10 @@ Leung TH, Ho JC, El Helali A, Vokes EE, Wang X, Pang H. New reporting items and 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

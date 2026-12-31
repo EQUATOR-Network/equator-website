@@ -46,6 +46,10 @@ Hamilton S, Bernstein AB, Blakey G, Fagan V, Farrow T, Jordan D, Seiler W, Shann
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

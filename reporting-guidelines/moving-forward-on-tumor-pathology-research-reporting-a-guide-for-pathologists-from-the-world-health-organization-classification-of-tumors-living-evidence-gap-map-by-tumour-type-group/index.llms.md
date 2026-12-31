@@ -40,6 +40,10 @@ Colling R, Indave I, Del Aguilla J, Cierco Jimenez R, Campbell F, Chechlinska M,
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

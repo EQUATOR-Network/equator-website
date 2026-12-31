@@ -44,6 +44,10 @@ Betts JA, Gonzalez JT, Burke LM, Close GL, Garthe I, James LJ, Jeukendrup AE, Mo
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

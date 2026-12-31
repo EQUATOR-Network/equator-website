@@ -44,6 +44,10 @@ Xun Y, Estill J, Khabsa J, Florez ID, Guyatt GH, Norris SL, Lee MS, Ozaki A, Qas
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

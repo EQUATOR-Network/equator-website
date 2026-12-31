@@ -40,6 +40,10 @@ Moberg-Mogren E, Nelson D. Evaluating the quality of reporting occupational ther
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

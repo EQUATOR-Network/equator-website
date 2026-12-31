@@ -44,6 +44,10 @@ Ward L, Nault D, Cramer H, Moonaz S. Development of the CLARIFY (CheckList stAnd
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

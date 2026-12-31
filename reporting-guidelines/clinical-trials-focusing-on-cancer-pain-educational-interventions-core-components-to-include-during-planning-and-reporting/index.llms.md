@@ -40,6 +40,10 @@ Stiles CR, Biondo PD, Cummings G, Hagen NA. Clinical trials focusing on cancer p
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

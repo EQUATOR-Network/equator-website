@@ -42,6 +42,10 @@ Spitschan M, Stefani O, Blattner P, Gronfier C, Lockley SW, Lucas RJ. How to Rep
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

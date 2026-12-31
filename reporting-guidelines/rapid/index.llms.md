@@ -44,6 +44,10 @@ Jayaraman J, Dhar V, Donly KJ, Priya E, Raggio DP, Childers NK, Wright TJ, Nagen
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 **Availability in additional languages**

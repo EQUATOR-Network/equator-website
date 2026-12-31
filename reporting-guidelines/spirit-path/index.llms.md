@@ -44,6 +44,10 @@ Kendall TJ, Robinson M, Brierley DJ, Lim SJ, O’Connor DJ, Shaaban AM, Lewis I,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

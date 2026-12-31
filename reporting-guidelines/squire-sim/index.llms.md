@@ -42,6 +42,10 @@ Stone KP, Rutman L, Calhoun AW, Reid J, Maa T, Bajaj K, Auerbach MA, Cheng A, Da
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

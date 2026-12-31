@@ -40,6 +40,10 @@ Berling I, Hatten BW, Hoffman RS, Othong R, Roberts DM, Mustafa RA, Yates C, Cor
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

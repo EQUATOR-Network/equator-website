@@ -44,6 +44,10 @@ Spitschan M, Kervezee L, Lok R, McGlashan E, Najjar RP; ENLIGHT Consortium. ENLI
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

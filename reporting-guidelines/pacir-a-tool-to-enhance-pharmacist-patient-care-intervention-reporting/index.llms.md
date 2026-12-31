@@ -42,6 +42,10 @@ Clay PG, Burns AL, Isetts BJ, Hirsch JD, Kliethermes MA, Planas LG. PaCIR: A too
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

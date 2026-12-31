@@ -44,6 +44,10 @@ Portell M, Anguera MT, Chacón-Moscoso S, Sanduvete-Chaves S. Guidelines for rep
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

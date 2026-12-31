@@ -44,6 +44,10 @@ Cambon L, Minary L, Ridde V, Alla F. A tool to analyze the transferability of he
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

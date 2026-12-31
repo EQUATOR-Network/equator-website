@@ -43,6 +43,10 @@ Patel MK, Bergeri I, Bresee JS, Cowling BJ, Crowcroft NS, Fahmy K, Hirve S, Kang
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

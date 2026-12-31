@@ -46,6 +46,10 @@ ParDe-DHI [checklist](../../reporting-guidelines/parde-dhi/ParDE-DHI_checklist.p
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

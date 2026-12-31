@@ -16,7 +16,7 @@ Read the [full text](https://doi.org/10.1136/bmj.n71) of PRISMA 2020. See below 
 \
 Complete an interactive [PRISMA 2020 checklist](../../reporting-guidelines/prisma/prisma-checklist.llms.md), which you can save and upload when submitting your paper to a journal.\
 \
-Complete an interactive [PRISMA-2020 flow diagam](../../reporting-guidelines/prisma/prisma-flow-diagram.llms.md), which you can save and include in your paper
+Complete an interactive [PRISMA-2020 flow diagram](../../reporting-guidelines/prisma/prisma-flow-diagram.llms.md), which you can save and include in your paper
 
 **PubMed ID**
 
@@ -63,6 +63,10 @@ Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tet
 
 ## Additional information
 
+**Record last updated**
+
+31 December 2026
+
 **Language**
 
 English
@@ -70,7 +74,7 @@ English
 **Availability in additional languages**
 
 **PRISMA 2020 translations**\
-The PRISMA 2020 Statement is available in [Italian (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-Italian.pdf), [Croation (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_statement_Croatian.pdf), [Greek (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_Statement_Greek.pdf), [Japanese (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_Japanese.pdf), [Brazilian Portuguese (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-statement-BRAZILIAN-PORTUGUESE.pdf), and [Spanish (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-Spanish.pdf).\
+The PRISMA 2020 Statement is available in [Italian (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-Italian.pdf), [Croatian (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_statement_Croatian.pdf), [Greek (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_Statement_Greek.pdf), [Japanese (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_Japanese.pdf), [Brazilian Portuguese (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-statement-BRAZILIAN-PORTUGUESE.pdf), and [Spanish (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-Spanish.pdf).\
 \
 The PRISMA 2020 Checklist is available in [Chinese Simplified (Word)](https://www.prisma-statement.org/s/PRISMA_2020_checklist_Chinese.docx), [Chinese Traditional (PDF)](https://www.prisma-statement.org/s/PRISMA_2020-checklist_Traditional-Chinese_update.pdf), [French (Word)](https://www.prisma-statement.org/s/PRISMA_2020_checklist_fr-b26g.docx), [Greek (PDF)](https://www.prisma-statement.org/s/PRISMA_2020_checklist_Greek.pdf), [Japanese (PDF)](https://www.prisma-statement.org/s/PRISMA-Japanese-Table-1-PRISMA-2020-item-checklist.pdf), [Korean (Word)](https://www.prisma-statement.org/s/PRISMA_2020_Korean_Checklist-dyx5.docx), [European Portuguese (Word)](https://www.prisma-statement.org/s/PRISMA-2020-checklist-EUROPEAN-PORTUGUESE-8rrx.docx), and [Turkish (PDF)](https://www.prisma-statement.org/s/PRISMA-2020-checklist-Turkish-version.pdf).\
 \

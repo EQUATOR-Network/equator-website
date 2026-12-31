@@ -40,6 +40,10 @@ Witkiewitz K, Finney JW, Harris AH, Kivlahan DR, Kranzler HR. Guidelines for the
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

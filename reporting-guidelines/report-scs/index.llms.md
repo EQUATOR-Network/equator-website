@@ -44,6 +44,10 @@ Malik RN, Samejima S, Shackleton C, Miller T, Pedrocchi ALG, Rabchevsky AG, Mori
 
 ## Additional information
 
+**Record last updated**
+
+29 November 2026
+
 **Language**
 
 English

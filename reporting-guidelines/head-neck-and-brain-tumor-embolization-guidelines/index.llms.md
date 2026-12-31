@@ -40,6 +40,10 @@ Duffis EJ, Gandhi CD, Prestigiacomo CJ, Abruzzo T, Albuquerque F, Bulsara KR, De
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

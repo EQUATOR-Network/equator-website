@@ -47,6 +47,10 @@ Int J Nurs Stud. 2011; 48: 661-671. PMID: [21514934](https://pubmed.ncbi.nlm.nih
 
 ## Additional information
 
+**Record last updated**
+
+30 December 2026
+
 **Language**
 
 English

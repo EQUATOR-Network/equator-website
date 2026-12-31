@@ -44,6 +44,10 @@ Blatter C, Hamilton P, Bachnick S, Zúñiga F, Ausserhofer D, Simon M; RANCARE C
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Hollander JE, Blomkalns AL, Brogan GX, Diercks DB, Field JM, Garvey JL, Gibler W
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

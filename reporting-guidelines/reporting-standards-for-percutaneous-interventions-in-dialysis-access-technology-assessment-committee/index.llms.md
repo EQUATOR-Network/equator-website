@@ -40,6 +40,10 @@ Gray RJ, Sacks D, Martin LG, Trerotola SO; Society of Interventional Radiology T
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

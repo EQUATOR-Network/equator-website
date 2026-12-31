@@ -44,6 +44,10 @@ Bose K, Gupta P, Adams L, Agrawal R, Aboian M, Basu S, Brunak S, Chang K, Chu LC
 
 ## Additional information
 
+**Record last updated**
+
+30 December 2026
+
 **Language**
 
 English

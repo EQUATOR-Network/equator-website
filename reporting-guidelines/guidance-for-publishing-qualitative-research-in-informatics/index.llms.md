@@ -42,6 +42,10 @@ Ancker JS, Benda NC, Reddy M, Unertl KM, Veinot T. Guidance for publishing quali
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

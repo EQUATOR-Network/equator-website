@@ -40,6 +40,10 @@ Kent DM, Rothwell PM, Ioannidis JP, Altman DG, Hayward RA. Assessing and reporti
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

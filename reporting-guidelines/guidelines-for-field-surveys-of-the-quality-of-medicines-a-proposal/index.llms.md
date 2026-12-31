@@ -42,6 +42,10 @@ Newton PN, Lee SJ, Goodman C, Fernandez FM, Yeung S, Phanouvong S, Kaur H, Amin 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

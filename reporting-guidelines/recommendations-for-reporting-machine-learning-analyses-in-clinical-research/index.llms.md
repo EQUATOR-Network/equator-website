@@ -40,6 +40,10 @@ Stevens LM, Mortazavi BJ, Deo RC, Curtis L, Kao DP. Recommendations for Reportin
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

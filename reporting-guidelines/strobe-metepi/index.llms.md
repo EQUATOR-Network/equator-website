@@ -40,6 +40,10 @@ Kelly RS, Reinke SN, Lorentzen G, Chatziioannou AC, Loo RL, Brennan L, Jensen MK
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

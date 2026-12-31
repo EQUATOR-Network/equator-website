@@ -40,6 +40,10 @@ af Wåhlberg AE. A reporting guide for studies on individual differences in traf
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

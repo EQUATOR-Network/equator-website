@@ -45,6 +45,10 @@ Zadro JR, Ferreira GE, Stahl-Timmins W, Egger V, Elkins MR, Gamble AR, O’Keeff
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

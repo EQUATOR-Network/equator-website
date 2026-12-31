@@ -23,7 +23,7 @@ If you are struggling to figure out what kind of study the authors have done, th
 
 - If the manuscript reports the design of a study that hasn’t yet been done, it is a **protocol**
 - If the manuscript reports on a collection of the existing literature, it is a **review**
-- If the authors set some inclusion criteria, then collected all relevant articles for including in their review, it is a \[**systematic review**\]
+- If the authors set some inclusion criteria, then collected all relevant articles for inclusion in their review, it is a \[**systematic review**\]
 - If the authors picked a representative collection of articles to include in their review, it is a **narrative review**
 - **Qualitative research** collects descriptive data, such as unstructured interviews, a story, or a case study
 - **Quantitative research** collects numerical data, such as height and weight

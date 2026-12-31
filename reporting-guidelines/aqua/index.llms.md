@@ -46,6 +46,10 @@ Tomaszewski KA, Henry BM, Ramakrishnan PK, Roy J, Vikse J, Loukas M, Tubbs RS, W
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 English

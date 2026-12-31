@@ -40,6 +40,10 @@ Rundback JH, Sacks D, Kent KC, Cooper C, Jones D, Murphy T, Rosenfield K, White 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

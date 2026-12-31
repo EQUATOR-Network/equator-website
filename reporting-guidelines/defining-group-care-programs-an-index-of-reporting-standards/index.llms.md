@@ -40,6 +40,10 @@ Lee BR, Barth RP. Defining Group Care Programs: An Index of Reporting Standards.
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

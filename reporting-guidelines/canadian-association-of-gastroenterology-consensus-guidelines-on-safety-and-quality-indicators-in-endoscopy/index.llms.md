@@ -40,6 +40,10 @@ Armstrong D, Barkun A, Bridges R, Carter R, de Gara C, Dube C, Enns R, Hollingwo
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Courvoisier DS, Lauper K, Kedra J, de Wit M, Fautrel B, Frisell T, Hyrich KL, Ia
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

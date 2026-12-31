@@ -44,6 +44,10 @@ Mbuagbaw L, Garcia C, Brenner B, Cecchini D, Chakroun M, Djiadeu P, Holguin A, M
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

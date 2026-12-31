@@ -44,6 +44,10 @@ Li X, Huang L, Wang L, Jin X, Zhou Q, Ma Y, Wang Q, Wang T, Hu X, Ye D, Mao Y, X
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

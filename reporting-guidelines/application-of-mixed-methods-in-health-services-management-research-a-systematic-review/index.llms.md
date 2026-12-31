@@ -40,6 +40,10 @@ Lee SD, Iott B, Banaszak-Holl J, Shih SF, Raj M, Johnson KE, Kiessling K, Moore-
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

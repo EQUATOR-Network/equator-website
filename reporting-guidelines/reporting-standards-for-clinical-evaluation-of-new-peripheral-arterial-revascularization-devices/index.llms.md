@@ -40,6 +40,10 @@ Sacks D, Marinelli DL, Martin LG, Spies JB; Society of Interventional Radiology 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

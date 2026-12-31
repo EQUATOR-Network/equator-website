@@ -44,6 +44,10 @@ First draft of the STROBE checklist of items to be included when reporting obser
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

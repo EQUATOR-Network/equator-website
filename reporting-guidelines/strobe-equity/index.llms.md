@@ -53,6 +53,10 @@ JAMA Netw Open. 2025;8:e2532512. [PMID 40899932](https://pubmed.ncbi.nlm.nih.gov
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 **Availability in additional languages**

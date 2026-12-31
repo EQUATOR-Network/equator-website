@@ -40,6 +40,10 @@ Moss F, Thompson R. A new structure for quality improvement reports. Qual Health
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

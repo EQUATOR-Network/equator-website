@@ -40,6 +40,10 @@ Puhan MA, ter RG, Eichler K, Steurer J, Bachmann LM. More medical journals shoul
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Darcourt J, Booij J, Tatsch K, Varrone A, Vander Borght T, Kapucu OL, Någren K,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

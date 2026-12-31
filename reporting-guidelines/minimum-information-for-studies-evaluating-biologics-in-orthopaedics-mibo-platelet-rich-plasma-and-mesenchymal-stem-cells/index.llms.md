@@ -45,6 +45,10 @@ Murray IR, Geeslin AG, Goudie EB, Petrigliano FA, LaPrade RF. Minimum Informatio
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

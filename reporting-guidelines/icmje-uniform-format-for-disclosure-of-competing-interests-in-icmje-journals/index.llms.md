@@ -40,6 +40,10 @@ ICMJE: Uniform Format for Disclosure of Competing Interests in ICMJE Journals. U
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

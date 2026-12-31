@@ -44,6 +44,10 @@ Cadenas-Sanchez C, Fernández-Rodríguez R, Martínez-Vizcaíno V, de Los Reyes 
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Rahman E, Philip-Dormston WG, Webb WR, Rao P, Carruthers JD, Carruthers A, Swift
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

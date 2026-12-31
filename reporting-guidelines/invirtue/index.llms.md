@@ -45,6 +45,10 @@ Slatman S, Harvie D, van der Heijden M, Bulle L, Dejaco B, van Goor H, Groenveld
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

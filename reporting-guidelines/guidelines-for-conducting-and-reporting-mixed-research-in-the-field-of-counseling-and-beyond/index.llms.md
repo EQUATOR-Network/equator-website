@@ -40,6 +40,10 @@ Leech NL, Onwuegbuzie AJ. Guidelines for conducting and reporting mixed research
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

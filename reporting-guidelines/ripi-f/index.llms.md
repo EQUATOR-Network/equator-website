@@ -44,6 +44,10 @@ Lopez-Alcalde J, Yakoub N, Wolf M, Munder T, von Elm E, Flückiger C, Steinert C
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

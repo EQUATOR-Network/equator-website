@@ -40,6 +40,10 @@ Gotta V, Dao K, Rodieux F, Buclin T, Livio F, Pfister M. Guidance to develop ind
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

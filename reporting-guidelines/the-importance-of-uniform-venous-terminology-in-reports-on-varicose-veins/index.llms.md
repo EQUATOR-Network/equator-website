@@ -40,6 +40,10 @@ Vasquez MA, Munschauer CE. The importance of uniform venous terminology in repor
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

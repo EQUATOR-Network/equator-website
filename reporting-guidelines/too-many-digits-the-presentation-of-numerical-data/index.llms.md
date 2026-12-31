@@ -42,6 +42,10 @@ Cole TJ. Too many digits: the presentation of numerical data. Arch Dis Child. 20
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

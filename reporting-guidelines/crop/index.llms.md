@@ -42,6 +42,10 @@ Cruycke L, Swalens Y, Cornelis L, De Smedt A, Meyer S, Michielsen M, Putman K, V
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

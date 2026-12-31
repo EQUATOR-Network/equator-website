@@ -44,6 +44,10 @@ Esteves SC, Conforti A, Sunkara SK, Carbone L, Picarelli S, Vaiarelli A, Cimadom
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

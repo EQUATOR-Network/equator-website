@@ -40,6 +40,10 @@ Guilhot J, Baccarani M, Clark RE, Cervantes F, Guilhot F, Hochhaus A, Kulikov S,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

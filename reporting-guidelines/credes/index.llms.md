@@ -42,6 +42,10 @@ Jünger S, Payne SA, Brine J, Radbruch L, Brearley SG. Guidance on Conducting an
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Landis SC, Amara SG, Asadullah K, Austin CP, Blumenstein R, Bradley EW, Crystal 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

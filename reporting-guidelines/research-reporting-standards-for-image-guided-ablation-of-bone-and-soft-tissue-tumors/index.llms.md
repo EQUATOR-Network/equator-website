@@ -40,6 +40,10 @@ Callstrom MR, York JD, Gaba RC, Gemmete JJ, Gervais DA, Millward SF, Brown DB, D
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

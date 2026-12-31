@@ -40,6 +40,10 @@ Colbert AP, Spaulding K, Larsen A, Ahn AC, Cutro JA. Electrodermal activity at a
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

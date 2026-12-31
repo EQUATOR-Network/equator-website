@@ -40,6 +40,10 @@ Brookhart MA, Rassen JA, Schneeweiss S. Instrumental variable methods in compara
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

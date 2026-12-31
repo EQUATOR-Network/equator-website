@@ -42,6 +42,10 @@ Norgeot B, Quer G, Beaulieu-Jones BK, Torkamani A, Dias R, Gianfrancesco M, Arna
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 **Availability in additional languages**

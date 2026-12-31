@@ -60,6 +60,10 @@ Hróbjartsson A, Boutron I, Hopewell S, Moher D, Schulz KF, Collins GS, Tunn R, 
 
 ## Additional information
 
+**Record last updated**
+
+26 December 2026
+
 **Language**
 
 English

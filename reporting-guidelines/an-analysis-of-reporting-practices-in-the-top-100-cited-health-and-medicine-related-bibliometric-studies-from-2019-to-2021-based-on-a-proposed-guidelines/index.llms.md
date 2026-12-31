@@ -44,6 +44,10 @@ Koo M, Lin SC. An analysis of reporting practices in the top 100 cited health an
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

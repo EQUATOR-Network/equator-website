@@ -44,6 +44,10 @@ Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

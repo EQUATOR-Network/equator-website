@@ -40,6 +40,10 @@ Gurgel RK, Jackler RK, Dobie RA, Popelka GR. A new standardized format for repor
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -51,6 +51,10 @@ J Integr Complement Med. 2024;30(2):133-145. PMID: [38300148](https://pubmed.ncb
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 **Availability in additional languages**

@@ -44,6 +44,10 @@ Kirkham JJ, Gorst S, Altman DG, Blazeby JM, Clarke M, Tunis S, Williamson PR; CO
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

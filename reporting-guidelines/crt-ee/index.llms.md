@@ -44,6 +44,10 @@ de Souza Filho BAB, Tritany EF, Struchiner CJ. Checklist for Theoretical Report 
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 **Availability in additional languages**

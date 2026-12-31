@@ -45,6 +45,10 @@ Williams CM, Farlie M, Kolic J, Morrison SC, Paterson K, Hill M, Bonacci J, Bree
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

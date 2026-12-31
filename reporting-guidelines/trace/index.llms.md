@@ -40,6 +40,10 @@ Dibben GO, Brage S, Buman M, Collins GS, Duncan E, Foster C, Giurgiu M, Granat M
 
 ## Additional information
 
+**Record last updated**
+
+10 December 2026
+
 **Language**
 
 English

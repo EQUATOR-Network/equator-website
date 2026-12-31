@@ -40,6 +40,10 @@ Chang A, Gibson IW, Cohen AH, Weening JJ, Jennette JC, Fogo AB; Renal Pathology 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

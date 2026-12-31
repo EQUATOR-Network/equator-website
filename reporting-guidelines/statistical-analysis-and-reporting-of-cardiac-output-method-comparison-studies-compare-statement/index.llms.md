@@ -44,6 +44,10 @@ Saugel B, Hapfelmeier A, Flick M, Rinehart J, Thiele RH, Vistisen ST, Bartels K,
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

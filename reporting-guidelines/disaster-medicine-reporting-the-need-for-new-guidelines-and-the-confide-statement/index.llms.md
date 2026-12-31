@@ -42,6 +42,10 @@ Bradt DA, Aitken P. Disaster medicine reporting: the need for new guidelines and
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

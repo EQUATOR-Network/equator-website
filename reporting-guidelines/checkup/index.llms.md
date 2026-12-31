@@ -44,6 +44,10 @@ Vernooij RWM, Alonso-Coello P, Brouwers M, Martínez García L, CheckUp Panel. R
 
 ## Additional information
 
+**Record last updated**
+
+21 November 2026
+
 **Language**
 
 English

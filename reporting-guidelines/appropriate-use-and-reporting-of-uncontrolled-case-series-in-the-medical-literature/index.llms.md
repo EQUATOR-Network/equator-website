@@ -40,6 +40,10 @@ Kempen JH. Appropriate use and reporting of uncontrolled case series in the medi
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

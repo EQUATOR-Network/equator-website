@@ -42,6 +42,10 @@ Lang TA, Talerico C, Siontis GCM. Documenting Clinical and Laboratory Images in 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

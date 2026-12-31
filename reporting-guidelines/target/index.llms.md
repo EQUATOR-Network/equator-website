@@ -49,6 +49,10 @@ JAMA 2025; 334: 1084-1093. PMID: [40899949](https://pubmed.ncbi.nlm.nih.gov/4089
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

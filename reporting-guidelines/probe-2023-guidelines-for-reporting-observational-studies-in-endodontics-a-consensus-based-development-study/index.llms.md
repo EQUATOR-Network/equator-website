@@ -44,6 +44,10 @@ Nagendrababu V, Duncan HF, Fouad AF, Kirkevang LL, Parashos P, Pigg M, Vaeth M, 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Faurholt-Jepsen M, Geddes JR, Goodwin GM, Bauer M, Duffy A, Vedel Kessing L, Sau
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -41,6 +41,10 @@ BMJ. 2016;355:i5078.
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

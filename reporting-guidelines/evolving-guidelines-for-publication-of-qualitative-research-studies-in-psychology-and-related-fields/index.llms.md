@@ -40,6 +40,10 @@ Elliott R, Fischer CT, Rennie DL. Evolving guidelines for publication of qualita
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Whalen M, Bissett K, Ascenzi J, Budhathoki C. Reporting guidelines for evidence-
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ Eysenbach G; CONSORT-EHEALTH Group. CONSORT-EHEALTH: improving and standardizing
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

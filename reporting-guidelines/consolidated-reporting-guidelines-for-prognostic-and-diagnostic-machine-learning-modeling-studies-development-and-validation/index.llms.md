@@ -42,6 +42,10 @@ Klement W, El Emam K. Consolidated Reporting Guidelines for Prognostic and Diagn
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

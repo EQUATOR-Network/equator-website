@@ -42,6 +42,10 @@ Roland D, Spurr J, Cabrera D. Initial Standardized Framework for Reporting Socia
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

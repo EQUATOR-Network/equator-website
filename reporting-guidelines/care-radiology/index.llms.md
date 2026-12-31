@@ -44,6 +44,10 @@ Wang M, Luo X, Xiao X, Zhang L, Wang Q, Wang S, Wang X, Xue H, Zhang L, Chen Y, 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

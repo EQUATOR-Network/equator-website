@@ -40,6 +40,10 @@ Fernandes RM, van der Lee JH, Offringa M. A systematic review of the reporting o
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -38,6 +38,10 @@ International Society for Medical Publication Professionals Code of Ethics. The 
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

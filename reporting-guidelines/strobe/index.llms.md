@@ -69,6 +69,10 @@ Ann Intern Med. 2007;147(8):W163-94. PMID: [17938389](https://pubmed.ncbi.nlm.ni
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

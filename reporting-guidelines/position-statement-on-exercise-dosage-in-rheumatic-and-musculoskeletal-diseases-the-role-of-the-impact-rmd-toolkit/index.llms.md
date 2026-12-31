@@ -44,6 +44,10 @@ Metsios GS, Brodin N, Vlieland TPMV, Van den Ende CHM, Stavropoulos-Kalinoglou A
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

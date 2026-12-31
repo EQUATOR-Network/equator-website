@@ -44,6 +44,10 @@ Vlake JH, Drop DLQ, Van Bommel J, Riva G, Wiederhold BK, Cipresso P, Rizzo AS, R
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

@@ -51,6 +51,10 @@ J Med Libr Assoc. 2021;109(2):174-200. PMID: [34285662](https://pubmed.ncbi.nlm.
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

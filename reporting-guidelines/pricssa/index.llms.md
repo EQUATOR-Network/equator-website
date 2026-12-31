@@ -42,6 +42,10 @@ Seidenberg AB, Moser RP, West BT. Preferred Reporting Items for Complex Sample S
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

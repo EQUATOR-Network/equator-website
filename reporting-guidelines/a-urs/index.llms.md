@@ -44,6 +44,10 @@ Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Adult Ureteroscopy (A-URS) Ch
 
 ## Additional information
 
+**Record last updated**
+
+30 December 2026
+
 **Language**
 
 English

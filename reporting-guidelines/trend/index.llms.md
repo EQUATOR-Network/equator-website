@@ -47,6 +47,10 @@ Des Jarlais DC, Lyles C, Crepaz N, Trend Group. Improving the reporting quality 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

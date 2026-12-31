@@ -40,6 +40,10 @@ Radvany MG, Murphy KJ, Millward SF, Barr JD, Clark TW, Halin NJ, Kinney TB, Kund
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

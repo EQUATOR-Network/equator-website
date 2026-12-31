@@ -54,6 +54,10 @@ Lancet Digital Health. 2020;2(10):e537-e548.PMID: [33328048](https://pubmed.ncbi
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 **Availability in additional languages**

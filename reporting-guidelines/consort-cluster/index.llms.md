@@ -46,6 +46,10 @@ Campbell MK, Piaggio G, Elbourne DR, Altman DG; for the CONSORT Group. Consort 2
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

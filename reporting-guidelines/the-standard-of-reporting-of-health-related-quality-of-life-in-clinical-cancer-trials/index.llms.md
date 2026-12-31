@@ -40,6 +40,10 @@ Lee CW, Chi KN. The standard of reporting of health-related quality of life in c
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

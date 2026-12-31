@@ -42,6 +42,10 @@ Robb SL, Story KM, Harman E, Burns DS, Bradt J, Edwards E, Golden TL, Gold C, Iv
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

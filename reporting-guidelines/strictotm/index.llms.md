@@ -44,6 +44,10 @@ Zhang X, Liang F, Lau CT, Chan JC, Wang N, Deng J, Wang J, Ma Y, Zhong LLD, Zhao
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

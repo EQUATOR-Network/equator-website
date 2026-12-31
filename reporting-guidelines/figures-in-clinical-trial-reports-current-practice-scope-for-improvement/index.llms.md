@@ -40,6 +40,10 @@ Pocock SJ, Travison TG, Wruck LM. Figures in clinical trial reports: current pra
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

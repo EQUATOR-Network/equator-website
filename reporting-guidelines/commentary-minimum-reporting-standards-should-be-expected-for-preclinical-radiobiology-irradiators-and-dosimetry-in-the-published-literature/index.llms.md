@@ -42,6 +42,10 @@ Trompier F, DeWerd LA, Poirier Y, Dos Santos M, Sheng K, Kunugi KA, Winters TA, 
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

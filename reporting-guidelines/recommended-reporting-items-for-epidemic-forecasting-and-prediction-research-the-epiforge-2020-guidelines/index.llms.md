@@ -44,6 +44,10 @@ Pollett S, Johansson MA, Reich NG, Brett-Major D, Del Valle SY, Venkatramanan S,
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

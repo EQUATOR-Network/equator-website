@@ -45,6 +45,10 @@ Surg Obes Relat Dis. 2015;11(3):489-506. PMID: [26093765](https://pubmed.ncbi.nl
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

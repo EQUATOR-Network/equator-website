@@ -50,6 +50,10 @@ BMJ. 2022;378:e069048. PMID: [36562446](https://pubmed.ncbi.nlm.nih.gov/36562446
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

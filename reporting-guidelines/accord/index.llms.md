@@ -51,6 +51,10 @@ Logullo P, van Zuuren EJ, Winchester CC, Tovey D, Gattrell WT, Price A, Harrison
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

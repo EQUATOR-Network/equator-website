@@ -44,6 +44,10 @@ Moore-Clingenpeel M, Greenhawt M, Shaker M. Reporting guidelines for allergy and
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

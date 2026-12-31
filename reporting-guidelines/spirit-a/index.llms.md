@@ -44,6 +44,10 @@ Duan Y, Lin H, Zhou Z, Lee MS, Alraek T, Chan AW, Chen Y, Lee YS, Kim TH, Liu J,
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -42,6 +42,10 @@ van Heuvelen MJG, Rittweger J, Judex S, Sañudo B, Seixas A, Fuermaier ABM, Tuch
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

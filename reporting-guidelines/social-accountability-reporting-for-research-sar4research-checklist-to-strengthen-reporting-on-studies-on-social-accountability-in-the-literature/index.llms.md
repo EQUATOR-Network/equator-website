@@ -42,6 +42,10 @@ Kraft JM, Paina L, Boydell V, Elnakib S, Sihotang A, Bailey A, Tolmie C. Social 
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

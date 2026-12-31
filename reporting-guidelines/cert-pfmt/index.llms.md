@@ -42,6 +42,10 @@ Slade SC, Morris ME, Frawley H, Hay-Smith J. Comprehensive reporting of pelvic f
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

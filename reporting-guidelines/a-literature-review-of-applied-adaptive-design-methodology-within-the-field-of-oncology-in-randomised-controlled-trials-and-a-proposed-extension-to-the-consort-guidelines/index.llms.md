@@ -40,6 +40,10 @@ Mistry P, Dunn JA, Marshall A. A literature review of applied adaptive design me
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

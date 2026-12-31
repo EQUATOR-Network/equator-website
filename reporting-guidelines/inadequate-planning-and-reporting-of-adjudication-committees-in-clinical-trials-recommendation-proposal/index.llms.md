@@ -40,6 +40,10 @@ Dechartres A, Boutron I, Roy C, Ravaud P. Inadequate planning and reporting of a
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

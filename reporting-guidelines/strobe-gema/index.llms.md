@@ -44,6 +44,10 @@ Kingsbury C, Buzzi M, Chaix B, Kanning M, Khezri S, Kiani B, Kirchner TR, Maurel
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

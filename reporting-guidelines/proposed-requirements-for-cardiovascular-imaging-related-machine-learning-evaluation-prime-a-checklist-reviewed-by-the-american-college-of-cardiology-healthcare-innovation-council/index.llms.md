@@ -42,6 +42,10 @@ Sengupta PP, Shrestha S, Berthon B, Messas E, Donal E, Tison GH, Min JK, D’hoo
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

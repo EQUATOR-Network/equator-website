@@ -45,6 +45,10 @@ Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, J
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 **Availability in additional languages**

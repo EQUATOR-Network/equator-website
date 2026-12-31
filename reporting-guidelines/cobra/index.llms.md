@@ -46,6 +46,10 @@ Bravo E, Calzolari A, De Castro P, Mabile L, Napolitani F, Rossi AM, Cambon-Thom
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

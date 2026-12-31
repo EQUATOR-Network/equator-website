@@ -42,6 +42,10 @@ Zavada J, Dixon WG, Askling J. Launch of a checklist for reporting longitudinal 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

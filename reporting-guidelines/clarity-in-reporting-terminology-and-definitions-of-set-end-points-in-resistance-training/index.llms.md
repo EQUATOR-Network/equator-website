@@ -42,6 +42,10 @@ Steele J, Fisher J, Giessing J, Gentil P. Clarity in Reporting Terminology and D
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -44,6 +44,10 @@ Shaw SE, Paparini S, Murdoch J, Green J, Greenhalgh T, Hanckel B, James HM, Pett
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

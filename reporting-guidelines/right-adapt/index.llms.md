@@ -44,6 +44,10 @@ Song Y, Alonso-Coello P, Ballesteros M, Cluzeau F, Vernooij RWM, Arayssi T, Bhau
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

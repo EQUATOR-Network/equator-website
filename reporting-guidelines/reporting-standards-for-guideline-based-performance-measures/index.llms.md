@@ -42,6 +42,10 @@ Nothacker M, Stokes T, Shaw B, Lindsay P, Sipilä R, Follmann M, Kopp I; Guideli
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

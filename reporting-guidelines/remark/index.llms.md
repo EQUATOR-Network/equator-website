@@ -70,6 +70,10 @@ Sauerbrei W, Taube SE, McShane LM, Cavenagh MM, Altman DG. Reporting Recommendat
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

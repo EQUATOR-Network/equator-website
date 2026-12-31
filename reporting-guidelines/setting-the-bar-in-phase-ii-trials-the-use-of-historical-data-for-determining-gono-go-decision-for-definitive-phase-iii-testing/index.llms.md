@@ -40,6 +40,10 @@ Vickers AJ, Ballen V, Scher HI. Setting the bar in phase II trials: the use of h
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

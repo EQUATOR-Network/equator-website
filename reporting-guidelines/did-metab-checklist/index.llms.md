@@ -45,6 +45,10 @@ Ferguson JJA, Clarke ED, Stanford J, Gómez-Martín M, Jakstas T, Collins CE; DI
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

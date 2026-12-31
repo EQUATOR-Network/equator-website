@@ -40,6 +40,10 @@ Vijayakumar N, Mills KL, Alexander-Bloch A, Tamnes CK, Whittle S. Structural bra
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

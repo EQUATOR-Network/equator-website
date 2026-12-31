@@ -44,6 +44,10 @@ Negrini S, Arienti C, Armijo-Olivo S, Côté P, Heinemann AW, Kiekens C, Kumbhar
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 **Availability in additional languages**

@@ -42,6 +42,10 @@ van de Schoot R, Sijbrandij M, Winter SD, Depaoli S, Vermunt JK. Guidelines for 
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

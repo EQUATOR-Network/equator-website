@@ -49,6 +49,10 @@ Malar J. 2022 Jun 13;21(1):187. PMID: [35698123](https://pubmed.ncbi.nlm.nih.gov
 
 ## Additional information
 
+**Record last updated**
+
+28 November 2026
+
 **Language**
 
 English

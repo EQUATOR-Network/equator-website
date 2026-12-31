@@ -56,6 +56,10 @@ Neuropsychol Rehabil. 2016:1-15. PMID: [27499422](https://pubmed.ncbi.nlm.nih.go
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 English

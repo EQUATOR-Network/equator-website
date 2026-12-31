@@ -46,6 +46,10 @@ Hirt J, Nordhausen T, Fuerst T, Ewald H, Appenzeller-Herzog C, on behalf of the 
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

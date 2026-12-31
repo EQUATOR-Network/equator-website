@@ -40,6 +40,10 @@ Rothman DJ, McDonald WJ, Berkowitz CD, Chimonas SC, DeAngelis CD, Hale RW, Nisse
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

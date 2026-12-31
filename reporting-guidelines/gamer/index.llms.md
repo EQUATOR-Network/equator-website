@@ -46,6 +46,10 @@ Luo X, Tham YC, Giuffrè M, Ranisch R, Daher M, Lam K, Eriksen AV, Hsu CW, Ozaki
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 **Availability in additional languages**

@@ -40,6 +40,10 @@ Stout NK, Knudsen AB, Kong CY, McMahon PM, Gazelle GS. Calibration methods used 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

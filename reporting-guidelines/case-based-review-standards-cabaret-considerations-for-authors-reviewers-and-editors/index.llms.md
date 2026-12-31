@@ -42,6 +42,10 @@ Benlidayi IC, Gupta L. CAse-BAsed REview sTandards (CABARET): Considerations for
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

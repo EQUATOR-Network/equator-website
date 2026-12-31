@@ -40,6 +40,10 @@ Reeves BC, Gaus W. Guidelines for reporting non-randomised studies. Forsch Kompl
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

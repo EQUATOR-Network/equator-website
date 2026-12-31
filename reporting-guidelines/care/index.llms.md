@@ -16,7 +16,7 @@ A list of CARE articles can be found on the [CARE website](https://www.care-stat
 \
 The CARE checklist has been translated into [Chinese](CARE-checklist-Chinese-2013.pdf), [Croatian](CARE-checklist-Croatian-2013.pdf), [Dutch](CARE-checklist-Dutch-2013.pdf), [French](CARE-checklist-French-2013.pdf), [German](CARE-checklist-German-2013.pdf), [Japanese](CARE-checklist-Japanese-2013.pdf), [Korean](CARE-checklist-Korean-2013.pdf), [Portuguese](CARE-checklist-Portuguese-2013.pdf), [Russian](CARE-checklist-Russian-2019.pdf), and [Spanish](CARE-checklist-Spanish-2013.pdf)\
 \
-Complete an interactive [CARE checklist](../../reporting-guidelines/care/care-checklist.llms.md), which you can save and upload when submitting your paper to a journa.l.
+Complete an interactive [CARE checklist](../../reporting-guidelines/care/care-checklist.llms.md), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 
@@ -62,6 +62,10 @@ Headache. 2013;53(10):1541-1547. PMID: [24266334](https://pubmed.ncbi.nlm.nih.go
 Riley DS, Barber MS, Kienle GS, Aronson JK, von Schoen-Angerer T, Tugwell P, Kiene H, Helfand M, Altman DG, Sox H, Werthmann PG, Moher D, Rison RA, Shamseer L, Koch CA, Sun GH, Hanaway P, Sudak NL, Kaszkin-Bettag M, Carpenter JE, Gagnier JJ. CARE guidelines for case reports: explanation and elaboration document. J Clin Epidemiol. 2017. pii: S0895-4356(17)30037-9. PMID: [28529185](https://pubmed.ncbi.nlm.nih.gov/28529185/) [full text](https://doi.org/10.1016/j.jclinepi.2017.04.026)
 
 ## Additional information
+
+**Record last updated**
+
+31 December 2026
 
 **Language**
 

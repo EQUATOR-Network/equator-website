@@ -44,6 +44,10 @@ Lang TA, Altman DG. Basic statistical reporting for articles published in biomed
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

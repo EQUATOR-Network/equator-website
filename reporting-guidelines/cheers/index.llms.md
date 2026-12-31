@@ -71,6 +71,10 @@ Husereau D, Drummond M, Augustovski F, de Bekker-Grob E, Briggs AH, Carswell C, 
 
 ## Additional information
 
+**Record last updated**
+
+28 December 2026
+
 **Language**
 
 English

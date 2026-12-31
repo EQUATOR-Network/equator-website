@@ -40,6 +40,10 @@ Riley RD, Lambert PC, Abo-Zaid G. Meta-analysis of individual participant data: 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

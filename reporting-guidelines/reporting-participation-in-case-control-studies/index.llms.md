@@ -40,6 +40,10 @@ Olson SH, Voigt LF, Begg CB, Weiss NS. Reporting participation in case-control s
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

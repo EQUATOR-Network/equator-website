@@ -42,6 +42,10 @@ Duan Y, Shi L, He X, Moher D, Bian Z, Lee MS, Alraek T, Lee YS, Kim TH, Lee H, S
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

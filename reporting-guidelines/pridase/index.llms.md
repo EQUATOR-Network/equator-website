@@ -42,6 +42,10 @@ Nagendrababu V, Pigg M, Duncan HF, Abbott PV, Fouad AF, Kruse C, Patel S, Rechen
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

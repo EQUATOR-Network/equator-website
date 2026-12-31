@@ -40,6 +40,10 @@ Gnanapavan S, Hegen H, Khalil M, Hemmer B, Franciotta D, Hughes S, Hintzen R, Je
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

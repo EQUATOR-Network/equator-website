@@ -40,6 +40,10 @@ Docherty M, Smith R. The case for structuring the discussion of scientific paper
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

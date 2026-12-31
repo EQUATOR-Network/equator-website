@@ -44,6 +44,10 @@ Read the full text of the [CRT-estimands guidance](https://www.bmj.com/content/3
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

@@ -40,6 +40,10 @@ Subramanian J, Simon R. Gene expression-based prognostic signatures in lung canc
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

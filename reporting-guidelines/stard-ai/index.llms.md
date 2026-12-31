@@ -46,6 +46,10 @@ Sounderajah V, Guni A, Liu X, Collins GS, Karthikesalingam A, Markar SR, Golub R
 
 ## Additional information
 
+**Record last updated**
+
+25 December 2026
+
 **Language**
 
 English

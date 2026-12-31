@@ -46,6 +46,10 @@ Thorn JC, Davies CF, Brookes ST, Noble SM, Dritsaki M, Gray E, Hughes DA, Mihayl
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

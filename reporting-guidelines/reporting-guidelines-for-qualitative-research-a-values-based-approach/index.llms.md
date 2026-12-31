@@ -40,6 +40,10 @@ Braun V, Clarke V. Reporting guidelines for qualitative research: a values-based
 
 ## Additional information
 
+**Record last updated**
+
+24 December 2026
+
 **Language**
 
 English

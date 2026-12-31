@@ -40,6 +40,10 @@ Van Hecke A, Duprez V, Pype P, Beeckman D, Verhaeghe S. Criteria for describing 
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

@@ -48,6 +48,10 @@ Welch V, Petticrew M, Tugwell P, Moher D, O’Neill J, Waters E, White H; PRISMA
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

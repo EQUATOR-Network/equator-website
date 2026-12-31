@@ -42,6 +42,10 @@ Spiegelhalter DJ, Myles JP, Jones DR, Abrams KR. Bayesian methods in health tech
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

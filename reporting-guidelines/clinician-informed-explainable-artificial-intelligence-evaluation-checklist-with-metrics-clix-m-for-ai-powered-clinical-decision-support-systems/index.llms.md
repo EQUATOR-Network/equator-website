@@ -45,6 +45,10 @@ Brankovic A, Cook D, Rahman J, Delaforce A, Li J, Magrabi F, Cabitza F, Coiera E
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

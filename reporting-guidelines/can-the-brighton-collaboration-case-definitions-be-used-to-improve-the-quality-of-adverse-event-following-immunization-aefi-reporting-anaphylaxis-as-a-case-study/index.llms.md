@@ -40,6 +40,10 @@ Gold MS, Gidudu J, Erlewyn-Lajeunesse M, Law B; Brighton Collaboration Working G
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

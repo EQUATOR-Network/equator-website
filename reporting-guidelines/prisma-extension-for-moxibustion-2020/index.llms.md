@@ -46,6 +46,10 @@ Zhang X, Tan R, Lam WC, Cheng CW, Yao L, Wang XQ, Li SY, Aixinjueluo QY, Yang KH
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

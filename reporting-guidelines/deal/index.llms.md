@@ -46,6 +46,10 @@ Tripathi S, Alkhulaifat D, Doo FX, Rajpurkar P, McBeth R, Daye D, Cook TS. Devel
 
 ## Additional information
 
+**Record last updated**
+
+27 November 2026
+
 **Language**
 
 English

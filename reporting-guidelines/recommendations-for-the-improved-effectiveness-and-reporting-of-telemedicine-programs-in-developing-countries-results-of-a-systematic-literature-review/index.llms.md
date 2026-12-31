@@ -42,6 +42,10 @@ Khanal S, Burgon J, Leonard S, Griffiths M, Eddowes LA. Recommendations for the 
 
 ## Additional information
 
+**Record last updated**
+
+29 December 2026
+
 **Language**
 
 English

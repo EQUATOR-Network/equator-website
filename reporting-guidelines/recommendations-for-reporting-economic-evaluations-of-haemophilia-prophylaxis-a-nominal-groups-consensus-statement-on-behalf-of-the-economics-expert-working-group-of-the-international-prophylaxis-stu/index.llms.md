@@ -40,6 +40,10 @@ Nicholson A, Berger K, Bohn R, Carcao M, Fischer K, Gringeri A,  Hoots K, Manto
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

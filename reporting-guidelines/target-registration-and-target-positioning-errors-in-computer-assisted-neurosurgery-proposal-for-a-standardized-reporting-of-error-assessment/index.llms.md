@@ -40,6 +40,10 @@ Widmann G, Stoffner R, Sieb M, Bale R. Target registration and target positionin
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

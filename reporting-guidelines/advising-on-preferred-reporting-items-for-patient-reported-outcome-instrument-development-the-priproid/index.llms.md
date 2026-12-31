@@ -42,6 +42,10 @@ Hou ZK, Liu FB, Fang JQ, Li XY, Li LJ, Lin CH. Advising on Preferred Reporting I
 
 ## Additional information
 
+**Record last updated**
+
+20 November 2026
+
 **Language**
 
 English

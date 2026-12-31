@@ -44,6 +44,10 @@ Duan Y, Xu Z, Zhang Y, Liu S, Chen J, Chen Y, Xu N, Tang C, Rong P, Lu L, Wang Y
 
 ## Additional information
 
+**Record last updated**
+
+23 December 2026
+
 **Language**
 
 English

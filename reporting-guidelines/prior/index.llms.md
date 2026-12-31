@@ -48,6 +48,10 @@ Gates M, Gates A, Pieper D, Fernandes RM, Tricco AC, Moher D, Brennan SE, Li T, 
 
 ## Additional information
 
+**Record last updated**
+
+22 November 2026
+
 **Language**
 
 English
