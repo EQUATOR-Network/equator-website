@@ -47,3 +47,20 @@
 .column-margin .rg-table table {
     border-style: none;
 }
+
+/* Phones: keep each label close to its value, with more space between pairs */
+@media (max-width: 767.98px) {
+    #quarto-document-content .grid:has(> .g-col-md-4) {
+        row-gap: .25rem;
+    }
+    #quarto-document-content .grid > .g-col-md-4:not(:first-child) {
+        margin-top: 1.25rem;
+    }
+    #quarto-document-content .grid > .g-col-md-4 > p,
+    #quarto-document-content .grid > .g-col-md-8 > :last-child {
+        margin-bottom: 0;
+    }
+    .reporting-guideline-key-info-box {
+        padding: 20px 16px;
+    }
+}
