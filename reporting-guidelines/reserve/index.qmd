@@ -3,7 +3,7 @@
 title: 'RESERVE - REporting of SystEmatic ReViews in Ethics: development, explanations and examples'
 acronym: 'RESERVE'
 provided-for: |-
-  Reporting systemtic reviews in ethics
+  Reporting systematic reviews in ethics
 rg-doi: '10.12688/bioethopenres.17486.1'
 pmid-id: ''
 pmid-url: ''

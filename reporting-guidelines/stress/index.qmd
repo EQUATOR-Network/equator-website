@@ -22,7 +22,7 @@ relevant-more: ''
 website-url: ''
 additional-languages: ''
 additional-information: |-
-  Three 20-item reporting checklists have been developed to stengthen the reporting of empirical simulation studies:
+  Three 20-item reporting checklists have been developed to strengthen the reporting of empirical simulation studies:
 
   Discrete-event simulation guidelines [STRESS-DES (Word)](https://www.tandfonline.com/doi/suppl/10.1080/17477778.2018.1442155/suppl_file/tjsm_a_1442155_sm3123.docx)
 

@@ -1,0 +1,6 @@
+title: last-updated
+author: EQUATOR Network
+version: 1.0.0
+contributes:
+  shortcodes:
+    - last-updated.lua

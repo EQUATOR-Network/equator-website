@@ -7,7 +7,7 @@ rg-doi: '10.1186/1741-7015-11-21'
 pmid-id: '[23360677](https://pubmed.ncbi.nlm.nih.gov/23360677/)'
 pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/23360677/'
 relevant-urls: |-
-  Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syhntheses.\
+  Read the [full text](https://doi.org/10.1186/1741-7015-11-21) of RAMESES: realist syntheses\
 
   A full report of the RAMESES project is available at:\
 

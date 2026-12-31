@@ -1,5 +1,7 @@
 ---
 title: Contact
+aliases:
+  - /about-us/contact/
 ---
 
 ## Please send all general enquiries to

@@ -1,5 +1,5 @@
 ---
-title: "Reporting Guidelines for drug utilization and pharmacoepidemiological studies using the WHO ATC/DDD methodoloogy: the EMMA checklist"
+title: "Reporting Guidelines for drug utilization and pharmacoepidemiological studies using the WHO ATC/DDD methodology: the EMMA checklist"
 contact-name: "Giuseppe Roberto"
 contact-email: "giuseppe.roberto@ars.toscana.it"
 date-registered: "27 October 2026"

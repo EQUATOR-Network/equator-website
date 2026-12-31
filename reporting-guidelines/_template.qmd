@@ -78,6 +78,16 @@
 
 :::::::::::::::::::::: section
 ::::::::::::::::::::: grid
+::: {.g-col-12 .g-col-md-4}
+**Record last updated**
+:::
+
+::: {.g-col-12 .g-col-md-8}
+{{< last-updated >}}
+:::
+
+<!-- row -->
+
 ::: {.g-col-12 .g-col-md-4 data-content="{{< meta rg-language >}}"}
 **Language**
 :::

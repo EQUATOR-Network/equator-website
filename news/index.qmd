@@ -1,5 +1,7 @@
 ---
 title: "News"
+aliases:
+  - /news/feed/
 description: "Latest news from the EQUATOR Network, including announcements of new reporting guidelines."
 page-layout: full
 listing:

@@ -1,6 +1,8 @@
 ---
 title: How to write a great research paper using reporting guidelines
 description: "Tools and advice to help you write clear, complete and transparent health research"
+aliases:
+  - /toolkits/authors/
 ---
 
 ## Using the resources you find here will set you on the right road to writing a great research paper using reporting guidelines
