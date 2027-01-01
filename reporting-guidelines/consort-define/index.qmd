@@ -192,7 +192,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- No clinical specialty specified
+- Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements

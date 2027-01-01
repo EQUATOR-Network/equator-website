@@ -99,7 +99,7 @@ clinical-specialty:
 # - Tropical medicine
 # - Urology
 - Vaccinology
-# - No clinical specialty specified
+# - Any clinical specialty
 
 report-section:
 # - Abstract

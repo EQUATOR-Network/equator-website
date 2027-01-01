@@ -62,7 +62,7 @@ categories:
 #- Systematic reviews/Meta-analyses/Reviews
 
 clinical-specialty:
-- No clinical specialty specified
+- Any clinical specialty
 # - Allergy
 # - Anaesthesia
 # - Audiovestibular medicine
