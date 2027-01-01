@@ -1,0 +1,66 @@
+/* hiding empty database fields */
+[data-content=''] {
+    display: none;
+}
+[data-content=""] {
+    display: none;
+}
+[data-content^='?'] {
+    display: none;
+}
+
+.reporting-guideline-key-info-box {
+    background-color: var(--green-very-light);
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+}
+
+@media only screen and (max-width: 992px) {
+    .column-margin .rg-table {
+        display: none !important;
+    }
+}
+
+.column-margin .rg-table {
+    margin-bottom: 1.25rem;
+    padding: .4em .7em;
+    border: 1px solid #dee2e6;
+    border-radius: .25rem;
+    max-width: 300px;
+}
+
+.column-margin .rg-table {
+        margin-top: 1rem;
+}
+
+.column-margin .rg-table table tbody tr td {
+    border: none;
+}
+
+.column-margin .rg-table table tbody tr td:first-child {
+    white-space: nowrap;
+}
+
+.column-margin .rg-table table {
+    border-style: none;
+}
+
+/* Phones: keep each label close to its value, with more space between pairs */
+@media (max-width: 767.98px) {
+    #quarto-document-content .grid:has(> .g-col-md-4) {
+        row-gap: .25rem;
+    }
+    #quarto-document-content .grid > .g-col-md-4:not(:first-child) {
+        margin-top: 1.25rem;
+    }
+    #quarto-document-content .grid > .g-col-md-4 > p,
+    #quarto-document-content .grid > .g-col-md-8 > :last-child {
+        margin-bottom: 0;
+    }
+    .reporting-guideline-key-info-box {
+        padding: 20px 16px;
+    }
+}
