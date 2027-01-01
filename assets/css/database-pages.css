@@ -1,23 +1,42 @@
-/* hiding empty database fields */
-[data-content=''] {
-    display: none;
-}
-[data-content=""] {
-    display: none;
-}
+/* EQUATOR Network: reporting guideline database pages */
+
+/* Hide empty or placeholder database fields. */
+[data-content=''],
+[data-content=""],
 [data-content^='?'] {
     display: none;
 }
 
+/* Compact, accessible key information card. */
 .reporting-guideline-key-info-box {
-    background-color: var(--green-very-light);
-    padding-left: 30px;
-    padding-right: 30px;
-    padding-top: 30px;
-    padding-bottom: 5px;
-    margin-bottom: 25px;
+    background-color: var(--green-very-light, #f1f7f2);
+    border-left: 4px solid #367d5c;
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin-bottom: 20px;
 }
 
+.reporting-guideline-key-info-box p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.reporting-guideline-key-info-box h2,
+.reporting-guideline-key-info-box h3,
+.reporting-guideline-key-info-box h4 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.reporting-guideline-key-info-box .grid {
+    row-gap: 0.5rem;
+}
+
+.reporting-guideline-key-info-box > :last-child {
+    margin-bottom: 0;
+}
+
+/* Existing margin-column reporting guideline table styling. */
 @media only screen and (max-width: 992px) {
     .column-margin .rg-table {
         display: none !important;
@@ -25,15 +44,12 @@
 }
 
 .column-margin .rg-table {
+    margin-top: 1rem;
     margin-bottom: 1.25rem;
-    padding: .4em .7em;
+    padding: 0.4em 0.7em;
     border: 1px solid #dee2e6;
-    border-radius: .25rem;
+    border-radius: 0.25rem;
     max-width: 300px;
-}
-
-.column-margin .rg-table {
-        margin-top: 1rem;
 }
 
 .column-margin .rg-table table tbody tr td {
@@ -48,19 +64,71 @@
     border-style: none;
 }
 
-/* Phones: keep each label close to its value, with more space between pairs */
+/* Phones: keep each label close to its value, with separation between pairs. */
 @media (max-width: 767.98px) {
     #quarto-document-content .grid:has(> .g-col-md-4) {
-        row-gap: .25rem;
+        row-gap: 0.25rem;
     }
+
     #quarto-document-content .grid > .g-col-md-4:not(:first-child) {
         margin-top: 1.25rem;
     }
+
     #quarto-document-content .grid > .g-col-md-4 > p,
     #quarto-document-content .grid > .g-col-md-8 > :last-child {
         margin-bottom: 0;
     }
+
     .reporting-guideline-key-info-box {
-        padding: 20px 16px;
+        padding: 14px 16px;
+        margin-bottom: 16px;
+    }
+
+    /* Override the general mobile grid spacing only inside the card. */
+    #quarto-document-content .reporting-guideline-key-info-box .grid:has(> .g-col-md-4) {
+        row-gap: 0.25rem;
+    }
+
+    #quarto-document-content .reporting-guideline-key-info-box .grid > .g-col-md-4:not(:first-child) {
+        margin-top: 0.75rem;
+    }
+}
+
+/* Additional information: compact section with consistent field spacing.
+   Quarto normally wraps a level-two heading in section#additional-information. */
+section#additional-information {
+    background-color: var(--green-very-light, #f1f7f2);
+    border-left: 4px solid #367d5c;
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+}
+
+section#additional-information > h2:first-child {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+section#additional-information p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+section#additional-information .grid {
+    row-gap: 0.5rem;
+}
+
+section#additional-information > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+    section#additional-information {
+        padding: 14px 16px;
+        margin-bottom: 16px;
+    }
+
+    #quarto-document-content section#additional-information .grid > .g-col-md-4:not(:first-child) {
+        margin-top: 0.75rem;
     }
 }
