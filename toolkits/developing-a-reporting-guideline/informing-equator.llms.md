@@ -20,8 +20,6 @@ If you do not have the funds to publish open access with a CC-BY licence, we str
 
 ## What to send us
 
-**From 2026, we will generally only list guidelines that are indexed on PubMed**
-
 Please complete the [new reporting guideline registration form](../../toolkits/developing-a-reporting-guideline/New-reporting-guideline-registration.docx), and [send it back to us](mailto:g.s.collins@bham.ac.uk?subject=New%20Reporting%20Guideline).
 
 ## When to contact us
