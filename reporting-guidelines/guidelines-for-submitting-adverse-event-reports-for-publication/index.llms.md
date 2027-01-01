@@ -47,7 +47,7 @@ Pharmacoepidemiol Drug Saf. 2007;16(5):581-587. PMID: [17471601](https://pubmed.
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

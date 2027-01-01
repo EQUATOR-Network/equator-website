@@ -48,7 +48,7 @@ Kwakkenbos L, Imran M, McCall SJ, McCord KA, Fröbert O, Hemkens LG, Zwarenstein
 
 **Record last updated**
 
-28 December 2026
+01 January 2027
 
 **Language**
 
@@ -63,7 +63,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

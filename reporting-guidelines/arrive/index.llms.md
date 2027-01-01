@@ -59,7 +59,7 @@ Percie du Sert N, Ahluwalia A, Alam S, Avey MT, Baker M, Browne WJ, Clark A, Cut
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -77,7 +77,7 @@ Translations of the original ARRIVE guidelines (published in 2010) are also avai
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

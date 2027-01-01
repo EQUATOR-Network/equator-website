@@ -47,7 +47,7 @@ Lin TY, Chueh TY, Hung TM. Preferred reporting items for resistance exercise stu
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 

@@ -44,7 +44,7 @@ Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat F, Leroy V, Wong GL, F
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

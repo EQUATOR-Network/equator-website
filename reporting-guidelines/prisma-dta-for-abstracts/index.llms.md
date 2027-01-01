@@ -48,7 +48,7 @@ Cohen JF, Deeks JJ, Hooft L, Salameh JP, Korevaar DA, Gatsonis C, Hopewell S, Hu
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -63,7 +63,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

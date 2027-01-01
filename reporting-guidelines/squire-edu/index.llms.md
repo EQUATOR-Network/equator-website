@@ -46,7 +46,7 @@ Ogrinc G, Armstrong GE, Dolansky MA, Singh MK, Davies L. SQUIRE-EDU (Standards f
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

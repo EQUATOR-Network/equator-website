@@ -48,7 +48,7 @@ Kirton CA, Valdez A, McLemore MR, Arrington LA, Clarke S, Enriquez M, Fontenot J
 
 **Record last updated**
 
-31 December 2026
+01 January 2027
 
 **Language**
 
@@ -62,7 +62,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

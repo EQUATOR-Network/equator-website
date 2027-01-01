@@ -53,7 +53,7 @@ Trials. 2020;21(1):528. PMID: [32546273](https://pubmed.ncbi.nlm.nih.gov/3254627
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -68,7 +68,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

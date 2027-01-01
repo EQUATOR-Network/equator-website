@@ -73,7 +73,7 @@ Husereau D, Drummond M, Augustovski F, de Bekker-Grob E, Briggs AH, Carswell C, 
 
 **Record last updated**
 
-28 December 2026
+01 January 2027
 
 **Language**
 
@@ -93,7 +93,7 @@ The CHEERS Statement (2013) has been translated into [Spanish,](https://pubmed.n
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

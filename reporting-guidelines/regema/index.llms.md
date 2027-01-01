@@ -46,7 +46,7 @@ Sánchez-Meca J, Marín-Martínez F, López-López JA, Núñez-Núñez RM, Rubio
 
 **Record last updated**
 
-30 December 2026
+01 January 2027
 
 **Language**
 
@@ -60,7 +60,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

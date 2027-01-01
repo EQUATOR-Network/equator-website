@@ -46,7 +46,7 @@ Reporting guidelines for acupuncture-related adverse event case reports
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

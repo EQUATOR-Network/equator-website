@@ -42,7 +42,7 @@ Kearon C, Iorio A, Palareti G; Subcommittee on Control of Anticoagulation of the
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

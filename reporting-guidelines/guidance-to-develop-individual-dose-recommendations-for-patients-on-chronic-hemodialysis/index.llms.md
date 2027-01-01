@@ -42,7 +42,7 @@ Gotta V, Dao K, Rodieux F, Buclin T, Livio F, Pfister M. Guidance to develop ind
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

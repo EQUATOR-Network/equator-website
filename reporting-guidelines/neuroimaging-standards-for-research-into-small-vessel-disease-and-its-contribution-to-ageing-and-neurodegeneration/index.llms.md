@@ -44,7 +44,7 @@ Wardlaw JM, Smith EE, Biessels GJ, Cordonnier C, Fazekas F, Frayne R, Lindley RI
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

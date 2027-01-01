@@ -46,7 +46,7 @@ Chen Y, Yang K, Marušić A, Qaseem A, Meerpohl JJ, Flottorp S, Akl EA, Schünem
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -65,7 +65,7 @@ Visit the [RIGHT Statement website translations page](http://www.right-statement
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

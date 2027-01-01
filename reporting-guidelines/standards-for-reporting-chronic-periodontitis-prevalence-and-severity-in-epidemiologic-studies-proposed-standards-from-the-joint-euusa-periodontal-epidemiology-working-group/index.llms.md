@@ -42,7 +42,7 @@ Holtfreter B, Albandar JM, Dietrich T, Dye BA, Eaton KA, Eke PI, Papapanou PN, K
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

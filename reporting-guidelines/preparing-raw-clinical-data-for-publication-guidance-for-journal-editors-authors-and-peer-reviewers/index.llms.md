@@ -45,7 +45,7 @@ Trials. 2010;11:9 PMID: [20113465](https://pubmed.ncbi.nlm.nih.gov/20113465/) [f
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -61,7 +61,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

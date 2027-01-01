@@ -46,7 +46,7 @@ Chen KY, Smith S, Ravussin E, Krakoff J, Plasqui G, Tanaka S, Murgatroyd P, Bryc
 
 **Record last updated**
 
-29 November 2026
+01 January 2027
 
 **Language**
 

@@ -46,7 +46,7 @@ Huria T, Palmer SC, Pitama S, Beckert L, Lacey C, Ewen S, Smith LT. Consolidated
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -66,7 +66,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -60,7 +60,7 @@ Sargeant JM, O’Connor AM, Gardner IA, Dickson JS, Torrence ME, Dohoo IR, Lefeb
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -76,7 +76,7 @@ The REFLECT statement checklist is available to download in Spanish and French f
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

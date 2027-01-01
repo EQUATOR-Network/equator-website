@@ -42,7 +42,7 @@ Hagen NA, Wu JS, Stiles CR. A proposed taxonomy of terms to guide the clinical t
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

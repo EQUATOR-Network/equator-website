@@ -58,7 +58,7 @@ J Epidemiol Community Health. 2012;66(9):844-54. PMID: [22025194](https://pubmed
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

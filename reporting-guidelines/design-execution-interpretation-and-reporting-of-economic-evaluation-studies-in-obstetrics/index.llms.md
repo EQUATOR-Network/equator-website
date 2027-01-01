@@ -42,7 +42,7 @@ Vintzileos AM, Beazoglou T. Design, execution, interpretation, and reporting of 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

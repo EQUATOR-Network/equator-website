@@ -46,7 +46,7 @@ Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of 
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 

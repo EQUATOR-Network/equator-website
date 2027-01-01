@@ -42,7 +42,7 @@ Biering-Sørensen F, Charlifue S, Devivo MJ, Grinnon ST, Kleitman N, Lu Y, Odenk
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

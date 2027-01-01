@@ -46,7 +46,7 @@ Xie R, Xia Y, Chen Y, Li H, Shang H, Kuang X, Xia L, Guo Y. The RIGHT Extension 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

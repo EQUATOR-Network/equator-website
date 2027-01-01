@@ -65,7 +65,7 @@ Riley DS, Barber MS, Kienle GS, Aronson JK, von Schoen-Angerer T, Tugwell P, Kie
 
 **Record last updated**
 
-31 December 2026
+01 January 2027
 
 **Language**
 
@@ -83,7 +83,7 @@ The CARE guideline paper has been translated into Italian: [CARE Italian (PDF)](
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

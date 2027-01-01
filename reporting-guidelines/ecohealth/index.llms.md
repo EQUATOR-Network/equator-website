@@ -48,7 +48,7 @@ Slutzman JE, Barratt A, Eckelman MJ, McAlister S, MacNeill AJ, Buchbinder R, Cim
 
 **Record last updated**
 
-10 December 2026
+01 January 2027
 
 **Language**
 
@@ -63,7 +63,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

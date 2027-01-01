@@ -45,7 +45,7 @@ Totton N, Julious SA, Coates E, Hughes DA, Cook JA, Biggs K, Hewitt C, Day S, Co
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 
@@ -61,7 +61,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

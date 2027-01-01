@@ -44,7 +44,7 @@ Schiebinger L, Nielsen MW, Gissi E, Heidari S, Horton R, Nadeau KC, Ngila D, Nob
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -61,7 +61,7 @@ technology [here](https://www.nature.com/articles/s41586-025-08774-w).
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -71,7 +71,7 @@ Ann Intern Med. 2007;147(8):W163-94. PMID: [17938389](https://pubmed.ncbi.nlm.ni
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -91,7 +91,7 @@ The STROBE checklist has been translated into the following languages: [Persian 
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

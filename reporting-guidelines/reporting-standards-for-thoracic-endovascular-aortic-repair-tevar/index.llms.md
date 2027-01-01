@@ -42,7 +42,7 @@ Fillinger MF, Greenberg RK, McKinsey JF, Chaikof EL; Society for Vascular Surger
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

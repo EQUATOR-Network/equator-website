@@ -50,7 +50,7 @@ Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in repo
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -65,7 +65,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -42,7 +42,7 @@ Boers M. Graphics and statistics for cardiology: designing effective tables for 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

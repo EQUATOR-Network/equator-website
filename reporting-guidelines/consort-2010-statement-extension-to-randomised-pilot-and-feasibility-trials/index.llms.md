@@ -55,7 +55,7 @@ Pilot and Feasibility Studies. 2016;2:64. PMID: [27965879](https://pubmed.ncbi.n
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -70,7 +70,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -47,7 +47,7 @@ J Vasc Interv Radiol. 2014;25(11):1691-705.e4. PMID: [25442132](https://pubmed.n
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

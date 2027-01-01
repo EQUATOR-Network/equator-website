@@ -49,7 +49,7 @@ Barton CJ, De Oliveira Silva D, Morton S, Collins NJ, Rathleff MS, Vicenzino B, 
 
 **Record last updated**
 
-29 November 2026
+01 January 2027
 
 **Language**
 

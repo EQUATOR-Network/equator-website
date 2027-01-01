@@ -42,7 +42,7 @@ Benchimol EI, Manuel DG, To T, Griffiths AM, Rabeneck L, Guttmann A. Development
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -56,7 +56,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

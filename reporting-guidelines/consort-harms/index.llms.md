@@ -55,7 +55,7 @@ J Clin Epidemiol. 2023; 158: 149-165. PMID: [37100738](https://pubmed.ncbi.nlm.n
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -68,7 +68,7 @@ J Clin Epidemiol. 2023; 158: 149-165. PMID: [37100738](https://pubmed.ncbi.nlm.n
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

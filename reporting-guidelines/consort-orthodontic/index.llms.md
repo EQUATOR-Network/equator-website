@@ -46,7 +46,7 @@ Pandis N, Fleming PS, Hopewell S, Altman DG. The CONSORT Statement: Application 
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 

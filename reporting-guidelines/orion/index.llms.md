@@ -51,7 +51,7 @@ Lancet Infect Dis. 2007;7(4):282–288. PMID: [17376385](https://pubmed.ncbi.nlm
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

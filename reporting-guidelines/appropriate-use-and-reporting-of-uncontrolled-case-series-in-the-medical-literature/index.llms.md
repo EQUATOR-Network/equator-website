@@ -42,7 +42,7 @@ Kempen JH. Appropriate use and reporting of uncontrolled case series in the medi
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

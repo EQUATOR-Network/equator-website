@@ -46,7 +46,7 @@ Song Y, Alonso-Coello P, Ballesteros M, Cluzeau F, Vernooij RWM, Arayssi T, Bhau
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -60,7 +60,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

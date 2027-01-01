@@ -53,7 +53,7 @@ Hörnell A, Berg C, Forsum E, Larsson C, Sonestedt E, Åkesson A, Lachat C, Haww
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

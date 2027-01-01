@@ -48,7 +48,7 @@ Tong A, Sainsbury P, Craig J. Consolidated criteria for reporting qualitative re
 
 **Record last updated**
 
-28 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ The COREQ checklist is available in [Portuguese (Brazil)](https://www.scielo.br/
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

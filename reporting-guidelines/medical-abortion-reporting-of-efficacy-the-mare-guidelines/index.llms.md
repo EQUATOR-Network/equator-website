@@ -44,7 +44,7 @@ Creinin MD, Chen MJ. Medical abortion reporting of efficacy: the MARE guidelines
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -56,7 +56,7 @@ Lancet Digital Health. 2020;2(10):e549-e560. PMID: [33328049](https://pubmed.ncb
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -73,7 +73,7 @@ Translations of the SPIRIT-AI Statement are available in [Spanish](https://www.n
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

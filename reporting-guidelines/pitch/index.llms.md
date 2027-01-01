@@ -44,7 +44,7 @@ Dutta A. A consensus guideline on preferred items for reporting case series in h
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 

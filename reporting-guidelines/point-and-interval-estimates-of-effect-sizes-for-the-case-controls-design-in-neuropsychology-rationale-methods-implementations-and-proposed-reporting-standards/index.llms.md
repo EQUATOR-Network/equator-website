@@ -42,7 +42,7 @@ Crawford JR, Garthwaite PH, Porter S. Point and interval estimates of effect siz
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -42,7 +42,7 @@ Bishop C, Paul G, Thewlis D. Recommendations for the reporting of foot and ankle
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

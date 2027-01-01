@@ -46,7 +46,7 @@ Calvert M, Kyte D, Mercieca-Bebber R, Slade A, Chan A-W, King MT; and the SPIRIT
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ The SPIRIT-PRO Extension is available in [Japanese (PDF)](https://www.lifescienc
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

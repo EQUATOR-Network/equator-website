@@ -59,7 +59,7 @@ Moons KG, Altman DG, Reitsma JB, Ioannidis JP, Macaskill P, Steyerberg EW, Vicke
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -90,7 +90,7 @@ TRIPOD 2015 E&E (Russian) [PDF](Russian-TRIPOD-EE.pdf)
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -139,7 +139,7 @@ TRIPOD+AI aims to help authors give a complete, accurate and transparent account
 **Adherence assessment**\
 An adherence assessment form for measuring adherence to the Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD) statement has been developed.\
 \
-Heus P, Damen JAAG, Pajouheshnia R, Scholten RJPM, Reitsma JB, Collins GS, Altman DG, Moons KGM, Hooft L.Uniformity in measuring adherence to reporting guidelines: the example of TRIPOD for assessing completeness of reporting of prediction model studies. BMJ Open. 2019;9(4):e025611. PMID: [31023756](https://pubmed.ncbi.nlm.nih.gov/31023756/)\
+Heus P, Damen JAAG, Pajouheshnia R, Scholten RJPM, Reitsma JB, Collins GS, Altman DG, Moons KGM, Hooft L. Uniformity in measuring adherence to reporting guidelines: the example of TRIPOD for assessing completeness of reporting of prediction model studies. BMJ Open. 2019; 94: e025611. PMID: [31023756](https://pubmed.ncbi.nlm.nih.gov/31023756/)\
 \
 The adherence assessment forms are available from: <https://www.tripod-statement.org/adherence/>
 

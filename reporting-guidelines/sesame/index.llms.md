@@ -55,7 +55,7 @@ J Patient Saf. 2026 Sep 11. doi: 10.1097/PTS.0000000000001584 PMID: [42725452](h
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 
@@ -70,7 +70,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

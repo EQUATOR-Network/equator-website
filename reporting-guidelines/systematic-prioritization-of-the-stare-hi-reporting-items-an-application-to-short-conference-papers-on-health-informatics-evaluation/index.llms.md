@@ -44,7 +44,7 @@ de Keizer NF, Talmon J, Ammenwerth E, Brender J, Rigby M, Nykanen P. Systematic 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

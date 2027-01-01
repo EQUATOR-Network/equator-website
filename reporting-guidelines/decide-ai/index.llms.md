@@ -53,7 +53,7 @@ Nat Med. 2022;28(5):924-933. PMID: [35585198](https://pubmed.ncbi.nlm.nih.gov/35
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -67,7 +67,7 @@ The DECIDE-AI checklist is available in [Spanish](DECIDE-AI-Spanish.pdf).
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

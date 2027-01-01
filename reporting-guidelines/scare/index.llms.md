@@ -44,7 +44,7 @@ Sohrabi C, Mathew G, Maria N, Kerwan A, Franchi T, Agha RA. The SCARE 2023 guide
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

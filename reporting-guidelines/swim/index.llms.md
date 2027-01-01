@@ -50,7 +50,7 @@ Campbell M, McKenzie JE, Sowden A, Katikireddi SV, Brennan SE, Ellis S, Hartmann
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

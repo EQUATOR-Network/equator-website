@@ -42,7 +42,7 @@ White A. Conducting and reporting case series and audits–author guidelines for
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

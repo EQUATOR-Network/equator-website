@@ -42,7 +42,7 @@ Saito M, Gilder ME, Nosten F, Guérin PJ, McGready R. Methodology of assessment 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

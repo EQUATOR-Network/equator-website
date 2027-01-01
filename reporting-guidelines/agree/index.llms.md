@@ -50,7 +50,7 @@ Brouwers MC, Kerkvliet K, Spithoff K, AGREE Next Steps Consortium. The AGREE Rep
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -67,7 +67,7 @@ The AGREE reporting checklist is also available in the following languages:\
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -42,7 +42,7 @@ Helmhout PH, Staal JB, Maher CG, Petersen T, Rainville J, Shaw WS. Exercise ther
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

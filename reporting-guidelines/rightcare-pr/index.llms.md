@@ -46,7 +46,7 @@ Pértega E, Holmberg C. RIGHTCARE-PR: Reporting guidelines for human rights in c
 
 **Record last updated**
 
-28 November 2026
+01 January 2027
 
 **Language**
 

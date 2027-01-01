@@ -53,7 +53,7 @@ J Food Prot. 2016 Dec;79(12):2211-2219. PMID: [28221964](https://pubmed.ncbi.nlm
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -70,7 +70,7 @@ The STROBE-Vet Checklist is available in [Turkish (PDF)](STROBE-VET-Turkish-tran
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

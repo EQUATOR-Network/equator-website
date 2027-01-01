@@ -54,7 +54,7 @@ Medical Decision Making. 2015; 35: NP1-NP8. PMID: [29669469](https://pubmed.ncbi
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -68,7 +68,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

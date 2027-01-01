@@ -44,7 +44,7 @@ Calvert M, Blazeby J, Altman DG, Revicki DA, Moher D, Brundage MD; CONSORT PRO G
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -61,7 +61,7 @@ The CONSORT-PRO Extension is available in [Japanese (PDF)](https://www.lifescien
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -48,7 +48,7 @@ Luo X, Tham YC, Giuffrè M, Ranisch R, Daher M, Lam K, Eriksen AV, Hsu CW, Ozaki
 
 **Record last updated**
 
-28 December 2026
+01 January 2027
 
 **Language**
 
@@ -62,7 +62,7 @@ The GAMER Checklist is available in [Chinese](GAMER-checklist-Chinese-version.do
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

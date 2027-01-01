@@ -46,7 +46,7 @@ Duan Y, Xu Z, Zhang Y, Liu S, Chen J, Chen Y, Xu N, Tang C, Rong P, Lu L, Wang Y
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -62,7 +62,7 @@ See this assessment on the [reliability and usability](https://doi.org/10.1111/j
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

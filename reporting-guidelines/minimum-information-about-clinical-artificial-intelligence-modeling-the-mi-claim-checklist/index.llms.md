@@ -44,7 +44,7 @@ Norgeot B, Quer G, Beaulieu-Jones BK, Torkamani A, Dias R, Gianfrancesco M, Arna
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 
@@ -56,7 +56,7 @@ Norgeot B, Quer G, Beaulieu-Jones BK, Torkamani A, Dias R, Gianfrancesco M, Arna
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

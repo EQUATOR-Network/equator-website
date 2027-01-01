@@ -44,7 +44,7 @@ Sechopoulos I, Rogers DWO, Bazalova-Carter M, Bolch WE, Heath EC, McNitt-Gray MF
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

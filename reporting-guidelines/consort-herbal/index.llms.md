@@ -47,7 +47,7 @@ Gagnier JJ, Boon H, Rochon P, Moher D, Barnes J, Bombardier C. Recommendations f
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 

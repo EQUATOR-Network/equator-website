@@ -46,7 +46,7 @@ Tacconelli E, Cataldo MA, Paul M, Leibovici L, Kluytmans J, Schröder W, Foschi 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -48,7 +48,7 @@ Signal N, Olsen S, Gomes E, McGeorge C, Taylor D, Alder G. Developing the TIDieR
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

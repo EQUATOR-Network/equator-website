@@ -50,7 +50,7 @@ Kahan BC, Hall SS, Beller EM, Birchenall M, Elbourne D, Juszczak E, Little P, Fl
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

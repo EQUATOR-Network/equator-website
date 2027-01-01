@@ -42,7 +42,7 @@ Lavergne V, Ouellet G, Bouchard J, Galvao T, Kielstein JT, Roberts DM, Kanji S, 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

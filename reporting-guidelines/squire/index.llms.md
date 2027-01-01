@@ -63,7 +63,7 @@ Goodman D, Ogrinc G, Davies L, Baker GR, Barnsteiner J, Foster TC, Gali K, Hilde
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -79,7 +79,7 @@ The SQUIRE 2.0 guideline is available in [Italian](http://www.evidence.it/artico
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

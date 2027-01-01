@@ -46,7 +46,7 @@ Rashid R, Sohrabi C, Kerwan A, Franchi T, Mathew G, Nicola M, Agha RA. The STROC
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -42,7 +42,7 @@ Brück K, Jager KJ, Dounousi E, Kainz A, Nitsch D, Ärnlöv J, Rothenbacher D, B
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

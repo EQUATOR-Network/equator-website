@@ -50,7 +50,7 @@ O’Brien BC, Harris IB, Beckman TJ, Reed DA, Cook DA. Standards for reporting q
 
 **Record last updated**
 
-28 December 2026
+01 January 2027
 
 **Language**
 
@@ -66,7 +66,7 @@ The SRQR checklist is available in [French](https://www.sciencedirect.com/scienc
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

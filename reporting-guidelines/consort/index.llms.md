@@ -65,7 +65,7 @@ Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Ag
 
 **Record last updated**
 
-30 December 2026
+01 January 2027
 
 **Language**
 
@@ -82,7 +82,7 @@ CONSORT 2025 has been translated into [Korean](https://e-emj.org/journal/view.ph
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

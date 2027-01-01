@@ -50,7 +50,7 @@ Heidari S, Babor T, De Castro P, Tort S, Curno M. Sex and Gender Equity in Resea
 
 **Record last updated**
 
-04 December 2026
+01 January 2027
 
 **Language**
 
@@ -73,7 +73,7 @@ Vietnamese [PDF](https://ease.org.uk/wp-content/uploads/2020/02/SAGER-VN-v1.pdf)
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

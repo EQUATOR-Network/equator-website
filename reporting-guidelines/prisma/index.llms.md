@@ -65,7 +65,7 @@ Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tet
 
 **Record last updated**
 
-31 December 2026
+01 January 2027
 
 **Language**
 
@@ -88,7 +88,7 @@ Additional translations (including flow diagrams) are available at <https://www.
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

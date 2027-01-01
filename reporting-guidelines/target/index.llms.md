@@ -51,7 +51,7 @@ JAMA 2025; 334: 1084-1093. PMID: [40899949](https://pubmed.ncbi.nlm.nih.gov/4089
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -65,7 +65,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -55,7 +55,7 @@ JAMA Netw Open. 2025;8:e2532512. [PMID 40899932](https://pubmed.ncbi.nlm.nih.gov
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -69,7 +69,7 @@ STROBE-Equity has been translated in [Spanish](https://iris.paho.org/items/c08ed
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

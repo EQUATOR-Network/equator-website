@@ -60,7 +60,7 @@ Eur J Clin Invest. 2009;39(4):247-266. PMID: [19297801](https://pubmed.ncbi.nlm.
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

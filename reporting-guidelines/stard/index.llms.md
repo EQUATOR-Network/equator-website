@@ -65,7 +65,7 @@ Cohen JF, Korevaar DA, Altman DG, Bruns DE, Gatsonis CA, Hooft L, Irwig L, Levin
 
 **Record last updated**
 
-31 December 2026
+01 January 2027
 
 **Language**
 
@@ -94,7 +94,7 @@ The STARD 2003 Checklist is available in [Turkish (PDF)](STARD-Turkish-translati
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

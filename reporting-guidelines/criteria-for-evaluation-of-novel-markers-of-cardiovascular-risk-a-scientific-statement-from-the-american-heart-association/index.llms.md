@@ -42,7 +42,7 @@ Hlatky MA, Greenland P, Arnett DK, Ballantyne CM, Criqui MH, Elkind MS, Go AS, H
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -46,7 +46,7 @@ Porcino AJ, Shamseer L, Chan A-W, Kravitz RL, Orkin A, Punja S, Ravaud P, Schmid
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -62,7 +62,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

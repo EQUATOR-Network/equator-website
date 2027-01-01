@@ -46,7 +46,7 @@ Talmon J, Ammenwerth E, Brender J, de Keizer N, Nykanen P, Rigby M. STARE-HI - S
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

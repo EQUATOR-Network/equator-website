@@ -42,7 +42,7 @@ Kearney HM, Thorland EC, Brown KK, Quintero-Rivera F, South ST; Working Group of
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -44,7 +44,7 @@ Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, Rennie D, Moher D, Beck
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

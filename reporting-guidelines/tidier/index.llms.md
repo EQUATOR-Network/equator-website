@@ -50,7 +50,7 @@ Hoffmann T, Glasziou P, Boutron I, Milne R, Perera R, Moher D, Altman D, Barbour
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -83,7 +83,7 @@ The TIDieR guideline and reporting checklist are also available in the following
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

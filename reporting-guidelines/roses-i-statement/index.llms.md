@@ -46,7 +46,7 @@ Horby PW, Laurie KL, Cowling BJ, Engelhardt OG, Sturm-Ramirez K, Sanchez JL, Kat
 
 **Record last updated**
 
-30 December 2026
+01 January 2027
 
 **Language**
 

@@ -56,7 +56,7 @@ Lancet Digital Health. 2020;2(10):e537-e548.PMID: [33328048](https://pubmed.ncbi
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -72,7 +72,7 @@ Translations of the CONSORT-AI Statement are available in [Spanish](https://www.
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

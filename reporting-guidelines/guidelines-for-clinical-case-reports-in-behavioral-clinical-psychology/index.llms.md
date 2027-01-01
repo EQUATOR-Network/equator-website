@@ -42,7 +42,7 @@ Virues-Ortega J and Moreno-Rodriguez R. Guidelines for clinical case reports in 
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

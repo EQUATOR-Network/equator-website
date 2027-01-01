@@ -50,7 +50,7 @@ Tricco AC, Lillie E, Zarin W, O’Brien KK, Colquhoun H, Levac D, Moher D, Peter
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -66,7 +66,7 @@ The PRISMA-ScR checklist is available in [Japanese (Word)](PRISMA-ScR-Checklist-
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

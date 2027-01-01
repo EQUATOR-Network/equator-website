@@ -42,7 +42,7 @@ Guilhot J, Baccarani M, Clark RE, Cervantes F, Guilhot F, Hochhaus A, Kulikov S,
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

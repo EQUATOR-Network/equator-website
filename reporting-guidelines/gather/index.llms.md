@@ -53,7 +53,7 @@ PLoS Med. 2016; 13: e1002056. PMID: [27351744](https://pubmed.ncbi.nlm.nih.gov/2
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -71,7 +71,7 @@ Arabic [PDF](gather_checklist_arabic.pdf) / Chinese [PDF](gather_checklist_chine
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

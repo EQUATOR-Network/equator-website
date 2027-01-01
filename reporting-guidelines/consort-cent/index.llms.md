@@ -51,7 +51,7 @@ Shamseer L, Sampson M, Bukutu C, Schmid CH, Nikles J, Tate R, Johnston BC, Zucke
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -66,7 +66,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

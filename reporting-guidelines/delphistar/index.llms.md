@@ -50,7 +50,7 @@ Niederberger M, Schifano J, Deckert S, Hirt J, Homberg A, Köberich S, Kuhn R, R
 
 **Record last updated**
 
-25 November 2026
+01 January 2027
 
 **Language**
 
@@ -67,7 +67,7 @@ The DELPHISTAR Statement has been translated into German in [Word](RG_DELPHISTAR
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

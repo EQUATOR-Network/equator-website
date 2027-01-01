@@ -42,7 +42,7 @@ Dougados M, Simon P, Braun J, Burgos-Vargas R, Maksymowych WP, Sieper J, van der
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

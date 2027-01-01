@@ -46,7 +46,7 @@ Clark SE, Vera San Juan N, Vindrola-Padros C. Developing Standards for Rapid Eva
 
 **Record last updated**
 
-28 November 2026
+01 January 2027
 
 **Language**
 
@@ -58,7 +58,7 @@ Clark SE, Vera San Juan N, Vindrola-Padros C. Developing Standards for Rapid Eva
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

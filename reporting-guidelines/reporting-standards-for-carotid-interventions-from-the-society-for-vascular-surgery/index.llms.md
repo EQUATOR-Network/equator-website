@@ -42,7 +42,7 @@ Timaran CH, McKinsey JF, Schneider PA, Littooy F. Reporting standards for caroti
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

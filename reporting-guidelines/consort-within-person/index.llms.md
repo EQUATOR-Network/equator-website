@@ -55,7 +55,7 @@ Br J Dermatol. 2019. PMID: [30609010](https://pubmed.ncbi.nlm.nih.gov/30609010/)
 
 **Record last updated**
 
-26 December 2026
+01 January 2027
 
 **Language**
 
@@ -70,7 +70,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

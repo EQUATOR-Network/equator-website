@@ -42,7 +42,7 @@ Dixon WG, Carmona L, Finckh A, Hetland ML, Kvien TK, Landewe R, Listing J, Nicol
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

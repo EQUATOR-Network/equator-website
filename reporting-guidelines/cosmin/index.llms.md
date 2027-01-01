@@ -50,7 +50,7 @@ Download the [COSMIN Explanation & Elaboration](https://www.cosmin.nl/wp-content
 
 **Record last updated**
 
-29 December 2026
+01 January 2027
 
 **Language**
 
@@ -70,7 +70,7 @@ Download the [Bazillian Portuguese](https://www.cosmin.nl/wp-content/uploads/RG_
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

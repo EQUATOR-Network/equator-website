@@ -46,7 +46,7 @@ Ardern CL, Büttner F, Andrade R, Weir A, Ashe MC, Holden S, Impellizzeri FM, De
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 

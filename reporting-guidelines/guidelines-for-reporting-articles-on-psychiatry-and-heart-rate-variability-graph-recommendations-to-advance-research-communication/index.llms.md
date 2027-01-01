@@ -46,7 +46,7 @@ Quintana DS, Alvares GA, Heathers JA. Guidelines for Reporting Articles on Psych
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

@@ -42,7 +42,7 @@ Donahue SP, Arnold RW, Ruben JB; AAPOS Vision Screening Committee. Preschool vis
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

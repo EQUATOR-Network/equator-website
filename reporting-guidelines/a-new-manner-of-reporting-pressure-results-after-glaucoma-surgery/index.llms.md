@@ -42,7 +42,7 @@ Bordeianu CD, Ticu CE. A new manner of reporting pressure results after glaucoma
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

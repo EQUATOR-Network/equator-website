@@ -51,7 +51,7 @@ Fertil Steril. 2014;102(4):952-959. PMID: [25225072](https://pubmed.ncbi.nlm.nih
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

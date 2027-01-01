@@ -44,7 +44,7 @@ Sharp SJ, Poulaliou M, Thompson SG, White IR, Wood AM. A review of published ana
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -58,7 +58,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

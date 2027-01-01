@@ -42,7 +42,7 @@ Biesecker LG. An introduction to standardized clinical nomenclature for dysmorph
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

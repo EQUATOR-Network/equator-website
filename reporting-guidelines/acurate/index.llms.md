@@ -52,7 +52,7 @@ J Acupunct Meridian Stud. 2023;16(3):119-126. PMID: [37381034](https://pubmed.nc
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

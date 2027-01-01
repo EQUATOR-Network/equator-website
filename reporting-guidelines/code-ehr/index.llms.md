@@ -52,7 +52,7 @@ BMJ. 2022;378:e069048. PMID: [36562446](https://pubmed.ncbi.nlm.nih.gov/36562446
 
 **Record last updated**
 
-28 November 2026
+01 January 2027
 
 **Language**
 
@@ -68,7 +68,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -51,7 +51,7 @@ ESMO Real World Data and Digital Oncology 2023; 1:100003. PMID: [41647770](https
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

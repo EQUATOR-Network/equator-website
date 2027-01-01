@@ -46,7 +46,7 @@ Phillips AC, Lewis LK, McEvoy MP, Galipeau J, Glasziou P, Moher D, Tilson JK, Wi
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -67,7 +67,7 @@ The GREET explanation and elaboration (E&E) paper is freely available in Japanes
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

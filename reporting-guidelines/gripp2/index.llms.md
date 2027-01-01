@@ -59,7 +59,7 @@ Res Involv Engagem. 2017;3:13. PMID: [29062538](https://pubmed.ncbi.nlm.nih.gov/
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 
@@ -98,7 +98,7 @@ Complete an interactive Spanish version of the [GRIPP2 checklist short form](../
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

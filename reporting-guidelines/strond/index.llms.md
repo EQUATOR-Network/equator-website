@@ -51,7 +51,7 @@ Eur J Epidemiol. 2015 Jul;30(7):569-576. PMID: [26088602](https://pubmed.ncbi.nl
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

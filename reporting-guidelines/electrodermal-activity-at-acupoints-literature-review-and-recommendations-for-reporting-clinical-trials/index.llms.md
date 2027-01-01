@@ -42,7 +42,7 @@ Colbert AP, Spaulding K, Larsen A, Ahn AC, Cutro JA. Electrodermal activity at a
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

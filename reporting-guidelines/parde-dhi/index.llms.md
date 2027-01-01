@@ -48,7 +48,7 @@ ParDe-DHI [checklist](../../reporting-guidelines/parde-dhi/ParDE-DHI_checklist.p
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

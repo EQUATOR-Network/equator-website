@@ -42,7 +42,7 @@ Horstkotte D, Lengyel M, Mistiaen WP, Piper C, Voller H; Working Group on Infect
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

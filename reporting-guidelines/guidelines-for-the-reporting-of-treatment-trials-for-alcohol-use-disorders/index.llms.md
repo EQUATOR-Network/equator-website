@@ -42,7 +42,7 @@ Witkiewitz K, Finney JW, Harris AH, Kivlahan DR, Kranzler HR. Guidelines for the
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

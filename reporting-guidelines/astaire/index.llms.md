@@ -46,7 +46,7 @@ Cambon L, Minary L, Ridde V, Alla F. A tool to analyze the transferability of he
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ Cambon L, Minary L, Ridde V, Alla F. \[ASTAIRE: Tool for the analysis of the tra
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

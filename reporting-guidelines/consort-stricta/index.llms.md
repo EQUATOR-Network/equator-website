@@ -46,7 +46,7 @@ MacPherson H, Altman DG, Hammerschlag R, Youping L, Taixiang W, White A, Moher D
 
 **Record last updated**
 
-25 December 2026
+01 January 2027
 
 **Language**
 

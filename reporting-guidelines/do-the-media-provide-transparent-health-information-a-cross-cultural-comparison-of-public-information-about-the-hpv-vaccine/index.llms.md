@@ -42,7 +42,7 @@ Bodemer N, Müller SM, Okan Y, Garcia-Retamero R, Neumeyer-Gromen A. Do the medi
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

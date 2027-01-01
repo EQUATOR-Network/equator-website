@@ -42,7 +42,7 @@ Bousquet PJ, Brozek J, Bachert C, Bieber T, Bonini S, Burney P, et al. The CONS
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

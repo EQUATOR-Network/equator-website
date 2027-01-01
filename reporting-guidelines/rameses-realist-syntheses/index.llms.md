@@ -52,7 +52,7 @@ J Adv Nurs. 2013;69(5),1005–1022. PMID: [23356726](https://pubmed.ncbi.nlm.nih
 
 **Record last updated**
 
-31 December 2026
+01 January 2027
 
 **Language**
 
@@ -66,7 +66,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

@@ -46,7 +46,7 @@ Vernooij RWM, Alonso-Coello P, Brouwers M, Martínez García L, CheckUp Panel. R
 
 **Record last updated**
 
-21 November 2026
+01 January 2027
 
 **Language**
 
@@ -62,7 +62,7 @@ The CheckUp reporting guideline checklist is also available in [Spanish (PDF)](C
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

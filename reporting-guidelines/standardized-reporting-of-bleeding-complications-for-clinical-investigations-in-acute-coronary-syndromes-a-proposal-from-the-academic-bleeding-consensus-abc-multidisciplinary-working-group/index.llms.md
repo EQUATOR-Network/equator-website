@@ -42,7 +42,7 @@ Rao SV, Eikelboom J, Steg PG, Lincoff AM, Weintraub WS, Bassand JP, Rao AK, Gibs
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

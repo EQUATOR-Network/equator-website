@@ -59,7 +59,7 @@ J Patient Rep Outcomes. 2024;8(1):64. PMID: [38977535](https://pubmed.ncbi.nlm.n
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 
@@ -73,7 +73,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

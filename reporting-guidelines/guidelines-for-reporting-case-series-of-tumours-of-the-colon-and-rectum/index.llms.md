@@ -42,7 +42,7 @@ Rubino M, Pragnell MVC. Guidelines for reporting case series of tumours of the c
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 

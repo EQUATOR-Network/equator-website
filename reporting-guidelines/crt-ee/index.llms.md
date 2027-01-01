@@ -46,7 +46,7 @@ de Souza Filho BAB, Tritany EF, Struchiner CJ. Checklist for Theoretical Report 
 
 **Record last updated**
 
-24 December 2026
+01 January 2027
 
 **Language**
 
@@ -64,7 +64,7 @@ The CRT-EE checklist is available in [Portuguese](https://crt-statement.org/crt-
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

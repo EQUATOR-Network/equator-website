@@ -42,7 +42,7 @@ Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes MD, Hoffmann TC, Lewin S; VIT
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 

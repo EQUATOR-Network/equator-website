@@ -49,7 +49,7 @@ Des Jarlais DC, Lyles C, Crepaz N, Trend Group. Improving the reporting quality 
 
 **Record last updated**
 
-23 December 2026
+01 January 2027
 
 **Language**
 

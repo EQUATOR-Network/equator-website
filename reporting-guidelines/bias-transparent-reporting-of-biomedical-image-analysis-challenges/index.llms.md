@@ -47,7 +47,7 @@ Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, J
 
 **Record last updated**
 
-20 November 2026
+01 January 2027
 
 **Language**
 
@@ -59,7 +59,7 @@ Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, J
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

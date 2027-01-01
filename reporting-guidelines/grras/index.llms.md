@@ -49,7 +49,7 @@ Int J Nurs Stud. 2011; 48: 661-671. PMID: [21514934](https://pubmed.ncbi.nlm.nih
 
 **Record last updated**
 
-30 December 2026
+01 January 2027
 
 **Language**
 
@@ -63,7 +63,7 @@ English
 
 **Clinical area**
 
-- No clinical specialty specified
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
