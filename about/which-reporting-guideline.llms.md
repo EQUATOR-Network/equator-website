@@ -1,4 +1,4 @@
-Choose where you are in your research, then find the description that best matches your study. Check the guideline’s page for the current checklist and for any extensions.
+Choose where you are in your research, then find the description that best matches your study. Check the main guideline’s page for the current checklist and for any extensions.
 
 [**I am planning a study**\
 Protocols and statistical analysis plans](#planning)
