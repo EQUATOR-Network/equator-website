@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation
-  (GROESBE)
+title: Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE)
+aliases:
+  - /reporting-guidelines/guidelines-for-reporting-oral-epidemiologic-studies-to-inform-burden-estimation-groesbe/
 acronym: GROESBE
 provided-for: Reporting of descriptive oral epidemiologic studies of common oral conditions.
-rg-doi: ''
+rg-doi: '10.1177/00220345241293410'
 pmid-id: '[39639484](https://pubmed.ncbi.nlm.nih.gov/39639484/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/39639484/
-relevant-urls: ''
-full-bibliographic-reference: Bernabé E, Salomon-Ibarra CC, Marcenes W. Guidelines
-  for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE).
-  J Dent Res. 2025;104(2):140-146.
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1177/00220345241293410) of GROESBE.
+full-bibliographic-reference: |-
+  Bernabé E, Salomon-Ibarra CC, Marcenes W. Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE). J Dent Res. 2025;104(2):140-146. PMID: [39639484](https://pubmed.ncbi.nlm.nih.gov/39639484/) [full text](https://doi.org/10.1177/00220345241293410)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -26,7 +26,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: |-
+  Download the GROESBE checklist [Word](GROESBE.docx) / [PDF](GROESBE.pdf).
 
 
 # LIST FIELDS
@@ -142,6 +143,8 @@ keyword:
 - periodontal disease
 - periodontal diseases
 - periodontitis
+- STROBE
+- STROBE extension
 - tooth loss
 
 ---

@@ -83,7 +83,7 @@ additional-languages: |-
 
   **STARD 2003**
 
-  The following translations of the original STARD guideline published in 2003 are available: [Chinese](http://caod.oriprobe.com/articles/11216244/Towards_Complete_and_Accurate_Reporting_of_Studies_of_Diagnostic_Accur.htm); [Dutch](https://pubmed.ncbi.nlm.nih.gov/12661118/); [French](http://www.jle.com/fr/revues/medecine/med/e-docs/00/04/3A/30/resume.phtml); [Italian](http://www.sipmel.it/it/riviste/articolo.php/1057); [German](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0031-1272979); [Spanish](http://www.sciencedirect.com/science/article/pii/S0025775305722107). \
+  The following translations of the original STARD guideline published in 2003 are available: [Chinese](http://caod.oriprobe.com/articles/11216244/Towards_Complete_and_Accurate_Reporting_of_Studies_of_Diagnostic_Accur.htm); [Dutch](https://pubmed.ncbi.nlm.nih.gov/12661118/); [French]http://www.jle.com/fr/revues/medecine/med/e-docs/00/04/3A/30/resume.phtml); [Italian](http://www.sipmel.it/it/riviste/articolo.php/1057); [German](https://doi.org/10.1055/s-0031-1272981); [Spanish](https://doi.org/10.1016/S0025-7753(05)72210-7). \
 
   The Japanese translation of the STARD Statement is published in the Official Journal of the Japanese Society of Laboratory Medicine. 2004. 52(5):465-471. \
 
@@ -101,16 +101,14 @@ additional-information: |-
 relevant-editorials: ''
 primary-guideline: ''
 other: |-
-  The STARD guideline developers have written a paper describing in detail the methods used in the updating process for this reporting guideline. The full-text of this paper is available at: [Updating standards for reporting diagnostic accuracy: the development of STARD 2015](http://researchintegrityjournal.biomedcentral.com/articles/10.1186/s41073-016-0014-7)
+  The STARD guideline developers have written a paper describing in detail the methods used in the updating process for this reporting guideline. The full-text of this paper is available at: [Updating standards for reporting diagnostic accuracy: the development of STARD 2015](https://doi.org/10.1186/s41073-016-0014-7)
 other-relevant-research: ''
 sticky: true
 search-priority: 1
 downloads: |-
-  [STARD 2015 checklist (PDF)](STARD-2015-checklist.pdf) \
+  Download the STARD 2015 checklist [Word](STARD-2015-Checklist.docx) / [PDF](STARD-2015-checklist.pdf) \
   
-  [STARD 2015 flow diagram (PDF)](STARD-2015-flow-diagram.pdf) \
-
-  [STARD 2015 checklist (Word)](STARD-2015-Checklist.docx)
+  Download the STARD 2015 [flow diagram](STARD-2015-flow-diagram.pdf)
 
 # LIST FIELDS
 categories:
