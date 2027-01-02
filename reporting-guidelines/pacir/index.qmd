@@ -1,21 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Benefit -Risk Assessment of Vaccines. Part II : Proposal Towards Consolidated
-  Standards of Reporting Quantitative Benefit -Risk Models Applied to Vaccines (BRIVAC)'
-acronym: BRIVAC
-provided-for: Reporting of vaccine quantitative benefit-risk model (qBRm) research.
-rg-doi: ''
-pmid-id: '[32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/32918682/
+title: 'Pa CIR : A tool to enhance pharmacist patient care intervention reporting'
+aliases:
+  - /reporting-guidelines/pacir-a-tool-to-enhance-pharmacist-patient-care-intervention-reporting/
+acronym: PaCIR
+provided-for: Reporting of pharmacist patient care intervention studies.
+rg-doi: '10.1016/j.japh.2019.07.008'
+pmid-id: '[31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/31400991/
 relevant-urls: |-
-  The full-text of the BRIVAC reporting guideline is available at: <https://link.springer.com/article/10.1007%2Fs40264-020-00982-9>
-
-  The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1007/s40264-020-00982-9/tables/2>
-full-bibliographic-reference: 'Arlegui H, Bollaerts K, Bauchau V, Nachbaur G, Bégaud
-  B, Praet N. Benefit-Risk Assessment of Vaccines. Part II: Proposal Towards Consolidated
-  Standards of Reporting Quantitative Benefit-Risk Models Applied to Vaccines (BRIVAC).
-  Drug Saf. 2020;1-16.'
-
+  Read the [full text](https://doi.org/10.1016/j.japh.2019.07.008) of PaCIR.
+full-bibliographic-reference: |-
+  Clay PG, Burns AL, Isetts BJ, Hirsch JD, Kliethermes MA, Planas LG. PaCIR: A tool to enhance pharmacist patient care intervention reporting. J Am Pharm Assoc (2003).2019;59(5):615-623. PMID: [31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/) [full text](https://doi.org/10.1016/j.japh.2019.07.008)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -38,21 +34,21 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
-# - Qualitative research
-# - Quality improvement studies
+- Qualitative research
+- Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -68,7 +64,7 @@ clinical-specialty:
 # - Haematology
 # - Health informatics
 # - Hepatology
-- Infectious diseases
+# - Infectious diseases
 # - Medical education
 # - Neurology
 # - Nuclear medicine
@@ -85,7 +81,7 @@ clinical-specialty:
 # - Primary care
 # - Psychiatry
 # - Psychology
-- Public health
+# - Public health
 # - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
@@ -110,7 +106,7 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
 # - Procedure/Method
@@ -122,30 +118,29 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- benefit-risk
-- benefit-risk assessment
-- benefit-risk model
-- benefit-risk models
-- BRA
-- BRIVAC
-- BRIVAC checklist
 - checklist
 - checklists
-- consolidated standards of reporting quantitative benefit-risk models applied to
-  vaccines
-- infectious
+- complex intervention
+- complex interventions
+- disease state management
+- intervention
+- interventions
+- medication management
+- PaCIR
+- PaCIR checklist
+- patient
+- patient care
+- patient care services
 - pharmaceutical
-- public health
-- qBRm
-- quantitative benefit-risk models
-- quantitative BRA
-- vaccination
-- vaccine
-- vaccine qBRm
-- vaccines
+- pharmacist
+- pharmacist patient care intervention
+- pharmacist patient care interventions
+- pharmacists
+- pharmacy
+- prevention and wellness services
 
 ---
 

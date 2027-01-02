@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Microbiology Investigation Criteria for Reporting Objectively (MICRO) : a
-  framework for the reporting and interpretation of clinical microbiology data'
+title: 'Microbiology Investigation Criteria for Reporting Objectively (MICRO) : a framework for the reporting and interpretation of clinical microbiology data'
+aliases:
+  - /reporting-guidelines/microbiology-investigation-criteria-for-reporting-objectively-micro-a-framework-for-the-reporting-and-interpretation-of-clinical-microbiology-data/
 acronym: MICRO
 provided-for: Reports of studies involving human clinical microbiology data.
-rg-doi: ''
+rg-doi: '10.1186/s12916-019-1301-1'
 pmid-id: '[30922309](https://pubmed.ncbi.nlm.nih.gov/30922309/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/30922309/
-relevant-urls: 'The MICRO reporting framework is freely available to access at: <https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-019-1301-1>'
-full-bibliographic-reference: 'Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul
-  T, Cusack TP, Ling CL, Hopkins J, Roberts T, Limmathurotsakul D, Cooper BS, Dunachie
-  S, Moore CE, Dolecek C, van Doorn HR, Guerin PJ, Day NPJ, Ashley EA. Microbiology
-  Investigation Criteria for Reporting Objectively (MICRO): a framework for the reporting
-  and interpretation of clinical microbiology data. BMC Med. 2019;17(1):70.'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/s12916-019-1301-1) of MICRO.
+full-bibliographic-reference: |-
+  Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul T, Cusack TP, Ling CL, Hopkins J, Roberts T, Limmathurotsakul D, Cooper BS, Dunachie S, Moore CE, Dolecek C, van Doorn HR, Guerin PJ, Day NPJ, Ashley EA. Microbiology Investigation Criteria for Reporting Objectively (MICRO): a framework for the reporting and interpretation of clinical microbiology data. BMC Med. 2019;17(1):70.
 
 # OPTIONAL FIELDS
 rg-language: English

@@ -1,19 +1,19 @@
 ---
 # REQUIRED FIELDS
-title: 'Guidance for reporting intervention development studies in health research
-  (GUIDED) : an evidence-based consensus study'
-acronym: GUIDED
-provided-for: Reporting of intervention development studies.
+title: 'Benefit -Risk Assessment of Vaccines. Part II : Proposal Towards Consolidated Standards of Reporting Quantitative Benefit -Risk Models Applied to Vaccines (BRIVAC)'
+aliases:
+  - /reporting-guidelines/benefit-risk-assessment-of-vaccines-part-ii-proposal-towards-consolidated-standards-of-reporting-quantitative-benefit-risk-models-applied-to-vaccines-brivac/
+acronym: BRIVAC
+provided-for: Reporting of vaccine quantitative benefit-risk model (qBRm) research.
 rg-doi: ''
-pmid-id: '[32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/32273313/
-relevant-urls: 'The full-text of this reporting guideline is freely available at:
-  <https://bmjopen.bmj.com/content/10/4/e033516>'
-full-bibliographic-reference: 'Duncan E, O''Cathain A, Rousseau N, Croot L, Sworn
-  K, Turner KM, Yardley L, Hoddinott P. Guidance for reporting intervention development
-  studies in health research (GUIDED): an evidence-based consensus study. BMJ Open.
-  2020 Apr 8;10(4):e033516.'
+pmid-id: '[32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32918682/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s40264-020-00982-9) of BRIVAC.\
 
+  The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1007/s40264-020-00982-9/tables/2>
+full-bibliographic-reference: |-
+  Arlegui H, Bollaerts K, Bauchau V, Nachbaur G, Bégaud B, Praet N. Benefit-Risk Assessment of Vaccines. Part II: Proposal Towards Consolidated Standards of Reporting Quantitative Benefit-Risk Models Applied to Vaccines (BRIVAC). Drug Saf. 2020;1-16. PMID: [32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -28,7 +28,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: '[GUIDED checklist (PDF)](https://bmjopen.bmj.com/content/bmjopen/10/4/e033516/DC1/embed/inline-supplementary-material-1.pdf?download=true)'
+downloads: ''
 
 
 # LIST FIELDS
@@ -36,21 +36,21 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
-- Study protocols
-- Systematic reviews/Meta-analyses/Reviews
-# - No study design specified
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+- No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -66,7 +66,7 @@ clinical-specialty:
 # - Haematology
 # - Health informatics
 # - Hepatology
-# - Infectious diseases
+- Infectious diseases
 # - Medical education
 # - Neurology
 # - Nuclear medicine
@@ -78,12 +78,12 @@ clinical-specialty:
 # - Paediatrics
 # - Palliative care
 # - Pathology
-# - Pharmaceutical medicine
+- Pharmaceutical medicine
 # - Physiotherapy
 # - Primary care
 # - Psychiatry
 # - Psychology
-# - Public health
+- Public health
 # - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
@@ -94,7 +94,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- Any clinical specialty
+# - Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -108,7 +108,7 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
 # - Procedure/Method
@@ -120,26 +120,30 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- complex intervention
-- complex interventions
-- GUIDance for the rEporting of intervention Development
-- GUIDance for the rEporting of intervention Development checklist
-- GUIDED
-- GUIDED checklist
-- GUIDED intervention development reporting items
-- GUIDED reporting checklist
-- intervention
-- intervention description
-- intervention descriptions
-- intervention development
-- intervention development process
-- intervention development reporting
-- intervention development studies
-- intervention development study
-- interventions
+- benefit-risk
+- benefit-risk assessment
+- benefit-risk model
+- benefit-risk models
+- BRA
+- BRIVAC
+- BRIVAC checklist
+- checklist
+- checklists
+- consolidated standards of reporting quantitative benefit-risk models applied to
+  vaccines
+- infectious
+- pharmaceutical
+- public health
+- qBRm
+- quantitative benefit-risk models
+- quantitative BRA
+- vaccination
+- vaccine
+- vaccine qBRm
+- vaccines
 
 ---
 
