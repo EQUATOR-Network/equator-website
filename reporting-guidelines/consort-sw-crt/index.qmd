@@ -3,6 +3,7 @@
 title: 'Reporting of stepped wedge cluster randomised trials: extension of the CONSORT 2010 statement with explanation and elaboration'
 aliases:
   - /reporting-guidelines/reporting-of-stepped-wedge-cluster-randomised-trials-extension-of-the-consort-2010-statement-with-explanation-and-elaboration/
+  - /reporting-guidelines/consort-stepped-wedge
 acronym: CONSORT-SW-CRT
 provided-for: Reporting of stepped wedge cluster randomised trials.
 rg-doi: '10.1136/bmj.k1614'

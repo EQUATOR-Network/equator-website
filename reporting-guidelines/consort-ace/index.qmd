@@ -240,6 +240,10 @@ keyword:
 - ADs
 - clinical trial
 - clinical trials
+- CONSORT ACE
+- CONSORT-ACE
+- CONSORT ace
+- CONSORT-ace
 - CONSORT extension
 - randomised AD clinical trial
 - randomised AD clinical trials

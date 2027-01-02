@@ -1,13 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: Preferred Reporting Items for Systematic Review and Meta -Analysis Protocols
-  (PRISMA-P) 2015 statement
+title: Preferred Reporting Items for Systematic Review and Meta -Analysis Protocols (PRISMA-P) 2015 statement
+aliases:
 acronym: PRISMA-P
 provided-for: Systematic review and meta-analysis protocols
-rg-doi: ''
+rg-doi: '10.1186/2046-4053-4-1'
 pmid-id: '[25554246](https://pubmed.ncbi.nlm.nih.gov/25554246/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/25554246/
 relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/2046-4053-4-1) of PRISMA-P.\
+
   Complete an interactive [PRISMA-P checklist](prisma-p-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 
 full-bibliographic-reference: |-
@@ -30,7 +32,7 @@ relevant-more: |-
 
   BMJ 2021; 372: n71. PMID: [33782057](https://pubmed.ncbi.nlm.nih.gov/33782057/)
 
-  Int J Surg. 2021:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/)
+  Int J Surg. 2021; 88:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/)
 
   J Clin Epidemiol. 2021: 134: 178-189. PMID: [33789819](https://pubmed.ncbi.nlm.nih.gov/33789819/)
 
@@ -44,7 +46,7 @@ relevant-more: |-
 
   Int J Equity Health. 2015;14(1):92. PMID: [26450828](https://pubmed.ncbi.nlm.nih.gov/26450828/)
 
-  J Clin Epidemiol. 2015. PMID: [26348799](https://pubmed.ncbi.nlm.nih.gov/26348799/) \
+  J Clin Epidemiol. 2016; 70: 68-89. PMID: [26348799](https://pubmed.ncbi.nlm.nih.gov/26348799/) \
 
   [**PRISMA-Abstracts 2020:**](/reporting-guidelines/prisma-abstracts/) The PRISMA 2020 for Abstracts reporting guideline is contained within the main [PRISMA 2020 Statement paper](/reporting-guidelines/prisma/). \
 
@@ -203,6 +205,7 @@ keyword:
 - PRISMA P statement
 - PRISMA Protocol
 - PRISMA Protocols
+- PRISMA-Protocol
 - PRISMA-P
 - protocol
 - protocols

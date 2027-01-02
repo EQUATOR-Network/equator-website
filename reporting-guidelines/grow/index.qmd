@@ -11,7 +11,7 @@ pmid-url: 'https://pubmed.ncbi.nlm.nih.gov/37848160/'
 relevant-urls: |-
   Read the [full text](https://doi.org/10.1016/j.annonc.2023.10.001) of GROW.\
   
-  Complete an interactive [GROW] checklist](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
+  Complete an interactive [GROW checklist](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Castelo-Branco L, Pellat A, Martins-Branco D, Valachis A, Derksen JWG, Suijkerbuijk KPM, Dafni U, Dellaporta T, Vogel A, Prelaj A, Groenwold RHH, Martins H, Stahel R, Bliss J, Kather J, Ribelles N, Perrone F, Hall PS, Dienstmann R, Booth CM, Pentheroudakis G, Delaloge S, Koopman M. ESMO Guidance for Reporting Oncology real-World evidence (GROW).\
 
