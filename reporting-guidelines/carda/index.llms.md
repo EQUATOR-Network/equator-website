@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-SAR4Research
+CARDA
 
 **Provided for**
 
-Reporting of social accountability (SA) intervention evaluations for health programming.
+Reporting document analysis (DA) research.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1111/medu.14964) of CARDA.
+
 **PubMed ID**
 
-[36042426](https://pubmed.ncbi.nlm.nih.gov/36042426/)
+[36308050](https://pubmed.ncbi.nlm.nih.gov/36308050/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting of social accountability (SA) intervention evaluations for health prog
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Kraft JM, Paina L, Boydell V, Elnakib S, Sihotang A, Bailey A, Tolmie C. Social Accountability Reporting for Research (SAR4Research): checklist to strengthen reporting on studies on social accountability in the literature. Int J Equity Health. 2022;21(Suppl 1):121.
+Cleland J, MacLeod A, Ellaway RH. CARDA: Guiding document analyses in health professions education research. Med Educ. 2023; 57: 406-417. PMID: [36308050](https://pubmed.ncbi.nlm.nih.gov/36308050/) [full text](https://doi.org/10.1111/medu.14964)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -55,12 +57,12 @@ English
 **Study design**
 
 - Mixed methods studies
-- Observational studies
 - Qualitative research
+- Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
 
-- Any clinical specialty
+- Medical education
 
 **Applies to the whole report or to individual sections of the report?**
 

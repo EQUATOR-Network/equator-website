@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-ASSESS
+SAMBR
 
 **Provided for**
 
-Describing studies focused on implementation that use qualitative, quantitative, and/or mixed methodologies.
+Reporting statistical analysis and methods in biomedical research.
 
 **Relevant URLs** **(full-text if available)**
 
-Access the [ASSESS tool checklist](https://publichealth.nyu.edu/w/isee/tools/assess-tool).
+Read the [full text](https://doi.org/10.1002/cnr2.1211) of SAMBR.
 
 **PubMed ID**
 
-[35346390](https://pubmed.ncbi.nlm.nih.gov/35346390/)
+[32794640](https://pubmed.ncbi.nlm.nih.gov/32794640/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ Access the [ASSESS tool checklist](https://publichealth.nyu.edu/w/isee/tools/ass
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Ryan N, Vieira D, Gyamfi J, Ojo T, Shelley D, Ogedegbe O, Iwelunmor J, Peprah E. Development of the ASSESS tool: a comprehenSive tool to Support rEporting and critical appraiSal of qualitative, quantitative, and mixed methods implementation reSearch outcomes. Implement Sci Commun. 2022;3(1):34.
+Dwivedi AK, Shukla R. Evidence-based statistical analysis and methods in biomedical research (SAMBR) checklists according to design features. Cancer Rep (Hoboken). 2020;3(4):e1211. [32794640](https://pubmed.ncbi.nlm.nih.gov/32794640/) [full text](https://doi.org/10.1002/cnr2.1211)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -57,12 +57,9 @@ English
 **Study design**
 
 - Clinical trials
-- Economic evaluations
+- Diagnosis/Prognosis/Prediction
 - Experimental studies
-- Mixed methods studies
 - Observational studies
-- Qualitative research
-- Quality improvement studies
 - Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
@@ -71,17 +68,14 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
+- Statistical methods and analyses
 
 **Reporting guideline website URL**
-
-<https://publichealth.nyu.edu/w/isee/tools/assess-tool>
 
 **Previous versions of this guideline / Guideline history**
 
 **Other**
-
-[Read a guide (PDF)](https://arc-sl.nihr.ac.uk/sites/default/files/uploads/files/Imp-Sci-reporting-guidelines-2023.pdf) to reporting guidelines relevant to implementation studies developed by researchers in the Centre for Implementation Science at King’s College London and King’s Improvement Science and led by the National Institute for Health Research Applied Research Collaboration South London (NIHR ARC South London) at King’s College Hospital NHS Foundation Trust and supported by King’s Improvement Science.
 
 **Additional Information**
 
