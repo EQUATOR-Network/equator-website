@@ -1,0 +1,152 @@
+---
+# REQUIRED FIELDS
+title: 'PRESENT 2020: Text Expanding on the Checklist for Proper Reporting of Evidence in Sport and Exercise Nutrition Trials'
+aliases:
+  - /reporting-guidelines/present-2020-text-expanding-on-the-checklist-for-proper-reporting-of-evidence-in-sport-and-exercise-nutrition-trials/
+acronym: PRESENT 2020
+provided-for: Reporting sport and exercise nutrition trials
+rg-doi: '10.1123/ijsnem.2019-0326'
+pmid-id: '[31945740](https://pubmed.ncbi.nlm.nih.gov/31945740/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/31945740/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1123/ijsnem.2019-0326) of PRESENT.
+full-bibliographic-reference: |-
+  Betts JA, Gonzalez JT, Burke LM, Close GL, Garthe I, James LJ, Jeukendrup AE, Morton JP, Nieman DC, Peeling P, Phillips SM, Stellingwerff T, van Loon LJC, Williams C, Woolf K, Maughan R, Atkinson G. PRESENT 2020: Text Expanding on the Checklist for Proper Reporting of Evidence in Sport and Exercise Nutrition Trials. Int J Sport Nutr Exerc Metab. 2020;30(1):2-13. PMID: [31945740](https://pubmed.ncbi.nlm.nih.gov/31945740/) [full text](https://doi.org/10.1123/ijsnem.2019-0326)
+
+
+# OPTIONAL FIELDS
+rg-language: English
+explanation-and-elaboration-papers: ''
+guideline-history: ''
+relevant-more: ''
+website-url: ''
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+sticky: false
+downloads: ''
+
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+- Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Economic evaluations
+- Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+# - Observational studies
+# - Other
+# - Patent landscapes
+# - Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+# - Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+# - Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+# - Neurology
+# - Nuclear medicine
+- Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+# - Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+- Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+# - Any clinical specialty
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+# - Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+# - Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+- Whole report
+# - No report section specified
+keyword:
+- checklist
+- checklists
+- clinical trial
+- clinical trials
+- exercise
+- exercise metabolism
+- metabolism
+- nutrition
+- physiology
+- PRESENT 2020
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- sport
+- sports nutrition
+- trial
+- trials
+
+---
+
+{{< include ../_template.qmd >}}

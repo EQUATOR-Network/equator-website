@@ -1,0 +1,161 @@
+---
+# REQUIRED FIELDS
+title: 'Establishing reporting standards for participant characteristics in post-stroke aphasia research: An international e -Delphi exercise and consensus meeting'
+aliases:
+  - /reporting-guidelines/establishing-reporting-standards-for-participant-characteristics-in-post-stroke-aphasia-research-an-international-e-delphi-exercise-and-consensus-meeting
+acronym: DESCRIBE
+provided-for: Reporting of participant characteristics in post-stroke aphasia research studies.
+rg-doi: '10.1177/02692155221131241'
+pmid-id: '[36250530](https://pubmed.ncbi.nlm.nih.gov/36250530/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/36250530/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1177/02692155221131241) of DESCRIBE.
+full-bibliographic-reference: |-
+  Wallace SJ, Isaacs M, Ali M, Brady MC. Establishing reporting standards for participant characteristics in post-stroke aphasia research: An international e-Delphi exercise and consensus meeting. Clin Rehabil. 2023; 37: 199-214. PMID: [36250530](https://pubmed.ncbi.nlm.nih.gov/36250530/) [full text](https://doi.org/10.1177/02692155221131241
+
+
+# OPTIONAL FIELDS
+rg-language: English
+explanation-and-elaboration-papers: ''
+guideline-history: ''
+relevant-more: ''
+website-url: <https://www.aphasiatrials.org/describe/>
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+sticky: false
+downloads: ''
+
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+- Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Economic evaluations
+- Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+- Observational studies
+# - Other
+# - Patent landscapes
+- Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+# - Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+# - Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+- Neurology
+# - Nuclear medicine
+# - Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+- Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+# - Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+# - Any clinical specialty
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+# - Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+# - Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+- Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+# - Whole report
+# - No report section specified
+keyword:
+- aphasia
+- characteristic
+- characteristics
+- checklist
+- checklists
+- clinical trial
+- clinical trials
+- DESCRIBE
+- DESCRIBE checklist
+- language
+- neurological
+- neurology
+- observational
+- participant
+- participant characteristic
+- participant characteristics
+- participants
+- patient
+- patients
+- post-stroke
+- qualitative
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- speech
+- stroke
+- trial
+- trials
+
+---
+
+{{< include ../_template.qmd >}}

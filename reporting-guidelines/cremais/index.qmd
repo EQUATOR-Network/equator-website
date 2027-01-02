@@ -1,0 +1,152 @@
+---
+# REQUIRED FIELDS
+title: 'Smartphone -Delivered Ecological Momentary Interventions Based on Ecological Momentary Assessments to Promote Health Behaviors: Systematic Review and Adapted Checklist for Reporting Ecological Momentary Assessment and Intervention Studies'
+aliases:
+  - /reporting-guidelines/smartphone-delivered-ecological-momentary-interventions-based-on-ecological-momentary-assessments-to-promote-health-behaviors-systematic-review-and-adapted-checklist-for-reporting-ecological-momentar/
+acronym: CREMAIs
+provided-for: Reporting smartphone-delivered ecological momentary assessment (EMA) and intervention (EMI) specific aspects in behavior change experiments.
+rg-doi: '10.2196/22890'
+pmid-id: '[34806995](https://pubmed.ncbi.nlm.nih.gov/34806995/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/34806995/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.2196/22890) of CREMAIs.
+full-bibliographic-reference: |-
+  Dao KP, De Cocker K, Tong HL, Kocaballi AB, Chow C, Laranjo L. Smartphone-Delivered Ecological Momentary Interventions Based on Ecological Momentary Assessments to Promote Health Behaviors: Systematic Review and Adapted Checklist for Reporting Ecological Momentary Assessment and Intervention Studies. JMIR Mhealth Uhealth. 2021;9(11):e22890. PMID: [34806995](https://pubmed.ncbi.nlm.nih.gov/34806995/) [full text](https://doi.org/10.2196/22890)
+
+
+# OPTIONAL FIELDS
+rg-language: English
+explanation-and-elaboration-papers: ''
+guideline-history: ''
+relevant-more: ''
+website-url: ''
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+sticky: false
+downloads: ''
+
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+- Clinical trials
+# - Diagnosis/Prognosis/Prediction
+# - Economic evaluations
+- Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+- Observational studies
+# - Other
+# - Patent landscapes
+# - Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+- Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+# - Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+# - Neurology
+# - Nuclear medicine
+# - Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+# - Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+# - Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+# - Any clinical specialty
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+- Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+- Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+# - Whole report
+# - No report section specified
+keyword:
+- app
+- apps
+- behavior
+- behavior change
+- behaviour
+- behaviour change
+- checklist
+- checklists
+- CREMAIs
+- CREMAS
+- Ecological Momentary Assessment
+- ecological momentary intervention
+- EMA
+- EMI
+- health behavior
+- health behaviour
+- healthy behavior
+- healthy behaviour
+- mhealth
+- mobile health
+- mobile phone
+- smart phone
+- smartphone
+- tailored messages
+
+---
+
+{{< include ../_template.qmd >}}

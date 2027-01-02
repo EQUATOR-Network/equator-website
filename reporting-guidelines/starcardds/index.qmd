@@ -1,0 +1,147 @@
+---
+# REQUIRED FIELDS
+title: STAndard Reporting of CAries Detection and Diagnostic Studies (STARCARDDS)
+aliases:
+  - /reporting-guidelines/standard-reporting-of-caries-detection-and-diagnostic-studies-starcardds/
+acronym: STARCARDDS
+provided-for: Reporting of caries diagnosis and detection studies (both in vivo and in vitro)
+rg-doi: '10.1007/s00784-021-04173-3'
+pmid-id: '[34623505](https://pubmed.ncbi.nlm.nih.gov/34623505/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/34623505/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s00784-021-04173-3) of STARCARDDS.
+full-bibliographic-reference: |-
+  Neuhaus KW, Eggmann F, Kühnisch J, Kapor S, Janjic Rankovic M, Schüler I, Krause F, Lussi A, Michou S, Ekstrand K, Huysmans MC. STAndard Reporting of CAries Detection and Diagnostic Studies (STARCARDDS). Clin Oral Investig. 2022; 26: 1947-1955. PMID: [34623505](https://pubmed.ncbi.nlm.nih.gov/34623505/) [full text](https://doi.org/10.1007/s00784-021-04173-3)
+
+# OPTIONAL FIELDS
+rg-language: English
+explanation-and-elaboration-papers: ''
+guideline-history: ''
+relevant-more: ''
+website-url: ''
+additional-languages: ''
+additional-information: ''
+relevant-editorials: ''
+primary-guideline: ''
+other: ''
+other-relevant-research: ''
+sticky: false
+downloads: ''
+
+
+# LIST FIELDS
+categories:
+# - Animal pre-clinical research
+# - Artificial intelligence/Machine learning
+# - Clinical practice guidelines
+# - Clinical trials
+- Diagnosis/Prognosis/Prediction
+# - Economic evaluations
+# - Experimental studies
+# - Letters to the editor/Correspondence
+# - Mixed methods studies
+# - Observational studies
+# - Other
+# - Patent landscapes
+# - Qualitative research
+# - Quality improvement studies
+# - Reliability/Agreement studies
+# - Study protocols
+# - Systematic reviews/Meta-analyses/Reviews
+# - No study design specified
+clinical-specialty:
+# - Allergy
+# - Anaesthesia
+# - Audiovestibular medicine
+# - Behavioural medicine
+# - Cardiovascular medicine
+# - Complementary and alternative medicine
+- Dentistry
+# - Dermatology
+# - Emergency medicine
+# - Gastroenterology
+# - Genetics
+# - Haematology
+# - Health informatics
+# - Hepatology
+# - Infectious diseases
+# - Medical education
+# - Neurology
+# - Nuclear medicine
+# - Nutrition and dietetics
+# - Obstetrics and gynaecology
+# - Occupational therapy
+# - Oncology
+# - Ophthalmology
+# - Paediatrics
+# - Palliative care
+# - Pathology
+# - Pharmaceutical medicine
+# - Physiotherapy
+# - Primary care
+# - Psychiatry
+# - Psychology
+# - Public health
+# - Radiology
+# - Rehabilitation medicine
+# - Renal medicine
+# - Respiratory medicine
+# - Rheumatology
+# - Sport and exercise medicine
+# - Surgery
+# - Toxicology
+# - Tropical medicine
+# - Urology
+# - Any clinical specialty
+report-section:
+# - Abstract
+# - Acknowledgements
+# - Appendix
+# - Biospecimen/bioresource information
+# - Conference paper/abstract
+# - Conflict of interest
+# - Data
+# - Ethical issues (consent etc.)
+# - Figures/Graphs
+# - Funding
+# - Harms/adverse effects/safety data
+# - Images
+# - Intervention (exposure)
+# - Narrative sections (discussion etc.)
+# - Outcomes (variables)
+# - Procedure/Method
+# - Protocol-whole report
+# - Research recommendations
+# - Results
+# - Statistical analysis plan-whole report
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
+# - Terminology/definitions
+# - Title
+- Whole report
+# - No report section specified
+keyword:
+- caries
+- cariologic
+- cariology
+- checklist
+- checklists
+- dental
+- Dentist
+- Dentistry
+- detect
+- detection
+- diagnosis
+- diagnostic
+- in vitro
+- in vivo
+- STAndard Reporting of CAries Detection and Diagnostic Studies
+- STARCARDDS
+- STARCARDDS checklist
+- STARD
+- teeth
+- tooth
+
+---
+
+{{< include ../_template.qmd >}}
