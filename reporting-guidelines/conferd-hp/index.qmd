@@ -5,7 +5,7 @@ aliases:
   - /reporting-guidelines/conferd-hp-recommendations-for-reporting-competency-framework-development-in-health-professions/
 acronym: CONFERD-HP
 provided-for: Reporting the development of competency frameworks in the health professions.
-rg-doi: ''
+rg-doi: '10.1093/bjs/znac394'
 pmid-id: '[36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/36413510/
 relevant-urls: |-

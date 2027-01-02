@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Social Accountability Reporting for Research (SAR 4Research): checklist to
-  strengthen reporting on studies on social accountability in the literature'
-acronym: SAR4Research
-provided-for: Reporting of social accountability (SA) intervention evaluations for
-  health programming.
-rg-doi: ''
-pmid-id: '[36042426](https://pubmed.ncbi.nlm.nih.gov/36042426/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/36042426/
-relevant-urls: ''
-full-bibliographic-reference: 'Kraft JM, Paina L, Boydell V, Elnakib S, Sihotang A,
-  Bailey A, Tolmie C. Social Accountability Reporting for Research (SAR4Research):
-  checklist to strengthen reporting on studies on social accountability in the literature.
-  Int J Equity Health. 2022;21(Suppl 1):121.'
-
+title: Evidence-based statistical analysis and methods in biomedical research (SAMBR) checklists according to design features
+aliases:
+  - /reporting-guidelines/evidence-based-statistical-analysis-and-methods-in-biomedical-research-sambr-checklists-according-to-design-features/
+acronym: SAMBR
+provided-for: Reporting statistical analysis and methods in biomedical research.
+rg-doi: '10.1002/cnr2.1211'
+pmid-id: '[32794640](https://pubmed.ncbi.nlm.nih.gov/32794640/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32794640/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1002/cnr2.1211) of SAMBR.
+full-bibliographic-reference: |-
+  Dwivedi AK, Shukla R. Evidence-based statistical analysis and methods in biomedical research (SAMBR) checklists according to design features. Cancer Rep (Hoboken). 2020;3(4):e1211. [32794640](https://pubmed.ncbi.nlm.nih.gov/32794640/) [full text](https://doi.org/10.1002/cnr2.1211)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -36,20 +34,20 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
-# - Diagnosis/Prognosis/Prediction
+- Clinical trials
+- Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
-- Mixed methods studies
+# - Mixed methods studies
 - Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-# - Systematic reviews/Meta-analyses/Reviews
+- Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 clinical-specialty:
 # - Allergy
@@ -102,7 +100,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -116,30 +114,54 @@ report-section:
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
+- Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- accountability
 - checklist
 - checklists
-- evaluation
-- evaluations
-- health programming
-- mixed methods
+- clinical trial
+- clinical trials
+- diagnosis
+- diagnostic
+- meta?analyses
+- meta?analysis
+- observation
 - observational
-- participatory
-- participatory research
-- SA
-- SAR4Research
-- SAR4Research checklist
-- social
-- social accountability
-- social accountability evaluation
-- Social Accountability Reporting for Research checklist for health programming
+- prediction
+- predictive
+- prognosis
+- prognostic
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- review
+- reviews
+- SAMBR
+- SAMBR checklist
+- SAMBR checklists
+- SAMBR guidance
+- statistical
+- statistical analyses
+- statistical analysis
+- statistical method
+- statistical methods
+- statistics
+- study design
+- systematic review
+- systematic reviews
+- trial
+- trials
 
 ---
 

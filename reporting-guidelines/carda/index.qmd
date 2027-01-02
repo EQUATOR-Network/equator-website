@@ -1,15 +1,17 @@
 ---
 # REQUIRED FIELDS
 title: Guiding document analyses in health professions education research
+aliases:
+  - /reporting-guidelines/guiding-document-analyses-in-health-professions-education-research/
 acronym: CARDA
 provided-for: Reporting document analysis (DA) research.
-rg-doi: ''
+rg-doi: '10.1111/medu.14964'
 pmid-id: '[36308050](https://pubmed.ncbi.nlm.nih.gov/36308050/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/36308050/
-relevant-urls: ''
-full-bibliographic-reference: 'Cleland J, MacLeod A, Ellaway RH. CARDA: Guiding document
-  analyses in health professions education research. Med Educ. 2022.'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/medu.14964) of CARDA.
+full-bibliographic-reference: |-
+  Cleland J, MacLeod A, Ellaway RH. CARDA: Guiding document analyses in health professions education research. Med Educ. 2023; 57: 406-417. PMID: [36308050](https://pubmed.ncbi.nlm.nih.gov/36308050/) [full text](https://doi.org/10.1111/medu.14964)
 
 # OPTIONAL FIELDS
 rg-language: English
