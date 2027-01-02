@@ -12,6 +12,8 @@ Reporting in letters to the editor.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.3346/jkms.2024.39.e296) of LETTERS.
+
 **PubMed ID**
 
 [39355953](https://pubmed.ncbi.nlm.nih.gov/39355953/)
@@ -38,13 +40,13 @@ Reporting in letters to the editor.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Coskun Benlidayi I, Gupta L. LETter To the EditoR Standards (LETTERS): Considerations for Authors, Reviewers, and Editors. J Korean Med Sci. 2024;39(37):e296.
+Coskun Benlidayi I, Gupta L. LETter To the EditoR Standards (LETTERS): Considerations for Authors, Reviewers, and Editors. J Korean Med Sci. 2024;39(37):e296. PMID: [39355953](https://pubmed.ncbi.nlm.nih.gov/39355953/) [full text](https://doi.org/10.3346/jkms.2024.39.e296)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

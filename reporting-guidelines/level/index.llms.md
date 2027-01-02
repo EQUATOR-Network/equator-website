@@ -12,6 +12,8 @@ Reporting multilevel data and modelling analyses.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12874-019-0876-8) of LEVEL.
+
 **PubMed ID**
 
 [31906857](https://pubmed.ncbi.nlm.nih.gov/31906857/)
@@ -38,13 +40,13 @@ Reporting multilevel data and modelling analyses.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Monsalves MJ, Bangdiwala AS, Thabane A, Bangdiwala SI. LEVEL (Logical Explanations & Visualizations of Estimates in Linear mixed models): recommendations for reporting multilevel data and analyses. BMC Med Res Methodol. 2020;20(1):3.
+Monsalves MJ, Bangdiwala AS, Thabane A, Bangdiwala SI. LEVEL (Logical Explanations & Visualizations of Estimates in Linear mixed models): recommendations for reporting multilevel data and analyses. BMC Med Res Methodol. 2020;20(1):3. PMID: [31906857](https://pubmed.ncbi.nlm.nih.gov/31906857/) [full text](https://doi.org/10.1186/s12874-019-0876-8)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
