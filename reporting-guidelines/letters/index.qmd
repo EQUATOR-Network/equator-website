@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'LEVEL  (Logical Explanations & Visualizations of Estimates in Linear mixed
-  models): recommendations for reporting multilevel data and analyses'
-acronym: LEVEL
-provided-for: Reporting multilevel data and modelling analyses.
-rg-doi: ''
-pmid-id: '[31906857](https://pubmed.ncbi.nlm.nih.gov/31906857/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/31906857/
-relevant-urls: ''
-full-bibliographic-reference: 'Monsalves MJ, Bangdiwala AS, Thabane A, Bangdiwala
-  SI. LEVEL (Logical Explanations & Visualizations of Estimates in Linear mixed models):
-  recommendations for reporting multilevel data and analyses. BMC Med Res Methodol.
-  2020;20(1):3.'
-
+title: 'LETter To the EditoR Standards (LETTERS) : Considerations for Authors, Reviewers, and Editors'
+aliases:
+  - /reporting-guidelines/letter-to-the-editor-standards-letters-considerations-for-authors-reviewers-and-editors/
+acronym: LETTERS
+provided-for: Reporting in letters to the editor.
+rg-doi: '10.3346/jkms.2024.39.e296'
+pmid-id: '[39355953](https://pubmed.ncbi.nlm.nih.gov/39355953/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/39355953/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3346/jkms.2024.39.e296) of LETTERS.
+full-bibliographic-reference: |-
+  Coskun Benlidayi I, Gupta L. LETter To the EditoR Standards (LETTERS): Considerations for Authors, Reviewers, and Editors. J Korean Med Sci. 2024;39(37):e296. PMID: [39355953](https://pubmed.ncbi.nlm.nih.gov/39355953/) [full text](https://doi.org/10.3346/jkms.2024.39.e296)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -35,14 +34,14 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
-# - Other
+# - Observational studies
+- Other
 # - Patent landscapes
 # - Qualitative research
 # - Quality improvement studies
@@ -101,7 +100,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -115,51 +114,24 @@ report-section:
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-- Statistical methods and analyses
+# - Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
 - checklist
 - checklists
-- clinical trial
-- clinical trials
-- correlated data
-- correlated data analyses
-- correlated data analysis
-- data
-- epidemiological
-- epidemiology
-- LEVEL
-- linear mixed model
-- linear mixed models
-- model
-- modeling
-- modelling
-- models
-- multilevel data
-- multilevel diagram
-- multilevel model
-- multilevel models
-- observational
-- randomised controlled trial
-- randomised controlled trials
-- randomised trial
-- randomised trials
-- randomized controlled trial
-- randomized controlled trials
-- randomized trial
-- randomized trials
-- RCT
-- RCTs
-- statistical
-- statistics
-- trial
-- trials
-- variance partition coefficient
-- variance partition coefficients
+- communication
+- communications
+- correspondence
+- letter
+- letter to the editor
+- Letter to the Editor Standards
+- letters
+- LETTERS checklist
+- letters to the editor
 
 ---
 
