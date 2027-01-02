@@ -4,23 +4,23 @@
 
 **Reporting guideline acronym**
 
-GUIDED
+BRIVAC
 
 **Provided for**
 
-Reporting of intervention development studies.
+Reporting of vaccine quantitative benefit-risk model (qBRm) research.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of this reporting guideline is freely available at: <https://bmjopen.bmj.com/content/10/4/e033516>
+Read the [full text](https://doi.org/10.1007/s40264-020-00982-9) of BRIVAC.\
+\
+The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1007/s40264-020-00982-9/tables/2>
 
 **PubMed ID**
 
-[32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/)
+[32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)
 
 **Downloads**
-
-[GUIDED checklist (PDF)](https://bmjopen.bmj.com/content/bmjopen/10/4/e033516/DC1/embed/inline-supplementary-material-1.pdf?download=true)
 
 ## Bibliographic reference
 
@@ -42,13 +42,13 @@ The full-text of this reporting guideline is freely available at: <https://bmjop
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Duncan E, O’Cathain A, Rousseau N, Croot L, Sworn K, Turner KM, Yardley L, Hoddinott P. Guidance for reporting intervention development studies in health research (GUIDED): an evidence-based consensus study. BMJ Open. 2020 Apr 8;10(4):e033516.
+Arlegui H, Bollaerts K, Bauchau V, Nachbaur G, Bégaud B, Praet N. Benefit-Risk Assessment of Vaccines. Part II: Proposal Towards Consolidated Standards of Reporting Quantitative Benefit-Risk Models Applied to Vaccines (BRIVAC). Drug Saf. 2020;1-16. PMID: [32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -58,19 +58,17 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
-- Observational studies
-- Study protocols
-- Systematic reviews/Meta-analyses/Reviews
+- No study design specified
 
 **Clinical area**
 
-- Any clinical specialty
+- Infectious diseases
+- Pharmaceutical medicine
+- Public health
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Intervention (exposure)
+- Whole report
 
 **Reporting guideline website URL**
 

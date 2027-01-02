@@ -4,19 +4,23 @@
 
 **Reporting guideline acronym**
 
-PaCIR
+GUIDED
 
 **Provided for**
 
-Reporting of pharmacist patient care intervention studies.
+Reporting of intervention development studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1136/bmjopen-2019-033516) of GUIDED.
+
 **PubMed ID**
 
-[31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/)
+[32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/)
 
 **Downloads**
+
+[GUIDED checklist (PDF)](https://bmjopen.bmj.com/content/bmjopen/10/4/e033516/DC1/embed/inline-supplementary-material-1.pdf?download=true)
 
 ## Bibliographic reference
 
@@ -38,13 +42,13 @@ Reporting of pharmacist patient care intervention studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Clay PG, Burns AL, Isetts BJ, Hirsch JD, Kliethermes MA, Planas LG. PaCIR: A tool to enhance pharmacist patient care intervention reporting. J Am Pharm Assoc (2003).2019;59(5):615-623.
+Duncan E, O’’Cathain A, Rousseau N, Croot L, Sworn K, Turner KM, Yardley L, Hoddinott P. Guidance for reporting intervention development studies in health research (GUIDED): an evidence-based consensus study. BMJ Open. 2020 Apr 8;10(4):e033516. PMID: [32273313](https://pubmed.ncbi.nlm.nih.gov/32273313/) [full text](https://doi.org/10.1136/bmjopen-2019-033516)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -57,12 +61,12 @@ English
 - Clinical trials
 - Experimental studies
 - Observational studies
-- Qualitative research
-- Quality improvement studies
+- Study protocols
+- Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
 
-- Pharmaceutical medicine
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 

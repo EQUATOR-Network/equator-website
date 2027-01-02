@@ -4,23 +4,21 @@
 
 **Reporting guideline acronym**
 
-MICRO
+PaCIR
 
 **Provided for**
 
-Reports of studies involving human clinical microbiology data.
+Reporting of pharmacist patient care intervention studies.
 
 **Relevant URLs** **(full-text if available)**
 
-The MICRO reporting framework is freely available to access at: <https://bmcmedicine.biomedcentral.com/articles/10.1186/s12916-019-1301-1>
+Read the [full text](https://doi.org/10.1016/j.japh.2019.07.008) of PaCIR.
 
 **PubMed ID**
 
-[30922309](https://pubmed.ncbi.nlm.nih.gov/30922309/)
+[31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/)
 
 **Downloads**
-
-[MICRO Checklist (Word)](MICRO_checklist_V1.docx) [MICRO Checklist (PDF)](MICRO_checklist_V1.pdf)
 
 ## Bibliographic reference
 
@@ -42,13 +40,13 @@ The MICRO reporting framework is freely available to access at: <https://bmcmedi
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul T, Cusack TP, Ling CL, Hopkins J, Roberts T, Limmathurotsakul D, Cooper BS, Dunachie S, Moore CE, Dolecek C, van Doorn HR, Guerin PJ, Day NPJ, Ashley EA. Microbiology Investigation Criteria for Reporting Objectively (MICRO): a framework for the reporting and interpretation of clinical microbiology data. BMC Med. 2019;17(1):70.
+Clay PG, Burns AL, Isetts BJ, Hirsch JD, Kliethermes MA, Planas LG. PaCIR: A tool to enhance pharmacist patient care intervention reporting. J Am Pharm Assoc (2003).2019;59(5):615-623. PMID: [31400991](https://pubmed.ncbi.nlm.nih.gov/31400991/) [full text](https://doi.org/10.1016/j.japh.2019.07.008)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -61,17 +59,16 @@ English
 - Clinical trials
 - Experimental studies
 - Observational studies
+- Qualitative research
+- Quality improvement studies
 
 **Clinical area**
 
-- Infectious diseases
+- Pharmaceutical medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Data
-- Narrative sections (discussion etc.)
-- Procedure/Method
-- Results
+- Intervention (exposure)
 
 **Reporting guideline website URL**
 

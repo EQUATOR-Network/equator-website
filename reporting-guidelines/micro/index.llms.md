@@ -4,22 +4,23 @@
 
 **Reporting guideline acronym**
 
-BRIVAC
+MICRO
 
 **Provided for**
 
-Reporting of vaccine quantitative benefit-risk model (qBRm) research.
+Reports of studies involving human clinical microbiology data.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the BRIVAC reporting guideline is available at: <https://link.springer.com/article/10.1007%2Fs40264-020-00982-9>\
-The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1007/s40264-020-00982-9/tables/2>
+Read the [full text](https://doi.org/10.1186/s12916-019-1301-1) of MICRO.
 
 **PubMed ID**
 
-[32918682](https://pubmed.ncbi.nlm.nih.gov/32918682/)
+[30922309](https://pubmed.ncbi.nlm.nih.gov/30922309/)
 
 **Downloads**
+
+[MICRO Checklist (Word)](MICRO_checklist_V1.docx) [MICRO Checklist (PDF)](MICRO_checklist_V1.pdf)
 
 ## Bibliographic reference
 
@@ -41,13 +42,13 @@ The BRIVAC checklist can be accessed at: <https://link.springer.com/article/10.1
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Arlegui H, Bollaerts K, Bauchau V, Nachbaur G, Bégaud B, Praet N. Benefit-Risk Assessment of Vaccines. Part II: Proposal Towards Consolidated Standards of Reporting Quantitative Benefit-Risk Models Applied to Vaccines (BRIVAC). Drug Saf. 2020;1-16.
+Turner P, Fox-Lewis A, Shrestha P, Dance DAB, Wangrangsimakul T, Cusack TP, Ling CL, Hopkins J, Roberts T, Limmathurotsakul D, Cooper BS, Dunachie S, Moore CE, Dolecek C, van Doorn HR, Guerin PJ, Day NPJ, Ashley EA. Microbiology Investigation Criteria for Reporting Objectively (MICRO): a framework for the reporting and interpretation of clinical microbiology data. BMC Med. 2019;17(1):70.
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -57,17 +58,20 @@ English
 
 **Study design**
 
-- No study design specified
+- Clinical trials
+- Experimental studies
+- Observational studies
 
 **Clinical area**
 
 - Infectious diseases
-- Pharmaceutical medicine
-- Public health
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
+- Narrative sections (discussion etc.)
+- Procedure/Method
+- Results
 
 **Reporting guideline website URL**
 
