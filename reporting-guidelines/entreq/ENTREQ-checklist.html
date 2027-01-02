@@ -462,7 +462,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   const loadDocx = () => window.docx ? Promise.resolve() : new Promise((res, rej) => {
     const el = document.createElement("script");
-    el.src = new URL("docx.min.js", document.baseURI).href;
+    el.src = new URL("../../assets/js/docx.min.js", document.baseURI).href;
     el.onload = res; el.onerror = () => rej(new Error("Could not load docx.min.js"));
     document.head.appendChild(el);
   });
