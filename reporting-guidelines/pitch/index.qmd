@@ -5,14 +5,13 @@ aliases:
   - /reporting-guidelines/a-consensus-guideline-on-preferred-items-for-reporting-case-series-in-homeopathy-the-pitch-statement/
 acronym: PITCH
 provided-for: Reporting of case series in homeopathy.
-rg-doi: ''
+rg-doi: '10.1016/j.jaim.2024.101023'
 pmid-id: '[39396436](https://pubmed.ncbi.nlm.nih.gov/39396436/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/39396436/
-relevant-urls: ''
-full-bibliographic-reference: 'Dutta A. A consensus guideline on preferred items for
-  reporting case series in homeopathy: The PITCH statement. J Ayurveda Integr Med.
-  2024;15(5):101023.'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jaim.2024.101023) of PITCH.
+full-bibliographic-reference: |-
+  Dutta A. A consensus guideline on preferred items for reporting case series in homeopathy: The PITCH statement. J Ayurveda Integr Med. 2024;15(5):101023. PMID: [39396436](https://pubmed.ncbi.nlm.nih.gov/39396436/) [full text](https://doi.org/10.1016/j.jaim.2024.101023)
 
 # OPTIONAL FIELDS
 rg-language: English

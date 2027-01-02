@@ -1,15 +1,17 @@
 ---
 # REQUIRED FIELDS
 title: Introducing So NHR-Reporting guidelines for Social Networks In Health Research
+aliases:
+  - /reporting-guidelines/introducing-sonhr-reporting-guidelines-for-social-networks-in-health-research/
 acronym: SoNHR
 provided-for: Reporting of social network studies in the health sciences.
-rg-doi: ''
+rg-doi: '10.1371/journal.pone.0285236'
 pmid-id: '[38096166](https://pubmed.ncbi.nlm.nih.gov/38096166/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/38096166/
-relevant-urls: ''
-full-bibliographic-reference: Luke DA, Tsai E, Carothers BJ, Malone S, Prusaczyk B,
-  Combs TB, Vogel MT, Neal JW, Neal ZP. Introducing SoNHR-Reporting guidelines for
-  Social Networks In Health Research. PLoS One. 2023;18(12):e0285236.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1371/journal.pone.0285236) of SoNHR.
+full-bibliographic-reference: |-
+  Luke DA, Tsai E, Carothers BJ, Malone S, Prusaczyk B, Combs TB, Vogel MT, Neal JW, Neal ZP. Introducing SoNHR-Reporting guidelines for Social Networks In Health Research. PLoS One. 2023;18(12):e0285236. PMID: [38096166](https://pubmed.ncbi.nlm.nih.gov/38096166/) [full text](https://doi.org/10.1371/journal.pone.0285236)
 
 
 # OPTIONAL FIELDS

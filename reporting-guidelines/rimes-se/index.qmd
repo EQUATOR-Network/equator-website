@@ -1,38 +1,31 @@
 ---
 # REQUIRED FIELDS
-title: 'The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection
-  Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV) : Development
-  and Statement'
-acronym: READUS-PV
-provided-for: Reporting of disproportionality analyses.
-rg-doi: ''
-pmid-id: '[38713346](https://pubmed.ncbi.nlm.nih.gov/38713346/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/38713346/
-relevant-urls: Access the [READUS-PV checklist](https://readus-statement.org/readus-statement/)
-  and the [READUS-PV checklist for abstracts](https://readus-statement.org/readus-statement/).
-full-bibliographic-reference: 'Fusaroli M, Salvo F, Begaud B, AlShammari TM, Bate
-  A, Battini V, Brueckner A, Candore G, Carnovale C, Crisafulli S, Cutroneo PM, Dolladille
-  C, Drici MD, Faillie JL, Goldman A, Hauben M, Herdeiro MT, Mahaux O, Manlik K, Montastruc
-  F, Noguchi Y, Norén GN, Noseda R, Onakpoya IJ, Pariente A, Poluzzi E, Salem M, Sartori
-  D, Trinh NTH, Tuccori M, van Hunsel F, van Puijenbroek E, Raschi E, Khouri C. The
-  Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using
-  Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and
-  Statement. Drug Saf. 2024;47(6):575-584.'
+title: 'The Reporting Recommendations Intended for Pharmaceutical Risk Minimization Evaluation Studies: Standards for Reporting of Implementation Studies Extension (RIMES-SE)'
+aliases:
+  - /reporting-guidelines/the-reporting-recommendations-intended-for-pharmaceutical-risk-minimization-evaluation-studies-standards-for-reporting-of-implementation-studies-extension-rimes-se/
+acronym: RIMES-SE
+provided-for: Reporting of risk minimisation programme evaluations.
+rg-doi: '10.1007/s40264-024-01417-5'
+pmid-id: '[38478350](https://pubmed.ncbi.nlm.nih.gov/38478350/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/38478350/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s40264-024-01417-5) OF RIMES-SE. \
+
+  Download the [RIMESE-SE checklist](https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-024-01417-5/MediaObjects/40264_2024_1417_MOESM3_ESM.pdf).
+full-bibliographic-reference: |-
+  Smith MY, Morrato EH, Mora N, Nguyen V, Pinnock H, Winterstein AG. The Reporting Recommendations Intended for Pharmaceutical Risk Minimization Evaluation Studies: Standards for Reporting of Implementation Studies Extension (RIMES-SE). Drug Saf. 2024; 47: 655-671. PMID: [38478350](https://pubmed.ncbi.nlm.nih.gov/38478350/) [full text](https://doi.org/10.1007/s40264-024-01417-5)
 
 
 # OPTIONAL FIELDS
 rg-language: English
-explanation-and-elaboration-papers: 'Fusaroli M, Salvo F, Begaud B, AlShammari TM,
-  Bate A, Battini V, Brueckner A, Candore G, Carnovale C, Crisafulli S, Cutroneo PM,
-  Dolladille C, Drici MD, Faillie JL, Goldman A, Hauben M, Herdeiro MT, Mahaux O,
-  Manlik K, Montastruc F, Noguchi Y, Norén GN, Noseda R, Onakpoya IJ, Pariente A,
-  Poluzzi E, Salem M, Sartori D, Trinh NTH, Tuccori M, van Hunsel F, van Puijenbroek
-  E, Raschi E, Khouri C. The REporting of A Disproportionality Analysis for DrUg Safety
-  Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV):
-  Explanation and Elaboration. Drug Saf. 2024;47(6):585-599. PMID: [38713347](https://pubmed.ncbi.nlm.nih.gov/38713347/)'
+explanation-and-elaboration-papers: The E&E document is available in [Supplemental
+  File 4 (PDF)](https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-024-01417-5/MediaObjects/40264_2024_1417_MOESM4_ESM.pdf).
 guideline-history: ''
-relevant-more: ''
-website-url: <http://www.readus-statement.org/>
+relevant-more: |-
+  **Generic**
+
+  [**StaRI**](/reporting-guidelines/stari-statement/): Pinnock H, Barwick M, Carpenter CR, Eldridge S, Grandes G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh A, Taylor SJC, for the StaRI group. Standards for Reporting Implementation Studies (StaRI) statement. BMJ. 2017;356:i6795. PMID: [28264797](https://pubmed.ncbi.nlm.nih.gov/28264797/)
+website-url: ''
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -53,7 +46,7 @@ categories:
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
-# - Mixed methods studies
+- Mixed methods studies
 - Observational studies
 # - Other
 # - Patent landscapes
@@ -108,7 +101,7 @@ clinical-specialty:
 # - Urology
 # - Any clinical specialty
 report-section:
-- Abstract
+# - Abstract
 # - Acknowledgements
 # - Appendix
 # - Biospecimen/bioresource information
@@ -135,35 +128,35 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- adverse drug reaction
-- adverse drug reactions
-- adverse reaction
-- adverse reactions
-- case report
-- case reports
-- case safety report
 - checklist
-- disproportionality
-- disproportionality analyses
-- disproportionality analysis
+- checklists
+- complex intervention
+- complex interventions
 - drug
 - drug safety
+- implementation
 - medicine
 - medicines
+- mixed methods
 - observation
 - observational
-- pharmacoepidemiological
+- pharmaceutical
+- pharmaceutical risk minimisation evaluation studies
+- pharmaceutical risk minimisation evaluation study
+- pharmaceutical risk minimization evaluation studies
+- pharmaceutical risk minimization evaluation study
 - pharmacoepidemiology
-- pharmacology
 - pharmacovigilance
-- READUS-PV
-- READUS-PV checklist
-- READUS-PV guideline
-- READUS-PV guidelines
-- READUS-PV statement
+- pharmacy
 - regulatory
-- safety signal
-- safety signals
+- RIMES StaRI extension
+- RIMES-SE
+- RIMES-SE checklist
+- RIMES-SE Statement
+- risk minimisation
+- risk minimization
+- StaRi
+- StaRI extension
 
 ---
 
