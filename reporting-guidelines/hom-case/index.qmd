@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Overview of methods used in cross-cultural comparisons of menopausal symptoms
-  and their determinants: Guidelines for Strengthening the Reporting of Menopause
-  and Aging (STROMA) studies'
-acronym: STROMA
-provided-for: Menopause and aging studies
-rg-doi: ''
-pmid-id: '[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/21840143/
-relevant-urls: ''
-full-bibliographic-reference: 'Melby MK, Sievert LL, Anderson D, Obermeyer CM. Overview
-  of methods used in cross-cultural comparisons of menopausal symptoms and their determinants:
-  Guidelines for Strengthening the Reporting of Menopause and Aging (STROMA) studies.
-  Maturitas. 2011;70(2):99-109.'
-
+title: 'Homeopathic clinical case reports: Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline'
+aliases:
+  - /reporting-guidelines/homeopathic-clinical-case-reports-development-of-a-supplement-hom-case-to-the-care-clinical-case-reporting-guideline/
+acronym: HOM-CASE
+provided-for: Reporting clinical case reports in homeopathy.
+rg-doi: '10.1016/j.ctim.2015.12.019'
+pmid-id: '[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27062953/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.ctim.2015.12.019) of HOM-CASE.
+full-bibliographic-reference: |-
+  van Haselen RA. Homeopathic clinical case reports: Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline. Complement Ther Med. 2016;25:78-85. PMID: [27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/) [full text](https://doi.org/10.1016/j.ctim.2015.12.019)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -57,7 +55,7 @@ clinical-specialty:
 # - Audiovestibular medicine
 # - Behavioural medicine
 # - Cardiovascular medicine
-# - Complementary and alternative medicine
+- Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
 # - Emergency medicine
@@ -71,7 +69,7 @@ clinical-specialty:
 # - Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
-- Obstetrics and gynaecology
+# - Obstetrics and gynaecology
 # - Occupational therapy
 # - Oncology
 # - Ophthalmology
@@ -123,29 +121,33 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- age
-- aging
-- cross-cultural
-- gynaecological
-- gynaecology
-- gynecological
-- gynecology
-- menopausal
-- menopausal symptoms
-- menopause
-- menopause symptoms
-- observational
-- observational studies
-- observational study
-- psychological
-- psychology
-- recall
-- sexual
-- somatic
-- STROMA
-- symptom
-- symptoms
-- vasomotor
+- CAM
+- CARE
+- CARE case extension
+- CARE checklist
+- CARE extension
+- CARE guideline
+- CARE guideline extension
+- case
+- case report
+- case reporting
+- case reports
+- clinical case report
+- clinical case reporting
+- clinical case reports
+- complementary and alternative medicine
+- complementary medicine
+- HOM-CASE
+- homeopath
+- homeopathic
+- homeopathic clinical case report
+- homeopathic clinical case reports
+- homeopaths
+- homeopathy
+- homoeopath
+- homoeopathic
+- homoeopaths
+- homoeopathy
 
 ---
 

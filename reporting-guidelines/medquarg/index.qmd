@@ -1,14 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: '“Brimful of STARLITE ”: toward standards for reporting literature searches'
-acronym: STARLITE
-provided-for: Reporting literature searches.
-rg-doi: ''
-pmid-id: '[17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/17082834/
-relevant-urls: ''
-full-bibliographic-reference: 'Booth A. "Brimful of STARLITE": toward standards for
-  reporting literature searches. J Med Libr Assoc. 2006;94(4):421-429, e205.'
+title: 'Guidelines for field surveys of the quality of medicines: a proposal'
+aliases:
+  - /reporting-guidelines/guidelines-for-field-surveys-of-the-quality-of-medicines-a-proposal/
+acronym: MEDQUARG
+provided-for: Field surveys of the quality of medicines
+rg-doi: '10.1371/journal.pmed.1000052'
+pmid-id: '[19320538]( https://pubmed.ncbi.nlm.nih.gov/19320538/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/19320538/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1371/journal.pmed.1000052) of MEDQUARG.
+full-bibliographic-reference: |-
+  Newton PN, Lee SJ, Goodman C, Fernandez FM, Yeung S, Phanouvong S, Kaur H, Amin AA, Whitty CJ, Kokwaro GO, Lindegårdh N, Lukulay P, White LJ, Day NP, Green MD, White NJ. Guidelines for field surveys of the quality of medicines: a proposal. PLoS Med. 2009;6(3):e52. PMID: [19320538](https://pubmed.ncbi.nlm.nih.gov/19320538/) [full text](https://doi.org/10.1371/journal.pmed.1000052) 
 
 
 # OPTIONAL FIELDS
@@ -18,10 +21,7 @@ guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: |-
-  For terminology and reporting of citation searching use the TARCiS Checklist
-
-  [Word](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.docx) | [PDF](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.pdf) | [TARCiS website](https://ub.unibas.ch/de/ub-medizin/tarcis/)
+additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -41,7 +41,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -49,7 +49,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -77,7 +77,7 @@ clinical-specialty:
 # - Paediatrics
 # - Palliative care
 # - Pathology
-# - Pharmaceutical medicine
+- Pharmaceutical medicine
 # - Physiotherapy
 # - Primary care
 # - Psychiatry
@@ -93,7 +93,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- Any clinical specialty
+# - Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -110,7 +110,7 @@ report-section:
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -119,18 +119,39 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- information retrieval
-- IR
-- literature search
-- literature searches
-- literature searching
-- search
-- search method
-- search methods
-- STARLITE
+- checklist
+- counterfeit medicine
+- counterfeit medicines
+- degraded medicine
+- degraded medicines
+- drug
+- drug quality
+- drugs
+- field survey
+- field surveys
+- life-threatening disease
+- life-threatening diseases
+- medicine
+- medicine quality
+- Medicine Quality Assessment Reporting Guideline
+- Medicine Quality Assessment Reporting Guidelines
+- medicine quality survey
+- medicine quality surveys
+- medicines
+- MEDQUARG
+- observational studies
+- observational study
+- pharmaceutical medicine
+- poor quality medicine
+- poor quality medicines
+- substandard medicine
+- substandard medicines
+- survey
+- survey research
+- surveys
 
 ---
 

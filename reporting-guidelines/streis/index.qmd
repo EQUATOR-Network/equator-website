@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Homeopathic clinical case reports: Development of a supplement (HOM-CASE)
-  to the CARE clinical case reporting guideline'
-acronym: HOM-CASE
-provided-for: Reporting clinical case reports in homeopathy.
-rg-doi: ''
-pmid-id: '[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/27062953/
-relevant-urls: ''
-full-bibliographic-reference: 'van Haselen RA. Homeopathic clinical case reports:
-  Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline.
-  Complement Ther Med. 2016;25:78-85.'
-
+title: 'A community standard for immunogenomic data reporting and analysis: proposal for a STrengthening the REporting of Immunogenomic Studies statement'
+aliases:
+  - /reporting-guidelines/a-community-standard-for-immunogenomic-data-reporting-and-analysis-proposal-for-a-strengthening-the-reporting-of-immunogenomic-studies-statement/
+acronym: STREIS
+provided-for: Immunogenomic data reporting and analysis
+rg-doi: '10.1111/j.1399-0039.2011.01777.x'
+pmid-id: '[21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21988720/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/j.1399-0039.2011.01777.x) of STREIS.
+full-bibliographic-reference: |-
+  Hollenbach JA, Mack SJ, Gourraud PA, Single RM, Maiers M, Middleton D, Thomson G, Marsh SG, Varney MD; for the Immunogenomics Data Analysis Working Group. A community standard for immunogenomic data reporting and analysis: proposal for a STrengthening the REporting of Immunogenomic Studies statement. Tissue Antigens. 2011;78(5):333-344. PMID: [21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/) [full text](https://doi.org/10.1111/j.1399-0039.2011.01777.x)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -55,12 +55,12 @@ clinical-specialty:
 # - Audiovestibular medicine
 # - Behavioural medicine
 # - Cardiovascular medicine
-- Complementary and alternative medicine
+# - Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
 # - Emergency medicine
 # - Gastroenterology
-# - Genetics
+- Genetics
 # - Haematology
 # - Health informatics
 # - Hepatology
@@ -100,16 +100,16 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
 # - Intervention (exposure)
-# - Narrative sections (discussion etc.)
+- Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -118,36 +118,31 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- CAM
-- CARE
-- CARE case extension
-- CARE checklist
-- CARE extension
-- CARE guideline
-- CARE guideline extension
-- case
-- case report
-- case reporting
-- case reports
-- clinical case report
-- clinical case reporting
-- clinical case reports
-- complementary and alternative medicine
-- complementary medicine
-- HOM-CASE
-- homeopath
-- homeopathic
-- homeopathic clinical case report
-- homeopathic clinical case reports
-- homeopaths
-- homeopathy
-- homoeopath
-- homoeopathic
-- homoeopaths
-- homoeopathy
+- community data
+- disease association
+- genetic
+- genetics
+- genome-wide
+- genomic
+- genomics
+- GWAS
+- histocompatibility
+- immunogenetic
+- immunogenetics
+- immunogenomic
+- immunogenomic data
+- immunogenomic studies
+- immunogenomic study
+- immunogenomics
+- immunogenomics data
+- immunogenomics studies
+- immunogenomics study
+- observational
+- observational studies
+- observational study
 
 ---
 

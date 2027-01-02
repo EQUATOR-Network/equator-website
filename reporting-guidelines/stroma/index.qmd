@@ -1,32 +1,25 @@
 ---
 # REQUIRED FIELDS
-title: A consensus approach toward the standardization of back pain definitions for
-  use in prevalence studies
-acronym: DOLBaPP
-provided-for: Standardising definitions of low back pain for epidemiological prevalence
-  studies
-rg-doi: ''
-pmid-id: '[18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/18165754/
-relevant-urls: The full-text of the definitions of low back pain prevalence is available
-  from the [DOLBaPP website](https://www.backpaindefs.org/index.html).
-full-bibliographic-reference: Dionne CE, Dunn KM, Croft PR, Nachemson AL, Buchbinder
-  R, Walker BF, Wyatt M, Cassidy JD, Rossignol M, Leboeuf-Yde C, Hartvigsen J, Leino-Arjas
-  P, Latza U, Reis S, Gil Del Real MT, Kovacs FM, Oberg B, Cedraschi C, Bouter LM,
-  Koes BW, Picavet HS, van Tulder MW, Burton K, Foster NE, Macfarlane GJ, Thomas E,
-  Underwood M, Waddell G, Shekelle P, Volinn E, Von Korff M. A consensus approach
-  toward the standardization of back pain definitions for use in prevalence studies.
-  Spine (Phila Pa 1976).2008;33(1):95-103.
-
+title: 'Overview of methods used in cross-cultural comparisons of menopausal symptoms and their determinants: Guidelines for Strengthening the Reporting of Menopause and Aging (STROMA) studies'
+aliases:
+  - /reporting-guidelines/overview-of-methods-used-in-cross-cultural-comparisons-of-menopausal-symptoms-and-their-determinants-guidelines-for-strengthening-the-reporting-of-menopause-and-aging-stroma-studies/
+acronym: STROMA
+provided-for: Menopause and aging studies
+rg-doi: '10.1016/j.maturitas.2011.07.011'
+pmid-id: '[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21840143/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.maturitas.2011.07.011) of STROMA.
+full-bibliographic-reference: |-
+  Melby MK, Sievert LL, Anderson D, Obermeyer CM. Overview of methods used in cross-cultural comparisons of menopausal symptoms and their determinants: Guidelines for Strengthening the Reporting of Menopause and Aging (STROMA) studies. Maturitas. 2011;70(2):99-109. PMID: [21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/) [full text](https://doi.org/10.1016/j.maturitas.2011.07.011)
 
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <https://www.backpaindefs.org/index.html>
-additional-languages: The Delphi Definitions of Low Back Pain Prevalence (DOLBaPP)
-  standards are also available in [other languages](https://www.backpaindefs.org/official_versions.html).
+website-url: ''
+additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
@@ -50,7 +43,7 @@ categories:
 - Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -76,7 +69,7 @@ clinical-specialty:
 # - Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
-# - Obstetrics and gynaecology
+- Obstetrics and gynaecology
 # - Occupational therapy
 # - Oncology
 # - Ophthalmology
@@ -93,7 +86,7 @@ clinical-specialty:
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
-- Rheumatology
+# - Rheumatology
 # - Sport and exercise medicine
 # - Surgery
 # - Toxicology
@@ -123,27 +116,34 @@ report-section:
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
 # - Study characteristics (participants etc.)
-- Terminology/definitions
+# - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- back
-- back pain
-- back pain prevalence
-- definition
-- definitions
-- epidemiologic prevalence studies
-- epidemiological
-- epidemiology
-- long standing back pain
-- low back pain
-- pain
-- prevalence
-- prevalence studies
-- prevalence study
-- severe back pain
-- severe low back pain
+- age
+- aging
+- cross-cultural
+- gynaecological
+- gynaecology
+- gynecological
+- gynecology
+- menopausal
+- menopausal symptoms
+- menopause
+- menopause symptoms
+- observational
+- observational studies
+- observational study
+- psychological
+- psychology
+- recall
+- sexual
+- somatic
+- STROMA
+- symptom
+- symptoms
+- vasomotor
 
 ---
 

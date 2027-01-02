@@ -1,21 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Neuroimaging standards for research into small vessel disease and its contribution
-  to ageing and neurodegeneration
-acronym: STRIVE
-provided-for: Reporting of changes related to small vessel disease (SVD) on neuroimaging
-rg-doi: ''
-pmid-id: '[23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/23867200/
-relevant-urls: ''
-full-bibliographic-reference: Wardlaw JM, Smith EE, Biessels GJ, Cordonnier C, Fazekas
-  F, Frayne R, Lindley RI, O'Brien JT, Barkhof F, Benavente OR, Black SE, Brayne C,
-  Breteler M, Chabriat H, Decarli C, de Leeuw FE, Doubal F, Duering M, Fox NC, Greenberg
-  S, Hachinski V, Kilimann I, Mok V, Oostenbrugge Rv, Pantoni L, Speck O, Stephan
-  BC, Teipel S, Viswanathan A, Werring D, Chen C, Smith C, van Buchem M, Norrving
-  B, Gorelick PB, Dichgans M; STandards for ReportIng Vascular changes on nEuroimaging
-  (STRIVE v1). Neuroimaging standards for research into small vessel disease and its
-  contribution to ageing and neurodegeneration. Lancet Neurol. 2013;12(8):822-838.
+title: A consensus approach toward the standardization of back pain definitions for use in prevalence studies
+aliases:
+  - /reporting-guidelines/a-consensus-approach-toward-the-standardization-of-back-pain-definitions-for-use-in-prevalence-studies/
+acronym: DOLBaPP
+provided-for: Standardising definitions of low back pain for epidemiological prevalence studies
+rg-doi: '10.1097/brs.0b013e31815e7f94'
+pmid-id: '[18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/18165754/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1097/brs.0b013e31815e7f94) of DOLBaPP.
+full-bibliographic-reference: |-
+  Dionne CE, Dunn KM, Croft PR, Nachemson AL, Buchbinder R, Walker BF, Wyatt M, Cassidy JD, Rossignol M, Leboeuf-Yde C, Hartvigsen J, Leino-Arjas P, Latza U, Reis S, Gil Del Real MT, Kovacs FM, Oberg B, Cedraschi C, Bouter LM, Koes BW, Picavet HS, van Tulder MW, Burton K, Foster NE, Macfarlane GJ, Thomas E, Underwood M, Waddell G, Shekelle P, Volinn E, Von Korff M. A consensus approach toward the standardization of back pain definitions for use in prevalence studies. Spine (Phila Pa 1976).2008;33(1):95-103. PMID: [18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/) [full text](https://doi.org/10.1097/brs.0b013e31815e7f94)
 
 
 # OPTIONAL FIELDS
@@ -23,8 +19,9 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: ''
-additional-languages: ''
+website-url: <https://www.backpaindefs.org/index.html>
+additional-languages: The Delphi Definitions of Low Back Pain Prevalence (DOLBaPP)
+  standards are also available in [other languages](https://www.backpaindefs.org/official_versions.html).
 additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
@@ -39,16 +36,16 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
 - Observational studies
 # - Other
 # - Patent landscapes
-# - Qualitative research
+- Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -71,7 +68,7 @@ clinical-specialty:
 # - Hepatology
 # - Infectious diseases
 # - Medical education
-- Neurology
+# - Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
@@ -87,11 +84,11 @@ clinical-specialty:
 # - Psychiatry
 # - Psychology
 # - Public health
-- Radiology
+# - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
-# - Rheumatology
+- Rheumatology
 # - Sport and exercise medicine
 # - Surgery
 # - Toxicology
@@ -110,7 +107,7 @@ report-section:
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
-- Images
+# - Images
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
@@ -126,64 +123,22 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- ageing
-- Alzheimer's
-- Alzheimer's disease
-- brain atrophy
-- cerebral
-- cerebral microbleed
-- cerebral microbleeds
-- cerebral small vessel disease
-- cerebrovascular
-- cerebrovascular disease
-- clinical trial
-- clinical trials
-- cognitive
-- cognitive decline
+- back
+- back pain
+- back pain prevalence
 - definition
-- dementia
-- experimental studies
-- experimental study
-- haemorrhagic lesion
-- haemorrhagic lesions
-- hemorrhagic lesion
-- hemorrhagic lesions
-- image
-- images
-- lacunar
-- lacunar infarctions
-- lacunar infarcts
-- lacunar strokes
-- lacune
-- magnetic resonance imaging
-- MRI
-- neurodegeneration
-- neurodegenerative
-- neurodegenerative disease
-- neurodegenerative diseases
-- neuroimaging
-- neurology
-- observational
-- observational studies
-- observational study
-- perivascular space
-- radiology
-- recent small subcortical infarct
-- small subcortical infarct
-- small vessel disease
-- STandards for ReportIng Vascular changes on nEuroimaging
-- STRIVE
-- stroke
-- SVD
-- terminology
-- trial
-- trials
-- vascular
-- vascular cognitive impairment
-- vascular dementia
-- vascular lesion
-- vascular lesions
-- white matter
+- definitions
+- epidemiologic prevalence studies
+- epidemiological
+- epidemiology
+- long standing back pain
+- low back pain
+- pain
+- prevalence
+- prevalence studies
+- prevalence study
+- severe back pain
+- severe low back pain
 
 ---
 

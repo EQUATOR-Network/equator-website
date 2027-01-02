@@ -1,23 +1,23 @@
 ---
 # REQUIRED FIELDS
-title: 'Standardized reporting of clinical practice guidelines: a proposal from the
-  Conference on Guideline Standardization'
-acronym: COGS
-provided-for: To support more comprehensive documentation of practice guidelines.
-rg-doi: ''
-pmid-id: '[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/13679327/
-relevant-urls: ''
-full-bibliographic-reference: 'Shiffman RN, Shekelle P, Overhage JM, Slutsky J, Grimshaw
-  J, Deshpande AM. Standardized reporting of clinical practice guidelines: a proposal
-  from the Conference on Guideline Standardization. Ann Intern Med. 2003;139(6):493-498.'
-
+title: A gold standard publication checklist to improve the quality of animal studies, to fully integrate the Three Rs, and to make systematic reviews more feasible
+aliases:
+  - /reporting-guidelines/a-gold-standard-publication-checklist-to-improve-the-quality-of-animal-studies-to-fully-integrate-the-three-rs-and-to-make-systematic-reviews-more-feasible/
+acronym: GSPC
+provided-for: Reporting studies that have included animal experimentation
+rg-doi: '10.1177/026119291003800208'
+pmid-id: '[20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/20507187/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1177/026119291003800208) of GSPC.
+full-bibliographic-reference: |-
+  Hooijmans CR, Leenaars M, Ritskes-Hoitinga M. A gold standard publication checklist to improve the quality of animal studies, to fully integrate the Three Rs, and to make systematic reviews more feasible. Altern Lab Anim. 2010; 38(2):167-182. PMID: [20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/) [full text](https://doi.org/10.1177/026119291003800208)
 
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
-relevant-more: Clinical practice guidelines
+relevant-more: ''
 website-url: ''
 additional-languages: ''
 additional-information: ''
@@ -31,9 +31,9 @@ downloads: ''
 
 # LIST FIELDS
 categories:
-# - Animal pre-clinical research
+- Animal pre-clinical research
 # - Artificial intelligence/Machine learning
-- Clinical practice guidelines
+# - Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
@@ -121,28 +121,36 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
+- animal
+- animal experimentation
+- animal pre clinical research
+- animal preclinical research
+- animal research
+- animal studies
+- animal study
+- animal welfare
+- animals
+- basic research
 - checklist
-- clinical guideline
-- clinical guidelines
-- clinical practice
-- clinical practice guideline
-- clinical practice guidelines
-- COGS
-- COGS checklist
-- COGS statement
-- Conference on Guideline Standardization
-- documentation
-- guideline
-- guideline documentation
-- guideline standardisation
-- guideline standardization
-- guidelines
-- implement
-- implementation
-- practice
-- practice guideline
-- practice guidelines
-- quality
+- gold standard publication checklist
+- GSPC
+- laboratory animal
+- laboratory animals
+- laboratory research
+- pre clinical
+- pre clinical animal research
+- pre clinical experiment
+- pre clinical experiments
+- pre clinical research
+- pre clinical studies
+- pre clinical study
+- preclinical
+- preclinical animal research
+- preclinical experiment
+- preclinical experiments
+- preclinical research
+- publication checklist
+- whole report
 
 ---
 

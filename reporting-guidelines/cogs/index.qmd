@@ -1,21 +1,23 @@
 ---
 # REQUIRED FIELDS
-title: 'Disaster medicine reporting: the need for new guidelines and the CONFIDE statement'
-acronym: CONFIDE
-provided-for: Reporting field interventions in disasters and emergencies
-rg-doi: ''
-pmid-id: '[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/21143395/
-relevant-urls: ''
-full-bibliographic-reference: 'Bradt DA, Aitken P. Disaster medicine reporting: the
-  need for new guidelines and the CONFIDE statement. Emerg Med Australas. 2010;22(6):483-487.'
-
+title: 'Standardized reporting of clinical practice guidelines: a proposal from the Conference on Guideline Standardization'
+aliases:
+  - /reporting-guidelines/standardized-reporting-of-clinical-practice-guidelines-a-proposal-from-the-conference-on-guideline-standardization/
+acronym: COGS
+provided-for: To support more comprehensive documentation of practice guidelines.
+rg-doi: '10.7326/0003-4819-139-6-200309160-00013'
+pmid-id: '[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/13679327/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.7326/0003-4819-139-6-200309160-00013) of COGS.
+full-bibliographic-reference: |-
+  Shiffman RN, Shekelle P, Overhage JM, Slutsky J, Grimshaw J, Deshpande AM. Standardized reporting of clinical practice guidelines: a proposal from the Conference on Guideline Standardization. Ann Intern Med. 2003;139(6):493-498. PMID: [13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/) [full text](https://doi.org/10.7326/0003-4819-139-6-200309160-00013)
 
 # OPTIONAL FIELDS
 rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
-relevant-more: ''
+relevant-more: Clinical practice guidelines
 website-url: ''
 additional-languages: ''
 additional-information: ''
@@ -31,14 +33,14 @@ downloads: ''
 categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
-# - Clinical practice guidelines
+- Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -56,7 +58,7 @@ clinical-specialty:
 # - Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
-- Emergency medicine
+# - Emergency medicine
 # - Gastroenterology
 # - Genetics
 # - Haematology
@@ -90,7 +92,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-# - Any clinical specialty
+- Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -119,28 +121,28 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- case report
-- case reporting
-- case reports
-- CONFIDE
-- CONFIDE Statement
-- disaster
-- disaster case report
-- disaster case reports
-- disaster management
-- disaster medicine
-- disaster relief
-- disasters
-- emergency
-- emergency care
-- emergency medicine
-- emergency response
-- field intervention
-- field interventions
-- intervention
-- interventions
-- national emergencies
-- national emergency
+- checklist
+- clinical guideline
+- clinical guidelines
+- clinical practice
+- clinical practice guideline
+- clinical practice guidelines
+- COGS
+- COGS checklist
+- COGS statement
+- Conference on Guideline Standardization
+- documentation
+- guideline
+- guideline documentation
+- guideline standardisation
+- guideline standardization
+- guidelines
+- implement
+- implementation
+- practice
+- practice guideline
+- practice guidelines
+- quality
 
 ---
 

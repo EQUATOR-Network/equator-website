@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'An extension of STARD statements for reporting diagnostic accuracy studies
-  on liver fibrosis tests: the Liver -FibroSTARD standards'
+title: 'An extension of STARD statements for reporting diagnostic accuracy studies on liver fibrosis tests: the Liver -FibroSTARD standards'
+aliases:
+  - /reporting-guidelines/an-extension-of-stard-statements-for-reporting-diagnostic-accuracy-studies-on-liver-fibrosis-tests-the-liver-fibrostard-standards/
 acronym: Liver-FibroSTARD
-provided-for: Reporting cross-sectional diagnostic accuracy studies of non-invasive
-  liver fibrosis tests.
-rg-doi: ''
+provided-for: Reporting cross-sectional diagnostic accuracy studies of non-invasive liver fibrosis tests.
+rg-doi: '10.1016/j.jhep.2014.10.042'
 pmid-id: '[25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/25450206/
-relevant-urls: ''
-full-bibliographic-reference: 'Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat
-  F, Leroy V, Wong GL, Friedrich-Rust M, Fraquelli M, Plebani M, Sebastiani G, Myers
-  R, Angulo P, Bertrais S, Wendum D, Bricault I, Calès P; ARDENT group; AFEF. An extension
-  of STARD statements for reporting diagnostic accuracy studies on liver fibrosis
-  tests: the Liver-FibroSTARD standards. J Hepatol. 2015;62(4):807-815.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jhep.2014.10.042) of Liver-FibroSTARD.
+full-bibliographic-reference: |-
+  Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat F, Leroy V, Wong GL, Friedrich-Rust M, Fraquelli M, Plebani M, Sebastiani G, Myers R, Angulo P, Bertrais S, Wendum D, Bricault I, Calès P; ARDENT group; AFEF. An extension of STARD statements for reporting diagnostic accuracy studies on liver fibrosis tests: the Liver-FibroSTARD standards. J Hepatol. 2015;62(4):807-815. PMID: [25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/) [full text](https://doi.org/10.1016/j.jhep.2014.10.042)
 
 
 # OPTIONAL FIELDS

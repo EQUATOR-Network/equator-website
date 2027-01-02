@@ -1,19 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'A community standard for immunogenomic data reporting and analysis: proposal
-  for a STrengthening the REporting of Immunogenomic Studies statement'
-acronym: STREIS
-provided-for: Immunogenomic data reporting and analysis
-rg-doi: ''
-pmid-id: '[21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/21988720/
-relevant-urls: ''
-full-bibliographic-reference: 'Hollenbach JA, Mack SJ, Gourraud PA, Single RM, Maiers
-  M, Middleton D, Thomson G, Marsh SG, Varney MD; for the Immunogenomics Data Analysis
-  Working Group. A community standard for immunogenomic data reporting and analysis:
-  proposal for a STrengthening the REporting of Immunogenomic Studies statement. Tissue
-  Antigens. 2011;78(5):333-344.'
-
+title: 'Disaster medicine reporting: the need for new guidelines and the CONFIDE statement'
+aliases:
+  - /reporting-guidelines/disaster-medicine-reporting-the-need-for-new-guidelines-and-the-confide-statement/
+acronym: CONFIDE
+provided-for: Reporting field interventions in disasters and emergencies
+rg-doi: '10.1111/j.1742-6723.2010.01342.x'
+pmid-id: '[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/21143395/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/j.1742-6723.2010.01342.x) of CONFIDE.
+full-bibliographic-reference: |-
+  Bradt DA, Aitken P. Disaster medicine reporting: the need for new guidelines and the CONFIDE statement. Emerg Med Australas. 2010;22(6):483-487. PMID: [21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/) [full text](https://doi.org/10.1111/j.1742-6723.2010.01342.x)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -60,9 +58,9 @@ clinical-specialty:
 # - Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
-# - Emergency medicine
+- Emergency medicine
 # - Gastroenterology
-- Genetics
+# - Genetics
 # - Haematology
 # - Health informatics
 # - Hepatology
@@ -102,16 +100,16 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
 # - Intervention (exposure)
-- Narrative sections (discussion etc.)
+# - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
@@ -120,31 +118,31 @@ report-section:
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- community data
-- disease association
-- genetic
-- genetics
-- genome-wide
-- genomic
-- genomics
-- GWAS
-- histocompatibility
-- immunogenetic
-- immunogenetics
-- immunogenomic
-- immunogenomic data
-- immunogenomic studies
-- immunogenomic study
-- immunogenomics
-- immunogenomics data
-- immunogenomics studies
-- immunogenomics study
-- observational
-- observational studies
-- observational study
+- case report
+- case reporting
+- case reports
+- CONFIDE
+- CONFIDE Statement
+- disaster
+- disaster case report
+- disaster case reports
+- disaster management
+- disaster medicine
+- disaster relief
+- disasters
+- emergency
+- emergency care
+- emergency medicine
+- emergency response
+- field intervention
+- field interventions
+- intervention
+- interventions
+- national emergencies
+- national emergency
 
 ---
 
