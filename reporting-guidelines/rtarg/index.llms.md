@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-READUS-PV
+RTARG
 
 **Provided for**
 
-Reporting of disproportionality analyses.
+Reporting of thematic analysis.
 
 **Relevant URLs** **(full-text if available)**
 
-Access the [READUS-PV checklist](https://readus-statement.org/readus-statement/) and the [READUS-PV checklist for abstracts](https://readus-statement.org/readus-statement/).
+Read the [full text](https://doi.org/10.1177/02692163241234800) of RTARG.
 
 **PubMed ID**
 
-[38713346](https://pubmed.ncbi.nlm.nih.gov/38713346/)
+[38469804](https://pubmed.ncbi.nlm.nih.gov/38469804/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ Access the [READUS-PV checklist](https://readus-statement.org/readus-statement/)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Fusaroli M, Salvo F, Begaud B, AlShammari TM, Bate A, Battini V, Brueckner A, Candore G, Carnovale C, Crisafulli S, Cutroneo PM, Dolladille C, Drici MD, Faillie JL, Goldman A, Hauben M, Herdeiro MT, Mahaux O, Manlik K, Montastruc F, Noguchi Y, Norén GN, Noseda R, Onakpoya IJ, Pariente A, Poluzzi E, Salem M, Sartori D, Trinh NTH, Tuccori M, van Hunsel F, van Puijenbroek E, Raschi E, Khouri C. The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement. Drug Saf. 2024;47(6):575-584.
+Braun V, Clarke V. Supporting best practice in reflexive thematic analysis reporting in Palliative Medicine: A review of published research and introduction to the Reflexive Thematic Analysis Reporting Guidelines (RTARG). Palliat Med. 2024;38(6):608-616. PMID: [38469804](https://pubmed.ncbi.nlm.nih.gov/38469804/) [full text](https://doi.org/10.1177/02692163241234800)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,21 +56,17 @@ English
 
 **Study design**
 
-- Observational studies
+- Qualitative research
 
 **Clinical area**
 
-- Pharmaceutical medicine
-- Public health
+- Palliative care
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Abstract
 - Whole report
 
 **Reporting guideline website URL**
-
-<http://www.readus-statement.org/>
 
 **Previous versions of this guideline / Guideline history**
 

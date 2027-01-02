@@ -12,6 +12,8 @@ Reporting of case series in homeopathy.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.jaim.2024.101023) of PITCH.
+
 **PubMed ID**
 
 [39396436](https://pubmed.ncbi.nlm.nih.gov/39396436/)
@@ -38,13 +40,13 @@ Reporting of case series in homeopathy.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Dutta A. A consensus guideline on preferred items for reporting case series in homeopathy: The PITCH statement. J Ayurveda Integr Med. 2024;15(5):101023.
+Dutta A. A consensus guideline on preferred items for reporting case series in homeopathy: The PITCH statement. J Ayurveda Integr Med. 2024;15(5):101023. PMID: [39396436](https://pubmed.ncbi.nlm.nih.gov/39396436/) [full text](https://doi.org/10.1016/j.jaim.2024.101023)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

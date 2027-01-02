@@ -4,17 +4,23 @@
 
 **Reporting guideline acronym**
 
-RTARG
+READUS-PV
 
 **Provided for**
 
-Reporting of thematic analysis.
+Reporting of disproportionality analyses.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1007/s40264-024-01421-9) of READUS-PV.\
+\
+Download the READUS-PV checklist [Word](https://readus-statement.org/wp-content/uploads/2024/03/readus-checklist.docx) / [PDF](https://readus-statement.org/wp-content/uploads/2024/03/readus-checklist.docx)\
+\
+Downnload the READUS-PV checklist for abstracts [Word](https://readus-statement.org/wp-content/uploads/2024/03/readus-checklist-for-abstract.docx) / [PDF](https://readus-statement.org/wp-content/uploads/2024/03/readus-checklist-for-abstract.pdf)
+
 **PubMed ID**
 
-[38469804](https://pubmed.ncbi.nlm.nih.gov/38469804/)
+[38713346](https://pubmed.ncbi.nlm.nih.gov/38713346/)
 
 **Downloads**
 
@@ -38,13 +44,13 @@ Reporting of thematic analysis.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Braun V, Clarke V. Supporting best practice in reflexive thematic analysis reporting in Palliative Medicine: A review of published research and introduction to the Reflexive Thematic Analysis Reporting Guidelines (RTARG). Palliat Med. 2024;38(6):608-616.
+Fusaroli M, Salvo F, Begaud B, AlShammari TM, Bate A, Battini V, Brueckner A, Candore G, Carnovale C, Crisafulli S, Cutroneo PM, Dolladille C, Drici MD, Faillie JL, Goldman A, Hauben M, Herdeiro MT, Mahaux O, Manlik K, Montastruc F, Noguchi Y, Norén GN, Noseda R, Onakpoya IJ, Pariente A, Poluzzi E, Salem M, Sartori D, Trinh NTH, Tuccori M, van Hunsel F, van Puijenbroek E, Raschi E, Khouri C. The Reporting of a Disproportionality Analysis for Drug Safety Signal Detection Using Individual Case Safety Reports in PharmacoVigilance (READUS-PV): Development and Statement. Drug Saf. 2024;47(6):575-584. PMID: [38713346](https://pubmed.ncbi.nlm.nih.gov/38713346/) [full text](https://doi.org/10.1007/s40264-024-01421-9)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,17 +60,21 @@ English
 
 **Study design**
 
-- Qualitative research
+- Observational studies
 
 **Clinical area**
 
-- Palliative care
+- Pharmaceutical medicine
+- Public health
 
 **Applies to the whole report or to individual sections of the report?**
 
+- Abstract
 - Whole report
 
 **Reporting guideline website URL**
+
+<http://www.readus-statement.org/>
 
 **Previous versions of this guideline / Guideline history**
 

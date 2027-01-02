@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-RIMES-SE
+SoNHR
 
 **Provided for**
 
-Reporting of risk minimisation programme evaluations.
+Reporting of social network studies in the health sciences.
 
 **Relevant URLs** **(full-text if available)**
 
-The checklist is available in [Supplemental File 3 (PDF)](https://static-content.springer.com/esm/art%3A10.1007%2Fs40264-024-01417-5/MediaObjects/40264_2024_1417_MOESM3_ESM.pdf).
+Read the [full text](https://doi.org/10.1371/journal.pone.0285236) of SoNHR.
 
 **PubMed ID**
 
-[38478350](https://pubmed.ncbi.nlm.nih.gov/38478350/)
+[38096166](https://pubmed.ncbi.nlm.nih.gov/38096166/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The checklist is available in [Supplemental File 3 (PDF)](https://static-content
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Smith MY, Morrato EH, Mora N, Nguyen V, Pinnock H, Winterstein AG. The Reporting Recommendations Intended for Pharmaceutical Risk Minimization Evaluation Studies: Standards for Reporting of Implementation Studies Extension (RIMES-SE). Drug Saf. 2024.
+Luke DA, Tsai E, Carothers BJ, Malone S, Prusaczyk B, Combs TB, Vogel MT, Neal JW, Neal ZP. Introducing SoNHR-Reporting guidelines for Social Networks In Health Research. PLoS One. 2023;18(12):e0285236. PMID: [38096166](https://pubmed.ncbi.nlm.nih.gov/38096166/) [full text](https://doi.org/10.1371/journal.pone.0285236)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,17 +56,20 @@ English
 
 **Study design**
 
-- Mixed methods studies
 - Observational studies
+- Qualitative research
 
 **Clinical area**
 
-- Pharmaceutical medicine
-- Public health
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
+- Ethical issues (consent etc.)
+- Procedure/Method
+- Results
+- Statistical methods and analyses
 
 **Reporting guideline website URL**
 
@@ -77,6 +80,3 @@ English
 **Additional Information**
 
 ## Related reporting guidelines
-
-**Generic**\
-[**StaRI**](../../reporting-guidelines/stari-statement/): Pinnock H, Barwick M, Carpenter CR, Eldridge S, Grandes G, Griffiths CJ, Rycroft-Malone J, Meissner P, Murray E, Patel A, Sheikh A, Taylor SJC, for the StaRI group. Standards for Reporting Implementation Studies (StaRI) statement. BMJ. 2017;356:i6795. PMID: [28264797](https://pubmed.ncbi.nlm.nih.gov/28264797/)

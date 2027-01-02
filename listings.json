@@ -1,5 +1,15 @@
 [
   {
+    "listing": "/about/uk-equator-centre.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/jharwood.html",
+      "/about/people/jdebeyer.html",
+      "/about/people/pdhiman.html",
+      "/about/people/daltman.html"
+    ]
+  },
+  {
     "listing": "/reporting-guidelines/under-development/index.html",
     "items": [
       "/reporting-guidelines/under-development/consort-precis/index.html",
@@ -240,44 +250,6 @@
       "/reporting-guidelines/under-development/water-guideline-for-wastewater-analysis-and-tracking-in-epidemiological-reporting/index.html",
       "/reporting-guidelines/under-development/who-trial-registration-data-set-trds-extension-for-organoid-studies/index.html",
       "/reporting-guidelines/under-development/whrs-report/index.html"
-    ]
-  },
-  {
-    "listing": "/about/uk-equator-centre.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/jharwood.html",
-      "/about/people/jdebeyer.html",
-      "/about/people/pdhiman.html",
-      "/about/people/daltman.html"
-    ]
-  },
-  {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/posts/2026-11-20-david-moher-award/index.html",
-      "/news/posts/2026-01-11-BMJ-spirit/index.html",
-      "/news/posts/2026-10-22-website-redesign/index.html"
-    ]
-  },
-  {
-    "listing": "/about/international-equator-centres.html",
-    "items": [
-      "/about/people/dmoher.html",
-      "/about/people/thoffman.html",
-      "/about/people/pravaud.html",
-      "/about/people/zbian.html",
-      "/about/people/jioannidis.html"
-    ]
-  },
-  {
-    "listing": "/about/equator-network.html",
-    "items": [
-      "/about/people/gcollins.html",
-      "/about/people/dmoher.html",
-      "/about/people/pravaud.html",
-      "/about/people/thoffman.html",
-      "/about/people/zbian.html"
     ]
   },
   {
@@ -710,7 +682,7 @@
       "/reporting-guidelines/international-society-for-medical-publication-professionals-code-of-ethics/index.html",
       "/reporting-guidelines/standardization-of-data-analysis-and-reporting-of-results-from-the-international-spinal-cord-injury-core-data-set/index.html",
       "/reporting-guidelines/intraoperative-fluorescence-diagnosis-in-the-brain-a-systematic-review-and-suggestions-for-future-standards-on-reporting-diagnostic-accuracy-and-clinical-utility/index.html",
-      "/reporting-guidelines/introducing-sonhr-reporting-guidelines-for-social-networks-in-health-research/index.html",
+      "/reporting-guidelines/sonhr/index.html",
       "/reporting-guidelines/irreversible-electroporation-ire-standardization-of-terminology-and-reporting-criteria-for-analysis-and-comparison/index.html",
       "/reporting-guidelines/journal-article-reporting-standards-for-qualitative-primary-qualitative-meta-analytic-and-mixed-methods-research-in-psychology-the-apa-publications-and-communications-board-task-force-report/index.html",
       "/reporting-guidelines/journal-article-reporting-standards-for-quantitative-research-in-psychology-the-apa-publications-and-communications-board-task-force-report/index.html",
@@ -939,7 +911,7 @@
       "/reporting-guidelines/stress/index.html",
       "/reporting-guidelines/structural-brain-development-a-review-of-methodological-approaches-and-best-practices/index.html",
       "/reporting-guidelines/suggestions-for-improving-the-reporting-of-clinical-research-the-role-of-narrative/index.html",
-      "/reporting-guidelines/supporting-best-practice-in-reflexive-thematic-analysis-reporting-in-palliative-medicine-a-review-of-published-research-and-introduction-to-the-reflexive-thematic-analysis-reporting-guidelines-rtarg/index.html",
+      "/reporting-guidelines/rtarg/index.html",
       "/reporting-guidelines/swim/index.html",
       "/reporting-guidelines/systematic-development-of-standards-for-mixed-methods-reporting-in-rehabilitation-health-sciences-research/index.html",
       "/reporting-guidelines/systematic-review-and-meta-analysis-of-outcomes-after-operative-treatment-of-aberrant-subclavian-artery-pathologies-and-suggested-reporting-items/index.html",
@@ -967,8 +939,8 @@
       "/reporting-guidelines/retrieve/index.html",
       "/reporting-guidelines/ripi-f/index.html",
       "/reporting-guidelines/ripl/index.html",
-      "/reporting-guidelines/the-reporting-recommendations-intended-for-pharmaceutical-risk-minimization-evaluation-studies-standards-for-reporting-of-implementation-studies-extension-rimes-se/index.html",
-      "/reporting-guidelines/the-reporting-of-a-disproportionality-analysis-for-drug-safety-signal-detection-using-individual-case-safety-reports-in-pharmacovigilance-readus-pv-development-and-statement/index.html",
+      "/reporting-guidelines/rimes-se/index.html",
+      "/reporting-guidelines/readus-pv/index.html",
       "/reporting-guidelines/the-reporting-on-eras-compliance-outcomes-and-elements-research-recover-checklist-a-joint-statement-by-the-eras-and-eras-usa-societies/index.html",
       "/reporting-guidelines/scare/index.html",
       "/reporting-guidelines/share/index.html",
@@ -1008,6 +980,34 @@
       "/reporting-guidelines/what-should-be-done-to-tackle-ghostwriting-in-the-medical-literature/index.html",
       "/reporting-guidelines/icheck-dh-guidelines-and-checklist-for-the-reporting-on-digital-health-implementations/index.html",
       "/reporting-guidelines/brimful-of-starlite-toward-standards-for-reporting-literature-searches/index.html"
+    ]
+  },
+  {
+    "listing": "/about/equator-network.html",
+    "items": [
+      "/about/people/gcollins.html",
+      "/about/people/dmoher.html",
+      "/about/people/pravaud.html",
+      "/about/people/thoffman.html",
+      "/about/people/zbian.html"
+    ]
+  },
+  {
+    "listing": "/about/international-equator-centres.html",
+    "items": [
+      "/about/people/dmoher.html",
+      "/about/people/thoffman.html",
+      "/about/people/pravaud.html",
+      "/about/people/zbian.html",
+      "/about/people/jioannidis.html"
+    ]
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/posts/2026-11-20-david-moher-award/index.html",
+      "/news/posts/2026-01-11-BMJ-spirit/index.html",
+      "/news/posts/2026-10-22-website-redesign/index.html"
     ]
   }
 ]
