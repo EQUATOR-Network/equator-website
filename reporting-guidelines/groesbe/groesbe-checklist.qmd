@@ -1,0 +1,281 @@
+---
+pagetitle: "GROESBE checklist"
+page-layout: full
+toc: false
+resources:
+  - /assets/logos/equator_logo.png
+---
+
+```{=html}
+<style>
+  #gr-wrap { --blue:#4e5fa8; --head:#4e5fa8; --sect:#fff; --line:#bfbfbf;
+    font-family:Arial,Helvetica,sans-serif; color:#111; max-width:1200px; margin:0 auto; }
+  #gr-wrap .gr-top { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:.6rem; gap:1rem; }
+  #gr-wrap .gr-heading .gr-name { font:bold 34px Arial,Helvetica,sans-serif; margin:0; color:#2f4f85; border:0; padding:0; }
+  #gr-wrap .gr-heading p { font:15px Arial,Helvetica,sans-serif; margin:.2rem 0 0; color:#333; }
+  #gr-wrap .gr-right { text-align:right; }
+  /* Equator logo: hidden on screen, shown only in the saved PDF (print) */
+  #gr-wrap .gr-eq { display:none; width:150px; height:auto; margin:0 0 .4rem auto; }
+  #gr-wrap .gr-meta { font:14px Arial,sans-serif; margin:.4rem 0 .8rem; }
+  #gr-wrap .gr-meta label { display:flex; align-items:center; gap:.5rem; width:100%; font-weight:bold; }
+  #gr-wrap .gr-meta input { flex:0 1 50%; min-width:0; font:14px Arial,sans-serif; font-weight:normal; padding:.35rem .5rem; border:1.5px solid #8fb0e0; background:#eef4ff; border-radius:3px; }
+  #gr-wrap .gr-meta input:focus { outline:2px solid var(--blue); background:#fff; }
+  #gr-wrap table { border-collapse:collapse; width:100%; font-size:12.5px; line-height:1.3; }
+  #gr-wrap th, #gr-wrap td { border:1.5px solid var(--line); padding:3px 6px; vertical-align:middle; }
+  #gr-wrap td.txt { border-top:1px dotted #444; border-bottom:1px dotted #444; }
+  #gr-wrap tbody tr:nth-child(even) td { background:#f5f5f5; }
+  #gr-wrap th { color:#fff; background:var(--head); font-weight:bold; text-align:left; }
+  #gr-wrap th.c, #gr-wrap td.c { text-align:center; }
+  #gr-wrap tr.sec td { background:var(--sect); font-weight:bold; padding:1px 6px; }
+  #gr-wrap td.topic { width:13%; }
+  #gr-wrap td:nth-child(3), #gr-wrap td:nth-child(4) { width:34%; }
+  #gr-wrap td.item { width:6%; text-align:center; }
+  #gr-wrap td.pg { width:11%; padding:3px; }
+  #gr-wrap td.pg input { width:100%; box-sizing:border-box; border:1.5px solid #8fb0e0; border-radius:3px; background:#eef4ff;
+    text-align:center; font:14px Arial,sans-serif; padding:6px 2px; }
+  #gr-wrap td.pg input:hover { border-color:var(--blue); }
+  #gr-wrap input::placeholder { color:#7f93b3; font-size:12px; }
+  #gr-wrap .gr-hint { display:block; font-weight:normal; font-size:11px; color:#444; }
+  #gr-wrap td.pg input:focus { outline:2px solid var(--blue); background:#fff; }
+  #gr-wrap .gr-foot { font-size:12.5px; margin-top:1rem; }
+  #gr-wrap .gr-foot p { margin:.2rem 0; }
+  #gr-wrap .gr-cite { margin-top:1rem; font-size:14px; }
+  .gr-actions { display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0 1.4rem; }
+  .gr-actions button { font:600 15px Arial,sans-serif; padding:.55rem 1.1rem; border-radius:4px; cursor:pointer;
+    border:2px solid #4a72b0; background:#4a72b0; color:#fff; }
+  .gr-actions button.alt { background:#fff; color:#4a72b0; }
+  .gr-actions button:focus-visible { outline:3px solid #f3b800; outline-offset:2px; }
+  .gr-note { font:14px Arial,sans-serif; color:#444; margin:0; flex-basis:100%; }
+
+  @media print {
+    @page { size:A4 landscape; margin:12mm; }
+    body * { visibility:hidden; }
+    #gr-wrap, #gr-wrap * { visibility:visible; }
+    #gr-wrap { position:absolute; left:0; top:0; width:100%; max-width:none; }
+    .gr-actions { display:none !important; }
+    #gr-wrap .gr-eq { display:block; }
+    #gr-wrap .gr-heading .gr-name { font-size:26px; }
+    #gr-wrap .gr-heading p { font-size:12px; }
+    #gr-wrap table { font-size:9.5px; }
+    #gr-wrap tr { break-inside:avoid; }
+    #gr-wrap thead { display:table-header-group; }
+    #gr-wrap td.pg input { background:none; border:0; }
+    #gr-wrap input::placeholder { color:transparent; }
+    #gr-wrap .gr-hint { display:none; }
+    #gr-wrap, #gr-wrap th, #gr-wrap td, #gr-wrap tr.sec td { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    #gr-wrap .gr-meta input { border:0; padding:0; background:none; flex:1 1 auto; }
+  }
+</style>
+
+<div id="gr-wrap">
+  <div class="gr-top">
+    <div class="gr-heading">
+      <div class="gr-name">GROESBE checklist</div>
+      <p>Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation</p>
+    </div>
+    <div class="gr-right">
+      <img src="/assets/logos/equator_logo.png" alt="EQUATOR Network" class="gr-eq">
+    </div>
+  </div>
+  <div class="gr-actions">
+    <button type="button" id="gr-pdf">Save as PDF</button>
+    <button type="button" id="gr-doc" class="alt">Save as Word</button>
+    <button type="button" id="gr-reset" class="alt">Clear all</button>
+    <p class="gr-note">Type the page number(s) where each item is reported in the blue boxes in the right-hand column, then save your copy as a PDF or Word (.docx) file. “Save as PDF” opens your browser’s print dialog: choose <em>Save as PDF</em> as the destination.
+    Your entries stay in this browser until you clear them.</p>
+  </div>
+  <div class="gr-meta"><label>Manuscript title: <input type="text" id="gr-title" data-key="title" placeholder="Type your manuscript title here"></label></div>
+  <table id="gr-table">
+  <thead><tr>
+    <th>Item</th><th class="c">Item No.</th>
+    <th>STROBE recommendations</th><th>GROESBE items</th>
+    <th class="c">Reported on page<span class="gr-hint">type page no. in the boxes below</span></th>
+  </tr></thead>
+  <tbody></tbody>
+</table>
+  <div class="gr-foot">
+    <p class="gr-cite">Citation: Bernabé E, Salomon-Ibarra CC, Marcenes W. Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE). <em>J Dent Res</em> 2025;104:140-146. <a href="https://doi.org/10.1177/00220345241293410">doi:10.1177/00220345241293410</a></p>
+  </div>
+</div>
+
+<script>
+(function () {
+  // ["Item", "item no.", "STROBE recommendation", "GROESBE item"]; plain strings = section bars.
+  // *text* is shown in italics; \n starts a new line
+  const ROWS = [
+    "Title and abstract",
+    ["Title and abstract", "1a", "(a) Indicate the study’s design with a commonly used term in the title or the abstract.", ""],
+    ["", "1b", "(b) Provide in the abstract an informative and balanced summary of what was done and what was found.", ""],
+    "Introduction",
+    ["Background/rationale", "2", "Explain the scientific background and rationale for the investigation being reported.", ""],
+    ["Objectives", "3", "State specific objectives, including any prespecified hypotheses.", ""],
+    "Methods",
+    ["Study design", "4", "Present key elements of study design early in the paper.", "Provide a full description of the study design."],
+    ["Setting", "5", "Describe the setting, locations, and relevant dates, including periods of recruitment, exposure, follow-up, and data collection.", "Describe the setting, locations, and dates of data collection."],
+    ["Participants", "6a", "(a) *Cohort study*—Give the eligibility criteria, and the sources and methods of selection of participants. Describe methods of follow-up.\n*Case-control study*—Give the eligibility criteria, and the sources and methods of case ascertainment and control selection. Give the rationale for the choice of cases and controls.\n*Cross-sectional study*—Give the eligibility criteria, and the sources and methods of selection of participants.", "Describe the source population, eligibility criteria, and methods of selection of participants. For incidence studies, describe methods of follow-up."],
+    ["", "6b", "(b) *Cohort study*—For matched studies, give matching criteria and number of exposed and unexposed\n*Case-control study*—For matched studies, give matching criteria and the number of controls per case", ""],
+    ["Variables", "7", "Clearly define all outcomes, exposures, predictors, potential confounders, and effect modifiers. Give diagnostic criteria, if applicable.", "Outcomes—Describe the diagnostic criteria for each oral condition."],
+    ["", "7a", "", "7a. Describe the diagnostic criteria and case definition for untreated dental caries."],
+    ["", "7b", "", "7b. Describe the diagnostic criteria and case definition for severe periodontitis."],
+    ["", "7c", "", "7c. Describe the diagnostic criteria and case definition for edentulism."],
+    ["Data sources/measurement", "8", "For each variable of interest, give sources of data and details of methods of assessment (measurement). Describe comparability of assessment methods if there is more than one group.", "Give sources of data and details of methods of assessment (examination protocol, reliability assessment, and summary indices) for each oral condition."],
+    ["Bias", "9", "Describe any efforts to address potential sources of bias.", ""],
+    ["Study size", "10", "Explain how the study size was arrived at.", "Explain how the sample size was determined."],
+    ["Quantitative variables", "11", "Explain how quantitative variables were handled in the analyses. If applicable, describe which groupings were chosen and why.", ""],
+    ["Statistical methods", "12a", "(a) Describe all statistical methods, including those used to control for confounding.", "12a. Describe how prevalence and incidence were estimated."],
+    ["", "12b", "(b) Describe any methods used to examine subgroups and interactions.", ""],
+    ["", "12c", "(c) Explain how missing data were addressed.", "12c. Clearly describe how missing data were handled."],
+    ["", "12d", "(d) *Cohort study*—If applicable, explain how loss to follow-up was addressed.\n*Case-control study*—If applicable, explain how matching of cases and controls was addressed.\n*Cross-sectional study*—If applicable, describe analytical methods taking account of sampling strategy.", ""],
+    ["", "12e", "(e) Describe any sensitivity analyses.", ""],
+    "Results",
+    ["Participants", "13a", "(a) Report numbers of individuals at each stage of study—eg numbers potentially eligible, examined for eligibility, confirmed eligible, included in the study, completing follow-up, and analysed.", "Report the number of participants at each stage of the study and reasons for nonparticipation at each stage."],
+    ["", "13b", "(b) Give reasons for non-participation at each stage.", ""],
+    ["", "13c", "(c) Consider use of a flow diagram.", ""],
+    ["Descriptive data", "14a", "(a) Give characteristics of study participants (eg demographic, clinical, social) and information on exposures and potential confounders.", "For incidence studies, report details of follow-up time."],
+    ["", "14b", "(b) Indicate number of participants with missing data for each variable of interest.", ""],
+    ["", "14c", "(c) *Cohort study*—Summarise follow-up time (eg, average and total amount).", ""],
+    ["Outcome data", "15", "*Cohort study*—Report numbers of outcome events or summary measures over time.\n*Case-control study*—Report numbers in each exposure category, or summary measures of exposure.\n*Cross-sectional study*—Report numbers of outcome events or summary measures.", "Report the number of existing and/or new cases of the condition."],
+    ["Main results", "16a", "(a) Give unadjusted estimates and, if applicable, confounder-adjusted estimates and their precision (eg, 95% confidence interval). Make clear which confounders were adjusted for and why they were included.", ""],
+    ["", "16b", "(b) Report category boundaries when continuous variables were categorized.", ""],
+    ["", "16c", "(c) If relevant, consider translating estimates of relative risk into absolute risk for a meaningful time period.", ""],
+    ["Other analysis", "17", "Report other analyses done—e.g. analyses of subgroups and interactions, and sensitivity analyses.", ""],
+    "Discussion",
+    ["Key results", "18", "Summarise key results with reference to study objectives.", ""],
+    ["Limitations", "19", "Discuss limitations of the study, taking into account sources of potential bias or imprecision. Discuss both direction and magnitude of any potential bias.", ""],
+    ["Interpretation", "20", "Give a cautious overall interpretation of results considering objectives, limitations, multiplicity of analyses, results from similar studies, and other relevant evidence.", ""],
+    ["Generalisability", "21", "Discuss the generalisability (external validity) of the study results.", ""],
+    "Other information",
+    ["Funding", "22", "Give the source of funding and the role of the funders for the present study and, if applicable, for the original study on which the present article is based.", ""]
+  ];
+
+  const STORE = "groesbe-checklist-v1";
+  const keyOf = item => "p" + item.replace("*", "");
+  const tbody = document.querySelector("#gr-table tbody");
+  const esc = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const rich = t => esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>").replace(/\n/g, "<br>");
+  const html = [];
+  ROWS.forEach(r => {
+    if (typeof r === "string") { html.push(`<tr class="sec"><td colspan="5">${r}</td></tr>`); return; }
+    const [topic, item, strobe, groesbe] = r;
+    html.push(`<tr><td class="topic">${esc(topic)}</td><td class="item">${item}</td><td>${rich(strobe)}</td>` +
+      `<td>${rich(groesbe)}</td><td class="pg"><input type="text" data-key="${keyOf(item)}" placeholder="page no." aria-label="Reported on page, item ${item}"></td></tr>`);
+  });
+  tbody.innerHTML = html.join("");
+
+  const fields = () => [...document.querySelectorAll("#gr-wrap input")];
+  const load = () => { try { const d = JSON.parse(localStorage.getItem(STORE) || "{}");
+    fields().forEach(i => { if (d[i.dataset.key]) i.value = d[i.dataset.key]; }); } catch (e) {} };
+  const save = () => { try { const d = {}; fields().forEach(i => { if (i.value) d[i.dataset.key] = i.value; });
+    localStorage.setItem(STORE, JSON.stringify(d)); } catch (e) {} };
+  load();
+  document.getElementById("gr-wrap").addEventListener("input", save);
+
+  // Save as PDF via the browser print dialog (print CSS shows only the checklist)
+  document.getElementById("gr-pdf").onclick = () => {
+    const old = document.title;
+    document.title = "GROESBE checklist";
+    window.print();
+    document.title = old;
+  };
+
+  document.getElementById("gr-reset").onclick = () => {
+    if (confirm("Clear all page numbers and the manuscript title?")) {
+      fields().forEach(i => i.value = ""); save();
+    }
+  };
+
+  // ---- Word (.docx) export -------------------------------------------------
+  // <BUILD>
+  function buildDocx(D, ROWS, vals, eqLogo) {
+    const F = "Arial", SZ = 17, W = [2000, 700, 5800, 5800, 1098];
+    const line = { style: D.BorderStyle.SINGLE, size: 4, color: "BFBFBF" };
+    const borders = { top: line, bottom: line, left: line, right: line };
+    const dotted = { style: D.BorderStyle.DOTTED, size: 4, color: "444444" };
+    const run = (text, o = {}) => new D.TextRun({ text, font: F, size: o.size || SZ, bold: o.bold, italics: o.italics, color: o.color });
+    const runs = (text, o = {}) => text ? [run(text, o)] : [];
+    const cell = (i, content, o = {}) => new D.TableCell({
+      width: { size: o.span ? W.reduce((a, b) => a + b) : W[i], type: D.WidthType.DXA },
+      columnSpan: o.span, verticalAlign: D.VerticalAlign.CENTER,
+      shading: o.fill ? { type: D.ShadingType.CLEAR, fill: o.fill, color: "auto" } : undefined,
+      margins: { top: 40, bottom: 40, left: 90, right: 90 },
+      borders: o.dotted ? { ...borders, top: dotted, bottom: dotted } : borders,
+      children: [new D.Paragraph({ alignment: o.center ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, children: content })]
+    });
+    const head = new D.TableRow({ tableHeader: true, cantSplit: true, children: [
+      ...["Item", "Item No.", "STROBE recommendations", "GROESBE items", "Page number reported"].map((t, i) =>
+        cell(i, runs(t, { bold: true, color: "FFFFFF" }), { fill: "4E5FA8", center: i === 1 || i === 4 }))] });
+    const rich = t => t.split("\n").flatMap((ln, n) => ln.split("*").map((p, k) =>
+      new D.TextRun({ text: p, italics: k % 2 === 1, break: n && !k ? 1 : 0, font: F, size: SZ })));
+    const body = ROWS.map((r, n) => {
+      if (typeof r === "string") return new D.TableRow({ cantSplit: true, children: [cell(0, runs(r, { bold: true }), { span: 5 })] });
+      const fill = n % 2 ? "F5F5F5" : undefined;
+      return new D.TableRow({ cantSplit: true, children: [
+        cell(0, runs(r[0]), { fill }), cell(1, runs(r[1]), { center: true, fill }),
+        cell(2, rich(r[2]), { fill }), cell(3, rich(r[3]), { fill }),
+        cell(4, runs(vals[keyOf(r[1])] || ""), { center: true, fill })] });
+    });
+    const para = (children, o = {}) => new D.Paragraph({ spacing: { after: 60 }, ...o, children });
+    const none = { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
+    const noBorders = { top: none, bottom: none, left: none, right: none };
+    const HW = [12000, 3398];
+    const hcell = (i, children) => new D.TableCell({
+      width: { size: HW[i], type: D.WidthType.DXA }, borders: noBorders,
+      verticalAlign: D.VerticalAlign.BOTTOM, margins: { top: 0, bottom: 0, left: 0, right: 0 }, children });
+    const left = [
+      para([new D.TextRun({ text: "GROESBE checklist", bold: true, font: F, size: 44, color: "2F4F85" })], { spacing: { after: 40 } }),
+      para([new D.TextRun({ text: "Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation", font: F, size: 20 })])
+    ];
+    const right = [];
+    if (eqLogo) right.push(para([new D.ImageRun({ data: eqLogo, type: "png", transformation: { width: 140, height: Math.round(140 * 90 / 310) } })], { alignment: D.AlignmentType.RIGHT }));
+    if (!right.length) right.push(para([]));
+    const top = [
+      new D.Table({ width: { size: HW[0] + HW[1], type: D.WidthType.DXA }, columnWidths: HW, borders: { ...noBorders, insideHorizontal: none, insideVertical: none },
+        rows: [new D.TableRow({ children: [hcell(0, left), hcell(1, right)] })] }),
+      para([], { spacing: { after: 60 } }),
+      para([new D.TextRun({ text: "Manuscript title: ", bold: true, font: F, size: 20 }), new D.TextRun({ text: vals.title || "", font: F, size: 20 })], { spacing: { after: 120 } })
+    ];
+    return new D.Document({
+      title: "GROESBE checklist",
+      creator: "GROESBE checklist",
+      sections: [{
+        properties: { page: { size: { width: 11906, height: 16838, orientation: D.PageOrientation.LANDSCAPE }, margin: { top: 720, bottom: 720, left: 720, right: 720 } } },
+        children: [...top,
+          new D.Table({ width: { size: W.reduce((a, b) => a + b), type: D.WidthType.DXA }, columnWidths: W, rows: [head, ...body] }),
+          para([], { spacing: { after: 120 } }),
+          para([
+            run("Citation: Bernabé E, Salomon-Ibarra CC, Marcenes W. Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE). J Dent Res 2025;104:140-146. ", { size: 15 }),
+            new D.ExternalHyperlink({ link: "https://doi.org/10.1177/00220345241293410", children: [new D.TextRun({ text: "doi:10.1177/00220345241293410", font: F, size: 15, color: "0563C1" })] })
+          ], { spacing: { before: 120 } })]
+      }]
+    });
+  }
+  // </BUILD>
+
+  const loadDocx = () => window.docx ? Promise.resolve() : new Promise((res, rej) => {
+    const el = document.createElement("script");
+    el.src = new URL("../../assets/js/docx.min.js", document.baseURI).href;
+    el.onload = res; el.onerror = () => rej(new Error("Could not load docx.min.js"));
+    document.head.appendChild(el);
+  });
+
+  document.getElementById("gr-doc").onclick = async () => {
+    const btn = document.getElementById("gr-doc"), label = btn.textContent;
+    btn.disabled = true; btn.textContent = "Preparing…";
+    try {
+      await loadDocx();
+      let eqLogo = null;
+      try { eqLogo = new Uint8Array(await (await fetch(new URL("/assets/logos/equator_logo.png", document.baseURI))).arrayBuffer()); } catch (e) {}
+      const vals = {}; fields().forEach(i => vals[i.dataset.key] = i.value);
+      const blob = await window.docx.Packer.toBlob(buildDocx(window.docx, ROWS, vals, eqLogo));
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([blob], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
+      a.download = "GROESBE-checklist.docx";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    } catch (e) {
+      alert("Sorry, the Word file could not be created. " + e.message);
+    } finally { btn.disabled = false; btn.textContent = label; }
+  };
+})();
+</script>
+```

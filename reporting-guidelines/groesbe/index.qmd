@@ -9,7 +9,9 @@ rg-doi: '10.1177/00220345241293410'
 pmid-id: '[39639484](https://pubmed.ncbi.nlm.nih.gov/39639484/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/39639484/
 relevant-urls: |-
-  Read the [full text](https://doi.org/10.1177/00220345241293410) of GROESBE.
+  Read the [full text](https://doi.org/10.1177/00220345241293410) of GROESBE.\
+  
+  Complete an interactive [GROESBE checklist](groesbe-checklist.qmd), which you can save and upload when submitting your paper to a journal.
 full-bibliographic-reference: |-
   Bernabé E, Salomon-Ibarra CC, Marcenes W. Guidelines for Reporting Oral Epidemiologic Studies to Inform Burden Estimation (GROESBE). J Dent Res. 2025;104(2):140-146. PMID: [39639484](https://pubmed.ncbi.nlm.nih.gov/39639484/) [full text](https://doi.org/10.1177/00220345241293410)
 
