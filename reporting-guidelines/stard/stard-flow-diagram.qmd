@@ -2,8 +2,6 @@
 pagetitle: "STARD 2015 flow diagram"
 page-layout: full
 toc: false
-resources:
-  - docx.min.js
 ---
 
 ```{=html}
@@ -308,7 +306,7 @@ resources:
 
   const loadDocx = () => window.docx ? Promise.resolve() : new Promise((res, rej) => {
     const el = document.createElement("script");
-    el.src = new URL("docx.min.js", document.baseURI).href;
+    el.src = new URL("../../assets/js/docx.min.js", document.baseURI).href;
     el.onload = res; el.onerror = () => rej(new Error("Could not load docx.min.js"));
     document.head.appendChild(el);
   });

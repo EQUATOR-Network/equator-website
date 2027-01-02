@@ -2,6 +2,8 @@ lang: en-GB
 
 project:
   type: website
+  resources:
+    - assets/js/docx.min.js
   preview:
     watch-inputs: true
 
