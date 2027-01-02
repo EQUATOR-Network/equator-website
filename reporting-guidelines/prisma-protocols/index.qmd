@@ -1,7 +1,6 @@
 ---
 # REQUIRED FIELDS
 title: Preferred Reporting Items for Systematic Review and Meta -Analysis Protocols (PRISMA-P) 2015 statement
-aliases:
 acronym: PRISMA-P
 provided-for: Systematic review and meta-analysis protocols
 rg-doi: '10.1186/2046-4053-4-1'

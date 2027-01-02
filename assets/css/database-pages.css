@@ -94,9 +94,10 @@
     }
 }
 
-/* Additional information: compact section with consistent field spacing.
-   Quarto normally wraps a level-two heading in section#additional-information. */
-section#additional-information {
+/* Additional information: heading stays on the white page, like the other
+   headings; only the fields below it sit in the green box.
+   Quarto wraps the heading in section#additional-information. */
+section#additional-information > section {
     background-color: var(--green-very-light, #f1f7f2);
     border-left: 4px solid #367d5c;
     border-radius: 0 8px 8px 0;
@@ -104,31 +105,26 @@ section#additional-information {
     margin-bottom: 20px;
 }
 
-section#additional-information > h2:first-child {
-    margin-top: 0;
-    margin-bottom: 0.75rem;
-}
-
-section#additional-information p {
+section#additional-information > section p {
     margin-top: 0;
     margin-bottom: 0.5rem;
 }
 
-section#additional-information .grid {
+section#additional-information > section .grid {
     row-gap: 0.5rem;
 }
 
-section#additional-information > :last-child {
+section#additional-information > section > :last-child {
     margin-bottom: 0;
 }
 
 @media (max-width: 767.98px) {
-    section#additional-information {
+    section#additional-information > section {
         padding: 14px 16px;
         margin-bottom: 16px;
     }
 
-    #quarto-document-content section#additional-information .grid > .g-col-md-4:not(:first-child) {
+    #quarto-document-content section#additional-information > section .grid > .g-col-md-4:not(:first-child) {
         margin-top: 0.75rem;
     }
 }
