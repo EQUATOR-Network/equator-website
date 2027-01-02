@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-CREATE
+GREOM
 
 **Provided for**
 
-Reporting valuation studies of multi-attribute utility instruments (MAUIs).
+Reporting observational studies in the field of program evaluation.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.7334/psicothema2014.276) of GREOM.
+
 **PubMed ID**
 
-[26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/)
+[26260937](https://pubmed.ncbi.nlm.nih.gov/26260937/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting valuation studies of multi-attribute utility instruments (MAUIs).
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Xie F, Pickard AS, Krabbe PF, Revicki D, Viney R, Devlin N, Feeny D. A Checklist for Reporting Valuation Studies of Multi-Attribute Utility-Based Instruments (CREATE). Pharmacoeconomics. 2015;33(8):867-877.
+Portell M, Anguera MT, Chacón-Moscoso S, Sanduvete-Chaves S. Guidelines for reporting evaluations based on observational methodology. Psicothema. 2015;27(3): 283-289. PMID: [26260937](https://pubmed.ncbi.nlm.nih.gov/26260937/) [full text](https://doi.org/10.7334/psicothema2014.276)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,7 +56,7 @@ English
 
 **Study design**
 
-- Economic evaluations
+- Observational studies
 
 **Clinical area**
 
@@ -62,13 +64,9 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Data
 - Intervention (exposure)
 - Procedure/Method
 - Results
-- Statistical methods and analyses
-- Study characteristics (participants etc.)
-- Terminology/definitions
 
 **Reporting guideline website URL**
 

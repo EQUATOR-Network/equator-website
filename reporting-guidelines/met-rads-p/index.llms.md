@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-PRECISE
+MET-RADS-P
 
 **Provided for**
 
-Reporting of individual MRI studies in men with prostate cancer on active surveillance and for reporting the outcomes of cohorts of men with prostate cancer having MRI on active surveillance
+To promote standardisation and diminish variations in the acquisition, interpretation, and reporting of whole-body MRI scans for use in advanced prostate cancer
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.eururo.2016.05.033) of MET-RADS-P.
+
 **PubMed ID**
 
-[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)
+[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting of individual MRI studies in men with prostate cancer on active survei
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Moore CM, Giganti F, Albertsen P, Allen C, Bangma C, Briganti A, Carroll P, Haider M, Kasivisvanathan V, Kirkham A, Klotz L, Ouzzane A, Padhani AR, Panebianco V, Pinto P, Puech P, Rannikko A, Renard-Penna R, Touijera K, Turkbey B, van Poppel H, Valdagni R, Walz J, Schoots I. Reporting Magnetic Resonance Imaging in Men on Active Surveillance for Prostate Cancer: The PRECISE Recommendations - A Report of a European School of Oncology Task Force. Eur Urol. 2017;71(4):648-655.
+Padhani AR, Lecouvet FE, Tunariu N, Koh DM, De Keyzer F, Collins DJ, Sala E, Schlemmer HP, Petralia G, Vargas HA, Fanti S, Tombal HB, de Bono J. METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer. Eur Urol. 2017;71(1):81-92. PMID: [27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/) [full text](https://doi.org/10.1016/j.eururo.2016.05.033)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,10 +56,12 @@ English
 
 **Study design**
 
-- Observational studies
+- Clinical trials
+- Experimental studies
 
 **Clinical area**
 
+- Nuclear medicine
 - Oncology
 - Radiology
 - Urology

@@ -12,6 +12,8 @@ Reporting spinal manipulative therapy (SMT).
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.jmpt.2016.10.013) of CIRCLe SMT.
+
 **PubMed ID**
 
 [28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/)
@@ -38,13 +40,13 @@ Reporting spinal manipulative therapy (SMT).
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Groeneweg R, Rubinstein SM, Oostendorp RA, Ostelo RW, van Tulder MW. Guideline for Reporting Interventions on Spinal Manipulative Therapy: Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy (CIRCLe SMT). J Manipulative Physiol Ther. 2017;40(2):61-70.
+Groeneweg R, Rubinstein SM, Oostendorp RA, Ostelo RW, van Tulder MW. Guideline for Reporting Interventions on Spinal Manipulative Therapy: Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy (CIRCLe SMT). J Manipulative Physiol Ther. 2017;40(2):61-70. PMID: [28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/) [full text](https://doi.org/10.1016/j.jmpt.2016.10.013)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

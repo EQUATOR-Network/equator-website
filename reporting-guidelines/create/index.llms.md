@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-PRIO for abstracts
+CREATE
 
 **Provided for**
 
-Reporting in abstracts of overviews of intervention systematic reviews.
+Reporting valuation studies of multi-attribute utility instruments (MAUIs).
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1007/s40273-015-0292-9) of CREATE.
+
 **PubMed ID**
 
-[30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/)
+[26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting in abstracts of overviews of intervention systematic reviews.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bougioukas KI, Bouras E, Apostolidou-Kiouti F, Kokkali S, Arvanitidou M, Haidich AB. Reporting guidelines on how to write a complete and transparent abstract for overviews of systematic reviews of health care interventions. J Clin Epidemiol. 2019;106:70-79.
+Xie F, Pickard AS, Krabbe PF, Revicki D, Viney R, Devlin N, Feeny D. A Checklist for Reporting Valuation Studies of Multi-Attribute Utility-Based Instruments (CREATE). Pharmacoeconomics. 2015;33(8):867-877. PMID: [26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/) [full text](https://doi.org/10.1007/s40273-015-0292-9)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,7 +56,7 @@ English
 
 **Study design**
 
-- Systematic reviews/Meta-analyses/Reviews
+- Economic evaluations
 
 **Clinical area**
 
@@ -62,7 +64,13 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Abstract
+- Data
+- Intervention (exposure)
+- Procedure/Method
+- Results
+- Statistical methods and analyses
+- Study characteristics (participants etc.)
+- Terminology/definitions
 
 **Reporting guideline website URL**
 

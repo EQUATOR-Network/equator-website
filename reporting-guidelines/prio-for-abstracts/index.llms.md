@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-MET-RADS-P
+PRIO for abstracts
 
 **Provided for**
 
-To promote standardisation and diminish variations in the acquisition, interpretation, and reporting of whole-body MRI scans for use in advanced prostate cancer
+Reporting in abstracts of overviews of intervention systematic reviews.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.jclinepi.2018.10.005) of PRIO for abstracts.
+
 **PubMed ID**
 
-[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)
+[30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ To promote standardisation and diminish variations in the acquisition, interpret
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Padhani AR, Lecouvet FE, Tunariu N, Koh DM, De Keyzer F, Collins DJ, Sala E, Schlemmer HP, Petralia G, Vargas HA, Fanti S, Tombal HB, de Bono J. METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer. Eur Urol. 2017;71(1):81-92.
+Bougioukas KI, Bouras E, Apostolidou-Kiouti F, Kokkali S, Arvanitidou M, Haidich AB. Reporting guidelines on how to write a complete and transparent abstract for overviews of systematic reviews of health care interventions. J Clin Epidemiol. 2019;106:70-79. PMID: [30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/) [full text](https://doi.org/10.1016/j.jclinepi.2018.10.005)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,19 +56,15 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
+- Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
 
-- Nuclear medicine
-- Oncology
-- Radiology
-- Urology
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Images
+- Abstract
 
 **Reporting guideline website URL**
 

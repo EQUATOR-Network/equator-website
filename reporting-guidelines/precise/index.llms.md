@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-GREOM
+PRECISE
 
 **Provided for**
 
-Reporting observational studies in the field of program evaluation.
+Reporting of individual MRI studies in men with prostate cancer on active surveillance and for reporting the outcomes of cohorts of men with prostate cancer having MRI on active surveillance
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the [GREOM reporting guideline (PDF)](http://www.psicothema.com/pdf/4265.pdf) is freely available.
+Read the [full text](https://doi.org/10.1016/j.eururo.2016.06.011) of PRECISE.
 
 **PubMed ID**
 
-[26260937](https://pubmed.ncbi.nlm.nih.gov/26260937/)
+[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The full-text of the [GREOM reporting guideline (PDF)](http://www.psicothema.com
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Portell M, Anguera MT, Chacón-Moscoso S, Sanduvete-Chaves S. Guidelines for reporting evaluations based on observational methodology. Psicothema. 2015;27(3): 283-289.
+Moore CM, Giganti F, Albertsen P, Allen C, Bangma C, Briganti A, Carroll P, Haider M, Kasivisvanathan V, Kirkham A, Klotz L, Ouzzane A, Padhani AR, Panebianco V, Pinto P, Puech P, Rannikko A, Renard-Penna R, Touijera K, Turkbey B, van Poppel H, Valdagni R, Walz J, Schoots I. Reporting Magnetic Resonance Imaging in Men on Active Surveillance for Prostate Cancer: The PRECISE Recommendations - A Report of a European School of Oncology Task Force. Eur Urol. 2017;71(4):648-655. PMID: [27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/) [full text](https://doi.org/10.1016/j.eururo.2016.06.011)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -60,13 +60,13 @@ English
 
 **Clinical area**
 
-- Any clinical specialty
+- Oncology
+- Radiology
+- Urology
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Intervention (exposure)
-- Procedure/Method
-- Results
+- Images
 
 **Reporting guideline website URL**
 
