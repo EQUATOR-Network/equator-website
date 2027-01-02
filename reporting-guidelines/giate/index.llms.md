@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-CONFIDE
+GIATE
 
 **Provided for**
 
-Reporting field interventions in disasters and emergencies
+Recording therapy experiment design and results (specifically addressing antibody therapies)
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.nbt.2011.03.016) of GIATE.
+
 **PubMed ID**
 
-[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)
+[21473938](https://pubmed.ncbi.nlm.nih.gov/21473938/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting field interventions in disasters and emergencies
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Bradt DA, Aitken P. Disaster medicine reporting: the need for new guidelines and the CONFIDE statement. Emerg Med Australas. 2010;22(6):483-487.
+Yong MY, González-Beltrán A, Begent R. Establishing a knowledge trail from molecular experiments to clinical trials. N Biotechnol. 2011;28(5):464-480. PMID: [21473938](https://pubmed.ncbi.nlm.nih.gov/21473938/) [full text](https://doi.org/10.1016/j.nbt.2011.03.016)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,17 +56,22 @@ English
 
 **Study design**
 
-- Observational studies
+- Animal pre-clinical research
+- Clinical trials
+- Experimental studies
+- Other
 
 **Clinical area**
 
-- Emergency medicine
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
 
 **Reporting guideline website URL**
+
+<http://www.ucl.ac.uk/csm/projects/giate/resources>
 
 **Previous versions of this guideline / Guideline history**
 

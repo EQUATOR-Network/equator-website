@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-COGS
+HOM-CASE
 
 **Provided for**
 
-To support more comprehensive documentation of practice guidelines.
+Reporting clinical case reports in homeopathy.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.ctim.2015.12.019) of HOM-CASE.
+
 **PubMed ID**
 
-[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)
+[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ To support more comprehensive documentation of practice guidelines.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Shiffman RN, Shekelle P, Overhage JM, Slutsky J, Grimshaw J, Deshpande AM. Standardized reporting of clinical practice guidelines: a proposal from the Conference on Guideline Standardization. Ann Intern Med. 2003;139(6):493-498.
+van Haselen RA. Homeopathic clinical case reports: Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline. Complement Ther Med. 2016;25:78-85. PMID: [27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/) [full text](https://doi.org/10.1016/j.ctim.2015.12.019)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,11 +56,11 @@ English
 
 **Study design**
 
-- Clinical practice guidelines
+- Observational studies
 
 **Clinical area**
 
-- Any clinical specialty
+- Complementary and alternative medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -73,5 +75,3 @@ English
 **Additional Information**
 
 ## Related reporting guidelines
-
-Clinical practice guidelines

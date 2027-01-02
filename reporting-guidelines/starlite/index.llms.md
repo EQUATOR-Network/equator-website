@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-STROMA
+STARLITE
 
 **Provided for**
 
-Menopause and aging studies
+Reporting literature searches.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC1629442/) of STARLITE.
+
 **PubMed ID**
 
-[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)
+[17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Menopause and aging studies
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Melby MK, Sievert LL, Anderson D, Obermeyer CM. Overview of methods used in cross-cultural comparisons of menopausal symptoms and their determinants: Guidelines for Strengthening the Reporting of Menopause and Aging (STROMA) studies. Maturitas. 2011;70(2):99-109.
+Booth A. “Brimful of STARLITE”: toward standards for reporting literature searches. J Med Libr Assoc. 2006;94(4):421-429, e205. PMID: [17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/) [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC1629442/)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,15 +56,15 @@ English
 
 **Study design**
 
-- Observational studies
+- No study design specified
 
 **Clinical area**
 
-- Obstetrics and gynaecology
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Procedure/Method
 
 **Reporting guideline website URL**
 
@@ -71,5 +73,8 @@ English
 **Other**
 
 **Additional Information**
+
+For terminology and reporting of citation searching use the TARCiS Checklist\
+[Word](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.docx) \| [PDF](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.pdf) \| [TARCiS website](https://ub.unibas.ch/de/ub-medizin/tarcis/)
 
 ## Related reporting guidelines

@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-MEDQUARG
+Liver-FibroSTARD
 
 **Provided for**
 
-Field surveys of the quality of medicines
+Reporting cross-sectional diagnostic accuracy studies of non-invasive liver fibrosis tests.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.jhep.2014.10.042) of Liver-FibroSTARD.
+
 **PubMed ID**
 
-[19320538](https://pubmed.ncbi.nlm.nih.gov/19320538/)
+[25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Field surveys of the quality of medicines
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Newton PN, Lee SJ, Goodman C, Fernandez FM, Yeung S, Phanouvong S, Kaur H, Amin AA, Whitty CJ, Kokwaro GO, Lindegårdh N, Lukulay P, White LJ, Day NP, Green MD, White NJ. Guidelines for field surveys of the quality of medicines: a proposal. PLoS Med. 2009;6(3):e52.
+Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat F, Leroy V, Wong GL, Friedrich-Rust M, Fraquelli M, Plebani M, Sebastiani G, Myers R, Angulo P, Bertrais S, Wendum D, Bricault I, Calès P; ARDENT group; AFEF. An extension of STARD statements for reporting diagnostic accuracy studies on liver fibrosis tests: the Liver-FibroSTARD standards. J Hepatol. 2015;62(4):807-815. PMID: [25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/) [full text](https://doi.org/10.1016/j.jhep.2014.10.042)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,11 +56,14 @@ English
 
 **Study design**
 
+- Clinical trials
+- Diagnosis/Prognosis/Prediction
+- Experimental studies
 - Observational studies
 
 **Clinical area**
 
-- Pharmaceutical medicine
+- Hepatology
 
 **Applies to the whole report or to individual sections of the report?**
 

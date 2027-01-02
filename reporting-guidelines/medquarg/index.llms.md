@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-MARE-C & MARE-S
+MEDQUARG
 
 **Provided for**
 
-Reporting early medical abortion efficacy studies.
+Field surveys of the quality of medicines
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1371/journal.pmed.1000052) of MEDQUARG.
+
 **PubMed ID**
 
-[27129936](https://pubmed.ncbi.nlm.nih.gov/27129936/)
+[19320538](https://pubmed.ncbi.nlm.nih.gov/19320538/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting early medical abortion efficacy studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Creinin MD, Chen MJ. Medical abortion reporting of efficacy: the MARE guidelines. Contraception. 2016.
+Newton PN, Lee SJ, Goodman C, Fernandez FM, Yeung S, Phanouvong S, Kaur H, Amin AA, Whitty CJ, Kokwaro GO, Lindegårdh N, Lukulay P, White LJ, Day NP, Green MD, White NJ. Guidelines for field surveys of the quality of medicines: a proposal. PLoS Med. 2009;6(3):e52. PMID: [19320538](https://pubmed.ncbi.nlm.nih.gov/19320538/) [full text](https://doi.org/10.1371/journal.pmed.1000052)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,13 +56,11 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
 - Observational studies
 
 **Clinical area**
 
-- Obstetrics and gynaecology
+- Pharmaceutical medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -73,7 +73,5 @@ English
 **Other**
 
 **Additional Information**
-
-The MARE guidelines are supplements to CONSORT and STROBE specific to medical abortion efficacy reporting; these checklists aim primarily to ensure appropriate reporting of the regimen used, number of women treated, number who had follow-up (outcome) data available, and outcomes by gestational age. Reporting outcomes in a standard manner will ensure that data is available for better synthesis into evidence-based guidelines.
 
 ## Related reporting guidelines

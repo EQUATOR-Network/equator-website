@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-GSPC
+STREIS
 
 **Provided for**
 
-Reporting studies that have included animal experimentation
+Immunogenomic data reporting and analysis
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1111/j.1399-0039.2011.01777.x) of STREIS.
+
 **PubMed ID**
 
-[20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/)
+[21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting studies that have included animal experimentation
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Hooijmans CR, Leenaars M, Ritskes-Hoitinga M. A gold standard publication checklist to improve the quality of animal studies, to fully integrate the Three Rs, and to make systematic reviews more feasible. Altern Lab Anim. 2010; 38(2):167-182.
+Hollenbach JA, Mack SJ, Gourraud PA, Single RM, Maiers M, Middleton D, Thomson G, Marsh SG, Varney MD; for the Immunogenomics Data Analysis Working Group. A community standard for immunogenomic data reporting and analysis: proposal for a STrengthening the REporting of Immunogenomic Studies statement. Tissue Antigens. 2011;78(5):333-344. PMID: [21988720](https://pubmed.ncbi.nlm.nih.gov/21988720/) [full text](https://doi.org/10.1111/j.1399-0039.2011.01777.x)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,15 +56,17 @@ English
 
 **Study design**
 
-- Animal pre-clinical research
+- Observational studies
 
 **Clinical area**
 
-- Any clinical specialty
+- Genetics
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Data
+- Narrative sections (discussion etc.)
+- Procedure/Method
 
 **Reporting guideline website URL**
 

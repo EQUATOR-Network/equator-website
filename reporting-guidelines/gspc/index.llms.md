@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-STRIVE
+GSPC
 
 **Provided for**
 
-Reporting of changes related to small vessel disease (SVD) on neuroimaging
+Reporting studies that have included animal experimentation
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1177/026119291003800208) of GSPC.
+
 **PubMed ID**
 
-[23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/)
+[20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting of changes related to small vessel disease (SVD) on neuroimaging
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Wardlaw JM, Smith EE, Biessels GJ, Cordonnier C, Fazekas F, Frayne R, Lindley RI, O’Brien JT, Barkhof F, Benavente OR, Black SE, Brayne C, Breteler M, Chabriat H, Decarli C, de Leeuw FE, Doubal F, Duering M, Fox NC, Greenberg S, Hachinski V, Kilimann I, Mok V, Oostenbrugge Rv, Pantoni L, Speck O, Stephan BC, Teipel S, Viswanathan A, Werring D, Chen C, Smith C, van Buchem M, Norrving B, Gorelick PB, Dichgans M; STandards for ReportIng Vascular changes on nEuroimaging (STRIVE v1). Neuroimaging standards for research into small vessel disease and its contribution to ageing and neurodegeneration. Lancet Neurol. 2013;12(8):822-838.
+Hooijmans CR, Leenaars M, Ritskes-Hoitinga M. A gold standard publication checklist to improve the quality of animal studies, to fully integrate the Three Rs, and to make systematic reviews more feasible. Altern Lab Anim. 2010; 38(2):167-182. PMID: [20507187](https://pubmed.ncbi.nlm.nih.gov/20507187/) [full text](https://doi.org/10.1177/026119291003800208)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,19 +56,15 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
-- Observational studies
+- Animal pre-clinical research
 
 **Clinical area**
 
-- Neurology
-- Radiology
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Images
-- Terminology/definitions
+- Whole report
 
 **Reporting guideline website URL**
 

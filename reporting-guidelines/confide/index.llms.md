@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-STARLITE
+CONFIDE
 
 **Provided for**
 
-Reporting literature searches.
+Reporting field interventions in disasters and emergencies
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1111/j.1742-6723.2010.01342.x) of CONFIDE.
+
 **PubMed ID**
 
-[17082834](https://pubmed.ncbi.nlm.nih.gov/17082834/)
+[21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting literature searches.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Booth A. “Brimful of STARLITE”: toward standards for reporting literature searches. J Med Libr Assoc. 2006;94(4):421-429, e205.
+Bradt DA, Aitken P. Disaster medicine reporting: the need for new guidelines and the CONFIDE statement. Emerg Med Australas. 2010;22(6):483-487. PMID: [21143395](https://pubmed.ncbi.nlm.nih.gov/21143395/) [full text](https://doi.org/10.1111/j.1742-6723.2010.01342.x)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,15 +56,15 @@ English
 
 **Study design**
 
-- No study design specified
+- Observational studies
 
 **Clinical area**
 
-- Any clinical specialty
+- Emergency medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Procedure/Method
+- Whole report
 
 **Reporting guideline website URL**
 
@@ -71,8 +73,5 @@ English
 **Other**
 
 **Additional Information**
-
-For terminology and reporting of citation searching use the TARCiS Checklist\
-[Word](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.docx) \| [PDF](https://ub.unibas.ch/fileadmin/user_upload/universitaetsbibliothek/Universitaetsbibliothek/5_Standorte/UB_Medizin/TARCiS/TARCiS_Checklist_for_Terminology_and_Reporting_of_Citation_Searching.pdf) \| [TARCiS website](https://ub.unibas.ch/de/ub-medizin/tarcis/)
 
 ## Related reporting guidelines

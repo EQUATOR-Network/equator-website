@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-DOLBaPP
+STRIVE
 
 **Provided for**
 
-Standardising definitions of low back pain for epidemiological prevalence studies
+Reporting of changes related to small vessel disease (SVD) on neuroimaging
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the definitions of low back pain prevalence is available from the [DOLBaPP website](https://www.backpaindefs.org/index.html).
+Read the [full text](https://doi.org/10.1016/s1474-4422(13)70124-8) of STRIVE.
 
 **PubMed ID**
 
-[18165754](https://pubmed.ncbi.nlm.nih.gov/18165754/)
+[23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The full-text of the definitions of low back pain prevalence is available from t
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Dionne CE, Dunn KM, Croft PR, Nachemson AL, Buchbinder R, Walker BF, Wyatt M, Cassidy JD, Rossignol M, Leboeuf-Yde C, Hartvigsen J, Leino-Arjas P, Latza U, Reis S, Gil Del Real MT, Kovacs FM, Oberg B, Cedraschi C, Bouter LM, Koes BW, Picavet HS, van Tulder MW, Burton K, Foster NE, Macfarlane GJ, Thomas E, Underwood M, Waddell G, Shekelle P, Volinn E, Von Korff M. A consensus approach toward the standardization of back pain definitions for use in prevalence studies. Spine (Phila Pa 1976).2008;33(1):95-103.
+Wardlaw JM, Smith EE, Biessels GJ, Cordonnier C, Fazekas F, Frayne R, Lindley RI, O’Brien JT, Barkhof F, Benavente OR, Black SE, Brayne C, Breteler M, Chabriat H, Decarli C, de Leeuw FE, Doubal F, Duering M, Fox NC, Greenberg S, Hachinski V, Kilimann I, Mok V, Oostenbrugge Rv, Pantoni L, Speck O, Stephan BC, Teipel S, Viswanathan A, Werring D, Chen C, Smith C, van Buchem M, Norrving B, Gorelick PB, Dichgans M; STandards for ReportIng Vascular changes on nEuroimaging (STRIVE v1). Neuroimaging standards for research into small vessel disease and its contribution to ageing and neurodegeneration. Lancet Neurol. 2013;12(8):822-838. PMID: [23867200](https://pubmed.ncbi.nlm.nih.gov/23867200/) [full text](https://doi.org/10.1016/s1474-4422(13)70124-8)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,24 +54,23 @@ English
 
 **Availability in additional languages**
 
-The Delphi Definitions of Low Back Pain Prevalence (DOLBaPP) standards are also available in [other languages](https://www.backpaindefs.org/official_versions.html).
-
 **Study design**
 
+- Clinical trials
+- Experimental studies
 - Observational studies
-- Qualitative research
 
 **Clinical area**
 
-- Rheumatology
+- Neurology
+- Radiology
 
 **Applies to the whole report or to individual sections of the report?**
 
+- Images
 - Terminology/definitions
 
 **Reporting guideline website URL**
-
-<https://www.backpaindefs.org/index.html>
 
 **Previous versions of this guideline / Guideline history**
 

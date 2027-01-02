@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-GIATE
+COGS
 
 **Provided for**
 
-Recording therapy experiment design and results (specifically addressing antibody therapies)
+To support more comprehensive documentation of practice guidelines.
 
 **Relevant URLs** **(full-text if available)**
 
-Further information about GIATE is available from: <http://www.ucl.ac.uk/csm/projects/giate/resources>
+Read the [full text](https://doi.org/10.7326/0003-4819-139-6-200309160-00013) of COGS.
 
 **PubMed ID**
 
-[21473938](https://pubmed.ncbi.nlm.nih.gov/21473938/)
+[13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ Further information about GIATE is available from: <http://www.ucl.ac.uk/csm/pro
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Yong MY, González-Beltrán A, Begent R. Establishing a knowledge trail from molecular experiments to clinical trials. N Biotechnol. 2011;28(5):464-480.
+Shiffman RN, Shekelle P, Overhage JM, Slutsky J, Grimshaw J, Deshpande AM. Standardized reporting of clinical practice guidelines: a proposal from the Conference on Guideline Standardization. Ann Intern Med. 2003;139(6):493-498. PMID: [13679327](https://pubmed.ncbi.nlm.nih.gov/13679327/) [full text](https://doi.org/10.7326/0003-4819-139-6-200309160-00013)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,10 +56,7 @@ English
 
 **Study design**
 
-- Animal pre-clinical research
-- Clinical trials
-- Experimental studies
-- Other
+- Clinical practice guidelines
 
 **Clinical area**
 
@@ -67,11 +64,9 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Data
+- Whole report
 
 **Reporting guideline website URL**
-
-<http://www.ucl.ac.uk/csm/projects/giate/resources>
 
 **Previous versions of this guideline / Guideline history**
 
@@ -80,3 +75,5 @@ English
 **Additional Information**
 
 ## Related reporting guidelines
+
+Clinical practice guidelines

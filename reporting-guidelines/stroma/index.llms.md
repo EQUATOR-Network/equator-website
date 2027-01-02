@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-HOM-CASE
+STROMA
 
 **Provided for**
 
-Reporting clinical case reports in homeopathy.
+Menopause and aging studies
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.maturitas.2011.07.011) of STROMA.
+
 **PubMed ID**
 
-[27062953](https://pubmed.ncbi.nlm.nih.gov/27062953/)
+[21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting clinical case reports in homeopathy.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-van Haselen RA. Homeopathic clinical case reports: Development of a supplement (HOM-CASE) to the CARE clinical case reporting guideline. Complement Ther Med. 2016;25:78-85.
+Melby MK, Sievert LL, Anderson D, Obermeyer CM. Overview of methods used in cross-cultural comparisons of menopausal symptoms and their determinants: Guidelines for Strengthening the Reporting of Menopause and Aging (STROMA) studies. Maturitas. 2011;70(2):99-109. PMID: [21840143](https://pubmed.ncbi.nlm.nih.gov/21840143/) [full text](https://doi.org/10.1016/j.maturitas.2011.07.011)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -58,7 +60,7 @@ English
 
 **Clinical area**
 
-- Complementary and alternative medicine
+- Obstetrics and gynaecology
 
 **Applies to the whole report or to individual sections of the report?**
 

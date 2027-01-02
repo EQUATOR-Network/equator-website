@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-Liver-FibroSTARD
+MARE-C & MARE-S
 
 **Provided for**
 
-Reporting cross-sectional diagnostic accuracy studies of non-invasive liver fibrosis tests.
+Reporting early medical abortion efficacy studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.contraception.2016.04.013) of the MARE guidelines.
+
 **PubMed ID**
 
-[25450206](https://pubmed.ncbi.nlm.nih.gov/25450206/)
+[27129936](https://pubmed.ncbi.nlm.nih.gov/27129936/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting cross-sectional diagnostic accuracy studies of non-invasive liver fibr
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Boursier J, de Ledinghen V, Poynard T, Guéchot J, Carrat F, Leroy V, Wong GL, Friedrich-Rust M, Fraquelli M, Plebani M, Sebastiani G, Myers R, Angulo P, Bertrais S, Wendum D, Bricault I, Calès P; ARDENT group; AFEF. An extension of STARD statements for reporting diagnostic accuracy studies on liver fibrosis tests: the Liver-FibroSTARD standards. J Hepatol. 2015;62(4):807-815.
+Creinin MD, Chen MJ. Medical abortion reporting of efficacy: the MARE guidelines. Contraception. 2016; 94: 97-103. PMID: [27129936](https://pubmed.ncbi.nlm.nih.gov/27129936/) [full text](https://doi.org/10.1016/j.contraception.2016.04.013)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -55,13 +57,12 @@ English
 **Study design**
 
 - Clinical trials
-- Diagnosis/Prognosis/Prediction
 - Experimental studies
 - Observational studies
 
 **Clinical area**
 
-- Hepatology
+- Obstetrics and gynaecology
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -74,5 +75,7 @@ English
 **Other**
 
 **Additional Information**
+
+The MARE guidelines are supplements to CONSORT and STROBE specific to medical abortion efficacy reporting; these checklists aim primarily to ensure appropriate reporting of the regimen used, number of women treated, number who had follow-up (outcome) data available, and outcomes by gestational age. Reporting outcomes in a standard manner will ensure that data is available for better synthesis into evidence-based guidelines.
 
 ## Related reporting guidelines
