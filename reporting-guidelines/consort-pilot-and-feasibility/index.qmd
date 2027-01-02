@@ -2,7 +2,7 @@
 # REQUIRED FIELDS
 title: 'CONSORT 2010 statement: extension to randomised pilot and feasibility trials'
 aliases:
-  - reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/
+  - /reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/
 acronym: 'CONSORT-pilot and feasibility'
 provided-for: Reporting randomised pilot and feasibility trials conducted in advance of a future definitive randomised controlled trial.
 rg-doi: ''
