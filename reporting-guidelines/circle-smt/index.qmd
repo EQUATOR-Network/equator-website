@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Reporting guidelines on how to write a complete and transparent abstract for
-  overviews of systematic reviews of health care interventions
-acronym: PRIO for abstracts
-provided-for: Reporting in abstracts of overviews of intervention systematic reviews.
-rg-doi: ''
-pmid-id: '[30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/30336211/
-relevant-urls: ''
-full-bibliographic-reference: Bougioukas KI, Bouras E, Apostolidou-Kiouti F, Kokkali
-  S, Arvanitidou M, Haidich AB. Reporting guidelines on how to write a complete and
-  transparent abstract for overviews of systematic reviews of health care interventions.
-  J Clin Epidemiol. 2019;106:70-79.
-
+title: 'Guideline for Reporting Interventions on Spinal Manipulative Therapy: Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy (CIRCLe SMT)'
+aliases:
+  - /reporting-guidelines/guideline-for-reporting-interventions-on-spinal-manipulative-therapy-consensus-on-interventions-reporting-criteria-list-for-spinal-manipulative-therapy-circle-smt/
+acronym: CIRCLe SMT
+provided-for: Reporting spinal manipulative therapy (SMT).
+rg-doi: '10.1016/j.jmpt.2016.10.013'
+pmid-id: '[28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/28017603/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jmpt.2016.10.013) of CIRCLe SMT.
+full-bibliographic-reference: |-
+  Groeneweg R, Rubinstein SM, Oostendorp RA, Ostelo RW, van Tulder MW. Guideline for Reporting Interventions on Spinal Manipulative Therapy: Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy (CIRCLe SMT). J Manipulative Physiol Ther. 2017;40(2):61-70. PMID: [28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/) [full text](https://doi.org/10.1016/j.jmpt.2016.10.013)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -35,10 +34,10 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
 # - Observational studies
@@ -48,7 +47,7 @@ categories:
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-- Systematic reviews/Meta-analyses/Reviews
+# - Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 clinical-specialty:
 # - Allergy
@@ -78,7 +77,7 @@ clinical-specialty:
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
-# - Physiotherapy
+- Physiotherapy
 # - Primary care
 # - Psychiatry
 # - Psychology
@@ -93,9 +92,9 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- Any clinical specialty
+# - Any clinical specialty
 report-section:
-- Abstract
+# - Abstract
 # - Acknowledgements
 # - Appendix
 # - Biospecimen/bioresource information
@@ -107,7 +106,7 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
 # - Procedure/Method
@@ -122,25 +121,45 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- abstract
-- abstract of overview of systematic reviews
-- abstracts
-- abstracts of overview of systematic reviews
 - checklist
-- OoSRs
-- OoSRs abstract
-- OoSRs abstracts
-- overview
-- overview of systematic reviews
-- overviews
-- overviews of systematic reviews
-- Preferred Reporting Items for OoSRs abstracts
-- PRIO
-- PRIO for abstracts
-- PRIO for abstracts checklist
-- SRs
-- systematic review
-- systematic reviews
+- checklists
+- CIRCLe SMT
+- CIRCLe SMT checklist
+- Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy
+- intervention
+- interventions
+- manipulation
+- manipulation-based therapy
+- manipulative therapies
+- manipulative therapy
+- mobilisation
+- mobilisation technique
+- mobilisation techniques
+- mobilisation-based therapy
+- mobilization
+- mobilization technique
+- mobilization techniques
+- mobilization-based therapy
+- movement
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- SMT
+- SMT invention
+- SMT technique
+- SMT techniques
+- spinal
+- spinal manipulative therapy
+- spine
+- trial
+- trials
 
 ---
 

@@ -1,18 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Guideline for Reporting Interventions on Spinal Manipulative Therapy: Consensus
-  on Interventions Reporting Criteria List for Spinal Manipulative Therapy (CIRCLe  SMT)'
-acronym: CIRCLe SMT
-provided-for: Reporting spinal manipulative therapy (SMT).
-rg-doi: ''
-pmid-id: '[28017603](https://pubmed.ncbi.nlm.nih.gov/28017603/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/28017603/
-relevant-urls: ''
-full-bibliographic-reference: 'Groeneweg R, Rubinstein SM, Oostendorp RA, Ostelo RW,
-  van Tulder MW. Guideline for Reporting Interventions on Spinal Manipulative Therapy:
-  Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy
-  (CIRCLe SMT). J Manipulative Physiol Ther. 2017;40(2):61-70.'
-
+title: 'Reporting Magnetic Resonance Imaging in Men on Active Surveillance for Prostate Cancer: The PRECISE Recommendations -A Report of a European School of Oncology Task Force'
+aliases:
+  - /reporting-guidelines/reporting-magnetic-resonance-imaging-in-men-on-active-surveillance-for-prostate-cancer-the-precise-recommendations-a-report-of-a-european-school-of-oncology-task-force/
+acronym: PRECISE
+provided-for: Reporting of individual MRI studies in men with prostate cancer on active surveillance and for reporting the outcomes of cohorts of men with prostate cancer having MRI on active surveillance
+rg-doi: '10.1016/j.eururo.2016.06.011'
+pmid-id: '[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27349615/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.eururo.2016.06.011) of PRECISE.
+full-bibliographic-reference: |-
+  Moore CM, Giganti F, Albertsen P, Allen C, Bangma C, Briganti A, Carroll P, Haider M, Kasivisvanathan V, Kirkham A, Klotz L, Ouzzane A, Padhani AR, Panebianco V, Pinto P, Puech P, Rannikko A, Renard-Penna R, Touijera K, Turkbey B, van Poppel H, Valdagni R, Walz J, Schoots I. Reporting Magnetic Resonance Imaging in Men on Active Surveillance for Prostate Cancer: The PRECISE Recommendations - A Report of a European School of Oncology Task Force. Eur Urol. 2017;71(4):648-655. PMID: [27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/) [full text](https://doi.org/10.1016/j.eururo.2016.06.011)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -35,13 +34,13 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -72,18 +71,18 @@ clinical-specialty:
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
 # - Occupational therapy
-# - Oncology
+- Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
-- Physiotherapy
+# - Physiotherapy
 # - Primary care
 # - Psychiatry
 # - Psychology
 # - Public health
-# - Radiology
+- Radiology
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
@@ -92,7 +91,7 @@ clinical-specialty:
 # - Surgery
 # - Toxicology
 # - Tropical medicine
-# - Urology
+- Urology
 # - Any clinical specialty
 report-section:
 # - Abstract
@@ -106,8 +105,8 @@ report-section:
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
-# - Images
-- Intervention (exposure)
+- Images
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
 # - Procedure/Method
@@ -122,45 +121,45 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
+- active surveillance
+- cancer
+- case
+- case studies
+- case study
 - checklist
 - checklists
-- CIRCLe SMT
-- CIRCLe SMT checklist
-- Consensus on Interventions Reporting Criteria List for Spinal Manipulative Therapy
-- intervention
-- interventions
-- manipulation
-- manipulation-based therapy
-- manipulative therapies
-- manipulative therapy
-- mobilisation
-- mobilisation technique
-- mobilisation techniques
-- mobilisation-based therapy
-- mobilization
-- mobilization technique
-- mobilization techniques
-- mobilization-based therapy
-- movement
-- randomised controlled trial
-- randomised controlled trials
-- randomised trial
-- randomised trials
-- randomized controlled trial
-- randomized controlled trials
-- randomized trial
-- randomized trials
-- RCT
-- RCTs
-- SMT
-- SMT invention
-- SMT technique
-- SMT techniques
-- spinal
-- spinal manipulative therapy
-- spine
-- trial
-- trials
+- cohort
+- cohort studies
+- cohort study
+- cohorts
+- European School of Oncology
+- European School of Oncology Task Force
+- image
+- images
+- magnetic resonance
+- magnetic resonance imaging
+- male
+- man
+- men
+- MRI
+- observational
+- observational studies
+- observational study
+- oncology
+- PRECISE
+- PRECISE checklist
+- PRECISE recommendations
+- prostate
+- prostate cancer
+- Prostate Cancer Radiological Estimation of Change in Sequential Evaluation
+- prostate magnetic resonance imaging
+- prostate MRI
+- radiologic
+- radiological
+- radiological image
+- radiological images
+- radiology
+- surveillance
 
 ---
 

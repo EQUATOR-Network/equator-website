@@ -1,22 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Reporting Magnetic Resonance Imaging in Men on Active Surveillance for Prostate
-  Cancer: The PRECISE Recommendations -A Report of a European School of Oncology Task
-  Force'
-acronym: PRECISE
-provided-for: Reporting of individual MRI studies in men with prostate cancer on active
-  surveillance and for reporting the outcomes of cohorts of men with prostate cancer
-  having MRI on active surveillance
-rg-doi: ''
-pmid-id: '[27349615](https://pubmed.ncbi.nlm.nih.gov/27349615/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/27349615/
-relevant-urls: ''
-full-bibliographic-reference: 'Moore CM, Giganti F, Albertsen P, Allen C, Bangma C,
-  Briganti A, Carroll P, Haider M, Kasivisvanathan V, Kirkham A, Klotz L, Ouzzane
-  A, Padhani AR, Panebianco V, Pinto P, Puech P, Rannikko A, Renard-Penna R, Touijera
-  K, Turkbey B, van Poppel H, Valdagni R, Walz J, Schoots I. Reporting Magnetic Resonance
-  Imaging in Men on Active Surveillance for Prostate Cancer: The PRECISE Recommendations
-  - A Report of a European School of Oncology Task Force. Eur Urol. 2017;71(4):648-655.'
+title: 'METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer'
+aliases:
+  - /reporting-guidelines/metastasis-reporting-and-data-system-for-prostate-cancer-practical-guidelines-for-acquisition-interpretation-and-reporting-of-whole-body-magnetic-resonance-imaging-based-evaluations-of-multiorgan-i/
+acronym: MET-RADS-P
+provided-for: To promote standardisation and diminish variations in the acquisition, interpretation, and reporting of whole-body MRI scans for use in advanced prostate cancer
+rg-doi: '10.1016/j.eururo.2016.05.033'
+pmid-id: '[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/27317091/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.eururo.2016.05.033) of MET-RADS-P.
+full-bibliographic-reference: |-
+  Padhani AR, Lecouvet FE, Tunariu N, Koh DM, De Keyzer F, Collins DJ, Sala E, Schlemmer HP, Petralia G, Vargas HA, Fanti S, Tombal HB, de Bono J. METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer. Eur Urol. 2017;71(1):81-92. PMID: [27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/) [full text](https://doi.org/10.1016/j.eururo.2016.05.033)
 
 
 # OPTIONAL FIELDS
@@ -40,13 +35,13 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -73,7 +68,7 @@ clinical-specialty:
 # - Infectious diseases
 # - Medical education
 # - Neurology
-# - Nuclear medicine
+- Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
 # - Occupational therapy
@@ -127,45 +122,48 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- active surveillance
+- advanced prostate cancer
+- APC
 - cancer
-- case
-- case studies
-- case study
-- checklist
-- checklists
-- cohort
-- cohort studies
-- cohort study
-- cohorts
-- European School of Oncology
-- European School of Oncology Task Force
-- image
-- images
+- clinical trial
+- clinical trials
+- diffusion MRI
+- imaging
 - magnetic resonance
 - magnetic resonance imaging
-- male
-- man
-- men
+- MET-RADS-P
+- metastases
+- metastasis
+- METastasis Reporting and Data System for Prostate Cancer
+- metastatic
 - MRI
-- observational
-- observational studies
-- observational study
+- MRIs
+- multiorgan
 - oncology
-- PRECISE
-- PRECISE checklist
-- PRECISE recommendations
 - prostate
 - prostate cancer
-- Prostate Cancer Radiological Estimation of Change in Sequential Evaluation
 - prostate magnetic resonance imaging
 - prostate MRI
-- radiologic
 - radiological
 - radiological image
 - radiological images
 - radiology
-- surveillance
+- randomised controlled trial
+- randomised controlled trials
+- randomised trial
+- randomised trials
+- randomized controlled trial
+- randomized controlled trials
+- randomized trial
+- randomized trials
+- RCT
+- RCTs
+- trial
+- trials
+- WB-MRI
+- whole-body
+- whole-body magnetic resonance imaging
+- whole-body MRI
 
 ---
 

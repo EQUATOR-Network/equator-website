@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Guidelines for reporting evaluations based on observational methodology
-acronym: GREOM
-provided-for: Reporting observational studies in the field of program evaluation.
-rg-doi: ''
-pmid-id: '[26260937](https://pubmed.ncbi.nlm.nih.gov/26260937/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/26260937/
-relevant-urls: The full-text of the [GREOM reporting guideline (PDF)](http://www.psicothema.com/pdf/4265.pdf)
-  is freely available.
-full-bibliographic-reference: 'Portell M, Anguera MT, Chacón-Moscoso S, Sanduvete-Chaves
-  S. Guidelines for reporting evaluations based on observational methodology. Psicothema.
-  2015;27(3): 283-289.'
+title: A Checklist for Reporting Valuation Studies of Multi -Attribute Utility -Based Instruments (CREATE)
+aliases:
+  - /reporting-guidelines/a-checklist-for-reporting-valuation-studies-of-multi-attribute-utility-based-instruments-create/
+acronym: CREATE
+provided-for: Reporting valuation studies of multi-attribute utility instruments (MAUIs).
+rg-doi: '10.1007/s40273-015-0292-9'
+pmid-id: '[26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/26026667/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s40273-015-0292-9) of CREATE.
+full-bibliographic-reference: |-
+  Xie F, Pickard AS, Krabbe PF, Revicki D, Viney R, Devlin N, Feeny D. A Checklist for Reporting Valuation Studies of Multi-Attribute Utility-Based Instruments (CREATE). Pharmacoeconomics. 2015;33(8):867-877. PMID: [26026667](https://pubmed.ncbi.nlm.nih.gov/26026667/) [full text](https://doi.org/10.1007/s40273-015-0292-9)
 
 
 # OPTIONAL FIELDS
@@ -36,11 +37,11 @@ categories:
 # - Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
-# - Economic evaluations
+- Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -100,7 +101,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -114,27 +115,38 @@ report-section:
 # - Research recommendations
 - Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
-# - Study characteristics (participants etc.)
-# - Terminology/definitions
+- Statistical methods and analyses
+- Study characteristics (participants etc.)
+- Terminology/definitions
 # - Title
 # - Whole report
 # - No report section specified
 keyword:
 - checklist
 - checklists
-- evaluation
-- evaluation studies
-- evaluation study
-- evaluations
-- GREOM
-- Guidelines for Reporting Evaluations based on Observational Methodology
-- observational
-- observational method
-- observational methodology
-- observational methods
-- program evaluation
-- programme evaluation
+- cost utility
+- CREATE
+- economic evaluation
+- economic evaluation studies
+- economic evaluation study
+- economic evaluations
+- health utility
+- instrument
+- instruments
+- MAUI
+- MAUIs
+- multi-attribute utility based instrument
+- QALY
+- QALYS
+- quality adjusted life years
+- reimbursement
+- reimbursement decisions
+- utility
+- valuation
+- valuation studies
+- valuation study
+- value set
+- value sets
 
 ---
 

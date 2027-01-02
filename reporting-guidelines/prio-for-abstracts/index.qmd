@@ -1,22 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines
-  for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance
-  Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer'
-acronym: MET-RADS-P
-provided-for: To promote standardisation and diminish variations in the acquisition,
-  interpretation, and reporting of whole-body MRI scans for use in advanced prostate
-  cancer
-rg-doi: ''
-pmid-id: '[27317091](https://pubmed.ncbi.nlm.nih.gov/27317091/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/27317091/
-relevant-urls: ''
-full-bibliographic-reference: 'Padhani AR, Lecouvet FE, Tunariu N, Koh DM, De Keyzer
-  F, Collins DJ, Sala E, Schlemmer HP, Petralia G, Vargas HA, Fanti S, Tombal HB,
-  de Bono J. METastasis Reporting and Data System for Prostate Cancer: Practical Guidelines
-  for Acquisition, Interpretation, and Reporting of Whole-body Magnetic Resonance
-  Imaging-based Evaluations of Multiorgan Involvement in Advanced Prostate Cancer.
-  Eur Urol. 2017;71(1):81-92.'
+title: Reporting guidelines on how to write a complete and transparent abstract for overviews of systematic reviews of health care interventions
+aliases:
+  - /reporting-guidelines/reporting-guidelines-on-how-to-write-a-complete-and-transparent-abstract-for-overviews-of-systematic-reviews-of-health-care-interventions/
+acronym: PRIO for abstracts
+provided-for: Reporting in abstracts of overviews of intervention systematic reviews.
+rg-doi: '10.1016/j.jclinepi.2018.10.005'
+pmid-id: '[30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30336211/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.jclinepi.2018.10.005) of PRIO for abstracts.
+full-bibliographic-reference: |-
+  Bougioukas KI, Bouras E, Apostolidou-Kiouti F, Kokkali S, Arvanitidou M, Haidich AB. Reporting guidelines on how to write a complete and transparent abstract for overviews of systematic reviews of health care interventions. J Clin Epidemiol. 2019;106:70-79. PMID: [30336211](https://pubmed.ncbi.nlm.nih.gov/30336211/) [full text](https://doi.org/10.1016/j.jclinepi.2018.10.005)
 
 
 # OPTIONAL FIELDS
@@ -40,10 +35,10 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
 # - Observational studies
@@ -53,7 +48,7 @@ categories:
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
-# - Systematic reviews/Meta-analyses/Reviews
+- Systematic reviews/Meta-analyses/Reviews
 # - No study design specified
 clinical-specialty:
 # - Allergy
@@ -73,11 +68,11 @@ clinical-specialty:
 # - Infectious diseases
 # - Medical education
 # - Neurology
-- Nuclear medicine
+# - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
 # - Occupational therapy
-- Oncology
+# - Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
@@ -88,7 +83,7 @@ clinical-specialty:
 # - Psychiatry
 # - Psychology
 # - Public health
-- Radiology
+# - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
@@ -97,10 +92,10 @@ clinical-specialty:
 # - Surgery
 # - Toxicology
 # - Tropical medicine
-- Urology
-# - Any clinical specialty
+# - Urology
+- Any clinical specialty
 report-section:
-# - Abstract
+- Abstract
 # - Acknowledgements
 # - Appendix
 # - Biospecimen/bioresource information
@@ -111,7 +106,7 @@ report-section:
 # - Figures/Graphs
 # - Funding
 # - Harms/adverse effects/safety data
-- Images
+# - Images
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
@@ -127,48 +122,25 @@ report-section:
 # - Whole report
 # - No report section specified
 keyword:
-- advanced prostate cancer
-- APC
-- cancer
-- clinical trial
-- clinical trials
-- diffusion MRI
-- imaging
-- magnetic resonance
-- magnetic resonance imaging
-- MET-RADS-P
-- metastases
-- metastasis
-- METastasis Reporting and Data System for Prostate Cancer
-- metastatic
-- MRI
-- MRIs
-- multiorgan
-- oncology
-- prostate
-- prostate cancer
-- prostate magnetic resonance imaging
-- prostate MRI
-- radiological
-- radiological image
-- radiological images
-- radiology
-- randomised controlled trial
-- randomised controlled trials
-- randomised trial
-- randomised trials
-- randomized controlled trial
-- randomized controlled trials
-- randomized trial
-- randomized trials
-- RCT
-- RCTs
-- trial
-- trials
-- WB-MRI
-- whole-body
-- whole-body magnetic resonance imaging
-- whole-body MRI
+- abstract
+- abstract of overview of systematic reviews
+- abstracts
+- abstracts of overview of systematic reviews
+- checklist
+- OoSRs
+- OoSRs abstract
+- OoSRs abstracts
+- overview
+- overview of systematic reviews
+- overviews
+- overviews of systematic reviews
+- Preferred Reporting Items for OoSRs abstracts
+- PRIO
+- PRIO for abstracts
+- PRIO for abstracts checklist
+- SRs
+- systematic review
+- systematic reviews
 
 ---
 
