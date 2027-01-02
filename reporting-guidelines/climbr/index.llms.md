@@ -4,19 +4,21 @@
 
 **Reporting guideline acronym**
 
-PROBE 2023
+CLIMBR
 
 **Provided for**
 
-Reporting observational studies in endodontics.
+Reporting of mechanism-focused behavioural intervention studies.
 
 **Relevant URLs** **(full-text if available)**
 
-Access the [PROBE 2023 checklist](https://pride-endodonticguidelines.org/probe/).
+Read the [full text](https://doi.org/10.1016/j.beth.2022.12.008) of CLIMBR.\
+\
+Download the [CLIMBR checklist](https://scienceofbehaviorchange.org/wp-content/uploads/2023/09/CLIMBR_Fillable_PDF.pdf)
 
 **PubMed ID**
 
-[36416192](https://pubmed.ncbi.nlm.nih.gov/36416192/)
+[37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/)
 
 **Downloads**
 
@@ -40,13 +42,13 @@ Access the [PROBE 2023 checklist](https://pride-endodonticguidelines.org/probe/)
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Nagendrababu V, Duncan HF, Fouad AF, Kirkevang LL, Parashos P, Pigg M, Vaeth M, Jayaraman J, Suresh N, Arias A, Wigsten E, Dummer PMH. PROBE 2023 guidelines for reporting observational studies in Endodontics: A consensus-based development study. Int Endod J. 2023; 56(3):308-317.
+Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of Mechanistic Behavioral Science: The Introduction of the Checklist for Investigating Mechanisms in Behavior-Change Research (CLIMBR). Behav Ther. 2023;54(4):708-713. PMID: [37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/) [full text](https://doi.org/10.1016/j.beth.2022.12.008)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,11 +58,13 @@ English
 
 **Study design**
 
+- Clinical trials
+- Experimental studies
 - Observational studies
 
 **Clinical area**
 
-- Dentistry
+- Behavioural medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
@@ -68,7 +72,7 @@ English
 
 **Reporting guideline website URL**
 
-<https://pride-endodonticguidelines.org/probe/>
+<https://scienceofbehaviorchange.org/climbr-tool/>
 
 **Previous versions of this guideline / Guideline history**
 

@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-CONFERD-HP
+P-URS
 
 **Provided for**
 
-Reporting the development of competency frameworks in the health professions.
+Reporting of paediatric ureteroscopy studies.
 
 **Relevant URLs** **(full-text if available)**
 
-The checklist can be downloaded at the [CONFERD-HP website](http://conferd-guideline.org/conferd-hp-checklist/).
+Read the [full text](https://doi.org/10.1007/s00240-023-01408-8) of P-URS.
 
 **PubMed ID**
 
-[36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/)
+[36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The checklist can be downloaded at the [CONFERD-HP website](http://conferd-guide
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Batt AM, Tavares W, Horsley T, Rich JV, Williams B; CONFERD-HP Collaborators. CONFERD-HP: recommendations for reporting COmpeteNcy FramEwoRk Development in health professions. Br J Surg. 2022:znac394
+Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Paediatric Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies report the essential items on paediatric ureteroscopy for stone disease. Urolithiasis. 2023;51(1):35. PMID: [36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/) [full text](https://doi.org/10.1007/s00240-023-01408-8)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,28 +56,30 @@ English
 
 **Study design**
 
-- Mixed methods studies
-- Qualitative research
+- Clinical trials
+- Experimental studies
+- Observational studies
 
 **Clinical area**
 
-- Medical education
+- Paediatrics
+- Surgery
+- Urology
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Harms/adverse effects/safety data
+- Intervention (exposure)
+- Outcomes (variables)
+- Procedure/Method
+- Study characteristics (participants etc.)
 
 **Reporting guideline website URL**
-
-<http://conferd-guideline.org/>
 
 **Previous versions of this guideline / Guideline history**
 
 **Other**
 
 **Additional Information**
-
-Read the scoping review that informed development of this reporting guideline:\
-Batt AM, Tavares W, Williams B. The development of competency frameworks in healthcare professions: a scoping review. Adv Health Sci Educ Theory Pract. 2020;25(4):913-987. PMID: [31797195](https://pubmed.ncbi.nlm.nih.gov/31797195/)
 
 ## Related reporting guidelines

@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-CLIMBR
+NOECO
 
 **Provided for**
 
-Reporting of mechanism-focused behavioural intervention studies.
+Reporting of social media analytics in emergency care research.
 
 **Relevant URLs** **(full-text if available)**
 
-The CLIMBR checklist is available to download from the [Science of Behavior Change website](https://scienceofbehaviorchange.org/resources/sobc-checklist-for-investigating-mechanisms-in-behavior-change-research-climbr/).
+Read the [full text](https://doi.org/10.5811/westjem.2018.3.36489) of NOECO.
 
 **PubMed ID**
 
-[37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/)
+[30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The CLIMBR checklist is available to download from the [Science of Behavior Chan
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of Mechanistic Behavioral Science: The Introduction of the Checklist for Investigating Mechanisms in Behavior-Change Research (CLIMBR). Behav Ther. 2023;54(4):708-713.
+Roland D, Spurr J, Cabrera D. Initial Standardized Framework for Reporting Social Media Analytics in Emergency Care Research. West J Emerg Med. 2018;19(4):701-706. PMID: [30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/) [full text](https://doi.org/10.5811/westjem.2018.3.36489)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,13 +56,12 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
-- Observational studies
+- Mixed methods studies
+- Qualitative research
 
 **Clinical area**
 
-- Behavioural medicine
+- Emergency medicine
 
 **Applies to the whole report or to individual sections of the report?**
 

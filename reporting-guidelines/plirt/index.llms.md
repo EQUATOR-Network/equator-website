@@ -4,20 +4,19 @@
 
 **Reporting guideline acronym**
 
-CoPPS
+PLIRT
 
 **Provided for**
 
-Reporting of control interventions in efficacy and mechanistic trials of physical, psychological, and self-management therapies.
+Reporting physical literacy (PL) intervention research.
 
 **Relevant URLs** **(full-text if available)**
 
-[Read the CoPPS Statement E&E paper](https://www.bmj.com/content/bmj/suppl/2023/05/25/bmj-2022-072108.DC1/hohd072108.wt1.pdf) (PDF).\
-[Access the CoPPS Statement checklist](https://www.bmj.com/content/bmj/suppl/2023/05/25/bmj-2022-072108.DC1/hohd072108.wt3.pdf) (PDF).
+Read the [full text](https://doi.org/10.1186/s12966-023-01423-3) of PLIRT.
 
 **PubMed ID**
 
-[37230508](https://pubmed.ncbi.nlm.nih.gov/37230508/)
+[36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/)
 
 **Downloads**
 
@@ -41,13 +40,13 @@ Reporting of control interventions in efficacy and mechanistic trials of physica
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Hohenschurz-Schmidt D, Vase L, Scott W, Annoni M, Ajayi OK, Barth J, Bennell K, Berna C, Bialosky J, Braithwaite F, Finnerup NB, Williams ACC, Carlino E, Cerritelli F, Chaibi A, Cherkin D, Colloca L, Côté P, Darnall BD, Evans R, Fabre L, Faria V, French S, Gerger H, Häuser W, Hinman RS, Ho D, Janssens T, Jensen K, Johnston C, Juhl Lunde S, Keefe F, Kerns RD, Koechlin H, Kongsted A, Michener LA, Moerman DE, Musial F, Newell D, Nicholas M, Palermo TM, Palermo S, Peerdeman KJ, Pogatzki-Zahn EM, Puhl AA, Roberts L, Rossettini G, Tomczak Matthiesen S, Underwood M, Vaucher P, Vollert J, Wartolowska K, Weimer K, Werner CP, Rice ASC, Draper-Rodi J. Recommendations for the development, implementation, and reporting of control interventions in efficacy and mechanistic trials of physical, psychological, and self-management therapies: the CoPPS Statement. BMJ. 2023;381:e072108.
+Carl J, Barratt J, Arbour-Nicitopoulos KP, Barnett LM, Dudley DA, Holler P, Keegan R, Kwan M, Scurati R, Sum RK, Wainwright N, Cairney J. Development, explanation, and presentation of the Physical Literacy Interventions Reporting Template (PLIRT). Int J Behav Nutr Phys Act. 2023;20(1):21. PMID: [36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/) [full text](https://doi.org/10.1186/s12966-023-01423-3)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -59,19 +58,15 @@ English
 
 - Clinical trials
 - Experimental studies
+- Qualitative research
 
 **Clinical area**
 
-- Behavioural medicine
-- Occupational therapy
-- Physiotherapy
-- Psychology
-- Rehabilitation medicine
 - Sport and exercise medicine
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Intervention (exposure)
+- No report section specified
 
 **Reporting guideline website URL**
 

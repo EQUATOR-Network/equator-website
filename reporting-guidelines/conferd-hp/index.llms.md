@@ -4,19 +4,23 @@
 
 **Reporting guideline acronym**
 
-PLIRT
+CONFERD-HP
 
 **Provided for**
 
-Reporting physical literacy (PL) intervention research.
+Reporting the development of competency frameworks in the health professions.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1093/bjs/znac394) of CONFERD-HP.
+
 **PubMed ID**
 
-[36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/)
+[36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/)
 
 **Downloads**
+
+Download of the CONFERD checklist [Word](CONFERD-HP-Checklist.docx) / [PDF](CONFERD-HP-Checklist.pdf)
 
 ## Bibliographic reference
 
@@ -38,13 +42,13 @@ Reporting physical literacy (PL) intervention research.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Carl J, Barratt J, Arbour-Nicitopoulos KP, Barnett LM, Dudley DA, Holler P, Keegan R, Kwan M, Scurati R, Sum RK, Wainwright N, Cairney J. Development, explanation, and presentation of the Physical Literacy Interventions Reporting Template (PLIRT). Int J Behav Nutr Phys Act. 2023;20(1):21.
+Batt AM, Tavares W, Horsley T, Rich JV, Williams B; CONFERD-HP Collaborators. CONFERD-HP: recommendations for reporting COmpeteNcy FramEwoRk Development in health professions. Br J Surg. 2022:znac394. PMID: [36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/) [full text](https://doi.org/10.1093/bjs/znac394)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,24 +58,29 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
+- Mixed methods studies
 - Qualitative research
 
 **Clinical area**
 
-- Sport and exercise medicine
+- Medical education
 
 **Applies to the whole report or to individual sections of the report?**
 
-- No report section specified
+- Whole report
 
 **Reporting guideline website URL**
+
+<http://conferd-guideline.org/>
 
 **Previous versions of this guideline / Guideline history**
 
 **Other**
 
 **Additional Information**
+
+Read the scoping review that informed development of this reporting guideline:\
+\
+Batt AM, Tavares W, Williams B. The development of competency frameworks in healthcare professions: a scoping review. Adv Health Sci Educ Theory Pract. 2020;25(4):913-987. PMID: [31797195](https://pubmed.ncbi.nlm.nih.gov/31797195/)
 
 ## Related reporting guidelines

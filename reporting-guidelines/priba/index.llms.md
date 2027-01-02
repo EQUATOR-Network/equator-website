@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-P-URS
+PRIBA
 
 **Provided for**
 
-Reporting of paediatric ureteroscopy studies.
+Reporting of bibliometric studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.heliyon.2023.e16780) of PRIBA.
+
 **PubMed ID**
 
-[36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/)
+[37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting of paediatric ureteroscopy studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Paediatric Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies report the essential items on paediatric ureteroscopy for stone disease. Urolithiasis. 2023;51(1):35.
+Koo M, Lin SC. An analysis of reporting practices in the top 100 cited health and medicine-related bibliometric studies from 2019 to 2021 based on a proposed guidelines. Heliyon. 2023;9(6):e16780. PMID: [37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/) [full text](https://doi.org/10.1016/j.heliyon.2023.e16780)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,23 +56,15 @@ English
 
 **Study design**
 
-- Clinical trials
-- Experimental studies
-- Observational studies
+- Systematic reviews/Meta-analyses/Reviews
 
 **Clinical area**
 
-- Paediatrics
-- Surgery
-- Urology
+- Any clinical specialty
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Harms/adverse effects/safety data
-- Intervention (exposure)
-- Outcomes (variables)
-- Procedure/Method
-- Study characteristics (participants etc.)
+- Whole report
 
 **Reporting guideline website URL**
 

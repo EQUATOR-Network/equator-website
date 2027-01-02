@@ -4,19 +4,23 @@
 
 **Reporting guideline acronym**
 
-NOECO
+MMR-RHS
 
 **Provided for**
 
-Reporting of social media analytics in emergency care research.
+Reporting mixed methods research in rehabilitation and health science.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1093/ptj/pzad084) of MMR-RHS.
+
 **PubMed ID**
 
-[30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/)
+[37672215](https://pubmed.ncbi.nlm.nih.gov/37672215/)
 
 **Downloads**
+
+[MMR-RHS checklist (PDF)](MMR-RHS-checklist.pdf)
 
 ## Bibliographic reference
 
@@ -38,13 +42,13 @@ Reporting of social media analytics in emergency care research.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Roland D, Spurr J, Cabrera D. Initial Standardized Framework for Reporting Social Media Analytics in Emergency Care Research. West J Emerg Med. 2018;19(4):701-706.
+Tovin MM, Wormley ME. Systematic Development of Standards for Mixed Methods Reporting in Rehabilitation Health Sciences Research. Phys Ther. 2023; 103: pzad084. PMID: [37672215](https://pubmed.ncbi.nlm.nih.gov/37672215/) [full text](https://doi.org/10.1093/ptj/pzad084)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -55,11 +59,12 @@ English
 **Study design**
 
 - Mixed methods studies
-- Qualitative research
 
 **Clinical area**
 
-- Emergency medicine
+- Occupational therapy
+- Physiotherapy
+- Rehabilitation medicine
 
 **Applies to the whole report or to individual sections of the report?**
 

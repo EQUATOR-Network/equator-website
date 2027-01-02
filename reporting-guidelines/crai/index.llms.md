@@ -4,19 +4,19 @@
 
 **Reporting guideline acronym**
 
-PRIBA
+CRAI
 
 **Provided for**
 
-Reporting of bibliometric studies.
+Reporting of Autobiographical Interview (AI) studies.
 
 **Relevant URLs** **(full-text if available)**
 
-The [PRIBA checklist](https://www.sciencedirect.com/science/article/pii/S2405844023039877) is available in Table 1 of the guideline paper.
+Read the [full text](https://doi.org/10.1016/j.bbr.2019.03.050) of CRAI.
 
 **PubMed ID**
 
-[37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/)
+[30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/)
 
 **Downloads**
 
@@ -40,13 +40,13 @@ The [PRIBA checklist](https://www.sciencedirect.com/science/article/pii/S2405844
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Koo M, Lin SC. An analysis of reporting practices in the top 100 cited health and medicine-related bibliometric studies from 2019 to 2021 based on a proposed guidelines. Heliyon. 2023;9(6):e16780.
+Miloyan B, McFarlane K, Vásquez-Echeverría A. The adapted Autobiographical interview: A systematic review and proposal for conduct and reporting. Behav Brain Res. 2019;370:111881. PMID: [30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/) [full text](https://doi.org/10.1016/j.bbr.2019.03.050)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -56,15 +56,17 @@ English
 
 **Study design**
 
-- Systematic reviews/Meta-analyses/Reviews
+- Qualitative research
 
 **Clinical area**
 
-- Any clinical specialty
+- Psychology
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Whole report
+- Intervention (exposure)
+- Procedure/Method
+- Statistical methods and analyses
 
 **Reporting guideline website URL**
 
