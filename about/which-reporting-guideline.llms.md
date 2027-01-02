@@ -60,7 +60,7 @@ Jump to: [randomised trials](#randomised-trials), [observational studies](#obser
 > **Design**
 >
 > - [Cluster](../reporting-guidelines/consort-cluster/index.llms.md), [stepped wedge cluster](../reporting-guidelines/consort-sw-crt/index.llms.md) or [crossover](../reporting-guidelines/consort-2010-statement-extension-to-randomised-crossover-trials/index.llms.md)
-> - [Pilot or feasibility](../reporting-guidelines/consort-2010-statement-extension-to-randomised-pilot-and-feasibility-trials/index.llms.md)
+> - [Pilot or feasibility](../reporting-guidelines/consort-pilot-and-feasibility/index.llms.md)
 > - [Non-inferiority or equivalence](../reporting-guidelines/consort-non-inferiority/index.llms.md), [pragmatic](../reporting-guidelines/consort-pragmatic/index.llms.md) or [N-of-1](../reporting-guidelines/consort-cent/index.llms.md)
 > - [Multi-arm](../reporting-guidelines/consort-multi-arm/index.llms.md), [factorial](../reporting-guidelines/consort-factorial/index.llms.md) or [within-person](../reporting-guidelines/consort-within-person/index.llms.md)
 >

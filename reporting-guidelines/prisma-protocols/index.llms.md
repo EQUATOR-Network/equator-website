@@ -12,6 +12,8 @@ Systematic review and meta-analysis protocols
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/2046-4053-4-1) of PRISMA-P.\
+\
 Complete an interactive [PRISMA-P checklist](../../reporting-guidelines/prisma-protocols/prisma-p-checklist.llms.md), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
@@ -51,7 +53,7 @@ Shamseer L, Moher D, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, St
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -88,7 +90,7 @@ English
 [**PRISMA 2020 Statement**](../../reporting-guidelines/prisma/): Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, Shamseer L, Tetzlaff JM, Akl EA, Brennan SE, Chou R, Glanville J, Grimshaw JM, Hróbjartsson A, Lalu MM, Li T, Loder EW, Mayo-Wilson E, McDonald S, McGuinness LA, Stewart LA, Thomas J, Tricco AC, Welch VA, Whiting P, Moher D. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews.\
 PLoS Med. 2021; 18: e1003583. PMID: [33780438](https://pubmed.ncbi.nlm.nih.gov/33780438/)\
 BMJ 2021; 372: n71. PMID: [33782057](https://pubmed.ncbi.nlm.nih.gov/33782057/)\
-Int J Surg. 2021:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/)\
+Int J Surg. 2021; 88:105906. PMID: [33789826](https://pubmed.ncbi.nlm.nih.gov/33789826/)\
 J Clin Epidemiol. 2021: 134: 178-189. PMID: [33789819](https://pubmed.ncbi.nlm.nih.gov/33789819/)\
 Syst Rev. 2021;10: 89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/33781348/)\
 \
@@ -97,7 +99,7 @@ Syst Rev. 2021;10: 89. PMID: [33781348](https://pubmed.ncbi.nlm.nih.gov/3378134
 \
 Welch V, Petticrew M, Petkovic J, Moher D, Waters E, White H, Tugwell P; PRISMA-Equity Bellagio group. Extending the PRISMA statement to equity-focused systematic reviews (PRISMA-E 2012): explanation and elaboration.\
 Int J Equity Health. 2015;14(1):92. PMID: [26450828](https://pubmed.ncbi.nlm.nih.gov/26450828/)\
-J Clin Epidemiol. 2015. PMID: [26348799](https://pubmed.ncbi.nlm.nih.gov/26348799/)\
+J Clin Epidemiol. 2016; 70: 68-89. PMID: [26348799](https://pubmed.ncbi.nlm.nih.gov/26348799/)\
 \
 [**PRISMA-Abstracts 2020:**](../../reporting-guidelines/prisma-abstracts/) The PRISMA 2020 for Abstracts reporting guideline is contained within the main [PRISMA 2020 Statement paper](../../reporting-guidelines/prisma/).\
 \

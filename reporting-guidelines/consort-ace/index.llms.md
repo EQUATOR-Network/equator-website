@@ -53,7 +53,7 @@ Trials. 2020;21(1):528. PMID: [32546273](https://pubmed.ncbi.nlm.nih.gov/3254627
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

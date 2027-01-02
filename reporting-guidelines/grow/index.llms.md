@@ -14,7 +14,7 @@ Reporting oncology real-world evidence (RWE) studies.
 
 Read the [full text](https://doi.org/10.1016/j.annonc.2023.10.001) of GROW.\
 \
-Complete an interactive \[GROW\] checklist\](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
+Complete an interactive [GROW checklist](https://grow.esmo.org/), which you can save and upload when submitting your paper to a journal.
 
 **PubMed ID**
 
@@ -51,7 +51,7 @@ ESMO Real World Data and Digital Oncology 2023; 1:100003. PMID: [41647770](https
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
