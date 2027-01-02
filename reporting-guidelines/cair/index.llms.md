@@ -12,6 +12,8 @@ Reporting of medical artificial intelligence (AI) research to clinicians.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1080/17453674.2021.1918389) of CAIR.
+
 **PubMed ID**
 
 [33988081](https://pubmed.ncbi.nlm.nih.gov/33988081/)
@@ -38,13 +40,13 @@ Reporting of medical artificial intelligence (AI) research to clinicians.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Olczak J, Pavlopoulos J, Prijs J, Ijpma FFA, Doornberg JN, Lundström C, Hedlund J, Gordon M. Presenting artificial intelligence, deep learning, and machine learning studies to clinicians and healthcare stakeholders: an introductory reference with a guideline and a Clinical AI Research (CAIR) checklist proposal. Acta Orthop. 2021;92(5):513-525.
+Olczak J, Pavlopoulos J, Prijs J, Ijpma FFA, Doornberg JN, Lundström C, Hedlund J, Gordon M. Presenting artificial intelligence, deep learning, and machine learning studies to clinicians and healthcare stakeholders: an introductory reference with a guideline and a Clinical AI Research (CAIR) checklist proposal. Acta Orthop. 2021;92(5):513-525. PMID: [33988081](https://pubmed.ncbi.nlm.nih.gov/33988081/) [full text](https://doi.org/10.1080/17453674.2021.1918389)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

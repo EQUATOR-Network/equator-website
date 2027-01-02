@@ -12,8 +12,9 @@ Reporting of a biomedical image analysis challenge.
 
 **Relevant URLs** **(full-text if available)**
 
-The full-text of the BIAS statement is available at: <https://pubmed.ncbi.nlm.nih.gov/32911207/>\
-Access the [BIAS checklist (PDF)](https://ars.els-cdn.com/content/image/1-s2.0-S1361841520301602-mmc1.pdf).
+Read the [full text](https://doi.org/10.1016/j.media.2020.101796) of BIAS.\
+\
+Download the [BIAS checklist](https://ars.els-cdn.com/content/image/1-s2.0-S1361841520301602-mmc1.pdf).
 
 **PubMed ID**
 
@@ -41,13 +42,13 @@ Access the [BIAS checklist (PDF)](https://ars.els-cdn.com/content/image/1-s2.0-S
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, Jannin P, Müller H, Onogur S, Saez-Rodriguez J, van Ginneken B, Kopp-Schneider A, Landman BA. BIAS: Transparent reporting of biomedical image analysis challenges. Med Image Anal. 2020;66:101796.
+Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, Jannin P, Müller H, Onogur S, Saez-Rodriguez J, van Ginneken B, Kopp-Schneider A, Landman BA. BIAS: Transparent reporting of biomedical image analysis challenges. Med Image Anal. 2020;66:101796. PMID: [32911207](https://pubmed.ncbi.nlm.nih.gov/32911207/) [full text](https://doi.org/10.1016/j.media.2020.101796)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

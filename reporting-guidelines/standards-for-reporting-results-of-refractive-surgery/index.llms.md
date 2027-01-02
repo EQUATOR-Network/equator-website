@@ -10,6 +10,8 @@ Reporting results of refractive surgery
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.3928/1081-597x-20010701-13) of the guidance.
+
 **PubMed ID**
 
 [11472009](https://pubmed.ncbi.nlm.nih.gov/11472009/)
@@ -36,13 +38,13 @@ Reporting results of refractive surgery
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Rosa N. Standards for reporting results of refractive surgery. J Refract Surg. 2001;17(4):473-474.
+Rosa N. Standards for reporting results of refractive surgery. J Refract Surg. 2001;17(4):473-474. PMID: [11472009](https://pubmed.ncbi.nlm.nih.gov/11472009/) [full text](https://doi.org/10.3928/1081-597x-20010701-13)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

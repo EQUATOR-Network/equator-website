@@ -10,6 +10,8 @@ Reporting Bayesian methods in psychology research studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1016/j.brat.2016.12.016) of the guidance.
+
 **PubMed ID**
 
 [28081861](https://pubmed.ncbi.nlm.nih.gov/28081861/)
@@ -36,13 +38,13 @@ Reporting Bayesian methods in psychology research studies.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Baldwin SA, Larson MJ. An introduction to using Bayesian linear regression with clinical data. Behav Res Ther. 2016.
+Baldwin SA, Larson MJ. An introduction to using Bayesian linear regression with clinical data. Behav Res Ther. 2016; 98: 58-75. PMID: [28081861](https://pubmed.ncbi.nlm.nih.gov/28081861/) [full text](https://doi.org/10.1016/j.brat.2016.12.016)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

@@ -12,6 +12,8 @@ Reporting the validation status of health-economic decision models.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1007/s40273-015-0327-2) of AdViSHE.
+
 **PubMed ID**
 
 [26660529](https://pubmed.ncbi.nlm.nih.gov/26660529/)
@@ -38,13 +40,13 @@ Reporting the validation status of health-economic decision models.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Vemer P, Corro Ramos I, van Voorn GA, Al MJ, Feenstra TL. AdViSHE: A Validation-Assessment Tool of Health-Economic Models for Decision Makers and Model Users. Pharmacoeconomics. 2016;34(4):349-61.
+Vemer P, Corro Ramos I, van Voorn GA, Al MJ, Feenstra TL. AdViSHE: A Validation-Assessment Tool of Health-Economic Models for Decision Makers and Model Users. Pharmacoeconomics. 2016;34(4):349-61. PMID: [26660529](https://pubmed.ncbi.nlm.nih.gov/26660529/) [full text](https://doi.org/10.1007/s40273-015-0327-2)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

@@ -10,6 +10,8 @@ Reporting of vaccination communication interventions in trials.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12961-022-00833-2) of the guidance.
+
 **PubMed ID**
 
 [35305651](https://pubmed.ncbi.nlm.nih.gov/35305651/)
@@ -36,13 +38,13 @@ Reporting of vaccination communication interventions in trials.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes MD, Hoffmann TC, Lewin S; VITAL Consortium. Using qualitative research to develop an elaboration of the TIDieR checklist for interventions to enhance vaccination communication: short report. Health Res Policy Syst. 2022;20(1):31.
+Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes MD, Hoffmann TC, Lewin S; VITAL Consortium. Using qualitative research to develop an elaboration of the TIDieR checklist for interventions to enhance vaccination communication: short report. Health Res Policy Syst. 2022;20(1):31. PMID: [35305651](https://pubmed.ncbi.nlm.nih.gov/35305651/) [full text](https://doi.org/10.1186/s12961-022-00833-2)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

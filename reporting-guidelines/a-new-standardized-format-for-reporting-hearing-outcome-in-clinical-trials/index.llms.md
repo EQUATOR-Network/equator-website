@@ -10,6 +10,8 @@ Reporting hearing outcomes in clinical trials
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1177/0194599812458401) of the guidance.
+
 **PubMed ID**
 
 [22931898](https://pubmed.ncbi.nlm.nih.gov/22931898/)
@@ -36,13 +38,13 @@ Reporting hearing outcomes in clinical trials
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Gurgel RK, Jackler RK, Dobie RA, Popelka GR. A new standardized format for reporting hearing outcome in clinical trials. Otolaryngol Head Neck Surg. 2012;147(5):803-807.
+Gurgel RK, Jackler RK, Dobie RA, Popelka GR. A new standardized format for reporting hearing outcome in clinical trials. Otolaryngol Head Neck Surg. 2012;147(5):803-807. PMID: [22931898](https://pubmed.ncbi.nlm.nih.gov/22931898/) [full text](https://doi.org/10.1177/0194599812458401)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

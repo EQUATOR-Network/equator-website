@@ -4,17 +4,19 @@
 
 **Reporting guideline acronym**
 
-MINIMAR
+LAG-R
 
 **Provided for**
 
-Reporting medical artificial intelligence (AI) research.
+Reporting laboratory animals’ genetic makeup in research studies.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1038/s41467-024-49439-y) of LAG-R.
+
 **PubMed ID**
 
-[32594179](https://pubmed.ncbi.nlm.nih.gov/32594179/)
+[38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/)
 
 **Downloads**
 
@@ -38,13 +40,13 @@ Reporting medical artificial intelligence (AI) research.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Hernandez-Boussard T, Bozkurt S, Ioannidis JPA, Shah NH. MINIMAR (MINimum Information for Medical AI Reporting): Developing reporting standards for artificial intelligence in health care. J Am Med Inform Assoc. 2020;27(12):2011-2015.
+Teboul L, Amos-Landgraf J, Benavides FJ, Birling MC, Brown SDM, Bryda E, Bunton-Stasyshyn R, Chin HJ, Crispo M, Delerue F, Dobbie M, Franklin CL, Fuchtbauer EM, Gao X, Golzio C, Haffner R, Hérault Y, Hrabe de Angelis M, Lloyd KCK, Magnuson TR, Montoliu L, Murray SA, Nam KH, Nutter LMJ, Pailhoux E, Pardo Manuel de Villena F, Peterson K, Reinholdt L, Sedlacek R, Seong JK, Shiroishi T, Smith C, Takeo T, Tinsley L, Vilotte JL, Warming S, Wells S, Whitelaw CB, Yoshiki A; Asian Mouse Mutagenesis Resource Association; CELPHEDIA infrastructure; INFRAFRONTIER consortium; International Mammalian Genome Society; International Mouse Phenotyping Consortium; International Society for Transgenic Technologies; Mutant Mouse Resource and Research Centers; Phenomics Australia; RRRC- Rat Resource and Research Center; Pavlovic G. Improving laboratory animal genetic reporting: LAG-R guidelines. Nat Commun. 2024;15(1):5574. PMID: [38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/) [full text](https://doi.org/10.1038/s41467-024-49439-y)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
@@ -54,7 +56,7 @@ English
 
 **Study design**
 
-- Artificial intelligence/Machine learning
+- Animal pre-clinical research
 
 **Clinical area**
 
@@ -62,9 +64,9 @@ English
 
 **Applies to the whole report or to individual sections of the report?**
 
-- Data
-- Statistical methods and analyses
+- Procedure/Method
 - Study characteristics (participants etc.)
+- Terminology/definitions
 
 **Reporting guideline website URL**
 

@@ -10,6 +10,8 @@ Reporting applied adaptive design methodology in randomised controlled trials.
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1186/s12874-017-0393-6) of the guidance.
+
 **PubMed ID**
 
 [28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/)
@@ -36,13 +38,13 @@ Reporting applied adaptive design methodology in randomised controlled trials.
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Mistry P, Dunn JA, Marshall A. A literature review of applied adaptive design methodology within the field of oncology in randomised controlled trials and a proposed extension to the CONSORT guidelines. BMC Med Res Methodol. 2017;17(1):108.
+Mistry P, Dunn JA, Marshall A. A literature review of applied adaptive design methodology within the field of oncology in randomised controlled trials and a proposed extension to the CONSORT guidelines. BMC Med Res Methodol. 2017;17(1):108. PMID: [28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/) [full text](https://doi.org/10.1186/s12874-017-0393-6)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 

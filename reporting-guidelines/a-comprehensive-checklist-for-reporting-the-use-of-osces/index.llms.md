@@ -10,6 +10,8 @@ Reporting of OSCE studies in medical education
 
 **Relevant URLs** **(full-text if available)**
 
+Read the [full text](https://doi.org/10.1080/01421590802578277) of the guidance.
+
 **PubMed ID**
 
 [19330670](https://pubmed.ncbi.nlm.nih.gov/19330670/)
@@ -36,13 +38,13 @@ Reporting of OSCE studies in medical education
 | [CHEERS](../../reporting-guidelines/cheers/) | Economic Evaluations |
 |  | [Search all](../../reporting-guidelines/index.llms.md) |
 
-Patricio M, Juliao M, Fareleira F, Young M, Norman G, Vaz CA. A comprehensive checklist for reporting the use of OSCEs. Med Teach. 2009;31(2):112-124.
+Patricio M, Juliao M, Fareleira F, Young M, Norman G, Vaz CA. A comprehensive checklist for reporting the use of OSCEs. Med Teach. 2009;31(2):112-124. PMID: [19330670](https://pubmed.ncbi.nlm.nih.gov/19330670/) [full text](https://doi.org/10.1080/01421590802578277)
 
 ## Additional information
 
 **Record last updated**
 
-01 January 2027
+02 January 2027
 
 **Language**
 
