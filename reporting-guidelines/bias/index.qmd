@@ -1,26 +1,30 @@
 ---
 # REQUIRED FIELDS
-title: 'Standardised reporting of burden of disease studies: the STROBOD statement'
-acronym: STROBOD
-provided-for: Reporting of burden of disease (BOD) studies.
-rg-doi: ''
-pmid-id: '[39375690](https://pubmed.ncbi.nlm.nih.gov/39375690/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/39375690/
-relevant-urls: ''
-full-bibliographic-reference: 'Devleesschauwer B, Charalampous P, Gorasso V, Assunção
-  R, Hilderink H, Idavain J, Lesnik T, Santric-Milicevic M, Pallari E, Pires SM, Plass
-  D, Wyper GMA, Von der Lippe E, Haagsma JA. Standardised reporting of burden of disease
-  studies: the STROBOD statement. Popul Health Metr. 2024;22(1):28.'
+title: 'BIAS : Transparent reporting of biomedical image analysis challenges'
+aliases:
+  - /reporting-guidelines/bias-transparent-reporting-of-biomedical-image-analysis-challenges/
+acronym: BIAS
+provided-for: Reporting of a biomedical image analysis challenge.
+rg-doi: '10.1016/j.media.2020.101796'
+pmid-id: '[32911207](https://pubmed.ncbi.nlm.nih.gov/32911207/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32911207/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.media.2020.101796) of BIAS.\
 
+  Download the [BIAS checklist](https://ars.els-cdn.com/content/image/1-s2.0-S1361841520301602-mmc1.pdf).
+full-bibliographic-reference: |-
+  Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel T, Eisenmann M, Hanbury A, Jannin P, Müller H, Onogur S, Saez-Rodriguez J, van Ginneken B, Kopp-Schneider A, Landman BA. BIAS: Transparent reporting of biomedical image analysis challenges. Med Image Anal. 2020;66:101796. PMID: [32911207](https://pubmed.ncbi.nlm.nih.gov/32911207/) [full text](https://doi.org/10.1016/j.media.2020.101796)
 
 # OPTIONAL FIELDS
-rg-language: English
+rg-language: ''
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: ''
+additional-information: '[Read a background paper](https://rdcu.be/bhOPd) in Nature
+  Communications presenting a critical analysis of common research practice related
+  to the design, reporting and execution of biomedical image analysis challenges.'
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -40,7 +44,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-- Observational studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -48,7 +52,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-# - No study design specified
+- No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -81,7 +85,7 @@ clinical-specialty:
 # - Primary care
 # - Psychiatry
 # - Psychology
-- Public health
+# - Public health
 # - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
@@ -92,7 +96,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-# - Any clinical specialty
+- Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -121,31 +125,30 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- BOD
-- burden of disease
+- algorithm
+- algorithms
+- bias
+- BIAS statement
+- biomedical challenge
+- biomedical challenges
+- biomedical image
+- biomedical image analysis
+- biomedical image analysis challenge
+- biomedical image analysis challenges
+- biomedical images
+- challenge
 - checklist
-- checklists
-- DALY
-- disability
-- Disability-Adjusted Life Year
-- Disability-Adjusted Life Years
-- epidemiological
-- epidemiology
-- life expectancy
-- life years
-- observation
-- observational
-- population
-- population health
-- public
-- public health
-- STROBOD
-- STROBOD checklist
-- STROBOD Statement
-- Years Lost due to Disability
-- Years of Life Lost
-- YLD
-- YLL
+- data
+- data set
+- data sets
+- image analysis
+- machine learning
+- Medical Image Computing and Computer Assisted Intervention Society
+- metric
+- metrics
+- MICCAI
+- open competition
+- reproducibility
 
 ---
 

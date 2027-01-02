@@ -1,25 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Improving laboratory animal genetic reporting: LAG-R guidelines'
-acronym: LAG-R
-provided-for: Reporting laboratory animals’ genetic makeup in research studies.
-rg-doi: ''
-pmid-id: '[38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/38956430/
-relevant-urls: ''
-full-bibliographic-reference: 'Teboul L, Amos-Landgraf J, Benavides FJ, Birling MC,
-  Brown SDM, Bryda E, Bunton-Stasyshyn R, Chin HJ, Crispo M, Delerue F, Dobbie M,
-  Franklin CL, Fuchtbauer EM, Gao X, Golzio C, Haffner R, Hérault Y, Hrabe de Angelis
-  M, Lloyd KCK, Magnuson TR, Montoliu L, Murray SA, Nam KH, Nutter LMJ, Pailhoux E,
-  Pardo Manuel de Villena F, Peterson K, Reinholdt L, Sedlacek R, Seong JK, Shiroishi
-  T, Smith C, Takeo T, Tinsley L, Vilotte JL, Warming S, Wells S, Whitelaw CB, Yoshiki
-  A; Asian Mouse Mutagenesis Resource Association; CELPHEDIA infrastructure; INFRAFRONTIER
-  consortium; International Mammalian Genome Society; International Mouse Phenotyping
-  Consortium; International Society for Transgenic Technologies; Mutant Mouse Resource
-  and Research Centers; Phenomics Australia; RRRC- Rat Resource and Research Center;
-  Pavlovic G. Improving laboratory animal genetic reporting: LAG-R guidelines. Nat
-  Commun. 2024;15(1):5574.'
-
+title: 'MINIMAR  (MINimum Information for Medical AI Reporting): Developing reporting standards for artificial intelligence in health care'
+aliases:
+  - /reporting-guidelines/minimar-minimum-information-for-medical-ai-reporting-developing-reporting-standards-for-artificial-intelligence-in-health-care/
+acronym: MINIMAR
+provided-for: Reporting medical artificial intelligence (AI) research.
+rg-doi: '10.1093/jamia/ocaa088'
+pmid-id: '[32594179](https://pubmed.ncbi.nlm.nih.gov/32594179/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/32594179/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/jamia/ocaa088) of MINIMAR.
+full-bibliographic-reference: |-
+  Hernandez-Boussard T, Bozkurt S, Ioannidis JPA, Shah NH. MINIMAR (MINimum Information for Medical AI Reporting): Developing reporting standards for artificial intelligence in health care. J Am Med Inform Assoc. 2020;27(12):2011-2015. PMID: [32594179](https://pubmed.ncbi.nlm.nih.gov/32594179/) [full text](https://doi.org/10.1093/jamia/ocaa088)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -39,8 +31,8 @@ downloads: ''
 
 # LIST FIELDS
 categories:
-- Animal pre-clinical research
-# - Artificial intelligence/Machine learning
+# - Animal pre-clinical research
+- Artificial intelligence/Machine learning
 # - Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
@@ -108,7 +100,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-# - Data
+- Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -117,43 +109,47 @@ report-section:
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
+- Statistical methods and analyses
 - Study characteristics (participants etc.)
-- Terminology/definitions
+# - Terminology/definitions
 # - Title
 # - Whole report
 # - No report section specified
 keyword:
-- animal
-- animal model
-- animal models
-- animal research
-- animal studies
-- animal study
-- animals
-- experiment
-- experimental
-- experiments
-- gene
-- genes
-- genetic
-- genetics
-- genome
-- genomes
-- genomic
-- laboratories
-- laboratory
-- laboratory animal genetic reporting guidelines
-- LAG-R
-- LAG-R guidelines
-- pre clinical research
-- pre clinical studies
-- pre clinical study
+- AI
+- algorithm
+- algorithms
+- artificial intelligence
+- checklist
+- checklists
+- classification
+- clinical decision support
+- clinical decision tool
+- data
+- decision
+- deep learning
+- diagnosis
+- diagnostic
+- DL
+- machine learning
+- MINIMAR
+- MINimum Information for Medical AI Reporting
+- ML
+- model
+- modeling
+- modelling
+- models
+- prediction
+- predictive
+- prognosis
+- prognostic
+- statistical
+- statistics
 
 ---
 

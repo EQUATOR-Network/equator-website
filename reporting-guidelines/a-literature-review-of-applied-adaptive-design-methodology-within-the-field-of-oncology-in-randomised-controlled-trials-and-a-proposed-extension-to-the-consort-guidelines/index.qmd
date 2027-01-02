@@ -1,20 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: A literature review of applied adaptive design methodology within the field
-  of oncology in randomised controlled trials and a proposed extension to the CONSORT
-  guidelines
+title: A literature review of applied adaptive design methodology within the field of oncology in randomised controlled trials and a proposed extension to the CONSORT guidelines
 acronym: ''
-provided-for: Reporting applied adaptive design methodology in randomised controlled
-  trials.
-rg-doi: ''
+provided-for: Reporting applied adaptive design methodology in randomised controlled trials.
+rg-doi: '10.1186/s12874-017-0393-6'
 pmid-id: '[28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/28720094/
-relevant-urls: ''
-full-bibliographic-reference: Mistry P, Dunn JA, Marshall A. A literature review of
-  applied adaptive design methodology within the field of oncology in randomised controlled
-  trials and a proposed extension to the CONSORT guidelines. BMC Med Res Methodol.
-  2017;17(1):108.
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/s12874-017-0393-6) of the guidance.
+full-bibliographic-reference: |-
+  Mistry P, Dunn JA, Marshall A. A literature review of applied adaptive design methodology within the field of oncology in randomised controlled trials and a proposed extension to the CONSORT guidelines. BMC Med Res Methodol. 2017;17(1):108. PMID: [28720094](https://pubmed.ncbi.nlm.nih.gov/28720094/) [full text](https://doi.org/10.1186/s12874-017-0393-6)
 
 # OPTIONAL FIELDS
 rg-language: English

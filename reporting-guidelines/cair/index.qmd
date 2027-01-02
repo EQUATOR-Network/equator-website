@@ -1,20 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Presenting artificial intelligence, deep learning, and machine learning studies
-  to clinicians and healthcare stakeholders: an introductory reference with a guideline
-  and a Clinical AI Research (CAIR) checklist proposal'
+title: 'Presenting artificial intelligence, deep learning, and machine learning studies to clinicians and healthcare stakeholders: an introductory reference with a guideline and a Clinical AI Research (CAIR) checklist proposal'
+aliases:
+  - /reporting-guidelines/presenting-artificial-intelligence-deep-learning-and-machine-learning-studies-to-clinicians-and-healthcare-stakeholders-an-introductory-reference-with-a-guideline-and-a-clinical-ai-research-cair/
 acronym: CAIR
 provided-for: Reporting of medical artificial intelligence (AI) research to clinicians.
-rg-doi: ''
+rg-doi: '10.1080/17453674.2021.1918389'
 pmid-id: '[33988081](https://pubmed.ncbi.nlm.nih.gov/33988081/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/33988081/
-relevant-urls: ''
-full-bibliographic-reference: 'Olczak J, Pavlopoulos J, Prijs J, Ijpma FFA, Doornberg
-  JN, Lundström C, Hedlund J, Gordon M. Presenting artificial intelligence, deep learning,
-  and machine learning studies to clinicians and healthcare stakeholders: an introductory
-  reference with a guideline and a Clinical AI Research (CAIR) checklist proposal.
-  Acta Orthop. 2021;92(5):513-525.'
-
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/17453674.2021.1918389) of CAIR.
+full-bibliographic-reference: |-
+  Olczak J, Pavlopoulos J, Prijs J, Ijpma FFA, Doornberg JN, Lundström C, Hedlund J, Gordon M. Presenting artificial intelligence, deep learning, and machine learning studies to clinicians and healthcare stakeholders: an introductory reference with a guideline and a Clinical AI Research (CAIR) checklist proposal. Acta Orthop. 2021;92(5):513-525. PMID: [33988081](https://pubmed.ncbi.nlm.nih.gov/33988081/) [full text](https://doi.org/10.1080/17453674.2021.1918389) 
 
 # OPTIONAL FIELDS
 rg-language: English

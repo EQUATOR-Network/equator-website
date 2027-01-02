@@ -1,17 +1,15 @@
 ---
 # REQUIRED FIELDS
-title: 'Using qualitative research to develop an elaboration of the TIDieR checklist
-  for interventions to enhance vaccination communication: short report'
+title: 'Using qualitative research to develop an elaboration of the TIDieR checklist for interventions to enhance vaccination communication: short report'
 acronym: ''
 provided-for: Reporting of vaccination communication interventions in trials.
-rg-doi: ''
+rg-doi: '10.1186/s12961-022-00833-2'
 pmid-id: '[35305651](https://pubmed.ncbi.nlm.nih.gov/35305651/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/35305651/
-relevant-urls: ''
-full-bibliographic-reference: 'Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes
-  MD, Hoffmann TC, Lewin S; VITAL Consortium. Using qualitative research to develop
-  an elaboration of the TIDieR checklist for interventions to enhance vaccination
-  communication: short report. Health Res Policy Syst. 2022;20(1):31.'
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/s12961-022-00833-2) of the guidance.
+full-bibliographic-reference: |-
+  Glenton C, Carlsen B, Winje BA, Eilers R, Wennekes MD, Hoffmann TC, Lewin S; VITAL Consortium. Using qualitative research to develop an elaboration of the TIDieR checklist for interventions to enhance vaccination communication: short report. Health Res Policy Syst. 2022;20(1):31. PMID: [35305651](https://pubmed.ncbi.nlm.nih.gov/35305651/) [full text](https://doi.org/10.1186/s12961-022-00833-2)
 
 
 # OPTIONAL FIELDS

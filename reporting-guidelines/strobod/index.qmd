@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'MINIMAR  (MINimum Information for Medical AI Reporting): Developing reporting
-  standards for artificial intelligence in health care'
-acronym: MINIMAR
-provided-for: Reporting medical artificial intelligence (AI) research.
-rg-doi: ''
-pmid-id: '[32594179](https://pubmed.ncbi.nlm.nih.gov/32594179/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/32594179/
-relevant-urls: ''
-full-bibliographic-reference: 'Hernandez-Boussard T, Bozkurt S, Ioannidis JPA, Shah
-  NH. MINIMAR (MINimum Information for Medical AI Reporting): Developing reporting
-  standards for artificial intelligence in health care. J Am Med Inform Assoc. 2020;27(12):2011-2015.'
-
+title: 'Standardised reporting of burden of disease studies: the STROBOD statement'
+aliases:
+  - /reporting-guidelines/standardised-reporting-of-burden-of-disease-studies-the-strobod-statement/
+acronym: STROBOD
+provided-for: Reporting of burden of disease (BOD) studies.
+rg-doi: '10.1186/s12963-024-00347-9'
+pmid-id: '[39375690](https://pubmed.ncbi.nlm.nih.gov/39375690/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/39375690/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1186/s12963-024-00347-9) of STROBOD.
+full-bibliographic-reference: |-
+  Devleesschauwer B, Charalampous P, Gorasso V, Assunção R, Hilderink H, Idavain J, Lesnik T, Santric-Milicevic M, Pallari E, Pires SM, Plass D, Wyper GMA, Von der Lippe E, Haagsma JA. Standardised reporting of burden of disease studies: the STROBOD statement. Popul Health Metr. 2024;22(1):28. PMID: [39375690](https://pubmed.ncbi.nlm.nih.gov/39375690/) [full text](https://doi.org/10.1186/s12963-024-00347-9)
 
 # OPTIONAL FIELDS
 rg-language: English
@@ -32,7 +32,7 @@ downloads: ''
 # LIST FIELDS
 categories:
 # - Animal pre-clinical research
-- Artificial intelligence/Machine learning
+# - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
 # - Clinical trials
 # - Diagnosis/Prognosis/Prediction
@@ -40,7 +40,7 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -81,7 +81,7 @@ clinical-specialty:
 # - Primary care
 # - Psychiatry
 # - Psychology
-# - Public health
+- Public health
 # - Radiology
 # - Rehabilitation medicine
 # - Renal medicine
@@ -92,7 +92,7 @@ clinical-specialty:
 # - Toxicology
 # - Tropical medicine
 # - Urology
-- Any clinical specialty
+# - Any clinical specialty
 report-section:
 # - Abstract
 # - Acknowledgements
@@ -100,7 +100,7 @@ report-section:
 # - Biospecimen/bioresource information
 # - Conference paper/abstract
 # - Conflict of interest
-- Data
+# - Data
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
@@ -114,42 +114,38 @@ report-section:
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-- Statistical methods and analyses
-- Study characteristics (participants etc.)
+# - Statistical methods and analyses
+# - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- AI
-- algorithm
-- algorithms
-- artificial intelligence
+- BOD
+- burden of disease
 - checklist
 - checklists
-- classification
-- clinical decision support
-- clinical decision tool
-- data
-- decision
-- deep learning
-- diagnosis
-- diagnostic
-- DL
-- machine learning
-- MINIMAR
-- MINimum Information for Medical AI Reporting
-- ML
-- model
-- modeling
-- modelling
-- models
-- prediction
-- predictive
-- prognosis
-- prognostic
-- statistical
-- statistics
+- DALY
+- disability
+- Disability-Adjusted Life Year
+- Disability-Adjusted Life Years
+- epidemiological
+- epidemiology
+- life expectancy
+- life years
+- observation
+- observational
+- population
+- population health
+- public
+- public health
+- STROBOD
+- STROBOD checklist
+- STROBOD Statement
+- Years Lost due to Disability
+- Years of Life Lost
+- YLD
+- YLL
 
 ---
 

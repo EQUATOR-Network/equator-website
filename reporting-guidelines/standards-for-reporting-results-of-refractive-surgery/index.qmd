@@ -3,12 +3,13 @@
 title: Standards for reporting results of refractive surgery
 acronym: ''
 provided-for: Reporting results of refractive surgery
-rg-doi: ''
+rg-doi: '10.3928/1081-597x-20010701-13'
 pmid-id: '[11472009](https://pubmed.ncbi.nlm.nih.gov/11472009/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/11472009/
-relevant-urls: ''
-full-bibliographic-reference: Rosa N. Standards for reporting results of refractive
-  surgery. J Refract Surg. 2001;17(4):473-474.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.3928/1081-597x-20010701-13) of the guidance.
+full-bibliographic-reference: |-
+  Rosa N. Standards for reporting results of refractive surgery. J Refract Surg. 2001;17(4):473-474. PMID: [11472009](https://pubmed.ncbi.nlm.nih.gov/11472009/) [full text](https://doi.org/10.3928/1081-597x-20010701-13)
 
 
 # OPTIONAL FIELDS

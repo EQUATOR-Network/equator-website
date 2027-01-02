@@ -1,31 +1,27 @@
 ---
 # REQUIRED FIELDS
-title: 'BIAS : Transparent reporting of biomedical image analysis challenges'
-acronym: BIAS
-provided-for: Reporting of a biomedical image analysis challenge.
-rg-doi: ''
-pmid-id: '[32911207](https://pubmed.ncbi.nlm.nih.gov/32911207/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/32911207/
+title: 'Improving laboratory animal genetic reporting: LAG-R guidelines'
+aliases:
+  - /reporting-guidelines/improving-laboratory-animal-genetic-reporting-lag-r-guidelines/
+acronym: LAG-R
+provided-for: Reporting laboratory animals’ genetic makeup in research studies.
+rg-doi: '10.1038/s41467-024-49439-y'
+pmid-id: '[38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/38956430/
 relevant-urls: |-
-  The full-text of the BIAS statement is available at: <https://pubmed.ncbi.nlm.nih.gov/32911207/>
-
-  Access the [BIAS checklist (PDF)](https://ars.els-cdn.com/content/image/1-s2.0-S1361841520301602-mmc1.pdf).
-full-bibliographic-reference: 'Maier-Hein L, Reinke A, Kozubek M, Martel AL, Arbel
-  T, Eisenmann M, Hanbury A, Jannin P, Müller H, Onogur S, Saez-Rodriguez J, van Ginneken
-  B, Kopp-Schneider A, Landman BA. BIAS: Transparent reporting of biomedical image
-  analysis challenges. Med Image Anal. 2020;66:101796.'
+  Read the [full text](https://doi.org/10.1038/s41467-024-49439-y) of LAG-R.
+full-bibliographic-reference: |-
+  Teboul L, Amos-Landgraf J, Benavides FJ, Birling MC, Brown SDM, Bryda E, Bunton-Stasyshyn R, Chin HJ, Crispo M, Delerue F, Dobbie M, Franklin CL, Fuchtbauer EM, Gao X, Golzio C, Haffner R, Hérault Y, Hrabe de Angelis M, Lloyd KCK, Magnuson TR, Montoliu L, Murray SA, Nam KH, Nutter LMJ, Pailhoux E, Pardo Manuel de Villena F, Peterson K, Reinholdt L, Sedlacek R, Seong JK, Shiroishi T, Smith C, Takeo T, Tinsley L, Vilotte JL, Warming S, Wells S, Whitelaw CB, Yoshiki A; Asian Mouse Mutagenesis Resource Association; CELPHEDIA infrastructure; INFRAFRONTIER consortium; International Mammalian Genome Society; International Mouse Phenotyping Consortium; International Society for Transgenic Technologies; Mutant Mouse Resource and Research Centers; Phenomics Australia; RRRC- Rat Resource and Research Center; Pavlovic G. Improving laboratory animal genetic reporting: LAG-R guidelines. Nat Commun. 2024;15(1):5574. PMID: [38956430](https://pubmed.ncbi.nlm.nih.gov/38956430/) [full text](https://doi.org/10.1038/s41467-024-49439-y)
 
 
 # OPTIONAL FIELDS
-rg-language: ''
+rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
 website-url: ''
 additional-languages: ''
-additional-information: '[Read a background paper](https://rdcu.be/bhOPd) in Nature
-  Communications presenting a critical analysis of common research practice related
-  to the design, reporting and execution of biomedical image analysis challenges.'
+additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -36,7 +32,7 @@ downloads: ''
 
 # LIST FIELDS
 categories:
-# - Animal pre-clinical research
+- Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
 # - Clinical trials
@@ -53,7 +49,7 @@ categories:
 # - Reliability/Agreement studies
 # - Study protocols
 # - Systematic reviews/Meta-analyses/Reviews
-- No study design specified
+# - No study design specified
 clinical-specialty:
 # - Allergy
 # - Anaesthesia
@@ -114,42 +110,43 @@ report-section:
 # - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
-# - Study characteristics (participants etc.)
-# - Terminology/definitions
+- Study characteristics (participants etc.)
+- Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
-- algorithm
-- algorithms
-- bias
-- BIAS statement
-- biomedical challenge
-- biomedical challenges
-- biomedical image
-- biomedical image analysis
-- biomedical image analysis challenge
-- biomedical image analysis challenges
-- biomedical images
-- challenge
-- checklist
-- data
-- data set
-- data sets
-- image analysis
-- machine learning
-- Medical Image Computing and Computer Assisted Intervention Society
-- metric
-- metrics
-- MICCAI
-- open competition
-- reproducibility
+- animal
+- animal model
+- animal models
+- animal research
+- animal studies
+- animal study
+- animals
+- experiment
+- experimental
+- experiments
+- gene
+- genes
+- genetic
+- genetics
+- genome
+- genomes
+- genomic
+- laboratories
+- laboratory
+- laboratory animal genetic reporting guidelines
+- LAG-R
+- LAG-R guidelines
+- pre clinical research
+- pre clinical studies
+- pre clinical study
 
 ---
 

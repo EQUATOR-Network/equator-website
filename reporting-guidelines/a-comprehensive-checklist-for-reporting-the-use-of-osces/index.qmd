@@ -3,12 +3,13 @@
 title: A comprehensive checklist for reporting the use of OSCEs
 acronym: ''
 provided-for: Reporting of OSCE studies in medical education
-rg-doi: ''
+rg-doi: '10.1080/01421590802578277'
 pmid-id: '[19330670](https://pubmed.ncbi.nlm.nih.gov/19330670/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/19330670/
-relevant-urls: ''
-full-bibliographic-reference: Patricio M, Juliao M, Fareleira F, Young M, Norman G,
-  Vaz CA. A comprehensive checklist for reporting the use of OSCEs. Med Teach. 2009;31(2):112-124.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1080/01421590802578277) of the guidance.
+full-bibliographic-reference: |-
+  Patricio M, Juliao M, Fareleira F, Young M, Norman G, Vaz CA. A comprehensive checklist for reporting the use of OSCEs. Med Teach. 2009;31(2):112-124. PMID: [19330670](https://pubmed.ncbi.nlm.nih.gov/19330670/) [full text](https://doi.org/10.1080/01421590802578277)
 
 
 # OPTIONAL FIELDS
