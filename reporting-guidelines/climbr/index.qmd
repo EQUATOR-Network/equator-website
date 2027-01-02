@@ -1,16 +1,19 @@
 ---
 # REQUIRED FIELDS
-title: Initial Standardized Framework for Reporting Social Media Analytics in Emergency
-  Care Research
-acronym: NOECO
-provided-for: Reporting of social media analytics in emergency care research.
-rg-doi: ''
-pmid-id: '[30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/30013707/
-relevant-urls: ''
-full-bibliographic-reference: Roland D, Spurr J, Cabrera D. Initial Standardized Framework
-  for Reporting Social Media Analytics in Emergency Care Research. West J Emerg Med.
-  2018;19(4):701-706.
+title: 'Improving the Rigor of Mechanistic Behavioral Science: The Introduction of the Checklist for Investigating Mechanisms in Behavior -Change Research (CLIMBR)'
+aliases:
+  - /reporting-guidelines/improving-the-rigor-of-mechanistic-behavioral-science-the-introduction-of-the-checklist-for-investigating-mechanisms-in-behavior-change-research-climbr/
+acronym: CLIMBR
+provided-for: Reporting of mechanism-focused behavioural intervention studies.
+rg-doi: '10.1016/j.beth.2022.12.008'
+pmid-id: '[37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/37330259/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.beth.2022.12.008) of CLIMBR.\
+  
+  Download the [CLIMBR checklist](https://scienceofbehaviorchange.org/wp-content/uploads/2023/09/CLIMBR_Fillable_PDF.pdf)
+full-bibliographic-reference: |-
+  Birk JL, Otto MW, Cornelius T, Poldrack RA, Edmondson D. Improving the Rigor of Mechanistic Behavioral Science: The Introduction of the Checklist for Investigating Mechanisms in Behavior-Change Research (CLIMBR). Behav Ther. 2023;54(4):708-713. PMID: [37330259](https://pubmed.ncbi.nlm.nih.gov/37330259/) [full text](https://doi.org/10.1016/j.beth.2022.12.008)
 
 
 # OPTIONAL FIELDS
@@ -18,7 +21,7 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: ''
+website-url: '<https://scienceofbehaviorchange.org/climbr-tool/>'
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -34,16 +37,16 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-# - Clinical trials
+- Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-# - Experimental studies
+- Experimental studies
 # - Letters to the editor/Correspondence
-- Mixed methods studies
-# - Observational studies
+# - Mixed methods studies
+- Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -53,12 +56,12 @@ clinical-specialty:
 # - Allergy
 # - Anaesthesia
 # - Audiovestibular medicine
-# - Behavioural medicine
+- Behavioural medicine
 # - Cardiovascular medicine
 # - Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
-- Emergency medicine
+# - Emergency medicine
 # - Gastroenterology
 # - Genetics
 # - Haematology
@@ -121,26 +124,22 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
+- behavior
+- behavior change
+- behavioral
+- behaviors
+- behaviour
+- behaviour change
+- behavioural
+- behaviours
 - checklist
-- checklist for publication of social media?based research
+- CheckList for Investigating Mechanisms in Behavior-change Research
 - checklists
-- critical care
-- data
-- data analytics platform
-- digital platform
-- emergency
-- emergency care
-- engine
-- media
-- mixed methods
-- network
-- NOECO
-- NOECO statement
-- qualitative
-- social
-- social media
-- social media platform
-- social networking
+- CLIMBR
+- mechanism
+- mechanisms
+- mechanistic
+- mechanistic behavioral science
 
 ---
 

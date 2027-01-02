@@ -1,24 +1,27 @@
 ---
 # REQUIRED FIELDS
-title: 'The adapted Autobiographical interview: A systematic review and proposal for
-  conduct and reporting'
-acronym: CRAI
-provided-for: Reporting of Autobiographical Interview (AI) studies.
-rg-doi: ''
-pmid-id: '[30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/30935946/
-relevant-urls: ''
-full-bibliographic-reference: 'Miloyan B, McFarlane K, Vásquez-Echeverría A. The adapted
-  Autobiographical interview: A systematic review and proposal for conduct and reporting.
-  Behav Brain Res. 2019;370:111881.'
+title: 'PROBE 2023 guidelines for reporting observational studies in Endodontics: A consensus-based development study'
+aliases:
+  - /reporting-guidelines/probe-2023-guidelines-for-reporting-observational-studies-in-endodontics-a-consensus-based-development-study/
+acronym: PROBE 2023
+provided-for: Reporting observational studies in endodontics.
+rg-doi: '10.1111/iej.13873'
+pmid-id: '[36416192](https://pubmed.ncbi.nlm.nih.gov/36416192/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/36416192/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1111/iej.13873) of PROBE.
+full-bibliographic-reference: |-
+  Nagendrababu V, Duncan HF, Fouad AF, Kirkevang LL, Parashos P, Pigg M, Vaeth M, Jayaraman J, Suresh N, Arias A, Wigsten E, Dummer PMH. PROBE 2023 guidelines for reporting observational studies in Endodontics: A consensus-based development study. Int Endod J. 2023; 56(3):308-317. PMID: [36416192](https://pubmed.ncbi.nlm.nih.gov/36416192/) [full text](https://doi.org/10.1111/iej.13873) \
 
+  **Explanation and Elaboration**
+  Nagendrababu V, Duncan HF, Fouad AF, Kirkevang LL, Parashos P, Pigg M, Vaeth M, Jayaraman J, Suresh N, Jakovljevic A, Dummer PMH. PROBE 2023 guidelines for reporting observational studies in endodontics: Explanation and elaboration. Int Endod J. 2023; 56: 652-685. PMID: [36851874](https://pubmed.ncbi.nlm.nih.gov/36851874/) [full text](https://doi.org/10.1111/iej.13909)
 
 # OPTIONAL FIELDS
 rg-language: English
-explanation-and-elaboration-papers: ''
+explanation-and-elaboration-papers: 
 guideline-history: ''
 relevant-more: ''
-website-url: ''
+website-url: <https://pride-endodonticguidelines.org/probe/>
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -26,7 +29,8 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: |-
+  Download the PROBE checklist [Word](https://pride-endodonticguidelines.org/probe/)
 
 
 # LIST FIELDS
@@ -40,10 +44,10 @@ categories:
 # - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -56,7 +60,7 @@ clinical-specialty:
 # - Behavioural medicine
 # - Cardiovascular medicine
 # - Complementary and alternative medicine
-# - Dentistry
+- Dentistry
 # - Dermatology
 # - Emergency medicine
 # - Gastroenterology
@@ -80,7 +84,7 @@ clinical-specialty:
 # - Physiotherapy
 # - Primary care
 # - Psychiatry
-- Psychology
+# - Psychology
 # - Public health
 # - Radiology
 # - Rehabilitation medicine
@@ -106,48 +110,40 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-- Procedure/Method
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-- Statistical methods and analyses
+# - Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
-- adapted AI
-- adapted autobiographical interview
-- AI
-- autobiographical
-- autobiographical interview
-- autobiographical memory
 - checklist
 - checklists
-- Conduct and Reporting of Autobiographical Interview guidelines
-- CRAI
-- CRAI checklist
-- CRAI guidelines
-- episodic foresight
-- episodic memory
-- episodic simulation
-- instrument
-- interview
-- interviews
-- memory
-- mental recall
-- mental time travel
-- neuropsychological
-- prospection
-- psychological
-- psychology
-- qualitative
-- scene construction
+- Dentist
+- Dentistry
+- endodontic
+- Endodontics
+- endodontology
+- observational
+- observational studies
+- observational study
+- periodontal
+- PROBE
+- PROBE 2023
+- PROBE 2023 checklist
+- PROBE checklist
+- root
+- root canal treatment
+- teeth
+- tooth
 
 ---
 

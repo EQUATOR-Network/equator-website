@@ -1,28 +1,25 @@
 ---
 # REQUIRED FIELDS
-title: 'PROBE 2023 guidelines for reporting observational studies in Endodontics:
-  A consensus-based development study'
-acronym: PROBE 2023
-provided-for: Reporting observational studies in endodontics.
-rg-doi: ''
-pmid-id: '[36416192](https://pubmed.ncbi.nlm.nih.gov/36416192/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/36416192/
-relevant-urls: Access the [PROBE 2023 checklist](https://pride-endodonticguidelines.org/probe/).
-full-bibliographic-reference: 'Nagendrababu V, Duncan HF, Fouad AF, Kirkevang LL,
-  Parashos P, Pigg M, Vaeth M, Jayaraman J, Suresh N, Arias A, Wigsten E, Dummer PMH.
-  PROBE 2023 guidelines for reporting observational studies in Endodontics: A consensus-based
-  development study. Int Endod J. 2023; 56(3):308-317.'
+title: Systematic Development of Standards for Mixed Methods Reporting in Rehabilitation Health Sciences Research
+aliases:
+  - /reporting-guidelines/systematic-development-of-standards-for-mixed-methods-reporting-in-rehabilitation-health-sciences-research/
+acronym: MMR-RHS
+provided-for: Reporting mixed methods research in rehabilitation and health science.
+rg-doi: '10.1093/ptj/pzad084'
+pmid-id: '[37672215](https://pubmed.ncbi.nlm.nih.gov/37672215/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/37672215/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1093/ptj/pzad084) of MMR-RHS.
+full-bibliographic-reference: |-
+  Tovin MM, Wormley ME. Systematic Development of Standards for Mixed Methods Reporting in Rehabilitation Health Sciences Research. Phys Ther. 2023; 103: pzad084. PMID: [37672215](https://pubmed.ncbi.nlm.nih.gov/37672215/) [full text](https://doi.org/10.1093/ptj/pzad084)
 
 
 # OPTIONAL FIELDS
 rg-language: English
-explanation-and-elaboration-papers: 'Nagendrababu V, Duncan HF, Fouad AF, Kirkevang
-  LL, Parashos P, Pigg M, Vaeth M, Jayaraman J, Suresh N, Jakovljevic A, Dummer PMH.
-  PROBE 2023 guidelines for reporting observational studies in endodontics: Explanation
-  and elaboration. Int Endod J. 2023. PMID: [36851874](https://pubmed.ncbi.nlm.nih.gov/36851874/)'
+explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <https://pride-endodonticguidelines.org/probe/>
+website-url: ''
 additional-languages: ''
 additional-information: ''
 relevant-editorials: ''
@@ -30,7 +27,7 @@ primary-guideline: ''
 other: ''
 other-relevant-research: ''
 sticky: false
-downloads: ''
+downloads: '[MMR-RHS checklist (PDF)](MMR-RHS-checklist.pdf)'
 
 
 # LIST FIELDS
@@ -43,8 +40,8 @@ categories:
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
-# - Mixed methods studies
-- Observational studies
+- Mixed methods studies
+# - Observational studies
 # - Other
 # - Patent landscapes
 # - Qualitative research
@@ -60,7 +57,7 @@ clinical-specialty:
 # - Behavioural medicine
 # - Cardiovascular medicine
 # - Complementary and alternative medicine
-- Dentistry
+# - Dentistry
 # - Dermatology
 # - Emergency medicine
 # - Gastroenterology
@@ -74,20 +71,20 @@ clinical-specialty:
 # - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
-# - Occupational therapy
+- Occupational therapy
 # - Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
-# - Physiotherapy
+- Physiotherapy
 # - Primary care
 # - Psychiatry
 # - Psychology
 # - Public health
 # - Radiology
-# - Rehabilitation medicine
+- Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
 # - Rheumatology
@@ -125,25 +122,14 @@ report-section:
 - Whole report
 # - No report section specified
 keyword:
-- checklist
-- checklists
-- Dentist
-- Dentistry
-- endodontic
-- Endodontics
-- endodontology
-- observational
-- observational studies
-- observational study
-- periodontal
-- PROBE
-- PROBE 2023
-- PROBE 2023 checklist
-- PROBE checklist
-- root
-- root canal treatment
-- teeth
-- tooth
+- mixed methods
+- mixed methods research
+- MMR
+- physical
+- physical therapies
+- physical therapy
+- rehab
+- rehabilitation
 
 ---
 

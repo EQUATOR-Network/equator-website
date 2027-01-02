@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'CONFERD-HP : recommendations for reporting COmpeteNcy FramEwoRk Development
-  in health professions'
-acronym: CONFERD-HP
-provided-for: Reporting the development of competency frameworks in the health professions.
-rg-doi: ''
-pmid-id: '[36413510](https://pubmed.ncbi.nlm.nih.gov/36413510/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/36413510/
-relevant-urls: The checklist can be downloaded at the [CONFERD-HP website](http://conferd-guideline.org/conferd-hp-checklist/).
-full-bibliographic-reference: 'Batt AM, Tavares W, Horsley T, Rich JV, Williams B;
-  CONFERD-HP Collaborators. CONFERD-HP: recommendations for reporting COmpeteNcy FramEwoRk
-  Development in health professions. Br J Surg. 2022:znac394'
+title: 'The adapted Autobiographical interview: A systematic review and proposal for conduct and reporting'
+aliases:
+  - /reporting-guidelines/the-adapted-autobiographical-interview-a-systematic-review-and-proposal-for-conduct-and-reporting/
+acronym: CRAI
+provided-for: Reporting of Autobiographical Interview (AI) studies.
+rg-doi: '10.1016/j.bbr.2019.03.050'
+pmid-id: '[30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30935946/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.bbr.2019.03.050) of CRAI.
+full-bibliographic-reference: |-
+  Miloyan B, McFarlane K, Vásquez-Echeverría A. The adapted Autobiographical interview: A systematic review and proposal for conduct and reporting. Behav Brain Res. 2019;370:111881. PMID: [30935946](https://pubmed.ncbi.nlm.nih.gov/30935946/) [full text](https://doi.org/10.1016/j.bbr.2019.03.050)
 
 
 # OPTIONAL FIELDS
@@ -18,12 +19,9 @@ rg-language: English
 explanation-and-elaboration-papers: ''
 guideline-history: ''
 relevant-more: ''
-website-url: <http://conferd-guideline.org/>
+website-url: ''
 additional-languages: ''
-additional-information: |-
-  Read the scoping review that informed development of this reporting guideline:
-
-  Batt AM, Tavares W, Williams B. The development of competency frameworks in healthcare professions: a scoping review. Adv Health Sci Educ Theory Pract. 2020;25(4):913-987. PMID: [31797195](https://pubmed.ncbi.nlm.nih.gov/31797195/)
+additional-information: ''
 relevant-editorials: ''
 primary-guideline: ''
 other: ''
@@ -42,7 +40,7 @@ categories:
 # - Economic evaluations
 # - Experimental studies
 # - Letters to the editor/Correspondence
-- Mixed methods studies
+# - Mixed methods studies
 # - Observational studies
 # - Other
 # - Patent landscapes
@@ -68,7 +66,7 @@ clinical-specialty:
 # - Health informatics
 # - Hepatology
 # - Infectious diseases
-- Medical education
+# - Medical education
 # - Neurology
 # - Nuclear medicine
 # - Nutrition and dietetics
@@ -83,7 +81,7 @@ clinical-specialty:
 # - Physiotherapy
 # - Primary care
 # - Psychiatry
-# - Psychology
+- Psychology
 # - Public health
 # - Radiology
 # - Rehabilitation medicine
@@ -109,38 +107,48 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
-# - Procedure/Method
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
-# - Statistical methods and analyses
+- Statistical methods and analyses
 # - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-- Whole report
+# - Whole report
 # - No report section specified
 keyword:
+- adapted AI
+- adapted autobiographical interview
+- AI
+- autobiographical
+- autobiographical interview
+- autobiographical memory
 - checklist
 - checklists
-- competency
-- competency framework
-- COmpeteNcy FramEwoRk Development in Health Professions
-- competency frameworks
-- CONFERD-HP
-- education
-- framework
-- health professions
-- health professions education
-- medical education
-- mixed methods
-- practice
-- professional
-- professional practice
+- Conduct and Reporting of Autobiographical Interview guidelines
+- CRAI
+- CRAI checklist
+- CRAI guidelines
+- episodic foresight
+- episodic memory
+- episodic simulation
+- instrument
+- interview
+- interviews
+- memory
+- mental recall
+- mental time travel
+- neuropsychological
+- prospection
+- psychological
+- psychology
 - qualitative
+- scene construction
 
 ---
 

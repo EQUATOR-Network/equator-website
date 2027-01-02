@@ -1,16 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Paediatric Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies
-  report the essential items on paediatric ureteroscopy for stone disease'
-acronym: P-URS
-provided-for: Reporting of paediatric ureteroscopy studies.
-rg-doi: ''
-pmid-id: '[36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/36695936/
-relevant-urls: ''
-full-bibliographic-reference: 'Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Paediatric
-  Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies report the essential
-  items on paediatric ureteroscopy for stone disease. Urolithiasis. 2023;51(1):35.'
+title: Initial Standardized Framework for Reporting Social Media Analytics in Emergency Care Research
+aliases:
+  - /reporting-guidelines/initial-standardized-framework-for-reporting-social-media-analytics-in-emergency-care-research/
+acronym: NOECO
+provided-for: Reporting of social media analytics in emergency care research.
+rg-doi: '10.5811/westjem.2018.3.36489'
+pmid-id: '[30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/30013707/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.5811/westjem.2018.3.36489) of NOECO.
+full-bibliographic-reference: |-
+  Roland D, Spurr J, Cabrera D. Initial Standardized Framework for Reporting Social Media Analytics in Emergency Care Research. West J Emerg Med. 2018;19(4):701-706. PMID: [30013707](https://pubmed.ncbi.nlm.nih.gov/30013707/) [full text](https://doi.org/10.5811/westjem.2018.3.36489)
 
 
 # OPTIONAL FIELDS
@@ -34,16 +35,16 @@ categories:
 # - Animal pre-clinical research
 # - Artificial intelligence/Machine learning
 # - Clinical practice guidelines
-- Clinical trials
+# - Clinical trials
 # - Diagnosis/Prognosis/Prediction
 # - Economic evaluations
-- Experimental studies
+# - Experimental studies
 # - Letters to the editor/Correspondence
-# - Mixed methods studies
-- Observational studies
+- Mixed methods studies
+# - Observational studies
 # - Other
 # - Patent landscapes
-# - Qualitative research
+- Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -58,7 +59,7 @@ clinical-specialty:
 # - Complementary and alternative medicine
 # - Dentistry
 # - Dermatology
-# - Emergency medicine
+- Emergency medicine
 # - Gastroenterology
 # - Genetics
 # - Haematology
@@ -73,7 +74,7 @@ clinical-specialty:
 # - Occupational therapy
 # - Oncology
 # - Ophthalmology
-- Paediatrics
+# - Paediatrics
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
@@ -88,10 +89,10 @@ clinical-specialty:
 # - Respiratory medicine
 # - Rheumatology
 # - Sport and exercise medicine
-- Surgery
+# - Surgery
 # - Toxicology
 # - Tropical medicine
-- Urology
+# - Urology
 # - Any clinical specialty
 report-section:
 # - Abstract
@@ -104,57 +105,43 @@ report-section:
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
-- Harms/adverse effects/safety data
+# - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
-- Outcomes (variables)
-- Procedure/Method
+# - Outcomes (variables)
+# - Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
-- Study characteristics (participants etc.)
+# - Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
-# - Whole report
+- Whole report
 # - No report section specified
 keyword:
 - checklist
+- checklist for publication of social media?based research
 - checklists
-- child
-- children
-- clinical trial
-- clinical trials
-- endourology
-- observation
-- observational
-- P-URS
-- P-URS checklist
-- paediatric
-- paediatric ureteroscopy checklist
-- pediatric
-- pediatric ureteroscopy checklist
-- randomised controlled trial
-- randomised controlled trials
-- randomised trial
-- randomised trials
-- randomized controlled trial
-- randomized trial
-- randomized trials
-- ranomized controlled trials
-- RCT
-- RCTs
-- stone disease
-- surgery
-- surgical
-- trial
-- trials
-- ureteroscopy
-- urethra
-- urinary
-- urolithiasis
+- critical care
+- data
+- data analytics platform
+- digital platform
+- emergency
+- emergency care
+- engine
+- media
+- mixed methods
+- network
+- NOECO
+- NOECO statement
+- qualitative
+- social
+- social media
+- social media platform
+- social networking
 
 ---
 

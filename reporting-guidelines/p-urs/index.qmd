@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: Development, explanation, and presentation of the Physical Literacy Interventions
-  Reporting Template (PLIRT)
-acronym: PLIRT
-provided-for: Reporting physical literacy (PL) intervention research.
-rg-doi: ''
-pmid-id: '[36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/36805731/
-relevant-urls: ''
-full-bibliographic-reference: Carl J, Barratt J, Arbour-Nicitopoulos KP, Barnett LM,
-  Dudley DA, Holler P, Keegan R, Kwan M, Scurati R, Sum RK, Wainwright N, Cairney
-  J. Development, explanation, and presentation of the Physical Literacy Interventions
-  Reporting Template (PLIRT). Int J Behav Nutr Phys Act. 2023;20(1):21.
+title: 'Paediatric Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies report the essential items on paediatric ureteroscopy for stone disease'
+aliases:
+  - /reporting-guidelines/paediatric-ureteroscopy-p-urs-reporting-checklist-a-new-tool-to-aid-studies-report-the-essential-items-on-paediatric-ureteroscopy-for-stone-disease/
+acronym: P-URS
+provided-for: Reporting of paediatric ureteroscopy studies.
+rg-doi: '10.1007/s00240-023-01408-8'
+pmid-id: '[36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/36695936/
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1007/s00240-023-01408-8) of P-URS.
+full-bibliographic-reference: |-
+  Juliebø-Jones P, Ulvik Ø, Beisland C, Somani BK. Paediatric Ureteroscopy (P-URS) reporting checklist: a new tool to aid studies report the essential items on paediatric ureteroscopy for stone disease. Urolithiasis. 2023;51(1):35. PMID: [36695936](https://pubmed.ncbi.nlm.nih.gov/36695936/) [full text](https://doi.org/10.1007/s00240-023-01408-8)
 
 
 # OPTIONAL FIELDS
@@ -41,10 +41,10 @@ categories:
 - Experimental studies
 # - Letters to the editor/Correspondence
 # - Mixed methods studies
-# - Observational studies
+- Observational studies
 # - Other
 # - Patent landscapes
-- Qualitative research
+# - Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -74,7 +74,7 @@ clinical-specialty:
 # - Occupational therapy
 # - Oncology
 # - Ophthalmology
-# - Paediatrics
+- Paediatrics
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
@@ -88,11 +88,11 @@ clinical-specialty:
 # - Renal medicine
 # - Respiratory medicine
 # - Rheumatology
-- Sport and exercise medicine
-# - Surgery
+# - Sport and exercise medicine
+- Surgery
 # - Toxicology
 # - Tropical medicine
-# - Urology
+- Urology
 # - Any clinical specialty
 report-section:
 # - Abstract
@@ -105,50 +105,57 @@ report-section:
 # - Ethical issues (consent etc.)
 # - Figures/Graphs
 # - Funding
-# - Harms/adverse effects/safety data
+- Harms/adverse effects/safety data
 # - Images
-# - Intervention (exposure)
+- Intervention (exposure)
 # - Narrative sections (discussion etc.)
-# - Outcomes (variables)
-# - Procedure/Method
+- Outcomes (variables)
+- Procedure/Method
 # - Protocol-whole report
 # - Research recommendations
 # - Results
 # - Statistical analysis plan-whole report
 # - Statistical methods and analyses
-# - Study characteristics (participants etc.)
+- Study characteristics (participants etc.)
 # - Terminology/definitions
 # - Title
 # - Whole report
-- No report section specified
+# - No report section specified
 keyword:
 - checklist
-- chesklists
+- checklists
+- child
+- children
 - clinical trial
 - clinical trials
-- exercise
-- exercising
-- intervention
-- interventions
-- physical
-- physical activity
-- physical education
-- physical literacy
-- Physical Literacy Interventions Reporting Template
-- PLIRT
-- qualitative
+- endourology
+- observation
+- observational
+- P-URS
+- P-URS checklist
+- paediatric
+- paediatric ureteroscopy checklist
+- pediatric
+- pediatric ureteroscopy checklist
 - randomised controlled trial
 - randomised controlled trials
 - randomised trial
 - randomised trials
 - randomized controlled trial
-- randomized controlled trials
 - randomized trial
 - randomized trials
+- ranomized controlled trials
 - RCT
 - RCTs
+- stone disease
+- surgery
+- surgical
 - trial
 - trials
+- ureteroscopy
+- urethra
+- urinary
+- urolithiasis
 
 ---
 

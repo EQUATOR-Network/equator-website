@@ -1,17 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: An analysis of reporting practices in the top 100 cited health and medicine-related
-  bibliometric studies from 2019 to 2021 based on a proposed guidelines
+title: An analysis of reporting practices in the top 100 cited health and medicine-related bibliometric studies from 2019 to 2021 based on a proposed guidelines
+aliases:
+  - /reporting-guidelines/an-analysis-of-reporting-practices-in-the-top-100-cited-health-and-medicine-related-bibliometric-studies-from-2019-to-2021-based-on-a-proposed-guidelines/
 acronym: PRIBA
 provided-for: Reporting of bibliometric studies.
-rg-doi: ''
+rg-doi: '10.1016/j.heliyon.2023.e16780'
 pmid-id: '[37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/)'
 pmid-url: https://pubmed.ncbi.nlm.nih.gov/37292336/
-relevant-urls: The [PRIBA checklist](https://www.sciencedirect.com/science/article/pii/S2405844023039877)
-  is available in Table 1 of the guideline paper.
-full-bibliographic-reference: Koo M, Lin SC. An analysis of reporting practices in
-  the top 100 cited health and medicine-related bibliometric studies from 2019 to
-  2021 based on a proposed guidelines. Heliyon. 2023;9(6):e16780.
+relevant-urls: |-
+  Read the [full text](https://doi.org/10.1016/j.heliyon.2023.e16780) of PRIBA.
+full-bibliographic-reference: |-
+  Koo M, Lin SC. An analysis of reporting practices in the top 100 cited health and medicine-related bibliometric studies from 2019 to 2021 based on a proposed guidelines. Heliyon. 2023;9(6):e16780. PMID: [37292336](https://pubmed.ncbi.nlm.nih.gov/37292336/) [full text](https://doi.org/10.1016/j.heliyon.2023.e16780)
 
 
 # OPTIONAL FIELDS

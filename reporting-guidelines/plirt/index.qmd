@@ -1,29 +1,17 @@
 ---
 # REQUIRED FIELDS
-title: 'Recommendations for the development, implementation, and reporting of control
-  interventions in efficacy and mechanistic trials of physical, psychological, and
-  self-management therapies: the Co PPS Statement'
-acronym: CoPPS
-provided-for: Reporting of control interventions in efficacy and mechanistic trials
-  of physical, psychological, and self-management therapies.
-rg-doi: ''
-pmid-id: '[37230508](https://pubmed.ncbi.nlm.nih.gov/37230508/)'
-pmid-url: https://pubmed.ncbi.nlm.nih.gov/37230508/
+title: Development, explanation, and presentation of the Physical Literacy Interventions Reporting Template (PLIRT)
+aliases:
+  - /reporting-guidelines/development-explanation-and-presentation-of-the-physical-literacy-interventions-reporting-template-plirt/
+acronym: PLIRT
+provided-for: Reporting physical literacy (PL) intervention research.
+rg-doi: '10.1186/s12966-023-01423-3'
+pmid-id: '[36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/)'
+pmid-url: https://pubmed.ncbi.nlm.nih.gov/36805731/
 relevant-urls: |-
-  [Read the CoPPS Statement E&E paper](https://www.bmj.com/content/bmj/suppl/2023/05/25/bmj-2022-072108.DC1/hohd072108.wt1.pdf) (PDF).
-
-  [Access the CoPPS Statement checklist](https://www.bmj.com/content/bmj/suppl/2023/05/25/bmj-2022-072108.DC1/hohd072108.wt3.pdf) (PDF).
-full-bibliographic-reference: 'Hohenschurz-Schmidt D, Vase L, Scott W, Annoni M, Ajayi
-  OK, Barth J, Bennell K, Berna C, Bialosky J, Braithwaite F, Finnerup NB, Williams
-  ACC, Carlino E, Cerritelli F, Chaibi A, Cherkin D, Colloca L, Côté P, Darnall BD,
-  Evans R, Fabre L, Faria V, French S, Gerger H, Häuser W, Hinman RS, Ho D, Janssens
-  T, Jensen K, Johnston C, Juhl Lunde S, Keefe F, Kerns RD, Koechlin H, Kongsted A,
-  Michener LA, Moerman DE, Musial F, Newell D, Nicholas M, Palermo TM, Palermo S,
-  Peerdeman KJ, Pogatzki-Zahn EM, Puhl AA, Roberts L, Rossettini G, Tomczak Matthiesen
-  S, Underwood M, Vaucher P, Vollert J, Wartolowska K, Weimer K, Werner CP, Rice ASC,
-  Draper-Rodi J. Recommendations for the development, implementation, and reporting
-  of control interventions in efficacy and mechanistic trials of physical, psychological,
-  and self-management therapies: the CoPPS Statement. BMJ. 2023;381:e072108.'
+  Read the [full text](https://doi.org/10.1186/s12966-023-01423-3) of PLIRT.
+full-bibliographic-reference: |-
+  Carl J, Barratt J, Arbour-Nicitopoulos KP, Barnett LM, Dudley DA, Holler P, Keegan R, Kwan M, Scurati R, Sum RK, Wainwright N, Cairney J. Development, explanation, and presentation of the Physical Literacy Interventions Reporting Template (PLIRT). Int J Behav Nutr Phys Act. 2023;20(1):21. PMID: [36805731](https://pubmed.ncbi.nlm.nih.gov/36805731/) [full text](https://doi.org/10.1186/s12966-023-01423-3)
 
 
 # OPTIONAL FIELDS
@@ -56,7 +44,7 @@ categories:
 # - Observational studies
 # - Other
 # - Patent landscapes
-# - Qualitative research
+- Qualitative research
 # - Quality improvement studies
 # - Reliability/Agreement studies
 # - Study protocols
@@ -66,7 +54,7 @@ clinical-specialty:
 # - Allergy
 # - Anaesthesia
 # - Audiovestibular medicine
-- Behavioural medicine
+# - Behavioural medicine
 # - Cardiovascular medicine
 # - Complementary and alternative medicine
 # - Dentistry
@@ -83,20 +71,20 @@ clinical-specialty:
 # - Nuclear medicine
 # - Nutrition and dietetics
 # - Obstetrics and gynaecology
-- Occupational therapy
+# - Occupational therapy
 # - Oncology
 # - Ophthalmology
 # - Paediatrics
 # - Palliative care
 # - Pathology
 # - Pharmaceutical medicine
-- Physiotherapy
+# - Physiotherapy
 # - Primary care
 # - Psychiatry
-- Psychology
+# - Psychology
 # - Public health
 # - Radiology
-- Rehabilitation medicine
+# - Rehabilitation medicine
 # - Renal medicine
 # - Respiratory medicine
 # - Rheumatology
@@ -119,7 +107,7 @@ report-section:
 # - Funding
 # - Harms/adverse effects/safety data
 # - Images
-- Intervention (exposure)
+# - Intervention (exposure)
 # - Narrative sections (discussion etc.)
 # - Outcomes (variables)
 # - Procedure/Method
@@ -132,36 +120,23 @@ report-section:
 # - Terminology/definitions
 # - Title
 # - Whole report
-# - No report section specified
+- No report section specified
 keyword:
 - checklist
-- checklists
+- chesklists
 - clinical trial
 - clinical trials
-- control
-- controlled trial
-- controlled trials
-- controls
-- conversation
-- CoPPS
-- CoPPS Checklist
-- CoPPS Statement
-- education
-- educational
 - exercise
-- healing
+- exercising
 - intervention
 - interventions
-- mechanistic
-- mind-body
-- non-pharmacological
 - physical
-- physio
-- physiotherapy
-- placebo
-- placebos
-- psychological
-- psychology
+- physical activity
+- physical education
+- physical literacy
+- Physical Literacy Interventions Reporting Template
+- PLIRT
+- qualitative
 - randomised controlled trial
 - randomised controlled trials
 - randomised trial
@@ -172,14 +147,6 @@ keyword:
 - randomized trials
 - RCT
 - RCTs
-- rehabilitation
-- religious
-- self-management
-- sham
-- spiritual
-- therapies
-- therapy
-- TIDieR-Placebo
 - trial
 - trials
 
